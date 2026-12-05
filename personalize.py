@@ -17,8 +17,8 @@ import subprocess
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-PLACEHOLDER = "YOUR-GITHUB-NAME/YOUR-REPO"
-PAGES_PLACEHOLDER = "YOUR-GITHUB-NAME.github.io/YOUR-REPO"
+PLACEHOLDER = "gulyarens/awakened-rise"
+PAGES_PLACEHOLDER = "gulyarens.github.io/awakened-rise"
 SKIP_DIRS = {".git", "__pycache__"}
 
 
