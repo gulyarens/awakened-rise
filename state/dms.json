@@ -1,5 +1,492 @@
 {
- "sent": {},
- "seen": {},
- "errors": []
+ "sent": {
+  "18086027585708927": {
+   "platform": "instagram",
+   "post": "18271162624305754",
+   "keyword": "RISE",
+   "comment_at": "2026-11-03T03:55:40+0000",
+   "sent_at": "2026-11-03T03:56:15.776950+00:00",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDEyNjg0NDEwMTI3OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDI4NzczMzMwMDAxODQyOTozMzA4NzUyMjM2NTQ5MjU4NzQ2NjY0MTQwMTg5MDk5NjIyNAZDZD",
+   "public_reply": "ok"
+  },
+  "18091163465303677": {
+   "platform": "instagram",
+   "post": "17927222790200499",
+   "keyword": "RISE",
+   "comment_at": "2026-11-03T11:05:55+0000",
+   "sent_at": "2026-11-03T11:06:46.155803+00:00",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDEyNjg0NDEwMTI3OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDI4NzczMzMwMDAxODQyOTozMzA4Nzk5ODgxODg0Njc1ODI3ODc4Mzk0Nzg5MTUzOTk2OAZDZD",
+   "public_reply": "ok"
+  },
+  "18069268760785345": {
+   "platform": "instagram",
+   "post": "18142185958527158",
+   "keyword": "RISE",
+   "comment_at": "2026-11-03T22:09:33+0000",
+   "sent_at": "2026-11-04T03:49:46.625894+00:00",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDEyNjg0NDEwMTI3OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTI3MTU1MTYxNzEyODI0OTozMzA4OTEwODk5OTkwMDQ2NDAwOTc2MjU3NDYzNTYzMDU5MgZDZD",
+   "public_reply": "ok"
+  },
+  "18111593861614618": {
+   "platform": "instagram",
+   "post": "17923212057460786",
+   "keyword": "RISE",
+   "comment_at": "2026-11-04T17:18:03+0000",
+   "sent_at": "2026-11-04T17:25:02.432106+00:00",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDEyNjg0NDEwMTI3OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDMzODExNTkyNDcyNDMxOTozMzA5MDAxMTM5NzE4OTcwNDg5Njk0NTQxMDE2NjIyNjk0NAZDZD",
+   "public_reply": "ok"
+  },
+  "122154173463385349_1087363924128257": {
+   "platform": "facebook",
+   "post": "870703786106457",
+   "keyword": "YES",
+   "comment_at": "2026-11-05T19:24:21+0000",
+   "sent_at": "2026-11-05T19:26:00.322100+00:00",
+   "message": "m_kZNZ-7pAZaRVProYQffhDPfPa8XZ_ZCBWZ68rp9xNKsRemHtCuOLn3eJcSFaWA8ds6Jxud8U4ynuQdGXJr21OA"
+  },
+  "122154437385385349_1946294350070188": {
+   "platform": "facebook",
+   "post": "39674961128815721",
+   "keyword": "YES",
+   "comment_at": "2026-11-07T01:11:30+0000",
+   "sent_at": "2026-11-07T01:12:25.168879+00:00",
+   "message": "m_K2pWnAm--Xys_8w5CeGOV_fPa8XZ_ZCBWZ68rp9xNKt98TilTdLUh3dYtcVjpwvGPiq_4xOHN9VP4YwbPxrA3g"
+  },
+  "122154347175385349_30046869711566568": {
+   "platform": "facebook",
+   "post": "1871267857197839",
+   "keyword": "YES",
+   "comment_at": "2026-11-07T01:17:03+0000",
+   "sent_at": "2026-11-07T01:17:37.730967+00:00",
+   "message": "m_IlvmbnZxHbG7DsX9CgJY0_fPa8XZ_ZCBWZ68rp9xNKsPBMFoXYD-HA37zPIzZfDnEnXEFYrmey7ZL6hYSwvKSA"
+  },
+  "17868456639680081": {
+   "platform": "instagram",
+   "post": "18483422674119821",
+   "keyword": "LUCKY",
+   "comment_at": "2026-11-08T03:09:31+0000",
+   "sent_at": "2026-11-08T03:10:32.772750+00:00",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDEyNjg0NDEwMTI3OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDI4NzczMzMwMDAxODQyOTozMzA5NTQ0MDc0MjQ3NDg5NzcyOTc3Mjc5MzA0NzgxMDA0OAZDZD",
+   "public_reply": "ok"
+  },
+  "17874297537643302": {
+   "platform": "instagram",
+   "post": "17999706246030557",
+   "keyword": "YES",
+   "comment_at": "2026-11-08T03:09:36+0000",
+   "sent_at": "2026-11-08T03:10:32.772750+00:00",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDEyNjg0NDEwMTI3OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDI4NzczMzMwMDAxODQyOTozMzA5NTQ0MDgxNDMyMTM2ODc4MTc3NzEyMzIyOTU2NDkyOAZDZD",
+   "public_reply": "ok"
+  },
+  "122154598935385349_4544202602557287": {
+   "platform": "facebook",
+   "post": "1442866230564894",
+   "keyword": "RISE",
+   "comment_at": "2026-11-08T03:08:20+0000",
+   "sent_at": "2026-11-08T03:10:32.772750+00:00",
+   "message": "m_i2ODgxDcMr4UdGnv2idIM-ieH1T7AFI-KD1mPITb2eA3fLhwxPw2ZmkxDq9585yHloVVTCHFVoOXMLdJIDgVXQ"
+  },
+  "122154573369385349_1092005777158751": {
+   "platform": "facebook",
+   "post": "1182503000768449",
+   "keyword": "LUCKY",
+   "comment_at": "2026-11-08T03:09:00+0000",
+   "sent_at": "2026-11-08T03:10:32.772750+00:00",
+   "message": "m_lTXy-orkcofxTj-ZdriKS-ieH1T7AFI-KD1mPITb2eBgcNq10RHA81NfkSSTwT_hiXrZA9qfGxO13UxOt5DowQ"
+  },
+  "122154456111385349_1776195210160409": {
+   "platform": "facebook",
+   "post": "2965131973820879",
+   "keyword": "YES",
+   "comment_at": "2026-11-08T03:09:05+0000",
+   "sent_at": "2026-11-08T03:10:32.772750+00:00",
+   "message": "m_oXDycJHu_a4iGKbqKNYF4OieH1T7AFI-KD1mPITb2eCvSP9o9-F19gmdezpfDb1DInVXCRgKiNLgwe11NdJKZg"
+  },
+  "17920055313525745": {
+   "platform": "instagram",
+   "post": "18119446703014982",
+   "keyword": "LUCKY",
+   "comment_at": "2026-11-12T16:43:13+0000",
+   "sent_at": "2026-11-12T16:45:41.015870+00:00",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDEyNjg0NDEwMTI3OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTU3OTAxMzYzODg5MzYxNTozMzEwMjcxODE0ODA4ODA4ODgzNDIzMjg5ODI5MTc2MTE1MgZDZD",
+   "public_reply": "ok"
+  },
+  "17966039577248831": {
+   "platform": "instagram",
+   "post": "17882018805546919",
+   "keyword": "LUCKY",
+   "comment_at": "2026-11-11T08:48:17+0000",
+   "sent_at": "2026-11-13T06:26:17.776155+00:00",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDEyNjg0NDEwMTI3OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTgxMTcwNDUyNTI0MjA3MDozMzEwMzYyNjY4NDA3NzkwNTA0MTQ1MjY3OTUxMjk4MTUwNAZDZD",
+   "public_reply": "ok"
+  },
+  "17952986802056103": {
+   "platform": "instagram",
+   "post": "18139426585637353",
+   "keyword": "RISE",
+   "comment_at": "2026-11-14T06:23:11+0000",
+   "sent_at": "2026-11-14T06:23:14.391374+00:00",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDEyNjg0NDEwMTI3OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTM1MTMyMzAzMjQzNjkxMDozMzEwNTIxNjc4OTc5MDgzNDc0ODI4MDMwMjQ3NTQxMTQ1NgZDZD",
+   "public_reply": "ok"
+  },
+  "122156706651385349_1635565651398441": {
+   "platform": "facebook",
+   "post": "985074957519934",
+   "keyword": "YES",
+   "comment_at": "2026-11-15T21:48:05+0000",
+   "sent_at": "2026-11-15T21:49:08.441462+00:00",
+   "message": "m_oYTynind_mosb1k6Wg6C4InnpjcPOnVWrwDvys3ZP8lB2ym0VWTfTGwmlyuJa0legDb8fulJlqNd6fKyLZqO8Q"
+  },
+  "18122565103989968": {
+   "platform": "instagram",
+   "post": "18102803570391369",
+   "keyword": "LUCKY",
+   "comment_at": "2026-11-16T02:04:25+0000",
+   "sent_at": "2026-11-16T02:04:26.732509+00:00",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDEyNjg0NDEwMTI3OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MTgzNDY3MzAyMTI3OTYxODozMzEwODExNzk4Mjk3MTMxNzkzMzg4OTQ5Mjc0MDk5NzEyMAZDZD",
+   "public_reply": "ok"
+  },
+  "122157217053385349_1714483680168015": {
+   "platform": "facebook",
+   "post": "2563308274164463",
+   "keyword": "YES",
+   "comment_at": "2026-11-17T15:11:53+0000",
+   "sent_at": "2026-11-17T15:12:53.439682+00:00",
+   "message": "m_hXEQR98X71uxNwuTA1gWzffPa8XZ_ZCBWZ68rp9xNKv-gWe65AsLfrsAe-IoSg848p71LzJ3sohSa8xqSlZmcA"
+  },
+  "122157207693385349_2611874146000696": {
+   "platform": "facebook",
+   "post": "1407794638094238",
+   "keyword": "YES",
+   "comment_at": "2026-11-17T15:10:35+0000",
+   "sent_at": "2026-11-17T15:12:53.439682+00:00",
+   "message": "m_TttdNP5noQSJ6_gkZzyLQffPa8XZ_ZCBWZ68rp9xNKuhpt1GCOSuP4_2g_iGjXv7PkGiAU43EnqRnIt_1qSXlQ"
+  },
+  "122157042387385349_2316814945805534": {
+   "platform": "facebook",
+   "post": "1162369222943922",
+   "keyword": "YES",
+   "comment_at": "2026-11-17T15:56:45+0000",
+   "sent_at": "2026-11-17T15:58:38.993236+00:00",
+   "message": "m_0qUkjVy28Qkx59IINEX47PfPa8XZ_ZCBWZ68rp9xNKs2BM5LbZoLfn7bxFlphrmG2X3rbkFBucHTL513rFbhxg"
+  },
+  "122158170441385349_1152951727192614": {
+   "platform": "facebook",
+   "post": "2440926926441349",
+   "keyword": "YES",
+   "comment_at": "2026-11-21T14:59:20+0000",
+   "sent_at": "2026-11-21T15:02:22.972073+00:00",
+   "message": "m_CCvpOXQP1rxCu2puJpqa4ffPa8XZ_ZCBWZ68rp9xNKsIXhQprNZ2RdlqFfZO0Ol6eewPQ32xmdEKWoxWN3THFw"
+  },
+  "122158013109385349_1112027484985539": {
+   "platform": "facebook",
+   "post": "1186944077235643",
+   "keyword": "YES",
+   "comment_at": "2026-11-21T15:14:42+0000",
+   "sent_at": "2026-11-21T15:15:21.157915+00:00",
+   "message": "m_FeHWSIZ4uypUysygzUVJWvfPa8XZ_ZCBWZ68rp9xNKsANoORafkD_dSxII4xqagFhRWaZKCZf3sf-3ioU320OQ"
+  },
+  "122158161543385349_2166733987259682": {
+   "platform": "facebook",
+   "post": "3063082504042460",
+   "keyword": "YES",
+   "comment_at": "2026-11-21T16:38:27+0000",
+   "sent_at": "2026-11-21T16:41:57.232566+00:00",
+   "message": "m_oF2l8QLWO9sxj3LqPjkWElKqbUgbt2rc_ussdx94l6hvuy5lqYbIN4hG8Nh3iR3_M3tPANDsVfrHriDGOH9QKQ"
+  },
+  "122158185087385349_2664580433978294": {
+   "platform": "facebook",
+   "post": "1460822852900842",
+   "keyword": "YES",
+   "comment_at": "2026-11-21T18:24:42+0000",
+   "sent_at": "2026-11-21T18:24:50.323559+00:00",
+   "message": "m_KXDPkfz36Mts_w9V5m5vMvfPa8XZ_ZCBWZ68rp9xNKsGUKWLWo6kSlILxNzeKdjwlrpjngZhKJY70clUcBWLbg"
+  },
+  "122158203069385349_2216528502548904": {
+   "platform": "facebook",
+   "post": "1508562927830014",
+   "keyword": "YES",
+   "comment_at": "2026-11-21T18:46:25+0000",
+   "sent_at": "2026-11-21T18:47:58.562803+00:00",
+   "message": "m_j9T1RESfi-BDXWkbBT45PffPa8XZ_ZCBWZ68rp9xNKuRHdi3U6tyTdHS-gwFkyQlcqnva6UOYFvxVhOUSNXI-w"
+  },
+  "122158161543385349_1106616328878769": {
+   "platform": "facebook",
+   "post": "3063082504042460",
+   "keyword": "YES",
+   "comment_at": "2026-11-21T19:03:19+0000",
+   "sent_at": "2026-11-21T19:05:05.816174+00:00",
+   "message": "m_J-CidmkUGb6Bd7IS-iT4gPfPa8XZ_ZCBWZ68rp9xNKsVwrgpV8LpSptpod1ThJMM6b2nXsLkynqWpjgYrkXSPQ"
+  },
+  "122156692473385349_1139676595120248": {
+   "platform": "facebook",
+   "post": "3384015491790413",
+   "keyword": "YES",
+   "comment_at": "2026-11-21T19:07:03+0000",
+   "sent_at": "2026-11-21T19:22:14.771597+00:00",
+   "message": "m_lgrfR__H64ZEja5EO503fvfPa8XZ_ZCBWZ68rp9xNKuqfVB4d9eYi9ughX3Bqfniad7UGgg2_0Dt32mnZ6c5_A"
+  },
+  "122158348725385349_1010254945493550": {
+   "platform": "facebook",
+   "post": "1187366223720857",
+   "keyword": "YES",
+   "comment_at": "2026-11-22T02:46:40+0000",
+   "sent_at": "2026-11-22T02:47:36.819439+00:00",
+   "message": "m_8nqy8iKl3F8ASs58Z8xhgvfPa8XZ_ZCBWZ68rp9xNKuEya7ZJVhfIlVlsackZjS7UZlUp8HlbPdnd4udZPJRJw"
+  },
+  "122158447305385349_1619280506088442": {
+   "platform": "facebook",
+   "post": "1818680762736782",
+   "keyword": "YES",
+   "comment_at": "2026-11-22T14:15:36+0000",
+   "sent_at": "2026-11-22T14:17:36.731974+00:00",
+   "message": "m_sMOCjYsOhozdJNCkWUOzdffPa8XZ_ZCBWZ68rp9xNKv6ZPn-Yt_HjJmQT03A2UADUc2xT_3YHudJTt0kTpFylw"
+  },
+  "122158988583385349_1115903661340988": {
+   "platform": "facebook",
+   "post": "1185378230511347",
+   "keyword": "YES",
+   "comment_at": "2026-11-24T17:42:11+0000",
+   "sent_at": "2026-11-24T17:43:37.590796+00:00",
+   "message": "m_EKYUh_sEDghHcVD3rH-4F_fPa8XZ_ZCBWZ68rp9xNKv21KbfIRkDuQvP0vwzsst_xf32T2yPQzaql7zeXVyuzA"
+  },
+  "122159005359385349_1776907990065076": {
+   "platform": "facebook",
+   "post": "1004636002106122",
+   "keyword": "YES",
+   "comment_at": "2026-11-24T17:48:58+0000",
+   "sent_at": "2026-11-24T17:50:47.626059+00:00",
+   "message": "m_RaqYji_iKsQRMlFlHdo-vffPa8XZ_ZCBWZ68rp9xNKuBatrqKZtxltso5pRn-J_lUNCkPtHMaB0WVnyf-lRv_Q"
+  },
+  "122159460177385349_2172078206848532": {
+   "platform": "facebook",
+   "post": "1810265030187928",
+   "keyword": "YES",
+   "comment_at": "2026-11-26T19:54:41+0000",
+   "sent_at": "2026-11-26T19:56:08.096909+00:00",
+   "message": "m_GjDgBSAddfsqIa5yvDRmcPfPa8XZ_ZCBWZ68rp9xNKuWPA5jl9KiAvsu5m2Jxyx7YwD0IoVBMDdZQ1zkwaEQ8A"
+  },
+  "18120675392047912": {
+   "platform": "instagram",
+   "post": "18207059248327046",
+   "keyword": "LUCKY",
+   "comment_at": "2026-11-27T15:49:08+0000",
+   "sent_at": "2026-11-27T15:52:38.084910+00:00",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDEyNjg0NDEwMTI3OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY4NDA1NDI2MTQ5MTg5NDozMzEyNjU2NjQ3NDg3MDU3ODkyODM0MzcyNDY3MDg0NDkyOAZDZD",
+   "public_reply": "ok"
+  },
+  "122159708421385349_1007917025126038": {
+   "platform": "facebook",
+   "post": "2617643102006414",
+   "keyword": "YES",
+   "comment_at": "2026-11-27T22:16:21+0000",
+   "sent_at": "2026-11-27T22:16:31.097490+00:00",
+   "message": "m__FOsigFh1b2Lue35PFhdEffPa8XZ_ZCBWZ68rp9xNKun4ZX49iC_29DnA3ZjTGLWtKS2T4Tstzt-kYbfk9WKQA"
+  },
+  "122159733699385349_1850642563023695": {
+   "platform": "facebook",
+   "post": "1545398960742981",
+   "keyword": "YES",
+   "comment_at": "2026-11-27T22:17:55+0000",
+   "sent_at": "2026-11-27T22:19:07.016375+00:00",
+   "message": "m_uMQRqCJTcYhf0cuTi7GBqffPa8XZ_ZCBWZ68rp9xNKsJBhwukIHHbKHH5TD8BA91YNuL_yjgLPZp0BxJs5e5Nw"
+  },
+  "122159752107385349_2198044621104185": {
+   "platform": "facebook",
+   "post": "4669056849975375",
+   "keyword": "YES",
+   "comment_at": "2026-11-27T22:21:54+0000",
+   "sent_at": "2026-11-27T22:24:24.579093+00:00",
+   "message": "m_fVNsEyf2b8ieBiopQklahffPa8XZ_ZCBWZ68rp9xNKtWFsHbo2WMvgW5fQOkZJtxMU2ZtB2LitylXUKHHSCALQ"
+  },
+  "122159997105385349_2055102562542965": {
+   "platform": "facebook",
+   "post": "1662653852225450",
+   "keyword": "YES",
+   "comment_at": "2026-11-28T17:55:31+0000",
+   "sent_at": "2026-11-28T17:57:21.701348+00:00",
+   "message": "m_8StlDOwLVEPuSnBtuh3j9PfPa8XZ_ZCBWZ68rp9xNKtWhok_z1NWaVEm0H1sm1V_xF-zEnqkNPmJ_x9VKLBYiA"
+  },
+  "122161090551385349_2198297314413409": {
+   "platform": "facebook",
+   "post": "1694378522242983",
+   "keyword": "YES",
+   "comment_at": "2026-12-02T03:42:07+0000",
+   "sent_at": "2026-12-02T03:44:34.216348+00:00",
+   "message": "m_0zxoiPXfQVO0epWBBWpN0vfPa8XZ_ZCBWZ68rp9xNKtCduKXY5uX0kC6qLWHVMGRiugkluOfHCyHUH4zMHDTTA"
+  },
+  "122161893999385349_1154457893977030": {
+   "platform": "facebook",
+   "post": "1475129630693854",
+   "keyword": "YES",
+   "comment_at": "2026-12-05T20:03:32+0000",
+   "sent_at": "2026-12-05T20:04:57.138914+00:00",
+   "message": "m_OrRphVY4gYHtkU3heZEu7vfPa8XZ_ZCBWZ68rp9xNKtow6TGYtT0U0jjFUHQhmuuN0bvOWzKouO5gduwAQDT5g"
+  }
+ },
+ "seen": {
+  "18440034124150766": "2026-11-27T21:53:04.729093+00:00",
+  "122159708421385349_1007917025126038": "2026-11-27T22:16:31.097490+00:00",
+  "122159733699385349_1850642563023695": "2026-11-27T22:19:07.016375+00:00",
+  "122159708421385349_1077873851934564": "2026-11-27T22:19:07.016375+00:00",
+  "122159733699385349_1418432813412854": "2026-11-27T22:21:44.781358+00:00",
+  "122159733699385349_1132063552953285": "2026-11-27T22:21:44.781358+00:00",
+  "122159733699385349_1292794846383874": "2026-11-27T22:21:44.781358+00:00",
+  "122159752107385349_2198044621104185": "2026-11-27T22:24:24.579093+00:00",
+  "122159752107385349_1905342800459660": "2026-11-27T22:24:24.579093+00:00",
+  "122159752107385349_1135295562626042": "2026-11-27T22:27:05.071352+00:00",
+  "18036353501857512": "2026-11-28T07:43:58.094348+00:00",
+  "122159997105385349_1713463177063354": "2026-11-28T14:59:46.834663+00:00",
+  "122157922227385349_1146685334495750": "2026-11-28T15:15:14.846783+00:00",
+  "122159997105385349_2055102562542965": "2026-11-28T17:57:21.701348+00:00",
+  "122159997105385349_1661245625545009": "2026-11-28T18:00:00.522520+00:00",
+  "18398173768160224": "2026-11-28T18:34:40.692823+00:00",
+  "122157968523385349_1425675802681314": "2026-11-28T19:34:34.701160+00:00",
+  "122157931641385349_1556838346460880": "2026-11-28T21:15:07.146689+00:00",
+  "18112103462460131": "2026-11-29T02:55:26.456101+00:00",
+  "18400881445161743": "2026-11-29T03:04:36.847964+00:00",
+  "18085718753340939": "2026-11-29T12:12:52.489353+00:00",
+  "18132141077488644": "2026-11-29T14:31:49.963312+00:00",
+  "122158170441385349_1493816909332301": "2026-11-29T15:11:51.346992+00:00",
+  "122158161543385349_1692547395827587": "2026-11-29T15:31:57.010714+00:00",
+  "122158013109385349_2191978768021565": "2026-11-29T15:31:57.010714+00:00",
+  "122158013109385349_1866770784516481": "2026-11-29T15:31:57.010714+00:00",
+  "18118187306277951": "2026-11-29T17:05:15.373968+00:00",
+  "122158185087385349_1140559325225147": "2026-11-29T18:33:01.767998+00:00",
+  "122158203069385349_2228892931368894": "2026-11-29T18:52:24.616749+00:00",
+  "122158161543385349_2025883438091601": "2026-11-29T19:12:31.404397+00:00",
+  "122158161543385349_2423969938439030": "2026-11-29T20:52:38.804333+00:00",
+  "122158348725385349_1588844549677189": "2026-11-30T03:12:45.087515+00:00",
+  "122158447305385349_1485155823808163": "2026-11-30T14:33:25.302642+00:00",
+  "18150243634563985": "2026-12-01T22:52:45.829172+00:00",
+  "122161090551385349_2198297314413409": "2026-12-02T03:44:34.216348+00:00",
+  "122161090551385349_2223487148518159": "2026-12-02T03:44:34.216348+00:00",
+  "18116874206146814": "2026-12-02T14:42:43.740797+00:00",
+  "18122756503960508": "2026-12-02T16:32:57.521856+00:00",
+  "122159005359385349_1859461185194049": "2026-12-02T17:57:26.229803+00:00",
+  "122158988583385349_1392412607296357": "2026-12-02T17:57:26.229803+00:00",
+  "18099825653146672": "2026-12-03T17:45:38.685703+00:00",
+  "122159298081385349_4269239983377220": "2026-12-04T02:22:27.085360+00:00",
+  "18243279901320070": "2026-12-04T18:44:53.277852+00:00",
+  "122159460177385349_1211833285126915": "2026-12-04T20:03:40.354943+00:00",
+  "122159752107385349_1165472156019192": "2026-12-05T17:44:59.820504+00:00",
+  "122161893999385349_1154457893977030": "2026-12-05T20:04:57.138914+00:00"
+ },
+ "errors": [
+  {
+   "at": "2026-11-03T03:14:55.430477+00:00",
+   "platform": "instagram",
+   "comment": "18138168214658790",
+   "error": "(#230) Requires instagram_manage_messages permission to manage the object"
+  },
+  {
+   "at": "2026-11-04T03:24:20.707064+00:00",
+   "platform": "instagram",
+   "error": "An unexpected error has occurred. Please retry your request later."
+  },
+  {
+   "at": "2026-11-07T11:03:00.352213+00:00",
+   "platform": "facebook",
+   "error": "Please reduce the amount of data you're asking for, then retry your request"
+  },
+  {
+   "at": "2026-11-13T14:06:28.671792+00:00",
+   "platform": "instagram",
+   "error": "Please reduce the amount of data you're asking for, then retry your request"
+  },
+  {
+   "at": "2026-11-15T14:48:19.964541+00:00",
+   "platform": "facebook",
+   "comment": "122156092815385349_1862876318050588",
+   "error": "This user cant reply to this activity"
+  },
+  {
+   "at": "2026-11-17T23:29:04.492133+00:00",
+   "platform": "instagram",
+   "error": "An unexpected error has occurred. Please retry your request later."
+  },
+  {
+   "at": "2026-11-20T11:44:49.160062+00:00",
+   "platform": "instagram",
+   "error": "Please reduce the amount of data you're asking for, then retry your request"
+  },
+  {
+   "at": "2026-11-24T23:13:25.075948+00:00",
+   "platform": "instagram",
+   "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+  },
+  {
+   "at": "2026-11-24T23:14:02.221486+00:00",
+   "platform": "instagram",
+   "error": "HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v21.0/17841412684410127/media?fields=id%2Ctimestamp%2Ccomments_count%2Cpermalink&limit=100&access_token=REDACTED (Caused by NewConnectionError(\"HTTPSConnection(host='graph.facebook.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+  },
+  {
+   "at": "2026-11-24T23:29:52.620971+00:00",
+   "platform": "instagram",
+   "error": "HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v21.0/17841412684410127/media?fields=id%2Ctimestamp%2Ccomments_count%2Cpermalink&limit=100&access_token=REDACTED (Caused by NewConnectionError(\"HTTPSConnection(host='graph.facebook.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+  },
+  {
+   "at": "2026-11-24T23:44:54.584023+00:00",
+   "platform": "instagram",
+   "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+  },
+  {
+   "at": "2026-11-24T23:48:15.811108+00:00",
+   "platform": "instagram",
+   "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+  },
+  {
+   "at": "2026-11-24T23:48:15.811108+00:00",
+   "platform": "facebook",
+   "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+  },
+  {
+   "at": "2026-11-25T01:31:21.459822+00:00",
+   "platform": "facebook",
+   "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+  },
+  {
+   "at": "2026-11-25T01:41:38.145369+00:00",
+   "platform": "facebook",
+   "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+  },
+  {
+   "at": "2026-12-05T20:14:24.945475+00:00",
+   "platform": "instagram",
+   "error": "HTTPSConnectionPool(host='graph.facebook.com', port=443): Read timed out. (read timeout=30)"
+  }
+ ],
+ "tries": {
+  "122156092815385349_1862876318050588": 3
+ },
+ "withheld": {
+  "17914425072574344": {
+   "hidden": 2,
+   "counts": 39,
+   "link": "https://www.instagram.com/reel/DfxBzyGFUqB/",
+   "posted": "2026-11-15T14:47",
+   "noticed": "2026-11-15T19:40"
+  },
+  "18139426585637353": {
+   "hidden": 10,
+   "counts": 10,
+   "link": "https://www.instagram.com/reel/DfqI-AaEgKD/",
+   "posted": "2026-11-12T22:35",
+   "noticed": "2026-11-15T19:48"
+  },
+  "17927222790200499": {
+   "hidden": 2,
+   "counts": 4,
+   "link": "https://www.instagram.com/reel/DfPiFOalHkE/",
+   "posted": "2026-11-02T14:34",
+   "noticed": "2026-11-15T19:48"
+  },
+  "17914025121296694": {
+   "hidden": 14,
+   "counts": 22,
+   "link": "https://www.instagram.com/reel/DfNGYrogdIk/",
+   "posted": "2026-11-01T15:54",
+   "noticed": "2026-11-15T19:48"
+  }
+ }
 }
