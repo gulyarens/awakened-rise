@@ -1,4 +1,389 @@
 {
- "note": "Your month's episodes. Your Claude fills this in (append only).",
- "episodes": []
+ "note": "Awakened Rise month list (append only). Seeded 5 Dec 2026 from her history: episodes already cut stay here; the plans in factory/plans/ mark every minute already used, and check_plan.py refuses re-use.",
+ "episodes": [
+  {
+   "id": "v7afnp8",
+   "title": "Why Your Prayers Fail (The Ancient Prayer Formula That Actually Works)"
+  },
+  {
+   "id": "v77w5tc",
+   "title": "The Hidden DNA Curse Blocking You: What The Brotherhood Knows About You"
+  },
+  {
+   "id": "v76xweu",
+   "title": "The Brotherhood's Secret Initiation Code (What Jesus & The Masters Knew)"
+  },
+  {
+   "id": "v75l4i8",
+   "title": "Kevin Trudeau: Aliens Are Here - The “Drip” Disclosure Plan Revealed"
+  },
+  {
+   "id": "v74afc8",
+   "title": "The Brotherhood's Ancient Law Of \"I AM\": What You Say Traps You"
+  },
+  {
+   "id": "v73yyiw",
+   "title": "The Missing Pieces Of Manifesting (No One Teaches This)"
+  },
+  {
+   "id": "v70c41q",
+   "title": "From Prison to Power: Kevin Trudeau on Manifesting Anything"
+  },
+  {
+   "id": "v6wv03u",
+   "title": "Manifest Anything: The Secret Teachings of Kevin Trudeau"
+  },
+  {
+   "id": "v6tnhm7",
+   "title": "Kevin Trudeau Reveals The #1 Manifesting Secret You’re Missing | The Ryan Hanley Show Podcast"
+  },
+  {
+   "id": "v6r8c9a",
+   "title": "Why Your Prayers Go Unanswered {And How To Fix It}"
+  },
+  {
+   "id": "v4ki1z0",
+   "title": "Proof Scientist Lie, Improving Testosterone & More On Secret Societies | The Kevin Trudeau Show - 004"
+  },
+  {
+   "id": "v76l9y0",
+   "title": "The Success Code Within You (Most Never Unlock It)"
+  },
+  {
+   "id": "v6wjkyq",
+   "title": "How Karma Really Works (And How the Elites Use it)"
+  },
+  {
+   "id": "v6vwu4e",
+   "title": "Kevin Trudeau Exclusive Interview (2025): Wake Up To Who You Really Are!"
+  },
+  {
+   "id": "v6qi7zy",
+   "title": "How Letting Go Changes EVERYTHING"
+  },
+  {
+   "id": "v6x6fvg",
+   "title": "Kevin Trudeau Classified - File 1 | Recruited At 6: Inside A Real Secret Society"
+  },
+  {
+   "id": "v6xhs7q",
+   "title": "Classified Secret Society File 2: The Truth About The Brotherhood's Hidden Agenda EXPOSED!"
+  },
+  {
+   "id": "v6yeuyc",
+   "title": "Classified File 3 | Kevin Trudeau EXPOSES Secret Society Brainwave Training"
+  },
+  {
+   "id": "v6ypiao",
+   "title": "Classified File 4 | The Hidden Science of Brain Control REVEALED!"
+  },
+  {
+   "id": "v779sqa",
+   "title": "I Spent 7 Months Alone In A Cave (Secret Society Test Of Silence)"
+  },
+  {
+   "id": "v6rykax",
+   "title": "Ask and You Shall Receive: The Prayer Fix Q & A"
+  },
+  {
+   "id": "v6sfb21",
+   "title": "Meditate More To Manifest More!"
+  },
+  {
+   "id": "v6oq1ll",
+   "title": "The Book That Will Make You Lucky"
+  },
+  {
+   "id": "v6p4et6",
+   "title": "What The Rich Know About Luck (And You Don't)"
+  },
+  {
+   "id": "v71ktjy",
+   "title": "Kevin Trudeau: Banned, Censored, Still Speaking Truth."
+  },
+  {
+   "id": "v4ki6sz",
+   "title": "Truth vs Honesty: See How the Media is Lying to You | The Kevin Trudeau Show - 005"
+  },
+  {
+   "id": "v71xlg4",
+   "title": "The Real Reason Your Relationships Fail"
+  },
+  {
+   "id": "v5ky88y",
+   "title": "Guru's Prison Writings Changing Lives | TKTS Clips"
+  },
+  {
+   "id": "v6rv5w3",
+   "title": "\"THE NARCISSIST SLAYER\" REVEALS: How Narcissists TRAP You And How To Take Back CONTROL"
+  },
+  {
+   "id": "v6rbvsk",
+   "title": "The 4 Keys to Answered Prayer {The Exact Formula}"
+  },
+  {
+   "id": "v6rs0nv",
+   "title": "Ask And You Shall Receive: Billionaire Brainwave Secrets Q & A!"
+  },
+  {
+   "id": "v7fvnxm",
+   "title": "You CAN'T Break Bad Habits"
+  },
+  {
+   "id": "v794yks",
+   "title": "You're Not Who You Think You Are - This Is The Missing Piece"
+  },
+  {
+   "id": "v73eiqy",
+   "title": "Mental Seeds To Plant For 2026"
+  },
+  {
+   "id": "v6mce7x",
+   "title": "No More Energy Vampires!"
+  },
+  {
+   "id": "v5mvcu5",
+   "title": "The Surprising Benefits Of Meditation | TKTS Clips"
+  },
+  {
+   "id": "v7c2880",
+   "title": "The Reason You're Stuck Has Nothing To Do With Your Circumstances"
+  },
+  {
+   "id": "v6pwfg0",
+   "title": "The Happiness Algorithm"
+  },
+  {
+   "id": "v67ions",
+   "title": "Why Bad Things Happen To Good People"
+  },
+  {
+   "id": "v4lw3gr",
+   "title": "Bilderberg & the 3-Point Globalist Agenda | The Kevin Trudeau Show"
+  },
+  {
+   "id": "v4q0ust",
+   "title": "Why Spy Agencies Need To Use Propaganda | The Kevin Trudeau Show"
+  },
+  {
+   "id": "v68yges",
+   "title": "BREAKING NEWS | Insider Proof The Deep State Controls Everything | Ep. 82"
+  },
+  {
+   "id": "v524rh9",
+   "title": "Your Wish Is Your Command | The Kevin Trudeau Show | Ep. 22"
+  },
+  {
+   "id": "v50s5f8",
+   "title": "10 Steps To Manifest Anything You Want | The Kevin Trudeau Show"
+  },
+  {
+   "id": "v64x4f4",
+   "title": "Awakening and Enlightenment From A Self Realized Master | Ep. 79"
+  },
+  {
+   "id": "v69n40y",
+   "title": "Brainwave Secrets That Attract Millions | Ep. 83"
+  },
+  {
+   "id": "v5pqb2b",
+   "title": "Why Is The DEEP STATE So Difficult To Get Rid Of? | TKTS Clips"
+  },
+  {
+   "id": "v5owvgw",
+   "title": "Why The Deep State Can't Be Fired! | The Kevin Trudeau Show | Ep. 65"
+  },
+  {
+   "id": "v5pash5",
+   "title": "How American Universities Became An Echo Chamber | TKTS Clips"
+  },
+  {
+   "id": "v4zcvll",
+   "title": "The Power of a Guru | The Kevin Trudeau Show | Ep. 18"
+  },
+  {
+   "id": "v589spx",
+   "title": "How To Find Your Purpose In Life | The Kevin Trudeau Show | Ep. 33"
+  },
+  {
+   "id": "v5n7l7w",
+   "title": "When & How Long Should You Meditate? | TKTS Clips"
+  },
+  {
+   "id": "v5nav8n",
+   "title": "The Lasting Effects Of The Stanford Prison Experiment | TKTS Clips"
+  },
+  {
+   "id": "v5cpz6r",
+   "title": "How The Elites Control Your Perspective With Selective Images | The Kevin Trudeau Show"
+  },
+  {
+   "id": "v5ky2q7",
+   "title": "What Does The Bhagavad Gita Teach Us About Success? | TKTS Clips"
+  },
+  {
+   "id": "v5kmsul",
+   "title": "What Do Hindu Texts Teach About Success? | The Kevin Trudeau Show"
+  },
+  {
+   "id": "v5btpf9",
+   "title": "The Golden Rule Explained & The Power of Your Words | The Kevin Trudeau Show"
+  },
+  {
+   "id": "v74m5mg",
+   "title": "SECRET SOCIETY: The 3 Ancient Rituals To Create Wealth Revealed"
+  },
+  {
+   "id": "v72iprm",
+   "title": "They're Not Hiding Aliens. They're Hiding This."
+  },
+  {
+   "id": "v728q1q",
+   "title": "The Brotherhood's Ancient Mirror Code Revealed"
+  },
+  {
+   "id": "v70lzte",
+   "title": "The Sound Of Control: This Is How They Program You"
+  },
+  {
+   "id": "v5ol0tb",
+   "title": "What's the REAL Reason Behind the Deep State's Power? | TKTS Clips"
+  },
+  {
+   "id": "v4n9vuz",
+   "title": "The Dark Side of the Globalist Agenda & 10 Foods You Should Never Eat! |The Kevin Trudeau Show | 007"
+  },
+  {
+   "id": "v5in731",
+   "title": "Insider Spy Agency Secrets Revealed | The Kevin Trudeau Show | Ep. 56"
+  },
+  {
+   "id": "v5h647u",
+   "title": "Kevin's Shocking Predictions Are Coming True Now! | The Kevin Trudeau Show | Ep. 53"
+  },
+  {
+   "id": "v5e9fal",
+   "title": "How The Media Creates The Narrative Before The Facts | The Kevin Trudeau Show | Ep. 46"
+  },
+  {
+   "id": "v53wjvq",
+   "title": "Kevin Takes Calls With Special Guest Gary Spivey | The Kevin Trudeau Show | Ep. 25"
+  },
+  {
+   "id": "v5183x3",
+   "title": "Mega Memory: How to Develop a Photographic Memory | The Kevin Trudeau Show | Ep. 21"
+  },
+  {
+   "id": "v4rcljt",
+   "title": "The Devious Tactics of Misleading Advertising | The Kevin Trudeau Show | Ep. 10"
+  },
+  {
+   "id": "v4khs1x",
+   "title": "The Globalist Agenda, Immigration, Bitcoin, Donald Trump | The Kevin Trudeau Show - Episode 002"
+  },
+  {
+   "id": "v4khxuu",
+   "title": "The Future of AI, MK Ultra Mind Control, Trump's Presidential Immunity | The Kevin Trudeau Show-003"
+  },
+  {
+   "id": "v7ens12",
+   "title": "Your Thoughts Aren't Yours - And You Don't Even Know It"
+  },
+  {
+   "id": "v6zdmb0",
+   "title": "How Energy, Mindset, And Marketing Really Work: Kevin Trudeau Reveals All!"
+  },
+  {
+   "id": "v5xlxz8",
+   "title": "The Five Minute Phobia Cure | The Kevin Trudeau Show Limitless | Ep. 72"
+  },
+  {
+   "id": "v6jxezj",
+   "title": "Lose Losers From Your Life!"
+  },
+  {
+   "id": "v6hqxya",
+   "title": "Why You Need Adversity To Become Successful"
+  },
+  {
+   "id": "v52j7tj",
+   "title": "Genetics, Success & The Word of God | The Kevin Trudeau Show | Ep. 23"
+  },
+  {
+   "id": "v5axknm",
+   "title": "The Progression of Government Over-Reach Through The Years | The Kevin Trudeau Show | Ep. 39"
+  },
+  {
+   "id": "v5g15o5",
+   "title": "The Real Science Behind Political Campaigns & More… | The Kevin Trudeau Show | Ep. 50"
+  },
+  {
+   "id": "v54wxgv",
+   "title": "The Presidential Debate, Govt. Bribes & The Corrupt Justice System | The Kevin Trudeau Show | Ep. 26"
+  },
+  {
+   "id": "v5i1vo4",
+   "title": "The Deep State's Plans To Change Humanity & The 10 Foods You Should Never Eat | The Kevin Trudeau Show | Ep. 55"
+  },
+  {
+   "id": "v5mgatn",
+   "title": "Overcome Your Political Worries With These Three Steps | The Kevin Trudeau Show | Ep. 63"
+  },
+  {
+   "id": "v5cg1y5",
+   "title": "Is America Passed It’s Prime? Money, Manipulation & Misinformation | The Kevin Trudeau Show | Ep. 42"
+  },
+  {
+   "id": "v5qlkz8",
+   "title": "My Battle With The Government Is Finally Over ! | The Kevin Trudeau Show | Ep. 66"
+  },
+  {
+   "id": "v5ejap5",
+   "title": "EXCLUSIVE! Is Kevin Trudeau Going Back To Jail?! | The Kevin Trudeau Show | Ep. 47"
+  },
+  {
+   "id": "v4wsipz",
+   "title": "Your Breathing Is Making You Sick | The Kevin Trudeau Show | Ep.15"
+  },
+  {
+   "id": "v58xdrp",
+   "title": "How Governments & Regulatory Agencies Conspire to Harm Your Health | The Kevin Trudeau Show | Ep. 34"
+  },
+  {
+   "id": "v64asb7",
+   "title": "The Miracle Of Juice Fasting | Ep. 78"
+  },
+  {
+   "id": "v5ixx3h",
+   "title": "How Your Nutritional Supplements Are Harming You | The Kevin Trudeau Show | Ep. 57"
+  },
+  {
+   "id": "v4kazmk",
+   "title": "The Kevin Trudeau Show: Live Your Dream PART 1"
+  },
+  {
+   "id": "v4kazx0",
+   "title": "The Kevin Trudeau Show: Live Your Dream PART 2"
+  },
+  {
+   "id": "v4kaxt6",
+   "title": "The Kevin Trudeau Show: The Law of Attraction Works"
+  },
+  {
+   "id": "v4kb18i",
+   "title": "The Kevin Trudeau Show: CIA's Rise To Power"
+  },
+  {
+   "id": "v4kacob",
+   "title": "Kevin Trudeau talks to Giorgio Tsoukalos from Ancient Aliens"
+  },
+  {
+   "id": "v6tylxb",
+   "title": "(from her past plans)"
+  },
+  {
+   "id": "v768cno",
+   "title": "(from her past plans)"
+  }
+ ]
 }
