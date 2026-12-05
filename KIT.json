@@ -1,0 +1,24 @@
+{
+ "version": "1.7.0",
+ "upstream": "kamaycampos/affiliate-factory",
+ "changes": [
+  "1.7.0: TikTok can post ITSELF through your own free Buffer (buffer.com, 3 channels, $0): one paste box (buffer_key.py), full-HD copy; never more than 5 TikToks a day per account (TikTok's limit), a 6th waits for the next free slot instead of being lost",
+  "1.6.0: keys are pasted into a box on a page in your browser, never the Terminal; your link is the FREE Your Wish Is Your Command audios; you make your GitHub account yourself, by hand",
+  "1.5.1: your control panel tells you first what needs you (posting off, a clip that did not post, a connection that stopped, clips waiting in TikTok), each with one button; every change goes through your Claude; all rooms fit a phone",
+  "1.5.0: your factory updates itself - GitHub checks the original every few hours and every weekly plan checks again; nothing of yours is replaced",
+  "1.5.0: setup one step at a time on a simple page (tick, Next, skips what you already have); GitHub login with nothing to type in the Terminal",
+  "1.4.0: exact captions available in the shared engine (look 'word'); virality rule - every clip names who SENDS it; trial reels crown sends per reach",
+  "1.3.1: trial reels retry a refused post instead of dropping the experiment; posting-limit guard; trial hooks on every clip once proven",
+  "Trial Reels: one clip a day gets 7 hooks, posted to Instagram as Trial Reels (non-followers only); the winner is measured after 48 h",
+  "The cinema look: film grade, a quiet serif label, calm captions - say 'cinema' when you set your style",
+  "Cadence: every 2 hours the machine checks today has enough posts and builds the waiting plans if not",
+  "Second pass: an episode already cut once is mined again for its unused minutes, never re-using a cut",
+  "Never two posts of the same video on one day; a day never holds more posts than its slots",
+  "Captions never promise what the DM does not send (my_brand/offers.json holds the one true offer)",
+  "Optional lane (my_brand/lane.json): off-topic hooks, harsh words and platform-risk words refused before building",
+  "Saves cannot be lost: a factory run that fails to push its clips now fails out loud instead of showing success",
+  "Faster, safer builds: trial hooks render on their own servers; the board's 'copied' ticks survive rebuilds",
+  "Newest caption engine and edge checks (shared with the live accounts, 2 Nov)"
+ ],
+ "old_workflows_ok": "1.7.0"
+}
