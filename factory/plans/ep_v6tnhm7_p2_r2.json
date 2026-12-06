@@ -1,0 +1,80 @@
+{
+ "source": "v6tnhm7.mp4",
+ "brand": "KT_DETACHMENTR2",
+ "test": false,
+ "note": "5 Dec 2026 - 'Kevin Trudeau Reveals The #1 Manifesting Secret' (Rumble v6tnhm7). Second pass. Re-cut 6 Dec 2026: same cuts, hooks fitted to the phone; first build ran the wrong hook rule (kt_hooks fix).",
+ "clips": [
+  {
+   "slug": "SPIRITUAL-BUT-ALWAYS-BROKE",
+   "in": 112.24,
+   "out": 222.88,
+   "start_words": "A spiritual guru years ago",
+   "end_words": "wake up excited instead of tired",
+   "hook": [
+    "SPIRITUAL BUT BROKE?",
+    "DETACHMENT IS THE KEY."
+   ],
+   "caption": "You were taught that a spiritual person shouldn't want money, so you keep both apart.\n\nA guru was asked to show where God is. He answered: show me where God is not. Kevin says that is why the car he drives and the jet he flies are spiritual too.\n\nWhat separates the spiritual and broke from the rich and empty, he says, is detachment. Use things and love people, never the other way around. Then you can have wealth and still fall asleep at peace.\n\n#spirituality #abundance #detachment #awakening #moneymindset #kevintrudeau",
+   "send": "A friend sends it to the spiritual friend who feels guilty about wanting money - relief, and permission.",
+   "trial_hooks": [
+    [
+     "GUILTY WANTING MONEY?",
+     "IT'S SPIRITUAL TOO."
+    ],
+    [
+     "TOLD MONEY ISN'T HOLY?",
+     "SHOW ME WHERE GOD ISN'T."
+    ],
+    [
+     "GOOD HEART, NO MONEY?",
+     "DETACH. THEN RECEIVE."
+    ],
+    [
+     "\"MONEY ISN'T SPIRITUAL\"",
+     "KEVIN SAYS EVERYTHING IS."
+    ],
+    [
+     "SCARED MONEY CHANGES YOU?",
+     "NOT IF YOU DETACH."
+    ],
+    [
+     "WANT PEACE AND MONEY?",
+     "USE THINGS. LOVE PEOPLE."
+    ],
+    [
+     "YOUR MONEY IS SPIRITUAL.",
+     "KEVIN SAYS SO."
+    ]
+   ],
+   "retry_of": "ep_v6tnhm7_p2/SPIRITUAL-BUT-ALWAYS-BROKE"
+  },
+  {
+   "slug": "HE-INVENTED-HIS-ENEMY",
+   "in": 1086.72,
+   "out": 1164.8,
+   "start_words": "When you listen to Michael Jordan",
+   "end_words": "to win the championship",
+   "hook": [
+    "CAN'T GET MOTIVATED?",
+    "HE INVENTED AN ENEMY."
+   ],
+   "caption": "You know what you should be doing, and you still can't make yourself move.\n\nKevin points to one of the greatest athletes of all time. Before a big game he told himself a rival had smirked at him and said nice game. He was furious for two days, then crushed that team.\n\nYears later he admitted it never happened. He made it up to motivate himself. Kevin says pain moves us more than pleasure, so sometimes you have to create the reason you'll refuse to lose.\n\n#motivation #mindset #discipline #drive #winning #kevintrudeau",
+   "send": "Someone sends it to the friend who's stuck and unmotivated - a jolt of 'wait, he made it up?'",
+   "retry_of": "ep_v6tnhm7_p2/HE-INVENTED-HIS-ENEMY"
+  },
+  {
+   "slug": "SAME-STRIKE-SHE-GOT-RICH",
+   "in": 2308.56,
+   "out": 2459.68,
+   "start_words": "Zig Ziglar and Ed tell",
+   "end_words": "Attitude is the key.",
+   "hook": [
+    "BLAMING THE ECONOMY?",
+    "SHE GOT RICH ANYWAY."
+   ],
+   "caption": "Everyone around you says times are terrible, and you've started to believe it's why you're stuck.\n\nKevin tells a story from a town where 80% of workers were on strike. A man at a dinner said he'd be bankrupt in six weeks. The woman on the other side, in the same business with the same customers, said she'd sold more in six weeks than in six months.\n\nSame town, same crisis. One going broke, one getting rich. Kevin says the only difference was how they looked at it.\n\n#attitude #mindset #perspective #abundance #success #kevintrudeau",
+   "send": "A friend sends it to the friend who blames the economy for everything - a sting of recognition, then hope.",
+   "retry_of": "ep_v6tnhm7_p2/SAME-STRIKE-SHE-GOT-RICH"
+  }
+ ]
+}

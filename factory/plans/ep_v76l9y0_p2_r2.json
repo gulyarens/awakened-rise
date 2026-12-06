@@ -1,0 +1,94 @@
+{
+ "source": "v76l9y0.mp4",
+ "brand": "KT_ATTITUDER2",
+ "test": false,
+ "note": "5 Dec 2026 - 'The Success Code Within You (Most Never Unlock It)' (Rumble v76l9y0). Second pass. Re-cut 6 Dec 2026: same cuts, hooks fitted to the phone; first build ran the wrong hook rule (kt_hooks fix).",
+ "clips": [
+  {
+   "slug": "WALK-IN-LIKE-YOU-OWN-IT",
+   "in": 781.6,
+   "out": 844.6,
+   "start_words": "I remember a guy, I",
+   "end_words": "then the money will come",
+   "hook": [
+    "CONFIDENT ONCE RICH?",
+    "A MILLIONAIRE SAID STOP."
+   ],
+   "caption": "You keep telling yourself you'll feel confident once the money shows up.\n\nYoung Kevin thought the same. He followed a successful man from a seminar into a Denny's at midnight and asked for advice. The answer: walk into every room like you own it.\n\nKevin said he'd have that attitude once he had the man's money. The man stopped him. The money won't give you the attitude. The attitude gets you the money, and you need it while you're still broke.\n\n#confidence #mindset #attitude #selfimage #success #kevintrudeau",
+   "send": "Someone sends it to the friend who keeps waiting to feel ready - a jolt of recognition that the order is backwards.",
+   "trial_hooks": [
+    [
+     "HOPING NOBODY NOTICES?",
+     "OWN THE ROOM INSTEAD."
+    ],
+    [
+     "SHRINKING IN EVERY ROOM?",
+     "ONE STRANGER FIXED THAT."
+    ],
+    [
+     "MONEY FIRST, THEN WORTH?",
+     "IT'S BACKWARDS."
+    ],
+    [
+     "\"WHEN I HAVE MONEY...\"",
+     "IT'S THE OPPOSITE."
+    ],
+    [
+     "HIDING THAT YOU'RE BROKE?",
+     "OWN THE ROOM ANYWAY."
+    ],
+    [
+     "WISH YOU FELT ENOUGH?",
+     "START BEFORE THE MONEY."
+    ],
+    [
+     "MIDNIGHT AT DENNY'S,",
+     "A MILLIONAIRE FLIPPED IT."
+    ]
+   ],
+   "retry_of": "ep_v76l9y0_p2/WALK-IN-LIKE-YOU-OWN-IT"
+  },
+  {
+   "slug": "YOU-WILL-EAT-THEM-WORDS",
+   "in": 985.6,
+   "out": 1141.6,
+   "start_words": "When I was first starting",
+   "end_words": "get motivated and stay motivated",
+   "hook": [
+    "TOLD YOU'RE DREAMING?",
+    "HE REWIRED IT ASLEEP."
+   ],
+   "caption": "Everyone around you says you're dreaming, that people like you don't get rich.\n\nThat's what Kevin grew up hearing. His dad was a welder, the whole neighborhood said get a safe job and stop dreaming.\n\nSo he set two timers on a cassette player. One played success talks as he fell asleep. The other woke him at 5:30 with a voice saying you were engineered for success. When someone said he couldn't, that voice answered for him.\n\nWhat are you falling asleep to?\n\n#subconscious #reprogramming #selftalk #mindset #nightroutine #kevintrudeau",
+   "send": "A friend sends it to the friend whose family keeps doubting them - defiance, and a way to drown the doubt out.",
+   "retry_of": "ep_v76l9y0_p2/YOU-WILL-EAT-THEM-WORDS"
+  },
+  {
+   "slug": "FEET-UP-ON-THE-DESK",
+   "in": 3383.6,
+   "out": 3449.6,
+   "start_words": "the one thing that I",
+   "end_words": "and create your reality",
+   "hook": [
+    "WAIT TO FEEL SUCCESSFUL?",
+    "KEVIN PUTS HIS FEET UP."
+   ],
+   "caption": "You're waiting for success to finally make you feel like that person.\n\nPeople who spend 24 hours watching Kevin notice one odd habit: he leans back and puts his feet up on the desk while he talks on the phone.\n\nAs a kid, that was his picture of the man on top of the world. Not a care. So he does it on purpose, to trigger the feeling of I am that person. He says that picture of yourself is what you broadcast, and what you broadcast becomes your reality.\n\n#selfimage #manifestation #success #mindset #embodiment #kevintrudeau",
+   "send": "Someone sends it to the friend chasing the feeling of success - a playful nudge to act like it now.",
+   "retry_of": "ep_v76l9y0_p2/FEET-UP-ON-THE-DESK"
+  },
+  {
+   "slug": "CARE-BUT-NOT-THAT-MUCH",
+   "in": 3638.6,
+   "out": 3740.0,
+   "start_words": "Kevin Trudeau's three keys to life",
+   "end_words": "work out just beautiful",
+   "hook": [
+    "OVERTHINKING IT ALL?",
+    "CARE, BUT NOT THAT MUCH."
+   ],
+   "caption": "You lie awake replaying every decision and every way it could go wrong.\n\nAsked for the three lessons he'd pass to the next generation, Kevin gave these. Success is a decision away: decide, that's it, period. Go as far as you can see, and when you get there you'll see further.\n\nAnd the last, which he calls the secret of life: you have to care, but not that much. Take life lightly. Treat yourself well. Everything works out.\n\nWhich one do you need today?\n\n#lifelessons #overthinking #peace #mindset #wisdom #kevintrudeau",
+   "send": "A friend sends it to the friend who overthinks everything - relief, and permission to loosen their grip.",
+   "retry_of": "ep_v76l9y0_p2/CARE-BUT-NOT-THAT-MUCH"
+  }
+ ]
+}
