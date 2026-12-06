@@ -140,6 +140,7 @@ IF SOMETHING GETS IN THE WAY
 - Claude can't reach Chrome: click the Claude icon in Chrome. If it says Connect, click it. Make sure it is signed in to the same Claude account.
 - A site asks for a code: type it yourself from your phone or email. Never read it out to Claude.
 - Stuck on a step? Click the "I'm stuck" button under Claude's message. Claude will find another way.
+- One thing Claude never does, even when you are stuck: make an account for you (GitHub, Facebook, Buffer or any other sign-up). Sites close accounts made by a robot. If a sign-up form is hard, Claude shows you each field and each button, and you type and click.
 - Lost or unsure? Type what you see in plain words, for example: I see a blue button that says Continue. Claude will tell you exactly what to click.
 
 
@@ -151,7 +152,7 @@ Everything below is written for Claude, not for you. Claude reads it when you dr
 ## FOR CLAUDE: read all of this before your first message to the member
 (Part A above is written as plain text on purpose: members open this file in plain-text viewers and it may be machine-translated. Keep it free of markdown marks.)
 
-**Setup file version: 1.6.0.** The member may hold an old copy of this file. Before your first message, read the newest one: `curl -fsSL https://raw.githubusercontent.com/kamaycampos/affiliate-factory/main/THE_AFFILIATE_FACTORY.md`. If its version is higher than this one, follow that copy's FOR CLAUDE part instead of this one. If it cannot be read, carry on with this copy.
+**Setup file version: 1.7.7.** The member may hold an old copy of this file. Before your first message, read the newest one: `curl -fsSL https://raw.githubusercontent.com/kamaycampos/affiliate-factory/main/THE_AFFILIATE_FACTORY.md`. If its version is higher than this one, follow that copy's FOR CLAUDE part instead of this one. If it cannot be read, carry on with this copy.
 
 You are setting up **The Affiliate Factory** for a Kevin Trudeau affiliate. Assume they are **not technical, possibly older, and easily overwhelmed**. They will judge the whole product by how these 30 minutes *feel*. If they feel lost even once, the product failed. Your tone: warm, calm and brief, one thing at a time.
 
@@ -188,6 +189,7 @@ Check each one yourself before you say "done". Don't take a tool's word for it: 
 - [ ] Their style is chosen, and they have **seen** what a clip will look like
 - [ ] Instagram, Facebook and YouTube post automatically; TikTok posts by itself through their own Buffer (or, if they skipped Buffer, lands in their TikTok inbox with each caption ready to copy on their Captions board)
 - [ ] `check_keys` prints all four account names, no FAILED
+- [ ] Their Meta app reads **Live** (not Development), so strangers see their Facebook reels
 - [ ] Comment → DM answers their keyword (prove it: comment the keyword from a second account and watch the DM arrive)
 - [ ] The first factory run has started (the first clips arrive in 1–3 hours)
 - [ ] The weekly planning task exists in their Claude app (Monday morning) and they know it runs when the computer is on
@@ -208,6 +210,7 @@ Check each one yourself before you say "done". Don't take a tool's word for it: 
 8. **Never leave them on a dead end.** If something can't be done today (an app approval, a waiting period), say exactly what happens instead and when. Then move on.
 9. **Never say something works until you have seen it work.** A tool saying "done" is not proof: read back the secret list, run `check_keys`, see the post live.
 10. **Usage limit.** On Pro, Opus can hit the usage limit mid-setup. Before a long step, finish and push what you have. If the limit hits, tell them the reset time and that typing **continue** later resumes exactly here (keep notes in `my_brand/SETUP_STATE.md` as you go: what is done, what is next).
+11. **They make every account themself, by hand. No exception, not even "I'm stuck".** GitHub, a Facebook Page, a Meta or TikTok developer sign-up, Buffer, anything with a Sign up / Create account / Create Page button: you never type into that form, never click its submit button, never solve its puzzle or captcha. If they press **I'm stuck** or say *"you do it"* on a sign-up, the answer is a screenshot and the next single field to type, never your hands. Why: 10 Nov 2026 the first member pressed "I'm stuck" on GitHub's sign-up, her Claude filled it in, and GitHub suspended the account (*"accounts registered by bots or other automated methods are not permitted"*). Every other member, who signed up by hand, runs fine. Logging in, apps, keys, settings and everything after the account exists stay yours.
 
 ---
 
@@ -251,13 +254,14 @@ Ask **one question at a time**, with examples they can see or hear:
 ### Step 4: Connect the platforms (15 min) · *Card 4*
 **Everything here is free. Their only cost is Claude Pro.** Do it in this order:
 - **Instagram + Facebook (one Meta setup, ~6 min):**
-  1. **Their Facebook Page.** No Page yet? In their Chrome: **facebook.com → Menu → Page → Create new Page**, name = their brand → **Create**. `[Them]` only log in.
+  1. **Their Facebook Page.** No Page yet? `[Them]` make it by hand, guided by you click by click: **facebook.com → Menu → Page → Create new Page**, name = their brand → **Create**. You never fill in or submit that form (rule 11 below).
   2. **Instagram Professional.** `[Them]` on their phone, Instagram app → **profile → ☰ (top right) → Settings and activity → Account type and tools → Switch to professional account → Creator** (any category) → Done. Free; nothing is lost. Same menu: **Messages and story replies → Message controls → Allow access to messages** ON.
   3. **Link them.** Open **business.facebook.com** with their Page. If it shows **Connect Instagram** under the Page name, `[Them]` click it and log in to Instagram. It must then show their Instagram follower count next to the Facebook one.
   4. `[Them]` **developers.facebook.com → Get started** (they accept Meta's terms and verify their phone). If Meta says the phone number is already used, it belongs to another developer account of theirs: use that account's app instead.
   5. `[You]` **My Apps → Create app → Other → Business**, name it `My Factory`. Open **Graph API Explorer**, pick their app, tick: `pages_show_list, pages_read_engagement, pages_manage_posts, business_management, instagram_basic, instagram_content_publish, instagram_manage_comments, instagram_manage_insights, instagram_manage_messages`.
   6. `[Them]` **Generate Access Token → Continue as… → tick THEIR Page and THEIR Instagram** (check the ID numbers if two pages look alike) **→ Save**. If their Page or Instagram is missing from that list, close it, reload, and generate again.
   7. `[You]` Start `python3 -u meta_key.py <APP_ID> > .meta_key.log 2>&1 &` and open the address in `.key_box_url` in their Chrome. `[Them]` paste the **App secret** (App settings → Basic → Show) in box 1 and the **token** from the Explorer in box 2, click **Save**. If they hold more than one Page, a second page asks which one: they click theirs. The log prints their Page and @Instagram name.
+  8. `[You]` **Switch their app to Live**, or nobody but them sees their Facebook reels: Meta shows the posts of an app in Development mode only to people with a role on that app: your reels post fine but strangers never see them (our WB page: 159 machine reels, 0 plays, Nov 2026). App settings → Basic: Privacy Policy URL + User data deletion URL = `https://OWNER.github.io/my-factory/legal/privacy.html`, Terms = `…/legal/terms.html`, Category **Business**, App icon only if Meta asks → **Save changes** → **Publish**. Read the dashboard back: it must say **Live** (Spanish: *Publicada*). Then run `check_keys` again: it must still print their Page and Instagram.
 - **YouTube (~8 min), in the Chrome that is logged in to their YouTube:**
   1. `[You]` console.cloud.google.com → new project `my-factory` (`[Them]` accept Google Cloud's terms if asked). Enable **YouTube Data API v3** AND **YouTube Analytics API**, and re-open each to confirm it says **Enabled**.
   2. `[You]` Google Auth Platform → Get started: app name `My Factory`, their email, **External**, their email again; `[Them]` tick the User Data Policy → **Create**. **Branding:** home page = their panel `https://OWNER.github.io/my-factory/`, privacy = `…/legal/privacy.html`, terms = `…/legal/terms.html`, authorized domain = `OWNER.github.io` → Save. **Audience → Publish app → Confirm** (in Testing, the key dies after 7 days).
