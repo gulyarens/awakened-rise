@@ -1,1 +1,57 @@
-{}
+{
+ "KT_DETACHMENTR2__SPIRITUAL-BUT-ALWAYS-BROKE": {
+  "clip": "KT_DETACHMENTR2/01_SPIRITUAL-BUT-ALWAYS-BROKE_109s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__KT_DETACHMENTR2__SPIRITUAL-BUT-ALWAYS-BROKE__V1.mp4",
+    "hook": [
+     "GUILTY WANTING MONEY?",
+     "IT'S SPIRITUAL TOO."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_DETACHMENTR2__SPIRITUAL-BUT-ALWAYS-BROKE__V2.mp4",
+    "hook": [
+     "TOLD MONEY ISN'T HOLY?",
+     "SHOW ME WHERE GOD ISN'T."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_DETACHMENTR2__SPIRITUAL-BUT-ALWAYS-BROKE__V3.mp4",
+    "hook": [
+     "GOOD HEART, NO MONEY?",
+     "DETACH. THEN RECEIVE."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_DETACHMENTR2__SPIRITUAL-BUT-ALWAYS-BROKE__V4.mp4",
+    "hook": [
+     "\"MONEY ISN'T SPIRITUAL\"",
+     "KEVIN SAYS EVERYTHING IS."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_DETACHMENTR2__SPIRITUAL-BUT-ALWAYS-BROKE__V5.mp4",
+    "hook": [
+     "SCARED MONEY CHANGES YOU?",
+     "NOT IF YOU DETACH."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_DETACHMENTR2__SPIRITUAL-BUT-ALWAYS-BROKE__V6.mp4",
+    "hook": [
+     "WANT PEACE AND MONEY?",
+     "USE THINGS. LOVE PEOPLE."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_DETACHMENTR2__SPIRITUAL-BUT-ALWAYS-BROKE__V7.mp4",
+    "hook": [
+     "YOUR MONEY IS SPIRITUAL.",
+     "KEVIN SAYS SO."
+    ]
+   }
+  ],
+  "posted": null
+ }
+}

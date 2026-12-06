@@ -269,6 +269,168 @@
     "OVERTHINKING YOUR EVERY MOVE?",
     "CARE, BUT NOT THAT MUCH."
    ]
+  },
+  "ep_v6tnhm7_p2_r2/HE-INVENTED-HIS-ENEMY": {
+   "plan": "ep_v6tnhm7_p2_r2",
+   "source": "v6tnhm7.mp4",
+   "brand": "KT_DETACHMENTR2",
+   "tries": 2,
+   "why": [
+    "NOT QUEUED** `02_HE-INVENTED-HIS-ENEMY_77s.mp4` - phrase scrambled around \"him That disrespected him\"; sentence starts with no stop: \"championship So\"; sentence starts with no stop: \"day And\""
+   ],
+   "slug": "HE-INVENTED-HIS-ENEMY",
+   "in": 1086.72,
+   "out": 1164.8,
+   "start_words": "When you listen to Michael Jordan",
+   "end_words": "to win the championship",
+   "hook": [
+    "CAN'T GET MOTIVATED?",
+    "HE INVENTED AN ENEMY."
+   ]
+  },
+  "ep_v73yyiw_p2_r2/I-KNEW-IT-WOULDNT-WORK": {
+   "plan": "ep_v73yyiw_p2_r2",
+   "source": "v73yyiw.mp4",
+   "brand": "KT_MISSINGPIECER2",
+   "tries": 2,
+   "why": [
+    "NOT QUEUED** `01_I-KNEW-IT-WOULDNT-WORK_53s.mp4` - ends mid-thought on \"any results\"; word repeated: \"programming programming\""
+   ],
+   "slug": "I-KNEW-IT-WOULDNT-WORK",
+   "in": 1475.6,
+   "out": 1534.24,
+   "start_words": "If you ask 100 people",
+   "end_words": "it doesn't produce any results",
+   "hook": [
+    "\"I'M JUST UNLUCKY\"",
+    "YOU PROGRAMMED THAT."
+   ]
+  },
+  "ep_v73yyiw_p2_r2/CALLING-YOURSELF-A-LOSER": {
+   "plan": "ep_v73yyiw_p2_r2",
+   "source": "v73yyiw.mp4",
+   "brand": "KT_MISSINGPIECER2",
+   "tries": 2,
+   "why": [
+    "NOT QUEUED** `02_CALLING-YOURSELF-A-LOSER_62s.mp4` - ends mid-thought on \"this momentum cycle\"; phrase scrambled around \"which creates success which\"; sentence starts with no stop: \"life You\""
+   ],
+   "slug": "CALLING-YOURSELF-A-LOSER",
+   "in": 1880.48,
+   "out": 1947.2,
+   "start_words": "They have a poor self-image",
+   "end_words": "you have this momentum cycle",
+   "hook": [
+    "CALL YOURSELF A LOSER?",
+    "A SMALL SHIFT FIXES IT."
+   ]
+  },
+  "ep_v73yyiw_p2_r2/GOALS-ONLY-IN-YOUR-PHONE": {
+   "plan": "ep_v73yyiw_p2_r2",
+   "source": "v73yyiw.mp4",
+   "brand": "KT_MISSINGPIECER2",
+   "tries": 2,
+   "why": [
+    "FAIL 01_GOALS-ONLY-IN-YOUR-PHONE_88s.mp4: [FAIL] 01_GOALS-ONLY-IN-YOUR-PHONE_88s.mp4                    24 captions vs the sound  median -0.00s  worst-10% 0.79s  | words captioned 100%"
+   ],
+   "slug": "GOALS-ONLY-IN-YOUR-PHONE",
+   "in": 2219.28,
+   "out": 2314.88,
+   "start_words": "Why is writing it down",
+   "end_words": "an impression in the brain",
+   "hook": [
+    "GOALS IN YOUR PHONE?",
+    "YOUR BRAIN MISSED THEM."
+   ]
+  },
+  "ep_v73yyiw_p2_r2/ANGRY-ON-PURPOSE": {
+   "plan": "ep_v73yyiw_p2_r2",
+   "source": "v73yyiw.mp4",
+   "brand": "KT_MISSINGPIECER2",
+   "tries": 2,
+   "why": [
+    "FAIL 01_ANGRY-ON-PURPOSE_69s.mp4: ends off the planned words: plan ends 'energy with deliberate intent', clip ends 'the energy with the liberal intent'"
+   ],
+   "slug": "ANGRY-ON-PURPOSE",
+   "in": 4306.4,
+   "out": 4377.84,
+   "start_words": "I'm not living in the future",
+   "end_words": "energy with deliberate intent",
+   "hook": [
+    "FAKING HAPPY ALL DAY?",
+    "YOUR ANGER HAS A JOB."
+   ]
+  },
+  "ep_v75l4i8_p2_r2/NOT-ON-THE-LIST": {
+   "plan": "ep_v75l4i8_p2_r2",
+   "source": "v75l4i8.mp4",
+   "brand": "KT_DRIPR2",
+   "tries": 2,
+   "why": [
+    "FAIL 01_NOT-ON-THE-LIST_155s.mp4: [FAIL] 01_NOT-ON-THE-LIST_155s.mp4                            33 captions vs the sound  median +0.09s  worst-10% 0.52s  | words captioned 101%  UNCAPTIONED SPEECH [(115.8, 118.1)]"
+   ],
+   "slug": "NOT-ON-THE-LIST",
+   "in": 2549.1,
+   "out": 2704.9,
+   "start_words": "On this particular occasion, there",
+   "end_words": "I said, \"Yes, I did.\"",
+   "hook": [
+    "\"YOU'RE NOT ON THE LIST\"",
+    "ONE LOOK CHANGED THAT."
+   ]
+  },
+  "ep_v75l4i8_p2_r2/ANOTHER-RABBIT-HOLE-TONIGHT": {
+   "plan": "ep_v75l4i8_p2_r2",
+   "source": "v75l4i8.mp4",
+   "brand": "KT_DRIPR2",
+   "tries": 2,
+   "why": [
+    "FAIL 02_ANOTHER-RABBIT-HOLE-TONIGHT_158s.mp4: [FAIL] 02_ANOTHER-RABBIT-HOLE-TONIGHT_158s.mp4                34 captions vs the sound  median -0.00s  worst-10% 0.87s  | words captioned 102%"
+   ],
+   "slug": "ANOTHER-RABBIT-HOLE-TONIGHT",
+   "in": 2784.5,
+   "out": 2944.26,
+   "start_words": "remember this. \"You were born to win,",
+   "end_words": "Absolutely be curious.",
+   "hook": [
+    "ANOTHER RABBIT HOLE?",
+    "NEED-TO-KNOW IS A TRAP."
+   ]
+  },
+  "ep_v76l9y0_p2_r2/WALK-IN-LIKE-YOU-OWN-IT": {
+   "plan": "ep_v76l9y0_p2_r2",
+   "source": "v76l9y0.mp4",
+   "brand": "KT_ATTITUDER2",
+   "tries": 2,
+   "why": [
+    "NOT QUEUED** `01_WALK-IN-LIKE-YOU-OWN-IT_63s.mp4` - ends mid-thought on \"money will come\"; phrase scrambled around \"Denny's restaurant because Denny's\"; sentence starts with no stop: \"money He\""
+   ],
+   "slug": "WALK-IN-LIKE-YOU-OWN-IT",
+   "in": 781.6,
+   "out": 844.6,
+   "start_words": "I remember a guy, I",
+   "end_words": "then the money will come",
+   "hook": [
+    "CONFIDENT ONCE RICH?",
+    "A MILLIONAIRE SAID STOP."
+   ]
+  },
+  "ep_v76l9y0_p2_r2/FEET-UP-ON-THE-DESK": {
+   "plan": "ep_v76l9y0_p2_r2",
+   "source": "v76l9y0.mp4",
+   "brand": "KT_ATTITUDER2",
+   "tries": 2,
+   "why": [
+    "NOT QUEUED** `01_FEET-UP-ON-THE-DESK_66s.mp4` - ends mid-thought on \"create your reality\"; phrase scrambled around \"his desk through his\"; sentence starts with no stop: \"and That\""
+   ],
+   "slug": "FEET-UP-ON-THE-DESK",
+   "in": 3383.6,
+   "out": 3449.6,
+   "start_words": "the one thing that I",
+   "end_words": "and create your reality",
+   "hook": [
+    "WAIT TO FEEL SUCCESSFUL?",
+    "KEVIN PUTS HIS FEET UP."
+   ]
   }
  },
  "attempts": {
