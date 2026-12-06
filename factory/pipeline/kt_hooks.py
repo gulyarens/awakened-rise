@@ -61,12 +61,19 @@ SERIES = os.path.join(os.path.expanduser("~/Kamay"), "kt_series.json")
 # Before this, the rule was picked by folder name only (AR_ = stab), so a member could not keep her own
 # rule without editing this file, and every kit update put it back.
 def _member_rule():
-    root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-    try:
-        d = json.load(open(os.path.join(root, "my_brand", "hooks.json")))
-        return d if isinstance(d, dict) else {}
-    except (OSError, ValueError):
-        return {}
+    # Yaren, 6 Dec 2026: on GitHub, factory/setup.sh copies this file to ~/Kamay/, three folders up from
+    # there is not the repo, so the build fell back to the promise rule and dropped all 15 of her clips.
+    # Look in the repo first, then the checkout the build links in (~/Kamay/kt-machine, $GITHUB_WORKSPACE).
+    here = os.path.dirname(os.path.abspath(__file__))
+    roots = [os.path.dirname(os.path.dirname(here)), os.path.join(here, "kt-machine"),
+             os.environ.get("GITHUB_WORKSPACE", ""), os.path.expanduser("~/Kamay/kt-machine")]
+    for root in roots:
+        try:
+            d = json.load(open(os.path.join(root, "my_brand", "hooks.json")))
+            return d if isinstance(d, dict) else {}
+        except (OSError, ValueError):
+            continue
+    return {}
 
 
 MEMBER = _member_rule()
