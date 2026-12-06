@@ -89,12 +89,192 @@
     "FAKING HAPPY ALL DAY?",
     "YOUR ANGER HAS A JOB."
    ]
+  },
+  "ep_v6tnhm7_p2/SPIRITUAL-BUT-ALWAYS-BROKE": {
+   "plan": "ep_v6tnhm7_p2",
+   "source": "v6tnhm7.mp4",
+   "brand": "KT_DETACHMENT",
+   "tries": 1,
+   "why": [
+    "drop KT_DETACHMENT/SPIRITUAL-BUT-ALWAYS-BROKE: hook - not a direct promise: \"SPIRITUAL BUT ALWAYS BROKE?\"; ends in a full stop - a hook is a headline, not a sentence; 819px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "SPIRITUAL-BUT-ALWAYS-BROKE",
+   "in": 112.24,
+   "out": 222.88,
+   "start_words": "A spiritual guru years ago",
+   "end_words": "wake up excited instead of tired",
+   "hook": [
+    "SPIRITUAL BUT ALWAYS BROKE?",
+    "THE DIFFERENCE IS DETACHMENT."
+   ]
+  },
+  "ep_v6tnhm7_p2/HE-INVENTED-HIS-ENEMY": {
+   "plan": "ep_v6tnhm7_p2",
+   "source": "v6tnhm7.mp4",
+   "brand": "KT_DETACHMENT",
+   "tries": 1,
+   "why": [
+    "drop KT_DETACHMENT/HE-INVENTED-HIS-ENEMY: hook - ends in a full stop - a hook is a headline, not a sentence; 857px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "HE-INVENTED-HIS-ENEMY",
+   "in": 1086.72,
+   "out": 1164.8,
+   "start_words": "When you listen to Michael Jordan",
+   "end_words": "to win the championship",
+   "hook": [
+    "YOU CAN'T GET MOTIVATED?",
+    "A CHAMPION INVENTED HIS ENEMY."
+   ]
+  },
+  "ep_v6tnhm7_p2/SAME-STRIKE-SHE-GOT-RICH": {
+   "plan": "ep_v6tnhm7_p2",
+   "source": "v6tnhm7.mp4",
+   "brand": "KT_DETACHMENT",
+   "tries": 1,
+   "why": [
+    "drop KT_DETACHMENT/SAME-STRIKE-SHE-GOT-RICH: hook - not a direct promise: \"BLAMING THE ECONOMY?\"; ends in a full stop - a hook is a headline, not a sentence"
+   ],
+   "slug": "SAME-STRIKE-SHE-GOT-RICH",
+   "in": 2308.56,
+   "out": 2459.68,
+   "start_words": "Zig Ziglar and Ed tell",
+   "end_words": "Attitude is the key.",
+   "hook": [
+    "BLAMING THE ECONOMY?",
+    "SAME CRISIS, SHE GOT RICH."
+   ]
+  },
+  "ep_v75l4i8_p2/NOT-ON-THE-LIST": {
+   "plan": "ep_v75l4i8_p2",
+   "source": "v75l4i8.mp4",
+   "brand": "KT_DRIP",
+   "tries": 1,
+   "why": [
+    "drop KT_DRIP/NOT-ON-THE-LIST: hook - not a direct promise: \"\"YOU'RE NOT ON THE LIST\"\"; ends in a full stop - a hook is a headline, not a sentence"
+   ],
+   "slug": "NOT-ON-THE-LIST",
+   "in": 2549.1,
+   "out": 2704.9,
+   "start_words": "On this particular occasion, there",
+   "end_words": "I said, \"Yes, I did.\"",
+   "hook": [
+    "\"YOU'RE NOT ON THE LIST\"",
+    "ONE LOOK CHANGED THAT."
+   ]
+  },
+  "ep_v75l4i8_p2/ANOTHER-RABBIT-HOLE-TONIGHT": {
+   "plan": "ep_v75l4i8_p2",
+   "source": "v75l4i8.mp4",
+   "brand": "KT_DRIP",
+   "tries": 1,
+   "why": [
+    "drop KT_DRIP/ANOTHER-RABBIT-HOLE-TONIGHT: hook - not a direct promise: \"ANOTHER RABBIT HOLE TONIGHT?\"; ends in a full stop - a hook is a headline, not a sentence; 827px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "ANOTHER-RABBIT-HOLE-TONIGHT",
+   "in": 2784.5,
+   "out": 2944.26,
+   "start_words": "remember this. \"You were born to win,",
+   "end_words": "Absolutely be curious.",
+   "hook": [
+    "ANOTHER RABBIT HOLE TONIGHT?",
+    "NEEDING TO KNOW TRAPS YOU."
+   ]
+  },
+  "ep_v75l4i8_p2/WHY-WAIT-LAUGH-NOW": {
+   "plan": "ep_v75l4i8_p2",
+   "source": "v75l4i8.mp4",
+   "brand": "KT_DRIP",
+   "tries": 1,
+   "why": [
+    "drop KT_DRIP/WHY-WAIT-LAUGH-NOW: hook - not a direct promise: \"EVERYTHING GOING WRONG TODAY?\"; ends in a full stop - a hook is a headline, not a sentence; 940px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "WHY-WAIT-LAUGH-NOW",
+   "in": 3009.06,
+   "out": 3102.9,
+   "start_words": "A terrible thing is happening",
+   "end_words": "going to be the same",
+   "hook": [
+    "EVERYTHING GOING WRONG TODAY?",
+    "SOMEDAY YOU'LL LAUGH. LAUGH NOW."
+   ]
+  },
+  "ep_v76l9y0_p2/WALK-IN-LIKE-YOU-OWN-IT": {
+   "plan": "ep_v76l9y0_p2",
+   "source": "v76l9y0.mp4",
+   "brand": "KT_ATTITUDE",
+   "tries": 1,
+   "why": [
+    "drop KT_ATTITUDE/WALK-IN-LIKE-YOU-OWN-IT: hook - not a direct promise: \"\"I'LL BE CONFIDENT ONCE I'M RICH\"\"; ends in a full stop - a hook is a headline, not a sentence; 851px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "WALK-IN-LIKE-YOU-OWN-IT",
+   "in": 781.6,
+   "out": 844.6,
+   "start_words": "I remember a guy, I",
+   "end_words": "then the money will come",
+   "hook": [
+    "\"I'LL BE CONFIDENT ONCE I'M RICH\"",
+    "HE SAID STOP."
+   ]
+  },
+  "ep_v76l9y0_p2/YOU-WILL-EAT-THEM-WORDS": {
+   "plan": "ep_v76l9y0_p2",
+   "source": "v76l9y0.mp4",
+   "brand": "KT_ATTITUDE",
+   "tries": 1,
+   "why": [
+    "drop KT_ATTITUDE/YOU-WILL-EAT-THEM-WORDS: hook - not a direct promise: \"TOLD YOU'RE JUST DREAMING?\"; ends in a full stop - a hook is a headline, not a sentence"
+   ],
+   "slug": "YOU-WILL-EAT-THEM-WORDS",
+   "in": 985.6,
+   "out": 1141.6,
+   "start_words": "When I was first starting",
+   "end_words": "get motivated and stay motivated",
+   "hook": [
+    "TOLD YOU'RE JUST DREAMING?",
+    "HE REPROGRAMMED IT ASLEEP."
+   ]
+  },
+  "ep_v76l9y0_p2/FEET-UP-ON-THE-DESK": {
+   "plan": "ep_v76l9y0_p2",
+   "source": "v76l9y0.mp4",
+   "brand": "KT_ATTITUDE",
+   "tries": 1,
+   "why": [
+    "drop KT_ATTITUDE/FEET-UP-ON-THE-DESK: hook - not a direct promise: \"WAITING TO FEEL SUCCESSFUL?\"; ends in a full stop - a hook is a headline, not a sentence"
+   ],
+   "slug": "FEET-UP-ON-THE-DESK",
+   "in": 3383.6,
+   "out": 3449.6,
+   "start_words": "the one thing that I",
+   "end_words": "and create your reality",
+   "hook": [
+    "WAITING TO FEEL SUCCESSFUL?",
+    "KEVIN PUTS HIS FEET UP."
+   ]
+  },
+  "ep_v76l9y0_p2/CARE-BUT-NOT-THAT-MUCH": {
+   "plan": "ep_v76l9y0_p2",
+   "source": "v76l9y0.mp4",
+   "brand": "KT_ATTITUDE",
+   "tries": 1,
+   "why": [
+    "drop KT_ATTITUDE/CARE-BUT-NOT-THAT-MUCH: hook - not a direct promise: \"OVERTHINKING YOUR EVERY MOVE?\"; ends in a full stop - a hook is a headline, not a sentence; 864px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "CARE-BUT-NOT-THAT-MUCH",
+   "in": 3638.6,
+   "out": 3740.0,
+   "start_words": "Kevin Trudeau's three keys to life",
+   "end_words": "work out just beautiful",
+   "hook": [
+    "OVERTHINKING YOUR EVERY MOVE?",
+    "CARE, BUT NOT THAT MUCH."
+   ]
   }
  },
  "attempts": {
   "ep_v73yyiw_p2": 2,
-  "ep_v6tnhm7_p2": 1,
-  "ep_v75l4i8_p2": 1,
-  "ep_v76l9y0_p2": 1
+  "ep_v6tnhm7_p2": 2,
+  "ep_v75l4i8_p2": 2,
+  "ep_v76l9y0_p2": 2
  }
 }
