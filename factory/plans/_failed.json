@@ -1,6 +1,100 @@
 {
- "clips": {},
+ "clips": {
+  "ep_v73yyiw_p2/I-KNEW-IT-WOULDNT-WORK": {
+   "plan": "ep_v73yyiw_p2",
+   "source": "v73yyiw.mp4",
+   "brand": "KT_MISSINGPIECE",
+   "tries": 1,
+   "why": [
+    "drop KT_MISSINGPIECE/I-KNEW-IT-WOULDNT-WORK: hook - not a direct promise: \"\"I KNEW THAT WOULDN'T WORK\"\"; ends in a full stop - a hook is a headline, not a sentence; 809px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "I-KNEW-IT-WOULDNT-WORK",
+   "in": 1475.6,
+   "out": 1534.24,
+   "start_words": "If you ask 100 people",
+   "end_words": "it doesn't produce any results",
+   "hook": [
+    "\"I KNEW THAT WOULDN'T WORK\"",
+    "YOU JUST PROGRAMMED IT."
+   ]
+  },
+  "ep_v73yyiw_p2/CALLING-YOURSELF-A-LOSER": {
+   "plan": "ep_v73yyiw_p2",
+   "source": "v73yyiw.mp4",
+   "brand": "KT_MISSINGPIECE",
+   "tries": 1,
+   "why": [
+    "drop KT_MISSINGPIECE/CALLING-YOURSELF-A-LOSER: hook - not a direct promise: \"CALLING YOURSELF A LOSER?\"; ends in a full stop - a hook is a headline, not a sentence; 857px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "CALLING-YOURSELF-A-LOSER",
+   "in": 1880.48,
+   "out": 1947.2,
+   "start_words": "They have a poor self-image",
+   "end_words": "you have this momentum cycle",
+   "hook": [
+    "CALLING YOURSELF A LOSER?",
+    "SMALL SHIFTS CHANGE YOUR LUCK."
+   ]
+  },
+  "ep_v73yyiw_p2/GOALS-ONLY-IN-YOUR-PHONE": {
+   "plan": "ep_v73yyiw_p2",
+   "source": "v73yyiw.mp4",
+   "brand": "KT_MISSINGPIECE",
+   "tries": 1,
+   "why": [
+    "drop KT_MISSINGPIECE/GOALS-ONLY-IN-YOUR-PHONE: hook - not a direct promise: \"GOALS ONLY IN YOUR PHONE?\"; ends in a full stop - a hook is a headline, not a sentence"
+   ],
+   "slug": "GOALS-ONLY-IN-YOUR-PHONE",
+   "in": 2219.28,
+   "out": 2314.88,
+   "start_words": "Why is writing it down",
+   "end_words": "an impression in the brain",
+   "hook": [
+    "GOALS ONLY IN YOUR PHONE?",
+    "YOUR BRAIN BARELY NOTICED."
+   ]
+  },
+  "ep_v73yyiw_p2/THE-AUTHOR-WAS-BANKRUPT": {
+   "plan": "ep_v73yyiw_p2",
+   "source": "v73yyiw.mp4",
+   "brand": "KT_MISSINGPIECE",
+   "tries": 1,
+   "why": [
+    "drop KT_MISSINGPIECE/THE-AUTHOR-WAS-BANKRUPT: hook - ends in a full stop - a hook is a headline, not a sentence; 1014px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "THE-AUTHOR-WAS-BANKRUPT",
+   "in": 3049.84,
+   "out": 3141.68,
+   "start_words": "When you read a lot",
+   "end_words": "hundreds of billions of dollars",
+   "hook": [
+    "READ EVERY MANIFESTING MONEY BOOK?",
+    "ONE AUTHOR WAS BANKRUPT."
+   ]
+  },
+  "ep_v73yyiw_p2/ANGRY-ON-PURPOSE": {
+   "plan": "ep_v73yyiw_p2",
+   "source": "v73yyiw.mp4",
+   "brand": "KT_MISSINGPIECE",
+   "tries": 1,
+   "why": [
+    "drop KT_MISSINGPIECE/ANGRY-ON-PURPOSE: hook - not a direct promise: \"FAKING HAPPY ALL DAY?\"; ends in a full stop - a hook is a headline, not a sentence"
+   ],
+   "slug": "ANGRY-ON-PURPOSE",
+   "in": 4306.4,
+   "out": 4377.84,
+   "start_words": "I'm not living in the future",
+   "end_words": "energy with deliberate intent",
+   "hook": [
+    "FAKING HAPPY ALL DAY?",
+    "YOUR ANGER HAS A JOB."
+   ]
+  }
+ },
  "attempts": {
-  "ep_v73yyiw_p2": 1
+  "ep_v73yyiw_p2": 2,
+  "ep_v6tnhm7_p2": 1,
+  "ep_v75l4i8_p2": 1,
+  "ep_v76l9y0_p2": 1
  }
 }
