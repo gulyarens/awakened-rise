@@ -10210,12 +10210,29 @@
    "caption": "You lie awake replaying every decision and every way it could go wrong.\n\nAsked for the three lessons he'd pass to the next generation, Kevin gave these. Success is a decision away: decide, that's it, period. Go as far as you can see, and when you get there you'll see further.\n\nAnd the last, which he calls the secret of life: you have to care, but not that much. Take life lightly. Treat yourself well. Everything works out.\n\nWhich one do you need today?\n\n#lifelessons #overthinking #peace #mindset #wisdom #kevintrudeau",
    "hook": "OVERTHINKING IT ALL? CARE, BUT NOT THAT MUCH.",
    "bytes": 48654099,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "scheduled_at": "2026-12-06T15:06",
    "cta_keyword": "RISE",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1094196943628130/",
+    "instagram": "https://www.instagram.com/reel/DgnrhktTA3t/",
+    "youtube": "https://youtube.com/shorts/g-NcJoiQScA",
+    "tiktok": "https://tiktok.com/@theawakenedrise/video/7716286693732650254"
+   },
+   "caption_at_post": "You lie awake replaying every decision and every way it could go wrong.\n\nAsked for the three lessons he'd pass to the next generation, Kevin gave these. Success is a decision away: decide, that's it, period. Go as far as you can see, and when you get there you'll see further.\n\nAnd the last, which he calls the secret of life: you have to care, but not that much. Take life lightly. Treat yourself well. Everything works out.\n\nWhich one do you need today?\n\n#lifelessons #overthinking #peace #mindset #wisdom #kevintrudeau",
+   "posted_at": "2026-12-06T15:15",
+   "tiktok_buffer_at": "2026-12-06T20:15",
+   "tiktok_done": true
   },
   {
    "file": "KT_ATTITUDER2/02_YOU-WILL-EAT-THEM-WORDS_154s.mp4",
