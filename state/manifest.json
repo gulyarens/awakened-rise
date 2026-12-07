@@ -10384,7 +10384,11 @@
    "hook": "SCARED OF THE CRITICS? THEY DON'T COUNT. YOU DO.",
    "bytes": 71082405,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-07T17:41",
+   "cta_keyword": "RISE",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   }
  ]
 }
