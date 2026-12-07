@@ -10389,7 +10389,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "scheduled_at": "2026-12-07T17:41",
    "cta_keyword": "RISE",
@@ -10403,8 +10403,8 @@
    },
    "caption_at_post": "You hold back because of what they'll say if you fail.\n\nKevin reads an old quote he keeps close: it's not the critic who counts. The credit belongs to the one in the arena, face marred by dust and sweat, who makes mistakes, comes up short again and again, and still dares greatly.\n\nHis twist: bad things happen to good people because to be alive you have to taste defeat. You can't know sweetness without bitterness.\n\n#courage #daregreatly #criticism #resilience #awakening #kevintrudeau",
    "posted_at": "2026-12-07T17:57",
-   "tiktok_retry": true,
-   "tiktok_held": true
+   "tiktok_buffer_at": "2026-12-07T23:18",
+   "tiktok_done": true
   }
  ]
 }
