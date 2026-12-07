@@ -10355,12 +10355,28 @@
    "caption": "You've read the books, done the courses, and still feel like something is missing.\n\nKevin tells of a man who wrote a book on how to manifest money while he was bankrupt. He called Kevin for help. A few pointers later he made a million dollars selling that same book, from his mother-in-law's basement.\n\nKevin's point: most teachers of this have only read other books and repeat them. He says he was taught it directly, inside the Brotherhood, by people worth billions.\n\n#manifestation #lawofattraction #brotherhood #hiddenknowledge #money #kevintrudeau",
    "hook": "READ EVERY MONEY BOOK? ONE AUTHOR WAS BANKRUPT.",
    "bytes": 67720263,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+   },
    "scheduled_at": "2026-12-07T14:59",
    "cta_keyword": "RISE",
    "cta_variant": 5,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/2411074586369067/",
+    "instagram": "https://www.instagram.com/reel/DgqPrMtK9UO/",
+    "youtube": "https://youtube.com/shorts/zl6Gu1W_8ho"
+   },
+   "caption_at_post": "You've read the books, done the courses, and still feel like something is missing.\n\nKevin tells of a man who wrote a book on how to manifest money while he was bankrupt. He called Kevin for help. A few pointers later he made a million dollars selling that same book, from his mother-in-law's basement.\n\nKevin's point: most teachers of this have only read other books and repeat them. He says he was taught it directly, inside the Brotherhood, by people worth billions.\n\n#manifestation #lawofattraction #brotherhood #hiddenknowledge #money #kevintrudeau",
+   "posted_at": "2026-12-07T15:06",
+   "tiktok_retry": true,
+   "tiktok_held": true
   }
  ]
 }
