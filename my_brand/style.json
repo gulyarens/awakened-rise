@@ -1,6 +1,6 @@
 {
  "_help": "Your clips' look. Delete any line to keep the house default. Type `style` in Claude to change it by talking.",
- "_look": "AWAKENED RISE: the look her 358 posted clips were made in (the house classic look) - yellow accent, white ALL CAPS, heavy shadow, accented caption words.",
+ "_look": "AWAKENED RISE, from 7 Dec 2026: Kamay's look (Yaren: 'make the AR videos high quality just like kamay's'). His whole wide picture on black, shrunk to fit so it stays sharp; the hook in white boxes, bold black serif, above it; small captions with the spoken word in yellow. Before 7 Dec: 'classic' (full screen, a slice stretched ~1.8x). Back to classic: look 'classic' and delete 'head'.",
  "accent_color": "#FFE500",
  "text_color": "white",
  "shadow": "heavy",
@@ -12,5 +12,6 @@
  "hook_bottom": 930,
  "accent_captions": true,
  "font_file": "",
- "look": "classic"
+ "look": "archive",
+ "head": "box"
 }
