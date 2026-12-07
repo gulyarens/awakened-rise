@@ -10292,12 +10292,29 @@
    "caption": "Everything is going wrong at once, and you can't see a way out of it today.\n\nIn 1984 Kevin's new Corvette was hit and flipped upside down on a dark road in the rain. No cell phones, no cars passing, his friend shaking.\n\nKevin told him: someday we're going to look back on this and laugh, so why wait? Laugh now. Whether you're happy or miserable, he says, the situation stays exactly the same. Only you decide which one you are.\n\n#mindset #perspective #choosehappiness #innerpeace #resilience #kevintrudeau",
    "hook": "EVERYTHING GOING WRONG? WHY WAIT. LAUGH NOW.",
    "bytes": 55808678,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "scheduled_at": "2026-12-06T20:47",
    "cta_keyword": "RISE",
    "cta_variant": 2,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1638462861612048/",
+    "instagram": "https://www.instagram.com/reel/DgoShlzvi57/",
+    "youtube": "https://youtube.com/shorts/7QYY0TekUM8",
+    "tiktok": "https://tiktok.com/@theawakenedrise/video/7716374538149219598"
+   },
+   "caption_at_post": "Everything is going wrong at once, and you can't see a way out of it today.\n\nIn 1984 Kevin's new Corvette was hit and flipped upside down on a dark road in the rain. No cell phones, no cars passing, his friend shaking.\n\nKevin told him: someday we're going to look back on this and laugh, so why wait? Laugh now. Whether you're happy or miserable, he says, the situation stays exactly the same. Only you decide which one you are.\n\n#mindset #perspective #choosehappiness #innerpeace #resilience #kevintrudeau",
+   "posted_at": "2026-12-06T20:56",
+   "tiktok_buffer_at": "2026-12-07T01:56",
+   "tiktok_done": true
   },
   {
    "file": "KT_MISSINGPIECER2/02_THE-AUTHOR-WAS-BANKRUPT_87s.mp4",
