@@ -683,6 +683,78 @@
     "WORRIED WHAT THEY'LL THINK?",
     "YOU'RE IN A TRANCE."
    ]
+  },
+  "ep_v6oq1ll/THE-MACHINE-THAT-LISTENED": {
+   "plan": "ep_v6oq1ll",
+   "source": "v6oq1ll.mp4",
+   "brand": "KT_CHANCE",
+   "tries": 1,
+   "why": [
+    "drop KT_CHANCE/THE-MACHINE-THAT-LISTENED: hook - 919px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "THE-MACHINE-THAT-LISTENED",
+   "in": 175.8,
+   "out": 301.42,
+   "start_words": "They did thousands and thousands",
+   "end_words": "This is how you get lucky",
+   "hook": [
+    "FEEL BORN UNLUCKY?",
+    "KEVIN SAYS YOUR MIND TIPS CHANCE."
+   ]
+  },
+  "ep_v6oq1ll/THE-RESULTS-WERE-ALREADY-IN": {
+   "plan": "ep_v6oq1ll",
+   "source": "v6oq1ll.mp4",
+   "brand": "KT_CHANCE",
+   "tries": 1,
+   "why": [
+    "drop KT_CHANCE/THE-RESULTS-WERE-ALREADY-IN: hook - 859px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "THE-RESULTS-WERE-ALREADY-IN",
+   "in": 322.38,
+   "out": 412.5,
+   "start_words": "The machine was put on",
+   "end_words": "this is how you create luck",
+   "hook": [
+    "THINK IT'S TOO LATE?",
+    "YOUR RESULTS AREN'T SEALED YET."
+   ]
+  },
+  "ep_v6oq1ll/HE-WALKED-UP-BEFORE-HIS-NAME": {
+   "plan": "ep_v6oq1ll",
+   "source": "v6oq1ll.mp4",
+   "brand": "KT_CHANCE",
+   "tries": 1,
+   "why": [
+    "drop KT_CHANCE/HE-WALKED-UP-BEFORE-HIS-NAME: hook - 928px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "HE-WALKED-UP-BEFORE-HIS-NAME",
+   "in": 433.18,
+   "out": 601.5,
+   "start_words": "I first learned about how",
+   "end_words": "You can change your luck",
+   "hook": [
+    "NEVER WIN ANYTHING?",
+    "HE WALKED UP BEFORE THEY CALLED."
+   ]
+  },
+  "ep_v6oq1ll/THE-DNA-ACROSS-THE-PLANET": {
+   "plan": "ep_v6oq1ll",
+   "source": "v6oq1ll.mp4",
+   "brand": "KT_CHANCE",
+   "tries": 1,
+   "why": [
+    "drop KT_CHANCE/THE-DNA-ACROSS-THE-PLANET: hook - 862px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "THE-DNA-ACROSS-THE-PLANET",
+   "in": 627.02,
+   "out": 750.02,
+   "start_words": "DNA was taken out of",
+   "end_words": "room, also expanded",
+   "hook": [
+    "FEEL WHAT OTHERS FEEL?",
+    "KEVIN SAYS YOU'RE NOT SEPARATE."
+   ]
   }
  },
  "attempts": {
@@ -690,6 +762,6 @@
   "ep_v6tnhm7_p2": 2,
   "ep_v75l4i8_p2": 2,
   "ep_v76l9y0_p2": 2,
-  "ep_v6oq1ll": 1
+  "ep_v6oq1ll": 2
  }
 }
