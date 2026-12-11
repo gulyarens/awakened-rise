@@ -1,0 +1,103 @@
+# THE WEEKLY PLANNER, IN THE CLOUD - 11 Dec 2026 (Yaren).
+# Before this, the Monday plan ran as a scheduled task in the Claude app on Yaren's Mac:
+# it needed the Mac on and spent her Claude plan's weekly limit. Now it runs here, with
+# the Mac shut, on an Anthropic API key (secret ANTHROPIC_API_KEY, billed per use).
+#   plan  - Claude Code, headless, follows factory/PLANNING.md and pushes plans to a claude/* branch.
+#   merge - runs plans-merge's own script on that branch (a push made with GitHub's own
+#           token does not start other workflows, so plans-merge would never see it).
+# Not a kit file: kit_update.py never touches it. Listed in my_brand/keep.json anyway.
+name: weekly-plan
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 14 * * 1"   # Monday 14:00 UTC = 9:00 New York
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: weekly-plan
+  cancel-in-progress: false
+env:
+  KT_LOCK_REPO: ${{ github.repository }}
+  TRANSCRIPT_KEY: ${{ secrets.TRANSCRIPT_KEY }}
+  GH_TOKEN: ${{ github.token }}
+  PLAN_BRANCH: claude/plans-cloud-${{ github.run_number }}
+  PLAN_MODEL: ${{ vars.PLAN_MODEL || 'claude-opus-5-5' }}
+jobs:
+  plan:
+    if: github.repository != 'kamaycampos/affiliate-factory'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120          # hard stop on time (and so on spend)
+    steps:
+      - name: Refuse to start without the API key
+        env: { K: "${{ secrets.ANTHROPIC_API_KEY }}" }
+        run: '[ -n "$K" ] || { echo "::error::ANTHROPIC_API_KEY secret is missing - see weekly_plan.yml"; exit 1; }'
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: bash factory/setup.sh
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: npm install -g @anthropic-ai/claude-code
+      - name: Plan the week (Claude Code)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          git config user.name "kt-planner"
+          git config user.email "kt-planner@users.noreply.github.com"
+          git checkout -b "$PLAN_BRANCH"
+          cat > /tmp/prompt.txt <<EOF
+          You are the weekly planner for The Awakened Rise (Yaren's factory, this repository), running on a
+          GitHub server with nobody watching. Read CLAUDE.md and my_brand/BRAND.md, then do exactly what
+          CLAUDE.md says for "plan, then report", with these cloud differences:
+          - Do NOT run kit_update.py (the kit_update workflow handles updates).
+          - TRANSCRIPT_KEY is already in the environment; there is no ~/.awakened-rise.keys file.
+          - You are on branch $PLAN_BRANCH. Commit and push each plan to it as soon as check_plan passes
+            (git push -u origin $PLAN_BRANCH). Never push to main.
+          Follow factory/PLANNING.md. my_brand/BRAND.md overrides taste (her lane, voice, relatable-moment
+          hooks, RISE). The hook checker follows my_brand/hooks.json. Clip folders are always KT_<ONEWORD>,
+          never AR_. Never re-cut a moment an existing plan in factory/plans/ already uses.
+          HOOK WIDTH: keep every hook line to 22 characters or fewer and run factory/check_plan.py on every
+          plan before pushing; fix anything it flags. Plan at least 25 clips so the week survives build drops.
+          COST: work lean. Read only the files you need, no re-reading, no long log dumps, no subagents.
+          Finish with the report: what won, what lost, what to change next week (three lines), the queue
+          depth, and each new clip's hook.
+          Never post anything, never change keys, secrets or workflows, never touch Kamay's repositories.
+          EOF
+          sed -i 's/^          //' /tmp/prompt.txt
+          claude -p "$(cat /tmp/prompt.txt)" --model "$PLAN_MODEL" --max-turns 400 \
+            --dangerously-skip-permissions --output-format json > /tmp/out.json || true
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          try:
+              o = json.load(open("/tmp/out.json"))
+          except Exception as e:
+              print(f"Planner gave no readable result ({e})."); raise SystemExit
+          print(f"**Cost of this run: ${o.get('total_cost_usd', 0):.2f}** - {o.get('num_turns', '?')} turns, model {o.get('model', '')}\n")
+          print(o.get("result") or "(no report)")
+          PY
+          cat "$GITHUB_STEP_SUMMARY"
+          git push -u origin "$PLAN_BRANCH" 2>/dev/null || true
+
+  merge:
+    needs: plan
+    if: always() && github.repository != 'kamaycampos/affiliate-factory'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main, fetch-depth: 0 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Merge through plans-merge's own checks
+        env: { BR: "${{ env.PLAN_BRANCH }}" }
+        run: |
+          git ls-remote --exit-code --heads origin "$BR" >/dev/null || { echo "no plans pushed"; exit 0; }
+          pip install -q pyyaml
+          python - <<'PY'
+          import yaml
+          wf = yaml.safe_load(open(".github/workflows/plans_merge.yml"))
+          step = next(s for s in wf["jobs"]["merge"]["steps"] if s.get("name", "").startswith("Take the new plans"))
+          open("/tmp/merge.sh", "w").write(step["run"])
+          PY
+          bash -e /tmp/merge.sh
