@@ -431,12 +431,553 @@
     "WAIT TO FEEL SUCCESSFUL?",
     "KEVIN PUTS HIS FEET UP."
    ]
+  },
+  "ep_v67ions/NO-BUTTONS-LEFT-TO-PUSH": {
+   "plan": "ep_v67ions",
+   "source": "v67ions.mp4",
+   "brand": "KT_BLESSING",
+   "tries": 1,
+   "why": [
+    "drop KT_BLESSING/NO-BUTTONS-LEFT-TO-PUSH: hook - 969px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "NO-BUTTONS-LEFT-TO-PUSH",
+   "in": 2991.76,
+   "out": 3135.12,
+   "start_words": "An inner state is then",
+   "end_words": "in order to make you happy",
+   "hook": [
+    "PEOPLE KEEP PUSHING YOUR BUTTONS?",
+    "IMAGINE HAVING NONE LEFT."
+   ]
+  },
+  "ep_v67ions/WHO-IS-LISTENING-IN-YOUR-HEAD": {
+   "plan": "ep_v67ions",
+   "source": "v67ions.mp4",
+   "brand": "KT_BLESSING",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_WHO-IS-LISTENING-IN-YOUR-HEAD_50s.mp4` - the spoken word was on screen in only 8 of 11 moments"
+   ],
+   "slug": "WHO-IS-LISTENING-IN-YOUR-HEAD",
+   "in": 894.64,
+   "out": 954.32,
+   "start_words": "You, as you are right",
+   "end_words": "are observing the mind talk",
+   "hook": [
+    "THAT VOICE IN YOUR HEAD?",
+    "YOU'RE THE ONE LISTENING."
+   ]
+  },
+  "ep_v67ions/IT-STARTED-LIFETIMES-AGO": {
+   "plan": "ep_v67ions",
+   "source": "v67ions.mp4",
+   "brand": "KT_BLESSING",
+   "tries": 1,
+   "why": [
+    "drop KT_BLESSING/IT-STARTED-LIFETIMES-AGO: hook - 850px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "IT-STARTED-LIFETIMES-AGO",
+   "in": 1076.56,
+   "out": 1157.28,
+   "start_words": "The answer is we can't",
+   "end_words": "What you plant, you will reap",
+   "hook": [
+    "\"WHY ME?\"",
+    "KEVIN SAYS LOOK LIFETIMES BACK."
+   ]
+  },
+  "ep_v67ions/THE-SEED-INSIDE-THE-BAD": {
+   "plan": "ep_v67ions",
+   "source": "v67ions.mp4",
+   "brand": "KT_BLESSING",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_THE-SEED-INSIDE-THE-BAD_41s.mp4` - ends mid-thought on \"He knew\"; sentence starts with no stop: \"bad He\"; sentence starts with no stop: \"benefit He\""
+   ],
+   "slug": "THE-SEED-INSIDE-THE-BAD",
+   "in": 2406.88,
+   "out": 2454.64,
+   "start_words": "Always be thankful and grateful",
+   "end_words": "seed of the greater benefit",
+   "hook": [
+    "WORST YEAR OF YOUR LIFE?",
+    "A SEED IS INSIDE."
+   ]
+  },
+  "ep_v67ions/THE-UNIVERSE-STOPS-WAITING": {
+   "plan": "ep_v67ions",
+   "source": "v67ions.mp4",
+   "brand": "KT_BLESSING",
+   "tries": 1,
+   "why": [
+    "drop KT_BLESSING/THE-UNIVERSE-STOPS-WAITING: hook - 798px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "THE-UNIVERSE-STOPS-WAITING",
+   "in": 2532.16,
+   "out": 2625.6,
+   "start_words": "It was like the universe",
+   "end_words": "The answer is there",
+   "hook": [
+    "KEEP SAYING \"NOT RIGHT NOW\"?",
+    "THE UNIVERSE STOPS WAITING."
+   ]
+  },
+  "ep_v6zdmb0/A-CART-FULL-OF-ROCKS": {
+   "plan": "ep_v6zdmb0",
+   "source": "v6zdmb0.mp4",
+   "brand": "KT_BOULDERS",
+   "tries": 1,
+   "why": [
+    "drop KT_BOULDERS/A-CART-FULL-OF-ROCKS: hook - 982px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "A-CART-FULL-OF-ROCKS",
+   "in": 2542.48,
+   "out": 2628.96,
+   "start_words": "You're walking up a hill",
+   "end_words": "never break through the ceiling",
+   "hook": [
+    "DOING EVERYTHING RIGHT, STILL STUCK?",
+    "CHECK WHAT YOU'RE CARRYING."
+   ]
+  },
+  "ep_v6zdmb0/BLESS-THEM-TONIGHT": {
+   "plan": "ep_v6zdmb0",
+   "source": "v6zdmb0.mp4",
+   "brand": "KT_BOULDERS",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_BLESS-THEM-TONIGHT_64s.mp4` - ends mid-thought on \"and thankful for\"; sentence starts with no stop: \"enemies This\"; sentence starts with no stop: \"her And\""
+   ],
+   "slug": "BLESS-THEM-TONIGHT",
+   "in": 2892.0,
+   "out": 2955.6,
+   "start_words": "Where does the gratitude come",
+   "end_words": "were grateful and thankful for",
+   "hook": [
+    "STILL ANGRY AT YOUR BOSS?",
+    "BLESS THEM TONIGHT."
+   ]
+  },
+  "ep_v7ens12/NOT-LIVING-YOUR-OWN-LIFE": {
+   "plan": "ep_v7ens12",
+   "source": "v7ens12.mp4",
+   "brand": "KT_SUGGESTIBLE",
+   "tries": 1,
+   "why": [
+    "FAIL 01_NOT-LIVING-YOUR-OWN-LIFE_82s.mp4: [FAIL] 01_NOT-LIVING-YOUR-OWN-LIFE_82s.mp4                    6 captions vs the sound  median -0.00s  worst-10% 0.70s  | words captioned 100%"
+   ],
+   "slug": "NOT-LIVING-YOUR-OWN-LIFE",
+   "in": 0.0,
+   "out": 83.12,
+   "start_words": "Most people aren't living their",
+   "end_words": "negative influence of other people",
+   "hook": [
+    "\"I MAKE MY OWN DECISIONS\"",
+    "KEVIN SAYS YOU DON'T."
+   ]
+  },
+  "ep_v7ens12/THE-ECONOMY-IN-YOUR-HEAD": {
+   "plan": "ep_v7ens12",
+   "source": "v7ens12.mp4",
+   "brand": "KT_SUGGESTIBLE",
+   "tries": 1,
+   "why": [
+    "FAIL 02_THE-ECONOMY-IN-YOUR-HEAD_48s.mp4: [FAIL] 02_THE-ECONOMY-IN-YOUR-HEAD_48s.mp4                    13 captions vs the sound  median -0.01s  worst-10% 0.40s  | words captioned 102%  UNCAPTIONED SPEECH [(37.8, 39.4)]"
+   ],
+   "slug": "THE-ECONOMY-IN-YOUR-HEAD",
+   "in": 114.0,
+   "out": 168.0,
+   "start_words": "News media produces stories about",
+   "end_words": "they've been programmed",
+   "hook": [
+    "SURE THE ECONOMY IS BAD?",
+    "CHECK YOUR OWN PAYCHECK."
+   ]
+  },
+  "ep_v7ens12/ONE-STAR-REVIEW": {
+   "plan": "ep_v7ens12",
+   "source": "v7ens12.mp4",
+   "brand": "KT_SUGGESTIBLE",
+   "tries": 1,
+   "why": [
+    "drop KT_SUGGESTIBLE/ONE-STAR-REVIEW: hook - 922px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "ONE-STAR-REVIEW",
+   "in": 373.28,
+   "out": 465.6,
+   "start_words": "The point is, if you",
+   "end_words": "intensely than positive ones",
+   "hook": [
+    "SKIPPED A PLACE OVER ONE REVIEW?",
+    "THAT WASN'T YOU."
+   ]
+  },
+  "ep_v7ens12/THE-COMPLAINING-CIRCLE": {
+   "plan": "ep_v7ens12",
+   "source": "v7ens12.mp4",
+   "brand": "KT_SUGGESTIBLE",
+   "tries": 1,
+   "why": [
+    "drop KT_SUGGESTIBLE/THE-COMPLAINING-CIRCLE: hook - 881px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "THE-COMPLAINING-CIRCLE",
+   "in": 465.6,
+   "out": 553.12,
+   "start_words": "Do you ever hear of",
+   "end_words": "don't have control over your life",
+   "hook": [
+    "VENTING WITH COWORKERS AGAIN?",
+    "IT'S CONTROLLING YOU."
+   ]
+  },
+  "ep_v7ens12/82-PERCENT-NEGATIVE": {
+   "plan": "ep_v7ens12",
+   "source": "v7ens12.mp4",
+   "brand": "KT_SUGGESTIBLE",
+   "tries": 1,
+   "why": [
+    "drop KT_SUGGESTIBLE/82-PERCENT-NEGATIVE: hook - 817px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "82-PERCENT-NEGATIVE",
+   "in": 688.16,
+   "out": 769.28,
+   "start_words": "How many times have you",
+   "end_words": "attaining your goals and dreams",
+   "hook": [
+    "CAN'T RESIST REPLYING?",
+    "KEVIN SAYS IT KEEPS YOU BROKE."
+   ]
+  },
+  "ep_v7ens12/HE-WASHES-THE-OTHER-MANS-CARS": {
+   "plan": "ep_v7ens12",
+   "source": "v7ens12.mp4",
+   "brand": "KT_SUGGESTIBLE",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_HE-WASHES-THE-OTHER-MANS-CARS_117s.mp4` - stray full stop: \"later. who\""
+   ],
+   "slug": "HE-WASHES-THE-OTHER-MANS-CARS",
+   "in": 833.28,
+   "out": 956.96,
+   "start_words": "Don Storms became a crown",
+   "end_words": "25 years later. Who are you?",
+   "hook": [
+    "FAMILY MOCKED YOUR PLAN?",
+    "HE AGREED. HE WASHES CARS."
+   ]
+  },
+  "ep_v7ens12/RATS-IN-YOUR-HEAD": {
+   "plan": "ep_v7ens12",
+   "source": "v7ens12.mp4",
+   "brand": "KT_SUGGESTIBLE",
+   "tries": 1,
+   "why": [
+    "drop KT_SUGGESTIBLE/RATS-IN-YOUR-HEAD: hook - 790px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "RATS-IN-YOUR-HEAD",
+   "in": 1014.56,
+   "out": 1104.0,
+   "start_words": "Treat it like this. Imagine",
+   "end_words": "my life, not theirs",
+   "hook": [
+    "WORRIED WHAT THEY'LL THINK?",
+    "YOU'RE IN A TRANCE."
+   ]
+  },
+  "ep_v6oq1ll/THE-MACHINE-THAT-LISTENED": {
+   "plan": "ep_v6oq1ll",
+   "source": "v6oq1ll.mp4",
+   "brand": "KT_CHANCE",
+   "tries": 1,
+   "why": [
+    "drop KT_CHANCE/THE-MACHINE-THAT-LISTENED: hook - 919px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "THE-MACHINE-THAT-LISTENED",
+   "in": 175.8,
+   "out": 301.42,
+   "start_words": "They did thousands and thousands",
+   "end_words": "This is how you get lucky",
+   "hook": [
+    "FEEL BORN UNLUCKY?",
+    "KEVIN SAYS YOUR MIND TIPS CHANCE."
+   ]
+  },
+  "ep_v6oq1ll/THE-RESULTS-WERE-ALREADY-IN": {
+   "plan": "ep_v6oq1ll",
+   "source": "v6oq1ll.mp4",
+   "brand": "KT_CHANCE",
+   "tries": 1,
+   "why": [
+    "drop KT_CHANCE/THE-RESULTS-WERE-ALREADY-IN: hook - 859px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "THE-RESULTS-WERE-ALREADY-IN",
+   "in": 322.38,
+   "out": 412.5,
+   "start_words": "The machine was put on",
+   "end_words": "this is how you create luck",
+   "hook": [
+    "THINK IT'S TOO LATE?",
+    "YOUR RESULTS AREN'T SEALED YET."
+   ]
+  },
+  "ep_v6oq1ll/HE-WALKED-UP-BEFORE-HIS-NAME": {
+   "plan": "ep_v6oq1ll",
+   "source": "v6oq1ll.mp4",
+   "brand": "KT_CHANCE",
+   "tries": 1,
+   "why": [
+    "drop KT_CHANCE/HE-WALKED-UP-BEFORE-HIS-NAME: hook - 928px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "HE-WALKED-UP-BEFORE-HIS-NAME",
+   "in": 433.18,
+   "out": 601.5,
+   "start_words": "I first learned about how",
+   "end_words": "You can change your luck",
+   "hook": [
+    "NEVER WIN ANYTHING?",
+    "HE WALKED UP BEFORE THEY CALLED."
+   ]
+  },
+  "ep_v6oq1ll/THE-DNA-ACROSS-THE-PLANET": {
+   "plan": "ep_v6oq1ll",
+   "source": "v6oq1ll.mp4",
+   "brand": "KT_CHANCE",
+   "tries": 1,
+   "why": [
+    "drop KT_CHANCE/THE-DNA-ACROSS-THE-PLANET: hook - 862px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "THE-DNA-ACROSS-THE-PLANET",
+   "in": 627.02,
+   "out": 750.02,
+   "start_words": "DNA was taken out of",
+   "end_words": "room, also expanded",
+   "hook": [
+    "FEEL WHAT OTHERS FEEL?",
+    "KEVIN SAYS YOU'RE NOT SEPARATE."
+   ]
+  },
+  "ep_v67ions_r2/IT-STARTED-LIFETIMES-AGO": {
+   "plan": "ep_v67ions_r2",
+   "source": "v67ions.mp4",
+   "brand": "KT_BLESSINGR2",
+   "tries": 2,
+   "why": [
+    "NOT QUEUED** `01_IT-STARTED-LIFETIMES-AGO_74s.mp4` - word repeated after one: \"around comes around.\""
+   ],
+   "slug": "IT-STARTED-LIFETIMES-AGO",
+   "in": 1076.56,
+   "out": 1157.28,
+   "start_words": "The answer is we can't",
+   "end_words": "What you plant, you will reap",
+   "hook": [
+    "\"WHY ME?\"",
+    "LOOK LIFETIMES BACK."
+   ]
+  },
+  "ep_v67ions_r2/THE-UNIVERSE-STOPS-WAITING": {
+   "plan": "ep_v67ions_r2",
+   "source": "v67ions.mp4",
+   "brand": "KT_BLESSINGR2",
+   "tries": 2,
+   "why": [
+    "FAIL 01_THE-UNIVERSE-STOPS-WAITING_84s.mp4: [FAIL] 01_THE-UNIVERSE-STOPS-WAITING_84s.mp4                  15 captions vs the sound  median -0.00s  worst-10% 1.10s  | words captioned 100%"
+   ],
+   "slug": "THE-UNIVERSE-STOPS-WAITING",
+   "in": 2532.16,
+   "out": 2625.6,
+   "start_words": "It was like the universe",
+   "end_words": "The answer is there",
+   "hook": [
+    "\"NOT RIGHT NOW\" AGAIN?",
+    "LIFE STOPS WAITING."
+   ]
+  },
+  "ep_v6hqxya/EVERYONE-IS-HIDING-ONE": {
+   "plan": "ep_v6hqxya",
+   "source": "v6hqxya.mp4",
+   "brand": "KT_ARENA",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_EVERYONE-IS-HIDING-ONE_92s.mp4` - phrase scrambled around \"Everyone has problems Everyone\"; phrase scrambled around \"problems Everyone has problems\"; phrase scrambled around \"their health in their\""
+   ],
+   "slug": "EVERYONE-IS-HIDING-ONE",
+   "in": 88.8,
+   "out": 185.8,
+   "start_words": "There's not a person in",
+   "end_words": "looking at it as a gift",
+   "hook": [
+    "THINK IT'S ONLY YOU?",
+    "EVERYONE'S HIDING ONE."
+   ]
+  },
+  "ep_v6hqxya/THE-PAIN-THAT-PUSHES-YOU": {
+   "plan": "ep_v6hqxya",
+   "source": "v6hqxya.mp4",
+   "brand": "KT_ARENA",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_THE-PAIN-THAT-PUSHES-YOU_43s.mp4` - ends mid-thought on \"success in life\"; sentence starts with no stop: \"adversity You\"; sentence starts with no stop: \"driver That\""
+   ],
+   "slug": "THE-PAIN-THAT-PUSHES-YOU",
+   "in": 802.56,
+   "out": 853.84,
+   "start_words": "You have to have adversity",
+   "end_words": "Massive success in life",
+   "hook": [
+    "CAN'T TAKE IT ANYMORE?",
+    "THAT'S THE DRIVER."
+   ]
+  },
+  "ep_v6hqxya/SOME-BREAK-RECORDS": {
+   "plan": "ep_v6hqxya",
+   "source": "v6hqxya.mp4",
+   "brand": "KT_ARENA",
+   "tries": 1,
+   "why": [
+    "FAIL 02_SOME-BREAK-RECORDS_55s.mp4: [FAIL] 02_SOME-BREAK-RECORDS_55s.mp4                          18 captions vs the sound  median -0.00s  worst-10% 0.37s  | words captioned 100%  UNCAPTIONED SPEECH [(11.7, 13.5)]"
+   ],
+   "slug": "SOME-BREAK-RECORDS",
+   "in": 1153.72,
+   "out": 1225.32,
+   "start_words": "When you're faced with adversity",
+   "end_words": "going to use adversity",
+   "hook": [
+    "READY TO QUIT AGAIN?",
+    "SOME BREAK RECORDS."
+   ]
+  },
+  "ep_v6jxezj/ENERGY-VAMPIRES": {
+   "plan": "ep_v6jxezj",
+   "source": "v6jxezj.mp4",
+   "brand": "KT_MIRROR",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `02_ENERGY-VAMPIRES_124s.mp4` - the spoken word was on screen in only 6 of 12 moments"
+   ],
+   "slug": "ENERGY-VAMPIRES",
+   "in": 790.36,
+   "out": 920.16,
+   "start_words": "Many of you talk about",
+   "end_words": "has any power over me",
+   "hook": [
+    "FEEL DRAINED BY THEM?",
+    "YOU'RE GIVING IT AWAY."
+   ]
+  },
+  "ep_v6jxezj/ARE-YOU-THE-VAMPIRE": {
+   "plan": "ep_v6jxezj",
+   "source": "v6jxezj.mp4",
+   "brand": "KT_MIRROR",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_ARE-YOU-THE-VAMPIRE_103s.mp4` - phrase scrambled around \"me you love me,\"; phrase scrambled around \"me you love me.\""
+   ],
+   "slug": "ARE-YOU-THE-VAMPIRE",
+   "in": 932.28,
+   "out": 1043.16,
+   "start_words": "Common traits of an energy",
+   "end_words": "probably an energy vampire",
+   "hook": [
+    "NEED TO BE RIGHT?",
+    "YOU MAY BE THE DRAIN."
+   ]
+  },
+  "ep_v6jxezj/THE-ONE-TRAIT-EVERY-TITAN-HAD": {
+   "plan": "ep_v6jxezj",
+   "source": "v6jxezj.mp4",
+   "brand": "KT_MIRROR",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_THE-ONE-TRAIT-EVERY-TITAN-HAD_106s.mp4` - ends mid-thought on \"a mastermind is\"; sentence starts with no stop: \"defined And\"; sentence starts with no stop: \"like-minded That\""
+   ],
+   "slug": "THE-ONE-TRAIT-EVERY-TITAN-HAD",
+   "in": 1761.76,
+   "out": 1870.48,
+   "start_words": "Napoleon Hill was befriended by",
+   "end_words": "That's what a mastermind is",
+   "hook": [
+    "STUCK WITH NO MENTOR?",
+    "EVERY TITAN DID THIS."
+   ]
+  },
+  "ep_v7ens12_r2/ONE-STAR-REVIEW": {
+   "plan": "ep_v7ens12_r2",
+   "source": "v7ens12.mp4",
+   "brand": "KT_SUGGESTIBLER2",
+   "tries": 2,
+   "why": [
+    "FAIL 01_ONE-STAR-REVIEW_90s.mp4: [FAIL] 01_ONE-STAR-REVIEW_90s.mp4                             9 captions vs the sound  median -0.01s  worst-10% 2.23s  | words captioned 100%"
+   ],
+   "slug": "ONE-STAR-REVIEW",
+   "in": 373.28,
+   "out": 465.6,
+   "start_words": "The point is, if you",
+   "end_words": "intensely than positive ones",
+   "hook": [
+    "ONE BAD REVIEW?",
+    "AND YOU DIDN'T GO."
+   ]
+  },
+  "ep_v7ens12_r2/82-PERCENT-NEGATIVE": {
+   "plan": "ep_v7ens12_r2",
+   "source": "v7ens12.mp4",
+   "brand": "KT_SUGGESTIBLER2",
+   "tries": 2,
+   "why": [
+    "NOT QUEUED** `01_82-PERCENT-NEGATIVE_77s.mp4` - phrase scrambled around \"every post on every\""
+   ],
+   "slug": "82-PERCENT-NEGATIVE",
+   "in": 688.16,
+   "out": 769.28,
+   "start_words": "How many times have you",
+   "end_words": "attaining your goals and dreams",
+   "hook": [
+    "CAN'T RESIST REPLYING?",
+    "IT KEEPS YOU BROKE."
+   ]
+  },
+  "ep_v7gisy0/WHAT-THE-OLD-MASTERS-KNEW": {
+   "plan": "ep_v7gisy0",
+   "source": "v7gisy0.mp4",
+   "brand": "KT_SEVENTY",
+   "tries": 1,
+   "why": [
+    "FAIL 02_WHAT-THE-OLD-MASTERS-KNEW_131s.mp4: [FAIL] 02_WHAT-THE-OLD-MASTERS-KNEW_131s.mp4                  30 captions vs the sound  median -0.00s  worst-10% 0.50s  | words captioned 100%  UNCAPTIONED SPEECH [(16.8, 19.0)]"
+   ],
+   "slug": "WHAT-THE-OLD-MASTERS-KNEW",
+   "in": 633.32,
+   "out": 765.88,
+   "start_words": "Success 101, I mean it",
+   "end_words": "manifest it for you",
+   "hook": [
+    "GOALS ON YOUR PHONE?",
+    "THE OLD MASTERS WROTE."
+   ]
+  },
+  "ep_v7gisy0/WHEN-YOU-LEAST-EXPECT-IT": {
+   "plan": "ep_v7gisy0",
+   "source": "v7gisy0.mp4",
+   "brand": "KT_SEVENTY",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_WHEN-YOU-LEAST-EXPECT-IT_144s.mp4` - ends mid-thought on \"your front door\"; phrase scrambled around \"not working You're not\"; phrase scrambled around \"wanting it the wanting\""
+   ],
+   "slug": "WHEN-YOU-LEAST-EXPECT-IT",
+   "in": 1311.4,
+   "out": 1461.08,
+   "start_words": "you want to do something",
+   "end_words": "it's at your front door",
+   "hook": [
+    "GAVE UP, THEN IT CAME?",
+    "THAT WASN'T LUCK."
+   ]
   }
  },
  "attempts": {
   "ep_v73yyiw_p2": 2,
   "ep_v6tnhm7_p2": 2,
   "ep_v75l4i8_p2": 2,
-  "ep_v76l9y0_p2": 2
+  "ep_v76l9y0_p2": 2,
+  "ep_v6oq1ll": 2
  }
 }

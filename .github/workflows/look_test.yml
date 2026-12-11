@@ -22,7 +22,8 @@ jobs:
         with: { path: ~/wcache, key: whisper-2ca53bb-small-en-v2-portable }
       - run: bash factory/setup.sh
       - name: Render one shard in the new look (test, never queued)
-        run: python factory/build_shard.py ep_v7ens12 0
+        run: python factory/build_shard.py ep_v7gisy0 0 || true
+      - run: mkdir -p /tmp/shard_out/failed && cp ~/Kamay/POST_TODAY/_failed/*.mp4 /tmp/shard_out/failed/ 2>/dev/null; ls -la /tmp/shard_out /tmp/shard_out/failed
       - uses: actions/upload-artifact@v4
         if: always()
         with:

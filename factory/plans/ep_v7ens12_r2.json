@@ -1,0 +1,64 @@
+{
+ "source": "v7ens12.mp4",
+ "brand": "KT_SUGGESTIBLER2",
+ "test": false,
+ "note": "2026-12-10 - second chance: hook-width drops re-hooked (lines <=22 chars), same cuts. Weekly agent.",
+ "clips": [
+  {
+   "slug": "ONE-STAR-REVIEW",
+   "in": 373.28,
+   "out": 465.6,
+   "start_words": "The point is, if you",
+   "end_words": "intensely than positive ones",
+   "hook": [
+    "ONE BAD REVIEW?",
+    "AND YOU DIDN'T GO."
+   ],
+   "caption": "Forty five-star reviews, one angry one star, and you're not going.\n\nKevin says ask any stage hypnotist how suggestible people are and they laugh: about 90 percent, put to sleep in a minute, clucking like a chicken on stage.\n\nYou think you're different. But notice which review you actually read. Kevin says you tune into the negative far more intensely than the positive, and whoever is loudest gets to decide for you.\n\n#suggestion #hypnosis #subconscious #programming #awakening #kevintrudeau",
+   "send": "Someone sends it to the friend who reads only the bad reviews - a laugh of recognition with unease underneath.",
+   "retry_of": "ep_v7ens12/ONE-STAR-REVIEW"
+  },
+  {
+   "slug": "THE-COMPLAINING-CIRCLE",
+   "in": 465.6,
+   "out": 553.12,
+   "start_words": "Do you ever hear of",
+   "end_words": "don't have control over your life",
+   "hook": [
+    "VENTING AT WORK AGAIN?",
+    "IT'S STEERING YOU."
+   ],
+   "caption": "One person says the place is a mess, and suddenly everyone has something to add.\n\nKevin calls it a feeding frenzy on negativity. It's the same pull that makes a whole highway slow down to stare at a crash on the other side.\n\nHe says joining in feels like your own opinion, but it's the clearest sign that you're suggestible. Whoever started the complaint, the media, the algorithm: they're driving, and you're not.\n\n#negativity #programming #subconscious #awareness #awakening #kevintrudeau",
+   "send": "A coworker sends it to a coworker after another lunch of complaining - uncomfortable recognition.",
+   "retry_of": "ep_v7ens12/THE-COMPLAINING-CIRCLE"
+  },
+  {
+   "slug": "82-PERCENT-NEGATIVE",
+   "in": 688.16,
+   "out": 769.28,
+   "start_words": "How many times have you",
+   "end_words": "attaining your goals and dreams",
+   "hook": [
+    "CAN'T RESIST REPLYING?",
+    "IT KEEPS YOU BROKE."
+   ],
+   "caption": "You read one comment and your thumbs are already typing back.\n\nKevin asks how many times you've just repeated what someone else said, or fed a negative thread you didn't even care about. You're compelled. You can't help it.\n\nHe cites a figure that something like 82 percent of posts on social media are negative. His point: you feed on it, and that same habit is what keeps you stuck and away from what you actually want.\n\n#socialmedia #negativity #programming #selfcontrol #awakening #kevintrudeau",
+   "send": "Someone sends it to the friend who's always in a comment war - a nudge with a sting.",
+   "retry_of": "ep_v7ens12/82-PERCENT-NEGATIVE"
+  },
+  {
+   "slug": "RATS-IN-YOUR-HEAD",
+   "in": 1014.56,
+   "out": 1104.0,
+   "start_words": "Treat it like this. Imagine",
+   "end_words": "my life, not theirs",
+   "hook": [
+    "CARE WHAT THEY THINK?",
+    "YOU'RE IN A TRANCE."
+   ],
+   "caption": "You'd never let a stranger empty a bag of rats into your house.\n\nKevin asks why, then, you let people empty them into your head. Every careless opinion, every negative comment you take on as your own.\n\nHis practice: notice the moment you accept someone's suggestion and say cancel, cancel. Collect the data, but make the call yourself. He says people who do this feel like they've come out of a trance. It's my life, not theirs.\n\n#awakening #mindset #boundaries #subconscious #freethinking #kevintrudeau",
+   "send": "Someone sends it to the friend who can't stop worrying what people think - relief, and a door out.",
+   "retry_of": "ep_v7ens12/RATS-IN-YOUR-HEAD"
+  }
+ ]
+}

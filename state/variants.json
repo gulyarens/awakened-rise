@@ -9,7 +9,11 @@
      "IT'S SPIRITUAL TOO."
     ],
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "17947494417382543"
+    "id": "17947494417382543",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__KT_DETACHMENTR2__SPIRITUAL-BUT-ALWAYS-BROKE__V2.mp4",
@@ -18,7 +22,11 @@
      "SHOW ME WHERE GOD ISN'T."
     ],
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18124794967998301"
+    "id": "18124794967998301",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__KT_DETACHMENTR2__SPIRITUAL-BUT-ALWAYS-BROKE__V3.mp4",
@@ -27,7 +35,11 @@
      "DETACH. THEN RECEIVE."
     ],
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18203714677343968"
+    "id": "18203714677343968",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__KT_DETACHMENTR2__SPIRITUAL-BUT-ALWAYS-BROKE__V4.mp4",
@@ -36,7 +48,11 @@
      "KEVIN SAYS EVERYTHING IS."
     ],
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18135900911506685"
+    "id": "18135900911506685",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__KT_DETACHMENTR2__SPIRITUAL-BUT-ALWAYS-BROKE__V5.mp4",
@@ -45,7 +61,11 @@
      "NOT IF YOU DETACH."
     ],
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18113648705285643"
+    "id": "18113648705285643",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__KT_DETACHMENTR2__SPIRITUAL-BUT-ALWAYS-BROKE__V6.mp4",
@@ -54,7 +74,11 @@
      "USE THINGS. LOVE PEOPLE."
     ],
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18206329120377455"
+    "id": "18206329120377455",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__KT_DETACHMENTR2__SPIRITUAL-BUT-ALWAYS-BROKE__V7.mp4",
@@ -63,9 +87,159 @@
      "KEVIN SAYS SO."
     ],
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18110637466968448"
+    "id": "18110637466968448",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    }
   ],
-  "posted": "2026-12-06T22:56"
+  "posted": "2026-12-06T22:56",
+  "winner": {
+   "hook": [
+    "GUILTY WANTING MONEY?",
+    "IT'S SPIRITUAL TOO."
+   ],
+   "views": 0,
+   "shares": 0,
+   "reach": 0,
+   "others": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  "scored": "2026-12-08T22:57"
+ },
+ "KT_MIRROR__TWO-WOMEN-ONE-MOTHER": {
+  "clip": "KT_MIRROR/02_TWO-WOMEN-ONE-MOTHER_114s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__KT_MIRROR__TWO-WOMEN-ONE-MOTHER__V1.mp4",
+    "hook": [
+     "DREADING THE IN-LAWS?",
+     "IT WAS NEVER THEM."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_MIRROR__TWO-WOMEN-ONE-MOTHER__V2.mp4",
+    "hook": [
+     "MOM DRIVES YOU MAD?",
+     "A STRANGER LOVED HER."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_MIRROR__TWO-WOMEN-ONE-MOTHER__V3.mp4",
+    "hook": [
+     "DREAD FAMILY DINNERS?",
+     "HE ADORED HER."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_MIRROR__TWO-WOMEN-ONE-MOTHER__V4.mp4",
+    "hook": [
+     "\"SHE'S IMPOSSIBLE\"",
+     "NOT TO KEVIN."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_MIRROR__TWO-WOMEN-ONE-MOTHER__V5.mp4",
+    "hook": [
+     "MEETING THE PARENTS?",
+     "WATCH WHAT HAPPENED."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_MIRROR__TWO-WOMEN-ONE-MOTHER__V6.mp4",
+    "hook": [
+     "WISH THEY'D CHANGE?",
+     "THEY NEVER HAD TO."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_MIRROR__TWO-WOMEN-ONE-MOTHER__V7.mp4",
+    "hook": [
+     "SAME MOM, TWO VIEWS.",
+     "ONE SAW A MONSTER."
+    ]
+   }
+  ],
+  "posted": null
+ },
+ "KT_ARENA__THE-WORST-DEAL-HE-TOOK": {
+  "clip": "KT_ARENA/02_THE-WORST-DEAL-HE-TOOK_170s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__KT_ARENA__THE-WORST-DEAL-HE-TOOK__V1.mp4",
+    "hook": [
+     "LOST EVERYTHING ONCE?",
+     "WATCH WHAT IT BECAME."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ARENA__THE-WORST-DEAL-HE-TOOK__V2.mp4",
+    "hook": [
+     "TOLD WHO YOU CAN DATE?",
+     "HE WALKED AWAY BROKE."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ARENA__THE-WORST-DEAL-HE-TOOK__V3.mp4",
+    "hook": [
+     "BOUGHT OUT, BROKE?",
+     "THEN CAME $450M."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ARENA__THE-WORST-DEAL-HE-TOOK__V4.mp4",
+    "hook": [
+     "\"I HAVE NOTHING LEFT\"",
+     "THAT WAS THE DOOR."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ARENA__THE-WORST-DEAL-HE-TOOK__V5.mp4",
+    "hook": [
+     "AFRAID TO START OVER?",
+     "HE HAD TO. LOOK NOW."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ARENA__THE-WORST-DEAL-HE-TOOK__V6.mp4",
+    "hook": [
+     "STUCK IN A BAD DEAL?",
+     "IT WAS A GIFT."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ARENA__THE-WORST-DEAL-HE-TOOK__V7.mp4",
+    "hook": [
+     "NO INCOME, NO PLAN?",
+     "TV CAME CALLING."
+    ]
+   }
+  ],
+  "posted": null
  }
 }
