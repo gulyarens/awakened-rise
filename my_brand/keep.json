@@ -1,1 +1,1 @@
-{"files": ["factory/pipeline/kt_hooks.py", ".github/workflows/weekly_plan.yml"], "auto_update": true}
+{"files": ["factory/pipeline/kt_hooks.py", ".github/workflows/weekly_plan.yml", "shared/kt_render.py", "shared/kt_align.py", "shared/kt_layout.py", "shared/kt_qc.py", "shared/vsc_v2_onscreen.py", "shared/kt_label.py", "shared/kt_textsafe.py", "shared/kt_cover.py", "shared/MANIFEST.json", "factory/setup.sh", "factory/assets/cinema_fonts_OFL.txt", "factory/pipeline/kt_batch_build.py", "factory/pipeline/kt_payoff.py", "factory/pipeline/kt_sync_check.py"], "auto_update": true}
