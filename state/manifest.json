@@ -10536,12 +10536,29 @@
    "caption": "You've been trying to carry everything by yourself.\n\nKevin says every successful person belongs to something: a country club, a lodge, the Freemasons, a family like the Rockefellers, or a secret society like Skull and Bones or the Bilderberg Group. Rooms where people support each other.\n\nHe says a real friend multiplies your happiness and divides your sorrows. The powerful have always known it. Most people were never told.\n\n#secretsocieties #elite #brotherhood #success #hiddenknowledge #kevintrudeau",
    "hook": "DOING IT ALL ALONE? THE ELITE NEVER DO.",
    "bytes": 36745606,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "scheduled_at": "2026-12-11T13:54",
    "cta_keyword": "RISE",
    "cta_variant": 2,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/4627252450881436/",
+    "instagram": "https://www.instagram.com/reel/Dg0bVIRCnmN/",
+    "youtube": "https://youtube.com/shorts/CP9kCXCUdrY",
+    "tiktok": "https://tiktok.com/@theawakenedrise/video/7718123514099813646"
+   },
+   "caption_at_post": "You've been trying to carry everything by yourself.\n\nKevin says every successful person belongs to something: a country club, a lodge, the Freemasons, a family like the Rockefellers, or a secret society like Skull and Bones or the Bilderberg Group. Rooms where people support each other.\n\nHe says a real friend multiplies your happiness and divides your sorrows. The powerful have always known it. Most people were never told.\n\n#secretsocieties #elite #brotherhood #success #hiddenknowledge #kevintrudeau",
+   "posted_at": "2026-12-11T14:03",
+   "tiktok_buffer_at": "2026-12-11T19:03",
+   "tiktok_done": true
   },
   {
    "file": "KT_SEVENTY/01_HIS-NUMBER-JUMPED_80s.mp4",
