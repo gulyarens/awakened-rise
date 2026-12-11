@@ -131,5 +131,115 @@
    ]
   },
   "scored": "2026-12-08T22:57"
+ },
+ "KT_MIRROR__TWO-WOMEN-ONE-MOTHER": {
+  "clip": "KT_MIRROR/02_TWO-WOMEN-ONE-MOTHER_114s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__KT_MIRROR__TWO-WOMEN-ONE-MOTHER__V1.mp4",
+    "hook": [
+     "DREADING THE IN-LAWS?",
+     "IT WAS NEVER THEM."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_MIRROR__TWO-WOMEN-ONE-MOTHER__V2.mp4",
+    "hook": [
+     "MOM DRIVES YOU MAD?",
+     "A STRANGER LOVED HER."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_MIRROR__TWO-WOMEN-ONE-MOTHER__V3.mp4",
+    "hook": [
+     "DREAD FAMILY DINNERS?",
+     "HE ADORED HER."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_MIRROR__TWO-WOMEN-ONE-MOTHER__V4.mp4",
+    "hook": [
+     "\"SHE'S IMPOSSIBLE\"",
+     "NOT TO KEVIN."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_MIRROR__TWO-WOMEN-ONE-MOTHER__V5.mp4",
+    "hook": [
+     "MEETING THE PARENTS?",
+     "WATCH WHAT HAPPENED."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_MIRROR__TWO-WOMEN-ONE-MOTHER__V6.mp4",
+    "hook": [
+     "WISH THEY'D CHANGE?",
+     "THEY NEVER HAD TO."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_MIRROR__TWO-WOMEN-ONE-MOTHER__V7.mp4",
+    "hook": [
+     "SAME MOM, TWO VIEWS.",
+     "ONE SAW A MONSTER."
+    ]
+   }
+  ],
+  "posted": null
+ },
+ "KT_ARENA__THE-WORST-DEAL-HE-TOOK": {
+  "clip": "KT_ARENA/02_THE-WORST-DEAL-HE-TOOK_170s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__KT_ARENA__THE-WORST-DEAL-HE-TOOK__V1.mp4",
+    "hook": [
+     "LOST EVERYTHING ONCE?",
+     "WATCH WHAT IT BECAME."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ARENA__THE-WORST-DEAL-HE-TOOK__V2.mp4",
+    "hook": [
+     "TOLD WHO YOU CAN DATE?",
+     "HE WALKED AWAY BROKE."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ARENA__THE-WORST-DEAL-HE-TOOK__V3.mp4",
+    "hook": [
+     "BOUGHT OUT, BROKE?",
+     "THEN CAME $450M."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ARENA__THE-WORST-DEAL-HE-TOOK__V4.mp4",
+    "hook": [
+     "\"I HAVE NOTHING LEFT\"",
+     "THAT WAS THE DOOR."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ARENA__THE-WORST-DEAL-HE-TOOK__V5.mp4",
+    "hook": [
+     "AFRAID TO START OVER?",
+     "HE HAD TO. LOOK NOW."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ARENA__THE-WORST-DEAL-HE-TOOK__V6.mp4",
+    "hook": [
+     "STUCK IN A BAD DEAL?",
+     "IT WAS A GIFT."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ARENA__THE-WORST-DEAL-HE-TOOK__V7.mp4",
+    "hook": [
+     "NO INCOME, NO PLAN?",
+     "TV CAME CALLING."
+    ]
+   }
+  ],
+  "posted": null
  }
 }
