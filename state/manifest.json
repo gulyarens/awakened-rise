@@ -10459,12 +10459,29 @@
    "caption": "You're waiting for love, money or support to show up before you give any.\n\nKevin says plant one tomato seed and you don't get one tomato back. You get a plant with hundreds. He says every old scripture teaches the same law: what you give out first comes back multiplied, maybe not from that person, but from somewhere.\n\nWant love? Give it first. Want support? Be supportive, with nothing asked in return.\n\n#lawofattraction #giving #karma #manifesting #abundance #kevintrudeau",
    "hook": "WANT MORE LOVE? GIVE IT AWAY FIRST.",
    "bytes": 36751444,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "scheduled_at": "2026-12-11T07:20",
    "cta_keyword": "RISE",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1173005348988250/",
+    "instagram": "https://www.instagram.com/reel/DgzutGVp2aW/",
+    "youtube": "https://youtube.com/shorts/KOJGjrwAttY",
+    "tiktok": "https://tiktok.com/@theawakenedrise/video/7718023333790403853"
+   },
+   "caption_at_post": "You're waiting for love, money or support to show up before you give any.\n\nKevin says plant one tomato seed and you don't get one tomato back. You get a plant with hundreds. He says every old scripture teaches the same law: what you give out first comes back multiplied, maybe not from that person, but from somewhere.\n\nWant love? Give it first. Want support? Be supportive, with nothing asked in return.\n\n#lawofattraction #giving #karma #manifesting #abundance #kevintrudeau",
+   "posted_at": "2026-12-11T07:33",
+   "tiktok_buffer_at": "2026-12-11T12:33",
+   "tiktok_done": true
   },
   {
    "file": "KT_MIRROR/01_THE-ONE-WHO-TRIGGERS-YOU_102s.mp4",
