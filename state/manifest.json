@@ -10412,7 +10412,11 @@
    "hook": "HIT WITH BAD NEWS? HE POPPED CHAMPAGNE.",
    "bytes": 41391321,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-11T21:06",
+   "cta_keyword": "RISE",
+   "cta_variant": 4,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_ARENA/02_THE-WORST-DEAL-HE-TOOK_170s.mp4",
@@ -10420,7 +10424,11 @@
    "hook": "LOST EVERYTHING ONCE? WATCH WHAT IT BECAME.",
    "bytes": 118771894,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-14T11:40",
+   "cta_keyword": "RISE",
+   "cta_variant": 16,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_ARENA/02_WHEN-TROUBLE-HITS_148s.mp4",
@@ -10428,7 +10436,11 @@
    "hook": "DO PROBLEMS SCARE YOU? OLD IMPRINTS DO THAT.",
    "bytes": 103932085,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-12T20:01",
+   "cta_keyword": "RISE",
+   "cta_variant": 9,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_BLESSINGR2/02_NO-BUTTONS-LEFT-TO-PUSH_135s.mp4",
@@ -10436,7 +10448,11 @@
    "hook": "ONE COMMENT RUINS YOU? IMAGINE NO BUTTONS.",
    "bytes": 62887090,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-13T17:35",
+   "cta_keyword": "RISE",
+   "cta_variant": 13,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_MIRROR/01_ONE-SEED-HUNDREDS-BACK_60s.mp4",
@@ -10444,7 +10460,11 @@
    "hook": "WANT MORE LOVE? GIVE IT AWAY FIRST.",
    "bytes": 36751444,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-11T07:20",
+   "cta_keyword": "RISE",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_MIRROR/01_THE-ONE-WHO-TRIGGERS-YOU_102s.mp4",
@@ -10452,7 +10472,11 @@
    "hook": "WHO TRIGGERS YOU MOST? THAT ONE'S A GIFT.",
    "bytes": 61489544,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-13T07:32",
+   "cta_keyword": "RISE",
+   "cta_variant": 10,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_MIRROR/01_THE-SON-WHO-FILMED-HIM_66s.mp4",
@@ -10460,7 +10484,11 @@
    "hook": "JUDGING SOMEONE AGAIN? IT'S ABOUT YOU.",
    "bytes": 40142333,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-12T07:29",
+   "cta_keyword": "RISE",
+   "cta_variant": 5,
+   "cta_kind": "question"
   },
   {
    "file": "KT_MIRROR/02_SHIP-WITHOUT-A-RUDDER_91s.mp4",
@@ -10468,7 +10496,11 @@
    "hook": "PUSHED AROUND BY LIFE? YOU LOST YOUR RUDDER.",
    "bytes": 53284404,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-12T14:33",
+   "cta_keyword": "RISE",
+   "cta_variant": 7,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_MIRROR/02_TWO-WOMEN-ONE-MOTHER_114s.mp4",
@@ -10476,7 +10508,11 @@
    "hook": "DREADING THE IN-LAWS? IT WAS NEVER THEM.",
    "bytes": 79089025,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-13T14:25",
+   "cta_keyword": "RISE",
+   "cta_variant": 12,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_MIRROR/02_WHERE-THE-POWERFUL-GATHER_61s.mp4",
@@ -10484,7 +10520,11 @@
    "hook": "DOING IT ALL ALONE? THE ELITE NEVER DO.",
    "bytes": 36745606,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-11T13:54",
+   "cta_keyword": "RISE",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_SEVENTY/01_HIS-NUMBER-JUMPED_80s.mp4",
@@ -10493,7 +10533,10 @@
    "bytes": 51372617,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-13T11:40",
+   "cta_keyword": "RISE",
+   "cta_variant": 11
   },
   {
    "file": "KT_SEVENTY/01_WRITE-IT-IN-CURSIVE_41s.mp4",
@@ -10502,7 +10545,10 @@
    "bytes": 25934423,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-11T12:06",
+   "cta_keyword": "RISE",
+   "cta_variant": 1
   },
   {
    "file": "KT_SEVENTY/01_YOU-HAD-TO-THINK-ABOUT-IT_80s.mp4",
@@ -10511,7 +10557,10 @@
    "bytes": 47603211,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-14T07:51",
+   "cta_keyword": "RISE",
+   "cta_variant": 15
   },
   {
    "file": "KT_SEVENTY/02_ALREADY-ASKING-HOW_61s.mp4",
@@ -10520,7 +10569,10 @@
    "bytes": 36397599,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-12T12:03",
+   "cta_keyword": "RISE",
+   "cta_variant": 6
   },
   {
    "file": "KT_SEVENTY/02_SEVENTY-TIMES-SEVEN_46s.mp4",
@@ -10529,7 +10581,10 @@
    "bytes": 27561141,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-11T17:37",
+   "cta_keyword": "RISE",
+   "cta_variant": 3
   },
   {
    "file": "KT_SUGGESTIBLER2/02_RATS-IN-YOUR-HEAD_93s.mp4",
@@ -10537,7 +10592,11 @@
    "hook": "CARE WHAT THEY THINK? YOU'RE IN A TRANCE.",
    "bytes": 63389881,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-13T21:04",
+   "cta_keyword": "RISE",
+   "cta_variant": 14,
+   "cta_kind": "question"
   },
   {
    "file": "KT_SUGGESTIBLER2/02_THE-COMPLAINING-CIRCLE_84s.mp4",
@@ -10545,7 +10604,11 @@
    "hook": "VENTING AT WORK AGAIN? IT'S STEERING YOU.",
    "bytes": 61538004,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-12T17:12",
+   "cta_keyword": "RISE",
+   "cta_variant": 8,
+   "cta_kind": "question"
   }
  ]
 }
