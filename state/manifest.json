@@ -10546,12 +10546,29 @@
    "caption": "Some days it feels like everything just happens to you.\n\nKevin says you're either at cause over your world or at effect. A sailor who knows the sail and the rudder can go straight into the wind. Without them, the boat goes wherever the wind and tide push it.\n\nMost people live like that boat. Kevin borrows Zig Ziglar's word for it: a SNIOP, susceptible to the negative influence of other people. That's why the draining people show up.\n\n#innerpower #mindset #awakening #selfmastery #consciousness #kevintrudeau",
    "hook": "PUSHED AROUND BY LIFE? YOU LOST YOUR RUDDER.",
    "bytes": 53284404,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "scheduled_at": "2026-12-12T14:33",
    "cta_keyword": "RISE",
    "cta_variant": 7,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1689089289335699/",
+    "instagram": "https://www.instagram.com/reel/Dg3ES0lBa2m/",
+    "youtube": "https://youtube.com/shorts/iK1H2q8FZQk",
+    "tiktok": "https://tiktok.com/@theawakenedrise/video/7718504154703875341"
+   },
+   "caption_at_post": "Some days it feels like everything just happens to you.\n\nKevin says you're either at cause over your world or at effect. A sailor who knows the sail and the rudder can go straight into the wind. Without them, the boat goes wherever the wind and tide push it.\n\nMost people live like that boat. Kevin borrows Zig Ziglar's word for it: a SNIOP, susceptible to the negative influence of other people. That's why the draining people show up.\n\n#innerpower #mindset #awakening #selfmastery #consciousness #kevintrudeau",
+   "posted_at": "2026-12-12T14:40",
+   "tiktok_buffer_at": "2026-12-12T19:40",
+   "tiktok_done": true
   },
   {
    "file": "KT_MIRROR/02_TWO-WOMEN-ONE-MOTHER_114s.mp4",
