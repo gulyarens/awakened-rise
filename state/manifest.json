@@ -10411,12 +10411,29 @@
    "caption": "Something went wrong today and your first thought was why me.\n\nKevin says without adversity you never grow: no mental toughness, no personal power. And he says the richest man of his era treated every setback as a gift from God, celebrating it, because something in it was for his ultimate benefit.\n\nA lesson to learn, something to take responsibility for, something to ask forgiveness for, a habit to stop. The gift is in there.\n\n#adversity #faith #gratitude #mindset #awakening #kevintrudeau",
    "hook": "HIT WITH BAD NEWS? HE POPPED CHAMPAGNE.",
    "bytes": 41391321,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "scheduled_at": "2026-12-11T21:06",
    "cta_keyword": "RISE",
    "cta_variant": 4,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1181807714211389/",
+    "instagram": "https://www.instagram.com/reel/Dg1Mr0lgKHH/",
+    "youtube": "https://youtube.com/shorts/5shFx1bhLYM",
+    "tiktok": "https://tiktok.com/@theawakenedrise/video/7718234749365390606"
+   },
+   "caption_at_post": "Something went wrong today and your first thought was why me.\n\nKevin says without adversity you never grow: no mental toughness, no personal power. And he says the richest man of his era treated every setback as a gift from God, celebrating it, because something in it was for his ultimate benefit.\n\nA lesson to learn, something to take responsibility for, something to ask forgiveness for, a habit to stop. The gift is in there.\n\n#adversity #faith #gratitude #mindset #awakening #kevintrudeau",
+   "posted_at": "2026-12-11T21:15",
+   "tiktok_buffer_at": "2026-12-12T02:15",
+   "tiktok_done": true
   },
   {
    "file": "KT_ARENA/02_THE-WORST-DEAL-HE-TOOK_170s.mp4",
