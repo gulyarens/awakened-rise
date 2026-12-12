@@ -10517,12 +10517,29 @@
    "caption": "You catch yourself judging someone again, and it feels so obviously true.\n\nKevin tells the story of a famous teacher whose own son made a film that tore him apart. Asked about it, the father said his son hadn't made a film about him at all. He'd made one about himself.\n\nKevin says what you see in others is what you believe about yourself. Every finger you point leaves three pointing back at you.\n\nWho comes to mind first?\n\n#innerwork #projection #selfawareness #awakening #mindset #kevintrudeau",
    "hook": "JUDGING SOMEONE AGAIN? IT'S ABOUT YOU.",
    "bytes": 40142333,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "scheduled_at": "2026-12-12T07:29",
    "cta_keyword": "RISE",
    "cta_variant": 5,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1900781080921117/",
+    "instagram": "https://www.instagram.com/reel/Dg2URMCg88U/",
+    "youtube": "https://youtube.com/shorts/PNV3p7_71jo",
+    "tiktok": "https://tiktok.com/@theawakenedrise/video/7718395761922264350"
+   },
+   "caption_at_post": "You catch yourself judging someone again, and it feels so obviously true.\n\nKevin tells the story of a famous teacher whose own son made a film that tore him apart. Asked about it, the father said his son hadn't made a film about him at all. He'd made one about himself.\n\nKevin says what you see in others is what you believe about yourself. Every finger you point leaves three pointing back at you.\n\nWho comes to mind first?\n\n#innerwork #projection #selfawareness #awakening #mindset #kevintrudeau",
+   "posted_at": "2026-12-12T07:40",
+   "tiktok_buffer_at": "2026-12-12T12:40",
+   "tiktok_done": true
   },
   {
    "file": "KT_MIRROR/02_SHIP-WITHOUT-A-RUDDER_91s.mp4",
