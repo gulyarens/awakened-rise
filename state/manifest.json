@@ -10745,7 +10745,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "scheduled_at": "2026-12-12T17:12",
    "cta_keyword": "RISE",
@@ -10759,8 +10759,8 @@
    },
    "caption_at_post": "One person says the place is a mess, and suddenly everyone has something to add.\n\nKevin calls it a feeding frenzy on negativity. It's the same pull that makes a whole highway slow down to stare at a crash on the other side.\n\nHe says joining in feels like your own opinion, but it's the clearest sign that you're suggestible. Whoever started the complaint, the media, the algorithm: they're driving, and you're not.\n\n#negativity #programming #subconscious #awareness #awakening #kevintrudeau",
    "posted_at": "2026-12-12T17:18",
-   "tiktok_retry": true,
-   "tiktok_held": true
+   "tiktok_buffer_at": "2026-12-12T22:56",
+   "tiktok_done": true
   }
  ]
 }
