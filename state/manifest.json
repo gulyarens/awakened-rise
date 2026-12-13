@@ -10458,7 +10458,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "scheduled_at": "2026-12-12T20:01",
    "cta_keyword": "RISE",
@@ -10472,8 +10472,8 @@
    },
    "caption_at_post": "Bad news lands and your chest tightens before you've even thought.\n\nKevin says winners get fired up when trouble hits, and most people cower. That's a choice, but something keys in first: decisions and contracted energy from your past, stored as samskaras or energetic imprints, firing an emotion you can't control.\n\nClear those, he says, and you can train your brain to light up instead. Attack mode, not self-defence.\n\n#samskaras #subconscious #innerwork #fear #awakening #kevintrudeau",
    "posted_at": "2026-12-12T20:14",
-   "tiktok_retry": true,
-   "tiktok_held": true
+   "tiktok_buffer_at": "2026-12-13T02:23",
+   "tiktok_done": true
   },
   {
    "file": "KT_BLESSINGR2/02_NO-BUTTONS-LEFT-TO-PUSH_135s.mp4",
