@@ -10527,7 +10527,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "scheduled_at": "2026-12-13T07:32",
    "cta_keyword": "RISE",
@@ -10541,8 +10541,8 @@
    },
    "caption_at_post": "There's one person who can ruin your mood with a single sentence.\n\nKevin says every relationship is karmic. The person who pushes your buttons may not bother anyone else at all, because they're touching something stored in you: old energetic imprints that block blessings from your life.\n\nThose imprints only clear when they're triggered. So Kevin says don't cut the tie and don't try to change them. Work on you. That person was sent.\n\n#karma #triggers #innerwork #energy #awakening #kevintrudeau",
    "posted_at": "2026-12-13T07:41",
-   "tiktok_retry": true,
-   "tiktok_held": true
+   "tiktok_buffer_at": "2026-12-13T12:46",
+   "tiktok_done": true
   },
   {
    "file": "KT_MIRROR/01_THE-SON-WHO-FILMED-HIM_66s.mp4",
