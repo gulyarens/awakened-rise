@@ -10648,12 +10648,28 @@
    "caption": "You set a goal and quietly don't believe it.\n\nKevin tells of a coaching call with a man who rated his confidence in his target at five out of ten. So they did the dream process first: think impossibly big, then come back to reality.\n\nAfterwards his realistic target was higher than before, and his confidence was nine out of ten. Same man, same business. Only the size of his imagination changed.\n\n#manifesting #yourwishisyourcommand #dreambig #selfimage #subconscious #kevintrudeau",
    "hook": "DOUBT YOUR OWN GOAL? WATCH HIS NUMBER JUMP.",
    "bytes": 51372617,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+   },
    "cta_kind": "offer",
    "scheduled_at": "2026-12-13T11:40",
    "cta_keyword": "RISE",
-   "cta_variant": 11
+   "cta_variant": 11,
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/2112489449415994/",
+    "instagram": "https://www.instagram.com/reel/Dg5VSuFh8yA/",
+    "youtube": "https://youtube.com/shorts/oW4mB1eccJ8"
+   },
+   "caption_at_post": "You set a goal and quietly don't believe it.\n\nKevin tells of a coaching call with a man who rated his confidence in his target at five out of ten. So they did the dream process first: think impossibly big, then come back to reality.\n\nAfterwards his realistic target was higher than before, and his confidence was nine out of ten. Same man, same business. Only the size of his imagination changed.\n\n#manifesting #yourwishisyourcommand #dreambig #selfimage #subconscious #kevintrudeau",
+   "posted_at": "2026-12-13T11:43",
+   "tiktok_retry": true,
+   "tiktok_held": true
   },
   {
    "file": "KT_SEVENTY/01_WRITE-IT-IN-CURSIVE_41s.mp4",
