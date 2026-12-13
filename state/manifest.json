@@ -10486,7 +10486,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "scheduled_at": "2026-12-13T17:35",
    "cta_keyword": "RISE",
@@ -10500,8 +10500,8 @@
    },
    "caption_at_post": "One comment, one look, one tone of voice, and your whole day is gone.\n\nKevin reads something he says he wrote in a trance years ago. It describes a state where nothing can trigger you, because there are no buttons left to push.\n\nNo need to be validated. No need to win the argument, be understood, or get the credit. Total certainty, still humble. An inner laugh at everything, because you see it all as one consciousness at play.\n\nHe says you can be this person.\n\n#innerpeace #enlightenment #consciousness #emotionalfreedom #awakening #kevintrudeau",
    "posted_at": "2026-12-13T17:44",
-   "tiktok_retry": true,
-   "tiktok_held": true
+   "tiktok_buffer_at": "2026-12-13T23:06",
+   "tiktok_done": true
   },
   {
    "file": "KT_MIRROR/01_ONE-SEED-HUNDREDS-BACK_60s.mp4",
