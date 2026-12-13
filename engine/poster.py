@@ -346,6 +346,14 @@ ASK_LINES = [
     "What did you take from this one? Tell me below.",
 ]
 
+# TIKTOK DOES NOT ASK FOR THE COMMENT WORD ON THIS ACCOUNT (Yaren, 13 Dec 2026).
+# Nothing answers a TikTok comment here: the Meta auto-DM covers Instagram and
+# Facebook only, and TikTok has no keyword automation. "Comment MONEY to get
+# access." on TikTok promised something no one delivered, so TikTok captions now
+# end on a question, which still earns comments. Turn this back on only once
+# something replies to TikTok comments.
+TIKTOK_COMMENT_ASK = False
+
 
 # 28 Sept 2026, KAMAY CHANGED THE DESTINATION AND THE MACHINE HAD TO FOLLOW.
 # Until today every YouTube description and Facebook post pointed at one product
@@ -478,7 +486,7 @@ def caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
                 extra = ar_ask("\n".join(body), kw, url, platform, variant)
                 if extra:
                     cta = f"{cta}\n\n{extra}"
-        elif platform == "tiktok" or (
+        elif (platform == "tiktok" and TIKTOK_COMMENT_ASK) or (
                 platform in ("instagram", "facebook")
                 and (platform == "instagram") == (v % 2 == 0)):
             cta = f"{cta}\n\nComment {kw} to get access."
@@ -515,7 +523,7 @@ def caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
             else:
                 cta = f"Comment {kw} and I\u2019ll send it to you."
     elif platform == "tiktok":
-        cta = f"Comment {kw} to get access."
+        cta = f"Comment {kw} to get access." if TIKTOK_COMMENT_ASK else ASK_LINES[0]
     elif url:
         cta = f"Get access here: {url}"
     else:

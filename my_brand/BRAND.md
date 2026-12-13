@@ -78,6 +78,8 @@ Never shaming ("it's not your fault nobody taught you this"), never hype. Calm h
   RISE stays in the Meta rule so old posts keep working.
 - **Ask:** the factory's honest ask, e.g. `Comment MONEY and I'll send you Kevin's free audios.` Never promise
   anything that doesn't arrive (no "free course" or "free coaching").
+- **Not on TikTok (13 Dec 2026):** nothing answers TikTok comments (no auto-DM there), so TikTok
+  captions end on a question instead of a comment word. Switch: `TIKTOK_COMMENT_ASK` in `engine/poster.py`.
 - **Offer:** my affiliate link (the `OFFER_URL` secret): Kevin's free Your Wish Is Your Command audios.
 
 ## Posting
