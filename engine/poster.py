@@ -317,6 +317,9 @@ KEYWORD_THEMES = {
     "MONEY": r"money|income|rich|wealth|million|billion|\$|invest|broke|business|salary|debt|price|profit",
     "WISH": r"wish|manifest|goal|universe|dream|desire|attract|write (it|them) down|70 ?x ?7|order",
     "BRAIN": r"brain|mind|subconscious|frequency|wave|thought|belief|habit|program|imprint",
+    # Awakened Rise, 13 Dec 2026 (Yaren: money + success + training page).
+    "SUCCESS": r"success|win|winner|champion|decid|discipline|adversity|fail|confiden|achiev|goal|attitude",
+    "TRAINING": r"train|habit|practice|every day|each day|step|formula|exercise|write|repeat|routine|how to",
 }
 
 
