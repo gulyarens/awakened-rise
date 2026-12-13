@@ -10654,7 +10654,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "cta_kind": "offer",
    "scheduled_at": "2026-12-13T11:40",
@@ -10668,8 +10668,8 @@
    },
    "caption_at_post": "You set a goal and quietly don't believe it.\n\nKevin tells of a coaching call with a man who rated his confidence in his target at five out of ten. So they did the dream process first: think impossibly big, then come back to reality.\n\nAfterwards his realistic target was higher than before, and his confidence was nine out of ten. Same man, same business. Only the size of his imagination changed.\n\n#manifesting #yourwishisyourcommand #dreambig #selfimage #subconscious #kevintrudeau",
    "posted_at": "2026-12-13T11:43",
-   "tiktok_retry": true,
-   "tiktok_held": true
+   "tiktok_buffer_at": "2026-12-13T17:43",
+   "tiktok_done": true
   },
   {
    "file": "KT_SEVENTY/01_WRITE-IT-IN-CURSIVE_41s.mp4",
