@@ -10480,12 +10480,28 @@
    "caption": "One comment, one look, one tone of voice, and your whole day is gone.\n\nKevin reads something he says he wrote in a trance years ago. It describes a state where nothing can trigger you, because there are no buttons left to push.\n\nNo need to be validated. No need to win the argument, be understood, or get the credit. Total certainty, still humble. An inner laugh at everything, because you see it all as one consciousness at play.\n\nHe says you can be this person.\n\n#innerpeace #enlightenment #consciousness #emotionalfreedom #awakening #kevintrudeau",
    "hook": "ONE COMMENT RUINS YOU? IMAGINE NO BUTTONS.",
    "bytes": 62887090,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+   },
    "scheduled_at": "2026-12-13T17:35",
    "cta_keyword": "RISE",
    "cta_variant": 13,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/2602306913572307/",
+    "instagram": "https://www.instagram.com/reel/Dg5-geKROjq/",
+    "youtube": "https://youtube.com/shorts/Pe9PRcrUHyA"
+   },
+   "caption_at_post": "One comment, one look, one tone of voice, and your whole day is gone.\n\nKevin reads something he says he wrote in a trance years ago. It describes a state where nothing can trigger you, because there are no buttons left to push.\n\nNo need to be validated. No need to win the argument, be understood, or get the credit. Total certainty, still humble. An inner laugh at everything, because you see it all as one consciousness at play.\n\nHe says you can be this person.\n\n#innerpeace #enlightenment #consciousness #emotionalfreedom #awakening #kevintrudeau",
+   "posted_at": "2026-12-13T17:44",
+   "tiktok_retry": true,
+   "tiktok_held": true
   },
   {
    "file": "KT_MIRROR/01_ONE-SEED-HUNDREDS-BACK_60s.mp4",
