@@ -10446,7 +10446,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "scheduled_at": "2026-12-14T11:40",
    "cta_keyword": "RISE",
@@ -10460,8 +10460,8 @@
    },
    "caption_at_post": "You've lost something you built and couldn't see a way back.\n\nKevin's business partner gave him an ultimatum over a woman he was dating. He walked away with a terrible buyout, no income, and a contract that banned him from the work he was known for.\n\nHe decided he'd come back bigger without knowing how. Within months a stranger put him on television, and the work he was banned from teaching live became something far larger.\n\nHe says it would never have happened without the disaster.\n\n#adversity #comeback #faith #mindset #awakening #kevintrudeau",
    "posted_at": "2026-12-14T11:47",
-   "tiktok_retry": true,
-   "tiktok_held": true
+   "tiktok_buffer_at": "2026-12-14T17:49",
+   "tiktok_done": true
   },
   {
    "file": "KT_ARENA/02_WHEN-TROUBLE-HITS_148s.mp4",
