@@ -388,49 +388,65 @@
     "hook": [
      "STEVE JOBS GOT FIRED.",
      "APPLE NEEDED THAT."
-    ]
+    ],
+    "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
+    "id": "18113715491370244"
    },
    {
     "rel": "_VARIANTS/VAR__KT_COMEBACK__STEVE-JOBS-FIRED__V2.mp4",
     "hook": [
      "KICKED OUT BY A BOARD.",
      "JOBS WAS TOO."
-    ]
+    ],
+    "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
+    "id": "17906668521609654"
    },
    {
     "rel": "_VARIANTS/VAR__KT_COMEBACK__STEVE-JOBS-FIRED__V3.mp4",
     "hook": [
      "NO FIRING, NO IPHONE.",
      "IT'S TRUE."
-    ]
+    ],
+    "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
+    "id": "18500498296104226"
    },
    {
     "rel": "_VARIANTS/VAR__KT_COMEBACK__STEVE-JOBS-FIRED__V4.mp4",
     "hook": [
      "\"I'M THE GENIUS.\"",
      "HE PROVED IT."
-    ]
+    ],
+    "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
+    "id": "18037224587906597"
    },
    {
     "rel": "_VARIANTS/VAR__KT_COMEBACK__STEVE-JOBS-FIRED__V5.mp4",
     "hook": [
      "A BAD DAY AT WORK?",
      "JOBS HAD IT WORSE."
-    ]
+    ],
+    "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
+    "id": "17934923880427811"
    },
    {
     "rel": "_VARIANTS/VAR__KT_COMEBACK__STEVE-JOBS-FIRED__V6.mp4",
     "hook": [
      "FIRED BY HIS OWN BOARD",
      "HE BUILT IT BIGGER."
-    ]
+    ],
+    "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
+    "id": null,
+    "tries": 1
    },
    {
     "rel": "_VARIANTS/VAR__KT_COMEBACK__STEVE-JOBS-FIRED__V7.mp4",
     "hook": [
      "NO IPHONE WITHOUT IT.",
      "A FIRING, NOT A PLAN."
-    ]
+    ],
+    "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
+    "id": null,
+    "tries": 1
    }
   ],
   "posted": null

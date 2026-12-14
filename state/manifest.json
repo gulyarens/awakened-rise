@@ -10909,12 +10909,29 @@
    "caption": "You got let go, and it felt like the end of something.\n\nKevin points to Steve Jobs, fired from the company he founded. Jobs always said that firing was what pushed him to build the technology he later brought back to Apple. Without it, there's no Apple as we know it. Successful people aren't people without setbacks - they're people who use what the setback hands them.\n\nIf today feels like your worst day, Kevin's point still stands: it might be the one building what comes next.\n\n#successmindset #mindsettraining #moneymindset #wealthmindset #financialfreedom #kevintrudeau",
    "hook": "FIRED FROM YOUR JOB? APPLE NEEDED IT.",
    "bytes": 15792713,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "scheduled_at": "2026-12-14T17:22",
    "cta_keyword": "MONEY",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1155199803777681/",
+    "instagram": "https://www.instagram.com/reel/Dg8hXA7ByhF/",
+    "youtube": "https://youtube.com/shorts/VQ4M9fLIky8",
+    "tiktok": "https://tiktok.com/@theawakenedrise/video/7719289817477041422"
+   },
+   "caption_at_post": "You got let go, and it felt like the end of something.\n\nKevin points to Steve Jobs, fired from the company he founded. Jobs always said that firing was what pushed him to build the technology he later brought back to Apple. Without it, there's no Apple as we know it. Successful people aren't people without setbacks - they're people who use what the setback hands them.\n\nIf today feels like your worst day, Kevin's point still stands: it might be the one building what comes next.\n\n#successmindset #mindsettraining #moneymindset #wealthmindset #financialfreedom #kevintrudeau",
+   "posted_at": "2026-12-14T17:29",
+   "tiktok_buffer_at": "2026-12-14T22:29",
+   "tiktok_done": true
   },
   {
    "file": "KT_COMEBACK/02_LAUGH-NOW-NOT-LATER_63s.mp4",
