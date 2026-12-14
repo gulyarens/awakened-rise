@@ -10898,7 +10898,11 @@
    "hook": "LOSING, PLAYING SAFE? THAT KEEPS YOU DOWN.",
    "bytes": 39225592,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-16T07:43",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 7,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_COMEBACK/01_STEVE-JOBS-FIRED_56s.mp4",
@@ -10906,7 +10910,11 @@
    "hook": "FIRED FROM YOUR JOB? APPLE NEEDED IT.",
    "bytes": 15792713,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-14T17:22",
+   "cta_keyword": "MONEY",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_COMEBACK/02_LAUGH-NOW-NOT-LATER_63s.mp4",
@@ -10914,7 +10922,11 @@
    "hook": "STUCK ON YOUR BAD DAY? LAUGH IT OFF NOW.",
    "bytes": 18393353,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-15T15:06",
+   "cta_keyword": "MONEY",
+   "cta_variant": 4,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_COMEBACK/02_LIVING-OUT-OF-HER-CAR_58s.mp4",
@@ -10922,7 +10934,11 @@
    "hook": "SLEEPING IN YOUR CAR? ROWLING DID TOO.",
    "bytes": 16535196,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-15T07:30",
+   "cta_keyword": "MONEY",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_ROOM/01_FIVE-BEST-FRIENDS-FORMULA_43s.mp4",
@@ -10930,7 +10946,11 @@
    "hook": "YOUR 5 BEST FRIENDS? THEY SET YOUR INCOME.",
    "bytes": 14423363,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-14T20:59",
+   "cta_keyword": "TRAINING",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_ROOM/02_ALTMAN-BROTHERS-CLUB-SODA_81s.mp4",
@@ -10938,7 +10958,11 @@
    "hook": "CLUB SODA, NO MONEY? SO DID THE ALTMANS.",
    "bytes": 19465195,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-15T21:00",
+   "cta_keyword": "MONEY",
+   "cta_variant": 6,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_SWAP/01_ATTITUDE-COMES-FIRST_97s.mp4",
@@ -10946,7 +10970,11 @@
    "hook": "WAITING TO FEEL RICH? ATTITUDE COMES FIRST.",
    "bytes": 26142692,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-15T18:04",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 5,
+   "cta_kind": "question"
   },
   {
    "file": "KT_SWAP/01_I-CANT-AFFORD-THAT_64s.mp4",
@@ -10954,7 +10982,11 @@
    "hook": "\"I CAN'T AFFORD THAT\"? IT KEEPS YOU BROKE.",
    "bytes": 17522636,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-15T11:42",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 3,
+   "cta_kind": "offer"
   }
  ]
 }
