@@ -354,6 +354,10 @@ ASK_LINES = [
 # something replies to TikTok comments.
 TIKTOK_COMMENT_ASK = False
 
+# The "Comment MONEY ..." line goes at the TOP of Instagram and Facebook captions
+# (Yaren, 14 Dec 2026). See caption_for().
+COMMENT_ASK_AT_TOP = True
+
 
 # 28 Sept 2026, KAMAY CHANGED THE DESTINATION AND THE MACHINE HAD TO FOLLOW.
 # Until today every YouTube description and Facebook post pointed at one product
@@ -578,6 +582,19 @@ def caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
         # YouTube it also became the TITLE - the same generic line on every
         # video, which is a spam signal. 10 Sept 2026.
         out = [cta, ""] + body
+    elif COMMENT_ASK_AT_TOP and platform in ("instagram", "facebook") and any(
+            l.strip().lower().startswith("comment ") for l in cta.split("\n")):
+        # THE COMMENT WORD LEADS, ON THIS ACCOUNT (Yaren, 14 Dec 2026): "most
+        # people don't read the whole description, so put it on the top." Her
+        # clips post as KT_ brands, so the AR rule above never reached them and
+        # the ask sat at the bottom. Only the "Comment ..." line moves up; a
+        # closing question stays at the end. It is still every other post per
+        # platform: the variant alternates in posting order, Instagram asks on
+        # even variants, Facebook on odd ones.
+        lead = [l for l in cta.split("\n") if l.strip().lower().startswith("comment ")]
+        rest = "\n".join(l for l in cta.split("\n")
+                         if l.strip() and not l.strip().lower().startswith("comment ")).strip()
+        out = lead + [""] + body + (["", rest] if rest else [])
     else:
         out = body + ["", cta]
     if tags:
