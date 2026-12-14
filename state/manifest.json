@@ -10808,12 +10808,28 @@
    "caption": "You'd never let a stranger empty a bag of rats into your house.\n\nKevin asks why, then, you let people empty them into your head. Every careless opinion, every negative comment you take on as your own.\n\nHis practice: notice the moment you accept someone's suggestion and say cancel, cancel. Collect the data, but make the call yourself. He says people who do this feel like they've come out of a trance. It's my life, not theirs.\n\n#awakening #mindset #boundaries #subconscious #freethinking #kevintrudeau",
    "hook": "CARE WHAT THEY THINK? YOU'RE IN A TRANCE.",
    "bytes": 63389881,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+   },
    "scheduled_at": "2026-12-13T21:04",
    "cta_keyword": "RISE",
    "cta_variant": 14,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1570000331625780/",
+    "instagram": "https://www.instagram.com/reel/Dg6XwvNPcOI/",
+    "youtube": "https://youtube.com/shorts/PaeVbtKGBpw"
+   },
+   "caption_at_post": "You'd never let a stranger empty a bag of rats into your house.\n\nKevin asks why, then, you let people empty them into your head. Every careless opinion, every negative comment you take on as your own.\n\nHis practice: notice the moment you accept someone's suggestion and say cancel, cancel. Collect the data, but make the call yourself. He says people who do this feel like they've come out of a trance. It's my life, not theirs.\n\n#awakening #mindset #boundaries #subconscious #freethinking #kevintrudeau",
+   "posted_at": "2026-12-13T21:24",
+   "tiktok_retry": true,
+   "tiktok_held": true
   },
   {
    "file": "KT_SUGGESTIBLER2/02_THE-COMPLAINING-CIRCLE_84s.mp4",
