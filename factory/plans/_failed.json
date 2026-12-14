@@ -971,6 +971,60 @@
     "GAVE UP, THEN IT CAME?",
     "THAT WASN'T LUCK."
    ]
+  },
+  "ep_v7dfhw8/CADDY-AT-THE-COUNTRY-CLUB": {
+   "plan": "ep_v7dfhw8",
+   "source": "v7dfhw8.mp4",
+   "brand": "KT_ROOM",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `02_CADDY-AT-THE-COUNTRY-CLUB_104s.mp4` - opens mid-sentence on \"go and become\""
+   ],
+   "slug": "CADDY-AT-THE-COUNTRY-CLUB",
+   "in": 218.72,
+   "out": 329.76,
+   "start_words": "I was told go and",
+   "end_words": "reality right in front of me",
+   "hook": [
+    "A WELDER'S SON, BROKE?",
+    "HE CADDIED FOR CASH."
+   ]
+  },
+  "ep_v7dfhw8/GIVE-ME-YOUR-PHONE": {
+   "plan": "ep_v7dfhw8",
+   "source": "v7dfhw8.mp4",
+   "brand": "KT_ROOM",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_GIVE-ME-YOUR-PHONE_96s.mp4` - opens mid-sentence on \"phone,\""
+   ],
+   "slug": "GIVE-ME-YOUR-PHONE",
+   "in": 376.64,
+   "out": 478.8,
+   "start_words": "give me your phone. Go",
+   "end_words": "how you're thinking",
+   "hook": [
+    "\"GIVE ME YOUR PHONE.\"",
+    "YOUR FEED EXPOSES YOU."
+   ]
+  },
+  "ep_v7fk1y0/I-DONT-KNOW-HOW": {
+   "plan": "ep_v7fk1y0",
+   "source": "v7fk1y0.mp4",
+   "brand": "KT_SWAP",
+   "tries": 1,
+   "why": [
+    "FAIL 02_I-DONT-KNOW-HOW_47s.mp4: [FAIL] 02_I-DONT-KNOW-HOW_47s.mp4                             14 captions vs the sound  median -0.00s  worst-10% 0.80s  | words captioned 100%"
+   ],
+   "slug": "I-DONT-KNOW-HOW",
+   "in": 197.2,
+   "out": 245.12,
+   "start_words": "The second excuse that people",
+   "end_words": "confidence that it will",
+   "hook": [
+    "\"I DON'T KNOW HOW\"?",
+    "RICH PEOPLE SKIP IT."
+   ]
   }
  },
  "attempts": {

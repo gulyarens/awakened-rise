@@ -269,5 +269,445 @@
    }
   ],
   "posted": "2026-12-14T16:47"
+ },
+ "KT_SWAP__ATTITUDE-COMES-FIRST": {
+  "clip": "KT_SWAP/01_ATTITUDE-COMES-FIRST_97s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__KT_SWAP__ATTITUDE-COMES-FIRST__V1.mp4",
+    "hook": [
+     "A BROKE MECHANIC.",
+     "HE GOT RICH FIRST."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_SWAP__ATTITUDE-COMES-FIRST__V2.mp4",
+    "hook": [
+     "MONEY WON'T FIX YOU.",
+     "ATTITUDE WILL."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_SWAP__ATTITUDE-COMES-FIRST__V3.mp4",
+    "hook": [
+     "DIRT UNDER HIS NAILS.",
+     "STILL GOT RICH."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_SWAP__ATTITUDE-COMES-FIRST__V4.mp4",
+    "hook": [
+     "MISSING ONE THING?",
+     "YOUR ATTITUDE."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_SWAP__ATTITUDE-COMES-FIRST__V5.mp4",
+    "hook": [
+     "A MECHANIC MET KEVIN.",
+     "HE WAS RICH."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_SWAP__ATTITUDE-COMES-FIRST__V6.mp4",
+    "hook": [
+     "KEVIN'S DENNY'S STORY.",
+     "ATTITUDE FIRST."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_SWAP__ATTITUDE-COMES-FIRST__V7.mp4",
+    "hook": [
+     "BEHIND ON RENT?",
+     "ACT RICH ANYWAY."
+    ]
+   }
+  ],
+  "posted": null
+ },
+ "KT_ROOM__FIVE-BEST-FRIENDS-FORMULA": {
+  "clip": "KT_ROOM/01_FIVE-BEST-FRIENDS-FORMULA_43s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__KT_ROOM__FIVE-BEST-FRIENDS-FORMULA__V1.mp4",
+    "hook": [
+     "A 1930S MONEY FORMULA.",
+     "YOUR FRIENDS ARE IT."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ROOM__FIVE-BEST-FRIENDS-FORMULA__V2.mp4",
+    "hook": [
+     "BROKE FRIENDS?",
+     "KEVIN NAMES IT."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ROOM__FIVE-BEST-FRIENDS-FORMULA__V3.mp4",
+    "hook": [
+     "5 FRIENDS, 1 INCOME?",
+     "IT SETS YOUR CEILING."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ROOM__FIVE-BEST-FRIENDS-FORMULA__V4.mp4",
+    "hook": [
+     "KEVIN'S 5-FRIEND RULE.",
+     "CHECK YOUR OWN FIVE."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ROOM__FIVE-BEST-FRIENDS-FORMULA__V5.mp4",
+    "hook": [
+     "IT'S JUST AN AVERAGE.",
+     "KEVIN NAMES THE FIVE."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ROOM__FIVE-BEST-FRIENDS-FORMULA__V6.mp4",
+    "hook": [
+     "SAME FRIENDS SAME CAP?",
+     "OLD FORMULA STILL TRUE"
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ROOM__FIVE-BEST-FRIENDS-FORMULA__V7.mp4",
+    "hook": [
+     "YOUR FEED PICKS FIVE.",
+     "KEVIN SAYS CHECK IT."
+    ]
+   }
+  ],
+  "posted": null
+ },
+ "KT_COMEBACK__STEVE-JOBS-FIRED": {
+  "clip": "KT_COMEBACK/01_STEVE-JOBS-FIRED_56s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__KT_COMEBACK__STEVE-JOBS-FIRED__V1.mp4",
+    "hook": [
+     "STEVE JOBS GOT FIRED.",
+     "APPLE NEEDED THAT."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_COMEBACK__STEVE-JOBS-FIRED__V2.mp4",
+    "hook": [
+     "KICKED OUT BY A BOARD.",
+     "JOBS WAS TOO."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_COMEBACK__STEVE-JOBS-FIRED__V3.mp4",
+    "hook": [
+     "NO FIRING, NO IPHONE.",
+     "IT'S TRUE."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_COMEBACK__STEVE-JOBS-FIRED__V4.mp4",
+    "hook": [
+     "\"I'M THE GENIUS.\"",
+     "HE PROVED IT."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_COMEBACK__STEVE-JOBS-FIRED__V5.mp4",
+    "hook": [
+     "A BAD DAY AT WORK?",
+     "JOBS HAD IT WORSE."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_COMEBACK__STEVE-JOBS-FIRED__V6.mp4",
+    "hook": [
+     "FIRED BY HIS OWN BOARD",
+     "HE BUILT IT BIGGER."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_COMEBACK__STEVE-JOBS-FIRED__V7.mp4",
+    "hook": [
+     "NO IPHONE WITHOUT IT.",
+     "A FIRING, NOT A PLAN."
+    ]
+   }
+  ],
+  "posted": null
+ },
+ "KT_COMEBACK__LIVING-OUT-OF-HER-CAR": {
+  "clip": "KT_COMEBACK/02_LIVING-OUT-OF-HER-CAR_58s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__KT_COMEBACK__LIVING-OUT-OF-HER-CAR__V1.mp4",
+    "hook": [
+     "BROKE AND DIVORCED?",
+     "ROWLING WROTE POTTER."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_COMEBACK__LIVING-OUT-OF-HER-CAR__V2.mp4",
+    "hook": [
+     "ROWLING'S LOWEST POINT",
+     "HER BIGGEST BOOK."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_COMEBACK__LIVING-OUT-OF-HER-CAR__V3.mp4",
+    "hook": [
+     "DEPRESSED, NO MONEY?",
+     "SHE STARTED THERE."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_COMEBACK__LIVING-OUT-OF-HER-CAR__V4.mp4",
+    "hook": [
+     "HER LIFE WAS A WRECK.",
+     "THEN SHE WROTE POTTER."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_COMEBACK__LIVING-OUT-OF-HER-CAR__V5.mp4",
+    "hook": [
+     "ROWLING HAD ZERO LEFT.",
+     "ONE DECISION FIXED IT."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_COMEBACK__LIVING-OUT-OF-HER-CAR__V6.mp4",
+    "hook": [
+     "A FIRE CLEARS GROUND.",
+     "SO DOES YOUR BAD DAY."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_COMEBACK__LIVING-OUT-OF-HER-CAR__V7.mp4",
+    "hook": [
+     "BOTTOM OF HER LIFE?",
+     "THAT'S WHEN SHE WON."
+    ]
+   }
+  ],
+  "posted": null
+ },
+ "KT_SWAP__I-CANT-AFFORD-THAT": {
+  "clip": "KT_SWAP/01_I-CANT-AFFORD-THAT_64s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__KT_SWAP__I-CANT-AFFORD-THAT__V1.mp4",
+    "hook": [
+     "ONE PHRASE STAYS BROKE",
+     "KEVIN NAMES IT."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_SWAP__I-CANT-AFFORD-THAT__V2.mp4",
+    "hook": [
+     "BROKE, ON REPEAT?",
+     "CHANGE FOUR WORDS."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_SWAP__I-CANT-AFFORD-THAT__V3.mp4",
+    "hook": [
+     "SWAP 'CAN'T' FOR THIS.",
+     "IT CHANGES THINGS."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_SWAP__I-CANT-AFFORD-THAT__V4.mp4",
+    "hook": [
+     "WORDS LOCK IN BROKE.",
+     "KEVIN SHOWS THE FIX."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_SWAP__I-CANT-AFFORD-THAT__V5.mp4",
+    "hook": [
+     "KEVIN'S WORD SWAP.",
+     "IT FREES YOUR MONEY."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_SWAP__I-CANT-AFFORD-THAT__V6.mp4",
+    "hook": [
+     "TWELVE MONTHS BROKE?",
+     "ONE PHRASE CHANGES IT."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_SWAP__I-CANT-AFFORD-THAT__V7.mp4",
+    "hook": [
+     "\"NOT RIGHT NOW\" WORKS?",
+     "IT OPENS THE FLOW."
+    ]
+   }
+  ],
+  "posted": null
+ },
+ "KT_COMEBACK__REACT-VS-RESPOND": {
+  "clip": "KT_COMEBACK/01_REACT-VS-RESPOND_131s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__KT_COMEBACK__REACT-VS-RESPOND__V1.mp4",
+    "hook": [
+     "DOWN A GOAL, SCARED?",
+     "COMEBACKS ATTACK."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_COMEBACK__REACT-VS-RESPOND__V2.mp4",
+    "hook": [
+     "A LOSS FEELS FINAL?",
+     "ATTACK IT INSTEAD."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_COMEBACK__REACT-VS-RESPOND__V3.mp4",
+    "hook": [
+     "SCARED OF A SETBACK?",
+     "WINNERS RUN AT IT."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_COMEBACK__REACT-VS-RESPOND__V4.mp4",
+    "hook": [
+     "LOMBARDI ON LOSING.",
+     "KEVIN LIVES BY IT."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_COMEBACK__REACT-VS-RESPOND__V5.mp4",
+    "hook": [
+     "HIDING FROM A PROBLEM?",
+     "KEVIN SAYS CONFRONT IT"
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_COMEBACK__REACT-VS-RESPOND__V6.mp4",
+    "hook": [
+     "ONE GOAL DOWN GAME ON?",
+     "THAT TEAM USUALLY WINS"
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_COMEBACK__REACT-VS-RESPOND__V7.mp4",
+    "hook": [
+     "DEFENSE OR ATTACK?",
+     "ONE OF THEM WINS."
+    ]
+   }
+  ],
+  "posted": null
+ },
+ "KT_ROOM__ALTMAN-BROTHERS-CLUB-SODA": {
+  "clip": "KT_ROOM/02_ALTMAN-BROTHERS-CLUB-SODA_81s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__KT_ROOM__ALTMAN-BROTHERS-CLUB-SODA__V1.mp4",
+    "hook": [
+     "TWO BROKE BROTHERS?",
+     "NOW THEY RUN MILLIONS."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ROOM__ALTMAN-BROTHERS-CLUB-SODA__V2.mp4",
+    "hook": [
+     "NO MONEY FOR A DRINK?",
+     "THEY SAT THERE ANYWAY."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ROOM__ALTMAN-BROTHERS-CLUB-SODA__V3.mp4",
+    "hook": [
+     "WALKED OUT ANGRY?",
+     "IT MADE THEM DREAM BIG"
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ROOM__ALTMAN-BROTHERS-CLUB-SODA__V4.mp4",
+    "hook": [
+     "\"THEY CAN. SO CAN WE.\"",
+     "THAT'S WHAT THEY DID."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ROOM__ALTMAN-BROTHERS-CLUB-SODA__V5.mp4",
+    "hook": [
+     "ONE BEDROOM, NO MONEY?",
+     "SO DID THEY."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ROOM__ALTMAN-BROTHERS-CLUB-SODA__V6.mp4",
+    "hook": [
+     "SITTING NEXT TO MONEY?",
+     "KEVIN SAYS IT RUBS OFF"
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ROOM__ALTMAN-BROTHERS-CLUB-SODA__V7.mp4",
+    "hook": [
+     "NO MONEY FOR THE BAR?",
+     "THE ALTMANS SAT THERE."
+    ]
+   }
+  ],
+  "posted": null
+ },
+ "KT_COMEBACK__LAUGH-NOW-NOT-LATER": {
+  "clip": "KT_COMEBACK/02_LAUGH-NOW-NOT-LATER_63s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__KT_COMEBACK__LAUGH-NOW-NOT-LATER__V1.mp4",
+    "hook": [
+     "\"I'LL LAUGH LATER\"?",
+     "KEVIN SAYS LAUGH TODAY"
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_COMEBACK__LAUGH-NOW-NOT-LATER__V2.mp4",
+    "hook": [
+     "STRESS STUCK IN YOU?",
+     "LAUGHING RELEASES IT."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_COMEBACK__LAUGH-NOW-NOT-LATER__V3.mp4",
+    "hook": [
+     "ONE WORD BREAKS PANIC.",
+     "KEVIN SAYS LAUGH."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_COMEBACK__LAUGH-NOW-NOT-LATER__V4.mp4",
+    "hook": [
+     "KEVIN'S LAUGH TRICK.",
+     "JUST ONE LAUGH."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_COMEBACK__LAUGH-NOW-NOT-LATER__V5.mp4",
+    "hook": [
+     "CAN'T SHAKE A BAD DAY?",
+     "LAUGH BEFORE YOU CRY."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_COMEBACK__LAUGH-NOW-NOT-LATER__V6.mp4",
+    "hook": [
+     "WAITING TO FEEL GOOD?",
+     "LAUGH NOW INSTEAD."
+    ]
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_COMEBACK__LAUGH-NOW-NOT-LATER__V7.mp4",
+    "hook": [
+     "HEAD IN THE SAND?",
+     "LAUGH YOUR WAY OUT."
+    ]
+   }
+  ],
+  "posted": null
  }
 }
