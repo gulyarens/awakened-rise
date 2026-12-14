@@ -1,0 +1,84 @@
+{
+ "source": "v7dfhw8.mp4",
+ "brand": "KT_ROOM",
+ "test": false,
+ "note": "14 Dec 2026 - 'Your Friends Are Keeping You Broke' (Rumble v7dfhw8). Weekly agent.",
+ "clips": [
+  {
+   "slug": "FIVE-BEST-FRIENDS-FORMULA",
+   "in": 59.28,
+   "out": 110.72,
+   "start_words": "Back in the 20s and",
+   "end_words": "spent time with our friends",
+   "hook": ["YOUR 5 BEST FRIENDS?", "THEY SET YOUR INCOME."],
+   "caption": "You'd never think your friends set your paycheck.\n\nKevin points back to a phrase from the 1920s and 30s: your income is the average of your five best friends. Back then that meant who you spent time with, watched and listened to - their habits, how they treated people, what they talked about. Whatever they modeled, you picked up without noticing.\n\nToday, just notice who you spend the most time around. You're not stuck at their average - you can always add a sixth voice.\n\n#moneymindset #wealthmindset #financialfreedom #successmindset #mindsettraining #kevintrudeau",
+   "send": "Someone sends it to the friend group that's always broke together - a nudge, not a judgment.",
+   "trial_hooks": [
+    ["A 1930S MONEY FORMULA.", "YOUR FRIENDS ARE IT."],
+    ["BROKE FRIENDS?", "KEVIN NAMES IT."],
+    ["5 FRIENDS, 1 INCOME?", "IT SETS YOUR CEILING."],
+    ["KEVIN'S 5-FRIEND RULE.", "CHECK YOUR OWN FIVE."],
+    ["IT'S JUST AN AVERAGE.", "KEVIN NAMES THE FIVE."],
+    ["SAME FRIENDS SAME CAP?", "OLD FORMULA STILL TRUE"],
+    ["YOUR FEED PICKS FIVE.", "KEVIN SAYS CHECK IT."]
+   ]
+  },
+  {
+   "slug": "CADDY-AT-THE-COUNTRY-CLUB",
+   "in": 218.72,
+   "out": 329.76,
+   "start_words": "I was told go and",
+   "end_words": "reality right in front of me",
+   "hook": ["A WELDER'S SON, BROKE?", "HE CADDIED FOR CASH."],
+   "caption": "Nobody around you growing up had real money, so wealth felt like a story.\n\nKevin grew up with a welder for a father, no one wealthy in the family. He was told to become a caddy at a country club just to stand near rich people. Later he worked as a busboy at the nicest restaurant in town - watching the shoes, the watches, the cars out front. Slowly, wealth stopped being a fantasy and became something real he could picture.\n\nYou don't need the money yet. Just get near it.\n\n#moneymindset #wealthmindset #financialfreedom #successmindset #mindsettraining #kevintrudeau",
+   "send": "A friend sends it to the friend who feels wealth is for other people - a reminder it can become real to you too.",
+   "trial_hooks": [
+    ["GREW UP WITHOUT MONEY?", "KEVIN BECAME A CADDY."],
+    ["FANCY CARS OUT FRONT.", "WEALTH GOT REAL."],
+    ["FROM DREAM TO CADDY", "WEALTH BECAME REAL."],
+    ["HE WATCHED THEIR SHOES", "HE WANTED THAT LIFE."],
+    ["BUSBOY NEAR THE RICH.", "IT CHANGED HIS BELIEF."],
+    ["ROLLS ROYCE OUT FRONT?", "KEVIN STOOD THERE TOO."],
+    ["A KID, NO MONEY?", "HE STOOD NEXT TO IT"]
+   ]
+  },
+  {
+   "slug": "GIVE-ME-YOUR-PHONE",
+   "in": 376.64,
+   "out": 478.8,
+   "start_words": "give me your phone. Go",
+   "end_words": "how you're thinking",
+   "hook": ["\"GIVE ME YOUR PHONE.\"", "YOUR FEED EXPOSES YOU."],
+   "caption": "You swear you're thinking the right thoughts about money.\n\nKevin's test: hand him your phone and open YouTube. Whatever it recommends tells the real story, because it's built from what you actually watch. He checks his own feed with a friend in the room - Jim Rohn, Les Brown, people teaching success - and says, that's what's in mine, check yours. The algorithm can't lie about what you've fed it.\n\nToday, look at your own recommended videos. They're telling you something.\n\n#moneymindset #wealthmindset #financialfreedom #successmindset #mindsettraining #kevintrudeau",
+   "send": "Someone sends it to the friend who says they're focused on their goals - a dare to check their own feed.",
+   "trial_hooks": [
+    ["CHECK YOUR OWN FEED.", "IT SHOWS YOUR THINKING"],
+    ["JIM ROHN IN YOUR FEED?", "THAT'S KEVIN'S PROOF."],
+    ["YOUR FEED KNOWS YOU.", "KEVIN SAYS LOOK."],
+    ["AFRAID OF YOUR FEED?", "IT'S TELLING ON YOU."],
+    ["KEVIN'S PHONE TEST.", "YOUR FEED GIVES YOU UP"],
+    ["YOUR FEED IS A MIRROR.", "IT'S YOUR OWN MIND."],
+    ["LES BROWN IN YOUR FEED", "THAT SHOWS YOUR MIND."]
+   ]
+  },
+  {
+   "slug": "ALTMAN-BROTHERS-CLUB-SODA",
+   "in": 571.28,
+   "out": 661.6,
+   "start_words": "I remember I was talking",
+   "end_words": "We started dreaming bigger",
+   "hook": ["CLUB SODA, NO MONEY?", "SO DID THE ALTMANS."],
+   "caption": "You can't afford the room you want to be in yet, so you skip it.\n\nKevin tells it through the Altman Brothers, now stars of Million Dollar Listing LA. Starting out, they shared one bedroom, broke. They'd go to a Beverly Hills bar lined with Rolls Royces and order a club soda - all they could afford - then just sit and listen. They left angry every time: if they can do it, why can't we. That anger became the fuel.\n\nFind one room this week where you can just sit and listen.\n\n#moneymindset #wealthmindset #financialfreedom #successmindset #mindsettraining #kevintrudeau",
+   "send": "A friend sends it to the friend who feels priced out of the life they want - proof you can start with just a club soda.",
+   "trial_hooks": [
+    ["TWO BROKE BROTHERS?", "NOW THEY RUN MILLIONS."],
+    ["NO MONEY FOR A DRINK?", "THEY SAT THERE ANYWAY."],
+    ["WALKED OUT ANGRY?", "IT MADE THEM DREAM BIG"],
+    ["\"THEY CAN. SO CAN WE.\"", "THAT'S WHAT THEY DID."],
+    ["ONE BEDROOM, NO MONEY?", "SO DID THEY."],
+    ["SITTING NEXT TO MONEY?", "KEVIN SAYS IT RUBS OFF"],
+    ["NO MONEY FOR THE BAR?", "THE ALTMANS SAT THERE."]
+   ]
+  }
+ ]
+}

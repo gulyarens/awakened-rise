@@ -1,0 +1,84 @@
+{
+ "source": "v7ed2gy.mp4",
+ "brand": "KT_COMEBACK",
+ "test": false,
+ "note": "14 Dec 2026 - 'Your Success Starts On Your Worst Day: What Every Millionaire Knows' (Rumble v7ed2gy). Weekly agent.",
+ "clips": [
+  {
+   "slug": "STEVE-JOBS-FIRED",
+   "in": 131.44,
+   "out": 189.36,
+   "start_words": "What successful people do is",
+   "end_words": "what it is today",
+   "hook": ["FIRED FROM YOUR JOB?", "APPLE NEEDED IT."],
+   "caption": "You got let go, and it felt like the end of something.\n\nKevin points to Steve Jobs, fired from the company he founded. Jobs always said that firing was what pushed him to build the technology he later brought back to Apple. Without it, there's no Apple as we know it. Successful people aren't people without setbacks - they're people who use what the setback hands them.\n\nIf today feels like your worst day, Kevin's point still stands: it might be the one building what comes next.\n\n#successmindset #mindsettraining #moneymindset #wealthmindset #financialfreedom #kevintrudeau",
+   "send": "Someone sends it to the friend who just got laid off - a steadier way to look at the same bad day.",
+   "trial_hooks": [
+    ["STEVE JOBS GOT FIRED.", "APPLE NEEDED THAT."],
+    ["KICKED OUT BY A BOARD.", "JOBS WAS TOO."],
+    ["NO FIRING, NO IPHONE.", "IT'S TRUE."],
+    ["\"I'M THE GENIUS.\"", "HE PROVED IT."],
+    ["A BAD DAY AT WORK?", "JOBS HAD IT WORSE."],
+    ["FIRED BY HIS OWN BOARD", "HE BUILT IT BIGGER."],
+    ["NO IPHONE WITHOUT IT.", "A FIRING, NOT A PLAN."]
+   ]
+  },
+  {
+   "slug": "LIVING-OUT-OF-HER-CAR",
+   "in": 234.88,
+   "out": 297.36,
+   "start_words": "J.K. Rowling, the author of",
+   "end_words": "Forest fire is a blessing",
+   "hook": ["SLEEPING IN YOUR CAR?", "ROWLING DID TOO."],
+   "caption": "Your life feels like a complete wreck right now.\n\nKevin tells it straight: J.K. Rowling was living out of her car, depressed, divorced, broke, with no idea what to do next. That was her bottom. It's also the exact point where she decided to turn it around - and wrote Harry Potter. Kevin's line: success is really a decision away. A forest fire looks like destruction, but it's what clears the ground for new growth.\n\nToday, if you're at a low point, let it be the clearing, not the end.\n\n#successmindset #mindsettraining #moneymindset #wealthmindset #financialfreedom #kevintrudeau",
+   "send": "A friend sends it to the friend going through a rough patch - proof that rock bottom isn't the finish line.",
+   "trial_hooks": [
+    ["BROKE AND DIVORCED?", "ROWLING WROTE POTTER."],
+    ["ROWLING'S LOWEST POINT", "HER BIGGEST BOOK."],
+    ["DEPRESSED, NO MONEY?", "SHE STARTED THERE."],
+    ["HER LIFE WAS A WRECK.", "THEN SHE WROTE POTTER."],
+    ["ROWLING HAD ZERO LEFT.", "ONE DECISION FIXED IT."],
+    ["A FIRE CLEARS GROUND.", "SO DOES YOUR BAD DAY."],
+    ["BOTTOM OF HER LIFE?", "THAT'S WHEN SHE WON."]
+   ]
+  },
+  {
+   "slug": "REACT-VS-RESPOND",
+   "in": 612.0,
+   "out": 747.2,
+   "start_words": "They can face the exact",
+   "end_words": "show you a loser",
+   "hook": ["LOSING, PLAYING SAFE?", "THAT KEEPS YOU DOWN."],
+   "caption": "You hit a setback and go straight into protect mode.\n\nKevin says that's the real split between successful people and everyone else: not whether you face problems, but whether you react or respond. Watch a soccer team that's winning by a goal - they play not to lose. The team that's down a goal attacks, and the team that's down usually wins. Vince Lombardi put it plainly: show him a good loser and he'll show you a loser.\n\nNext setback, notice the urge to go defensive, and attack the problem instead.\n\n#successmindset #mindsettraining #moneymindset #wealthmindset #financialfreedom #kevintrudeau",
+   "send": "Someone sends it to the friend who shuts down after a setback - a push to go on offense instead.",
+   "trial_hooks": [
+    ["DOWN A GOAL, SCARED?", "COMEBACKS ATTACK."],
+    ["A LOSS FEELS FINAL?", "ATTACK IT INSTEAD."],
+    ["SCARED OF A SETBACK?", "WINNERS RUN AT IT."],
+    ["LOMBARDI ON LOSING.", "KEVIN LIVES BY IT."],
+    ["HIDING FROM A PROBLEM?", "KEVIN SAYS CONFRONT IT"],
+    ["ONE GOAL DOWN GAME ON?", "THAT TEAM USUALLY WINS"],
+    ["DEFENSE OR ATTACK?", "ONE OF THEM WINS."]
+   ]
+  },
+  {
+   "slug": "LAUGH-NOW-NOT-LATER",
+   "in": 858.4,
+   "out": 923.68,
+   "start_words": "Did you ever hear this",
+   "end_words": "Don't run away from it",
+   "hook": ["STUCK ON YOUR BAD DAY?", "LAUGH IT OFF NOW."],
+   "caption": "You tell yourself, \"someday I'll look back and laugh at this.\"\n\nKevin says: why wait? When a disaster hits, say out loud, \"someday I'll look back at this and laugh,\" and then actually laugh right now. He explains it releases endorphins that change your body chemistry, which breaks up the stress and fear keeping you stuck. Once that's released, you can face the problem instead of hiding from it.\n\nToday, try it on whatever's bothering you - laugh now, then make the decision to confront it.\n\n#successmindset #mindsettraining #moneymindset #wealthmindset #financialfreedom #kevintrudeau",
+   "send": "A friend sends it to the friend spiraling over a bad day - a small, strange trick that actually works.",
+   "trial_hooks": [
+    ["\"I'LL LAUGH LATER\"?", "KEVIN SAYS LAUGH TODAY"],
+    ["STRESS STUCK IN YOU?", "LAUGHING RELEASES IT."],
+    ["ONE WORD BREAKS PANIC.", "KEVIN SAYS LAUGH."],
+    ["KEVIN'S LAUGH TRICK.", "JUST ONE LAUGH."],
+    ["CAN'T SHAKE A BAD DAY?", "LAUGH BEFORE YOU CRY."],
+    ["WAITING TO FEEL GOOD?", "LAUGH NOW INSTEAD."],
+    ["HEAD IN THE SAND?", "LAUGH YOUR WAY OUT."]
+   ]
+  }
+ ]
+}
