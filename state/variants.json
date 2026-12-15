@@ -333,49 +333,69 @@
     "hook": [
      "A 1930S MONEY FORMULA.",
      "YOUR FRIENDS ARE IT."
-    ]
+    ],
+    "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
+    "id": "18064783832553145"
    },
    {
     "rel": "_VARIANTS/VAR__KT_ROOM__FIVE-BEST-FRIENDS-FORMULA__V2.mp4",
     "hook": [
      "BROKE FRIENDS?",
      "KEVIN NAMES IT."
-    ]
+    ],
+    "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
+    "id": null,
+    "tries": 1
    },
    {
     "rel": "_VARIANTS/VAR__KT_ROOM__FIVE-BEST-FRIENDS-FORMULA__V3.mp4",
     "hook": [
      "5 FRIENDS, 1 INCOME?",
      "IT SETS YOUR CEILING."
-    ]
+    ],
+    "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
+    "id": null,
+    "tries": 1
    },
    {
     "rel": "_VARIANTS/VAR__KT_ROOM__FIVE-BEST-FRIENDS-FORMULA__V4.mp4",
     "hook": [
      "KEVIN'S 5-FRIEND RULE.",
      "CHECK YOUR OWN FIVE."
-    ]
+    ],
+    "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
+    "id": null,
+    "tries": 1
    },
    {
     "rel": "_VARIANTS/VAR__KT_ROOM__FIVE-BEST-FRIENDS-FORMULA__V5.mp4",
     "hook": [
      "IT'S JUST AN AVERAGE.",
      "KEVIN NAMES THE FIVE."
-    ]
+    ],
+    "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
+    "id": null,
+    "tries": 1
    },
    {
     "rel": "_VARIANTS/VAR__KT_ROOM__FIVE-BEST-FRIENDS-FORMULA__V6.mp4",
     "hook": [
      "SAME FRIENDS SAME CAP?",
      "OLD FORMULA STILL TRUE"
-    ]
+    ],
+    "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
+    "id": null,
+    "tries": 1
    },
    {
     "rel": "_VARIANTS/VAR__KT_ROOM__FIVE-BEST-FRIENDS-FORMULA__V7.mp4",
     "hook": [
      "YOUR FEED PICKS FIVE.",
      "KEVIN SAYS CHECK IT."
-    ]
+    ],
+    "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
+    "id": null,
+    "tries": 1
    }
   ],
   "posted": null
