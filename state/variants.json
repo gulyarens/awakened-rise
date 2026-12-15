@@ -551,49 +551,69 @@
     "hook": [
      "ONE PHRASE STAYS BROKE",
      "KEVIN NAMES IT."
-    ]
+    ],
+    "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
+    "id": "18141110488659172"
    },
    {
     "rel": "_VARIANTS/VAR__KT_SWAP__I-CANT-AFFORD-THAT__V2.mp4",
     "hook": [
      "BROKE, ON REPEAT?",
      "CHANGE FOUR WORDS."
-    ]
+    ],
+    "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
+    "id": null,
+    "tries": 1
    },
    {
     "rel": "_VARIANTS/VAR__KT_SWAP__I-CANT-AFFORD-THAT__V3.mp4",
     "hook": [
      "SWAP 'CAN'T' FOR THIS.",
      "IT CHANGES THINGS."
-    ]
+    ],
+    "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
+    "id": null,
+    "tries": 1
    },
    {
     "rel": "_VARIANTS/VAR__KT_SWAP__I-CANT-AFFORD-THAT__V4.mp4",
     "hook": [
      "WORDS LOCK IN BROKE.",
      "KEVIN SHOWS THE FIX."
-    ]
+    ],
+    "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
+    "id": null,
+    "tries": 1
    },
    {
     "rel": "_VARIANTS/VAR__KT_SWAP__I-CANT-AFFORD-THAT__V5.mp4",
     "hook": [
      "KEVIN'S WORD SWAP.",
      "IT FREES YOUR MONEY."
-    ]
+    ],
+    "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
+    "id": null,
+    "tries": 1
    },
    {
     "rel": "_VARIANTS/VAR__KT_SWAP__I-CANT-AFFORD-THAT__V6.mp4",
     "hook": [
      "TWELVE MONTHS BROKE?",
      "ONE PHRASE CHANGES IT."
-    ]
+    ],
+    "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
+    "id": null,
+    "tries": 1
    },
    {
     "rel": "_VARIANTS/VAR__KT_SWAP__I-CANT-AFFORD-THAT__V7.mp4",
     "hook": [
      "\"NOT RIGHT NOW\" WORKS?",
      "IT OPENS THE FLOW."
-    ]
+    ],
+    "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
+    "id": null,
+    "tries": 1
    }
   ],
   "posted": null
