@@ -354,7 +354,7 @@
     ],
     "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
     "id": null,
-    "tries": 2
+    "tries": 3
    },
    {
     "rel": "_VARIANTS/VAR__KT_SWAP__ATTITUDE-COMES-FIRST__V3.mp4",
@@ -364,7 +364,7 @@
     ],
     "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
     "id": null,
-    "tries": 2
+    "tries": 3
    },
    {
     "rel": "_VARIANTS/VAR__KT_SWAP__ATTITUDE-COMES-FIRST__V4.mp4",
@@ -374,7 +374,7 @@
     ],
     "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
     "id": null,
-    "tries": 2
+    "tries": 3
    },
    {
     "rel": "_VARIANTS/VAR__KT_SWAP__ATTITUDE-COMES-FIRST__V5.mp4",
@@ -384,7 +384,7 @@
     ],
     "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
     "id": null,
-    "tries": 2
+    "tries": 3
    },
    {
     "rel": "_VARIANTS/VAR__KT_SWAP__ATTITUDE-COMES-FIRST__V6.mp4",
@@ -392,9 +392,9 @@
      "KEVIN'S DENNY'S STORY.",
      "ATTITUDE FIRST."
     ],
-    "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
+    "status": "could not fetch the video: Error: Media upload has failed with error code 2207085",
     "id": null,
-    "tries": 2
+    "tries": 3
    },
    {
     "rel": "_VARIANTS/VAR__KT_SWAP__ATTITUDE-COMES-FIRST__V7.mp4",
@@ -404,10 +404,10 @@
     ],
     "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
     "id": null,
-    "tries": 2
+    "tries": 3
    }
   ],
-  "posted": null
+  "posted": "2026-12-15T23:33"
  },
  "KT_ROOM__FIVE-BEST-FRIENDS-FORMULA": {
   "clip": "KT_ROOM/01_FIVE-BEST-FRIENDS-FORMULA_43s.mp4",
