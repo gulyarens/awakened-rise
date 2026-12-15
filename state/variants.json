@@ -142,7 +142,11 @@
      "IT WAS NEVER THEM."
     ],
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18657814399026946"
+    "id": "18657814399026946",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__KT_MIRROR__TWO-WOMEN-ONE-MOTHER__V2.mp4",
@@ -151,7 +155,11 @@
      "A STRANGER LOVED HER."
     ],
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "17881853421634425"
+    "id": "17881853421634425",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__KT_MIRROR__TWO-WOMEN-ONE-MOTHER__V3.mp4",
@@ -160,7 +168,11 @@
      "HE ADORED HER."
     ],
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18136817398747367"
+    "id": "18136817398747367",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__KT_MIRROR__TWO-WOMEN-ONE-MOTHER__V4.mp4",
@@ -169,7 +181,11 @@
      "NOT TO KEVIN."
     ],
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18137528875808754"
+    "id": "18137528875808754",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__KT_MIRROR__TWO-WOMEN-ONE-MOTHER__V5.mp4",
@@ -178,7 +194,11 @@
      "WATCH WHAT HAPPENED."
     ],
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18006214620011272"
+    "id": "18006214620011272",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__KT_MIRROR__TWO-WOMEN-ONE-MOTHER__V6.mp4",
@@ -187,7 +207,11 @@
      "THEY NEVER HAD TO."
     ],
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "17971555773220293"
+    "id": "17971555773220293",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__KT_MIRROR__TWO-WOMEN-ONE-MOTHER__V7.mp4",
@@ -196,10 +220,50 @@
      "ONE SAW A MONSTER."
     ],
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "17879624541650023"
+    "id": "17879624541650023",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    }
   ],
-  "posted": "2026-12-13T19:49"
+  "posted": "2026-12-13T19:49",
+  "winner": {
+   "hook": [
+    "DREADING THE IN-LAWS?",
+    "IT WAS NEVER THEM."
+   ],
+   "views": 0,
+   "shares": 0,
+   "reach": 0,
+   "others": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  "scored": "2026-12-15T19:58"
  },
  "KT_ARENA__THE-WORST-DEAL-HE-TOOK": {
   "clip": "KT_ARENA/02_THE-WORST-DEAL-HE-TOOK_170s.mp4",
