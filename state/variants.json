@@ -563,7 +563,7 @@
     ],
     "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
     "id": null,
-    "tries": 2
+    "tries": 3
    },
    {
     "rel": "_VARIANTS/VAR__KT_SWAP__I-CANT-AFFORD-THAT__V3.mp4",
@@ -573,7 +573,7 @@
     ],
     "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
     "id": null,
-    "tries": 2
+    "tries": 3
    },
    {
     "rel": "_VARIANTS/VAR__KT_SWAP__I-CANT-AFFORD-THAT__V4.mp4",
@@ -583,7 +583,7 @@
     ],
     "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
     "id": null,
-    "tries": 2
+    "tries": 3
    },
    {
     "rel": "_VARIANTS/VAR__KT_SWAP__I-CANT-AFFORD-THAT__V5.mp4",
@@ -593,7 +593,7 @@
     ],
     "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
     "id": null,
-    "tries": 2
+    "tries": 3
    },
    {
     "rel": "_VARIANTS/VAR__KT_SWAP__I-CANT-AFFORD-THAT__V6.mp4",
@@ -603,7 +603,7 @@
     ],
     "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
     "id": null,
-    "tries": 2
+    "tries": 3
    },
    {
     "rel": "_VARIANTS/VAR__KT_SWAP__I-CANT-AFFORD-THAT__V7.mp4",
@@ -613,10 +613,10 @@
     ],
     "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
     "id": null,
-    "tries": 2
+    "tries": 3
    }
   ],
-  "posted": null
+  "posted": "2026-12-15T17:09"
  },
  "KT_COMEBACK__REACT-VS-RESPOND": {
   "clip": "KT_COMEBACK/01_REACT-VS-RESPOND_131s.mp4",
