@@ -342,49 +342,69 @@
     "hook": [
      "A BROKE MECHANIC.",
      "HE GOT RICH FIRST."
-    ]
+    ],
+    "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
+    "id": "18087556190384644"
    },
    {
     "rel": "_VARIANTS/VAR__KT_SWAP__ATTITUDE-COMES-FIRST__V2.mp4",
     "hook": [
      "MONEY WON'T FIX YOU.",
      "ATTITUDE WILL."
-    ]
+    ],
+    "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
+    "id": null,
+    "tries": 1
    },
    {
     "rel": "_VARIANTS/VAR__KT_SWAP__ATTITUDE-COMES-FIRST__V3.mp4",
     "hook": [
      "DIRT UNDER HIS NAILS.",
      "STILL GOT RICH."
-    ]
+    ],
+    "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
+    "id": null,
+    "tries": 1
    },
    {
     "rel": "_VARIANTS/VAR__KT_SWAP__ATTITUDE-COMES-FIRST__V4.mp4",
     "hook": [
      "MISSING ONE THING?",
      "YOUR ATTITUDE."
-    ]
+    ],
+    "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
+    "id": null,
+    "tries": 1
    },
    {
     "rel": "_VARIANTS/VAR__KT_SWAP__ATTITUDE-COMES-FIRST__V5.mp4",
     "hook": [
      "A MECHANIC MET KEVIN.",
      "HE WAS RICH."
-    ]
+    ],
+    "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
+    "id": null,
+    "tries": 1
    },
    {
     "rel": "_VARIANTS/VAR__KT_SWAP__ATTITUDE-COMES-FIRST__V6.mp4",
     "hook": [
      "KEVIN'S DENNY'S STORY.",
      "ATTITUDE FIRST."
-    ]
+    ],
+    "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
+    "id": null,
+    "tries": 1
    },
    {
     "rel": "_VARIANTS/VAR__KT_SWAP__ATTITUDE-COMES-FIRST__V7.mp4",
     "hook": [
      "BEHIND ON RENT?",
      "ACT RICH ANYWAY."
-    ]
+    ],
+    "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
+    "id": null,
+    "tries": 1
    }
   ],
   "posted": null
