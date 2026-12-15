@@ -518,7 +518,7 @@
     ],
     "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
     "id": null,
-    "tries": 1
+    "tries": 2
    },
    {
     "rel": "_VARIANTS/VAR__KT_COMEBACK__LIVING-OUT-OF-HER-CAR__V6.mp4",
@@ -528,7 +528,7 @@
     ],
     "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
     "id": null,
-    "tries": 1
+    "tries": 2
    },
    {
     "rel": "_VARIANTS/VAR__KT_COMEBACK__LIVING-OUT-OF-HER-CAR__V7.mp4",
@@ -538,7 +538,7 @@
     ],
     "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
     "id": null,
-    "tries": 1
+    "tries": 2
    }
   ],
   "posted": null
