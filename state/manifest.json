@@ -10950,12 +10950,29 @@
    "caption": "Your life feels like a complete wreck right now.\n\nKevin tells it straight: J.K. Rowling was living out of her car, depressed, divorced, broke, with no idea what to do next. That was her bottom. It's also the exact point where she decided to turn it around - and wrote Harry Potter. Kevin's line: success is really a decision away. A forest fire looks like destruction, but it's what clears the ground for new growth.\n\nToday, if you're at a low point, let it be the clearing, not the end.\n\n#successmindset #mindsettraining #moneymindset #wealthmindset #financialfreedom #kevintrudeau",
    "hook": "SLEEPING IN YOUR CAR? ROWLING DID TOO.",
    "bytes": 16535196,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "scheduled_at": "2026-12-15T07:30",
    "cta_keyword": "MONEY",
    "cta_variant": 2,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/4316228728510609/",
+    "instagram": "https://www.instagram.com/reel/Dg-EDNeTaHC/",
+    "youtube": "https://youtube.com/shorts/aIUlyTJSWy0",
+    "tiktok": "https://tiktok.com/@theawakenedrise/video/7719512033720274190"
+   },
+   "caption_at_post": "Your life feels like a complete wreck right now.\n\nKevin tells it straight: J.K. Rowling was living out of her car, depressed, divorced, broke, with no idea what to do next. That was her bottom. It's also the exact point where she decided to turn it around - and wrote Harry Potter. Kevin's line: success is really a decision away. A forest fire looks like destruction, but it's what clears the ground for new growth.\n\nToday, if you're at a low point, let it be the clearing, not the end.\n\n#successmindset #mindsettraining #moneymindset #wealthmindset #financialfreedom #kevintrudeau",
+   "posted_at": "2026-12-15T07:51",
+   "tiktok_buffer_at": "2026-12-15T12:51",
+   "tiktok_done": true
   },
   {
    "file": "KT_ROOM/01_FIVE-BEST-FRIENDS-FORMULA_43s.mp4",

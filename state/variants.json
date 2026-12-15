@@ -479,49 +479,66 @@
     "hook": [
      "BROKE AND DIVORCED?",
      "ROWLING WROTE POTTER."
-    ]
+    ],
+    "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
+    "id": "17925349557242582"
    },
    {
     "rel": "_VARIANTS/VAR__KT_COMEBACK__LIVING-OUT-OF-HER-CAR__V2.mp4",
     "hook": [
      "ROWLING'S LOWEST POINT",
      "HER BIGGEST BOOK."
-    ]
+    ],
+    "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
+    "id": "18134683006865856"
    },
    {
     "rel": "_VARIANTS/VAR__KT_COMEBACK__LIVING-OUT-OF-HER-CAR__V3.mp4",
     "hook": [
      "DEPRESSED, NO MONEY?",
      "SHE STARTED THERE."
-    ]
+    ],
+    "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
+    "id": "18101092982665740"
    },
    {
     "rel": "_VARIANTS/VAR__KT_COMEBACK__LIVING-OUT-OF-HER-CAR__V4.mp4",
     "hook": [
      "HER LIFE WAS A WRECK.",
      "THEN SHE WROTE POTTER."
-    ]
+    ],
+    "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
+    "id": "18589794454077977"
    },
    {
     "rel": "_VARIANTS/VAR__KT_COMEBACK__LIVING-OUT-OF-HER-CAR__V5.mp4",
     "hook": [
      "ROWLING HAD ZERO LEFT.",
      "ONE DECISION FIXED IT."
-    ]
+    ],
+    "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
+    "id": null,
+    "tries": 1
    },
    {
     "rel": "_VARIANTS/VAR__KT_COMEBACK__LIVING-OUT-OF-HER-CAR__V6.mp4",
     "hook": [
      "A FIRE CLEARS GROUND.",
      "SO DOES YOUR BAD DAY."
-    ]
+    ],
+    "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
+    "id": null,
+    "tries": 1
    },
    {
     "rel": "_VARIANTS/VAR__KT_COMEBACK__LIVING-OUT-OF-HER-CAR__V7.mp4",
     "hook": [
      "BOTTOM OF HER LIFE?",
      "THAT'S WHEN SHE WON."
-    ]
+    ],
+    "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
+    "id": null,
+    "tries": 1
    }
   ],
   "posted": null
