@@ -749,7 +749,7 @@
     ],
     "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
     "id": null,
-    "tries": 2
+    "tries": 3
    },
    {
     "rel": "_VARIANTS/VAR__KT_COMEBACK__REACT-VS-RESPOND__V6.mp4",
@@ -759,7 +759,7 @@
     ],
     "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
     "id": null,
-    "tries": 2
+    "tries": 3
    },
    {
     "rel": "_VARIANTS/VAR__KT_COMEBACK__REACT-VS-RESPOND__V7.mp4",
@@ -767,12 +767,12 @@
      "DEFENSE OR ATTACK?",
      "ONE OF THEM WINS."
     ],
-    "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
+    "status": "timed out waiting for Instagram to fetch the video (3 min)",
     "id": null,
-    "tries": 2
+    "tries": 3
    }
   ],
-  "posted": null
+  "posted": "2026-12-16T13:21"
  },
  "KT_ROOM__ALTMAN-BROTHERS-CLUB-SODA": {
   "clip": "KT_ROOM/02_ALTMAN-BROTHERS-CLUB-SODA_81s.mp4",
