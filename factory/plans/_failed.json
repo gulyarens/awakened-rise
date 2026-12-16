@@ -1331,6 +1331,132 @@
     "FAMILY LAUGHED AT YOU?",
     "NOW HE WASHES HIS CARS"
    ]
+  },
+  "ep_v67ions_r3/THE-SEED-INSIDE-THE-BAD": {
+   "plan": "ep_v67ions_r3",
+   "source": "v67ions.mp4",
+   "brand": "KT_BLESSINGR3",
+   "tries": 2,
+   "why": [
+    "FAIL 01_THE-SEED-INSIDE-THE-BAD_47s.mp4: [FAIL] 01_THE-SEED-INSIDE-THE-BAD_47s.mp4                     13 captions vs the sound  median -0.01s  worst-10% 0.53s  | words captioned 100%"
+   ],
+   "slug": "THE-SEED-INSIDE-THE-BAD",
+   "in": 2406.88,
+   "out": 2465.04,
+   "start_words": "Always be thankful and grateful",
+   "end_words": "something \"bad\" happened to him.",
+   "hook": [
+    "HAVING A BRUTAL YEAR?",
+    "YOUR GIFT IS IN THERE."
+   ]
+  },
+  "ep_v78um7w/EVERY-RAGS-TO-RICHES-STORY": {
+   "plan": "ep_v78um7w",
+   "source": "v78um7w.mp4",
+   "brand": "KT_SHOVEL",
+   "tries": 1,
+   "why": [
+    "FAIL 01_EVERY-RAGS-TO-RICHES-STORY_69s.mp4: ends off the planned words: plan ends 'they believed in themselves.', clip ends 'and they also a big dream'"
+   ],
+   "slug": "EVERY-RAGS-TO-RICHES-STORY",
+   "in": 134.32,
+   "out": 206.08,
+   "start_words": "Horatio Alger was a great author",
+   "end_words": "they believed in themselves.",
+   "hook": [
+    "STARTING FROM BROKE?",
+    "THEY ALL HAD A MENTOR."
+   ]
+  },
+  "ep_v79sijs/CHARGE-CARD-VS-CREDIT-CARD": {
+   "plan": "ep_v79sijs",
+   "source": "v79sijs.mp4",
+   "brand": "KT_DEBTTRAP",
+   "tries": 1,
+   "why": [
+    "FAIL 01_CHARGE-CARD-VS-CREDIT-CARD_154s.mp4: ends off the planned words: plan ends 'to people who had means.', clip ends 'was only given to people who'"
+   ],
+   "slug": "CHARGE-CARD-VS-CREDIT-CARD",
+   "in": 87.92,
+   "out": 242.4,
+   "start_words": "Nobody had a credit card.",
+   "end_words": "to people who had means.",
+   "hook": [
+    "LIVING ON YOUR CARD?",
+    "THE RICH PAID IN FULL."
+   ]
+  },
+  "ep_v79sijs/THE-TRIP-HE-COULDNT-AFFORD": {
+   "plan": "ep_v79sijs",
+   "source": "v79sijs.mp4",
+   "brand": "KT_DEBTTRAP",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `02_THE-TRIP-HE-COULDNT-AFFORD_130s.mp4` - stray full stop: \"are. to\"; stray full stop: \"funds. put\"; stray full stop: \"money. my\""
+   ],
+   "slug": "THE-TRIP-HE-COULDNT-AFFORD",
+   "in": 509.36,
+   "out": 639.04,
+   "start_words": "I remember one time I was struggling.",
+   "end_words": "spending time with each other.",
+   "hook": [
+    "CAN'T AFFORD THE TRIP?",
+    "THEY WERE BROKE TOO."
+   ]
+  },
+  "ep_v79sijs/MINIMUM-PAYMENT-30-YEARS": {
+   "plan": "ep_v79sijs",
+   "source": "v79sijs.mp4",
+   "brand": "KT_DEBTTRAP",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_MINIMUM-PAYMENT-30-YEARS_128s.mp4` - phrase scrambled around \"credit card a credit\"; stray full stop: \"legally. pay\""
+   ],
+   "slug": "MINIMUM-PAYMENT-30-YEARS",
+   "in": 711.92,
+   "out": 839.76,
+   "start_words": "I was in a meeting in South Dakota",
+   "end_words": "they put on their credit card.",
+   "hook": [
+    "PAYING THE MINIMUM?",
+    "IT'S A 30-YEAR TRAP."
+   ]
+  },
+  "ep_v79sijs/PAY-BEFORE-THEY-REPORT": {
+   "plan": "ep_v79sijs",
+   "source": "v79sijs.mp4",
+   "brand": "KT_DEBTTRAP",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `02_PAY-BEFORE-THEY-REPORT_79s.mp4` - ends mid-thought on \"secret\"; sentence starts with no stop: \"date The\"; sentence starts with no stop: \"date You\""
+   ],
+   "slug": "PAY-BEFORE-THEY-REPORT",
+   "in": 1205.36,
+   "out": 1284.08,
+   "start_words": "I use my credit card all the time,",
+   "end_words": "That's the magic secret.",
+   "hook": [
+    "\"I PAY IT OFF MONTHLY\"",
+    "PAY BEFORE THE REPORT."
+   ]
+  },
+  "ep_v79sijs/THE-COFFEE-CAN-DRYER": {
+   "plan": "ep_v79sijs",
+   "source": "v79sijs.mp4",
+   "brand": "KT_DEBTTRAP",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_THE-COFFEE-CAN-DRYER_167s.mp4` - ends mid-thought on \"cash\"; phrase scrambled around \"coffee an Old coffee\"; sentence starts with no stop: \"cars They\""
+   ],
+   "slug": "THE-COFFEE-CAN-DRYER",
+   "in": 1589.6,
+   "out": 1756.88,
+   "start_words": "You've heard that phrase,",
+   "end_words": "We paid for it in cash.",
+   "hook": [
+    "STRETCHED EVERY MONTH?",
+    "LIVE BELOW YOUR MEANS."
+   ]
   }
  },
  "attempts": {
@@ -1342,6 +1468,7 @@
   "ep_v73yyiw_p3": 2,
   "ep_v7bqmls": 2,
   "ep_v73yyiw_p4": 2,
-  "ep_v67ions_r3": 1
+  "ep_v67ions_r3": 2,
+  "ep_v6oq1ll_r2": 1
  }
 }
