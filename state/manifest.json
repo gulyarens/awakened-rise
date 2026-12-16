@@ -11380,7 +11380,11 @@
    "hook": "DROWNING IN CARD DEBT? KEVIN'S ONE-YEAR EXIT.",
    "bytes": 21455017,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-19T17:41",
+   "cta_keyword": "MONEY",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_SHOVEL/02_A-SHOVEL-BEAT-DADS-PAYCHECK_66s.mp4",
@@ -11388,7 +11392,11 @@
    "hook": "BROKE AND NO IDEAS? HE OUT-EARNED HIS DAD.",
    "bytes": 17360342,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-19T20:49",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   }
  ]
 }
