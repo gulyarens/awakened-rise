@@ -777,7 +777,7 @@
     ],
     "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
     "id": null,
-    "tries": 1
+    "tries": 2
    },
    {
     "rel": "_VARIANTS/VAR__KT_ROOM__ALTMAN-BROTHERS-CLUB-SODA__V3.mp4",
@@ -787,7 +787,7 @@
     ],
     "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
     "id": null,
-    "tries": 1
+    "tries": 2
    },
    {
     "rel": "_VARIANTS/VAR__KT_ROOM__ALTMAN-BROTHERS-CLUB-SODA__V4.mp4",
@@ -797,7 +797,7 @@
     ],
     "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
     "id": null,
-    "tries": 1
+    "tries": 2
    },
    {
     "rel": "_VARIANTS/VAR__KT_ROOM__ALTMAN-BROTHERS-CLUB-SODA__V5.mp4",
@@ -807,7 +807,7 @@
     ],
     "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
     "id": null,
-    "tries": 1
+    "tries": 2
    },
    {
     "rel": "_VARIANTS/VAR__KT_ROOM__ALTMAN-BROTHERS-CLUB-SODA__V6.mp4",
@@ -817,7 +817,7 @@
     ],
     "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
     "id": null,
-    "tries": 1
+    "tries": 2
    },
    {
     "rel": "_VARIANTS/VAR__KT_ROOM__ALTMAN-BROTHERS-CLUB-SODA__V7.mp4",
@@ -827,7 +827,7 @@
     ],
     "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
     "id": null,
-    "tries": 1
+    "tries": 2
    }
   ],
   "posted": null
