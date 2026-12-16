@@ -1115,6 +1115,96 @@
     "The only 3 steps",
     "for real action"
    ]
+  },
+  "ep_v5hxn45/HOW-KEVIN-MADE-50K-A-WEEK": {
+   "plan": "ep_v5hxn45",
+   "source": "v5hxn45.mp4",
+   "brand": "KT_MINDSET4",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_HOW-KEVIN-MADE-50K-A-WEEK_143s.mp4` - stray full stop: \"week. have\"; the spoken word was on screen in only 7 of 10 moments"
+   ],
+   "slug": "HOW-KEVIN-MADE-50K-A-WEEK",
+   "in": 245.04,
+   "out": 390.16,
+   "start_words": "I pick up the phone",
+   "end_words": "got checks mailed to you.",
+   "hook": [
+    "Rich people make",
+    "phone calls for cash"
+   ]
+  },
+  "ep_v6qh3hy/HOW-TO-MAKE-YOUR-FIRST-MILLION": {
+   "plan": "ep_v6qh3hy",
+   "source": "v6qh3hy.mp4",
+   "brand": "KT_MINDSET3",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_HOW-TO-MAKE-YOUR-FIRST-MILLION_65s.mp4` - opens mid-sentence on \"how to make\""
+   ],
+   "slug": "HOW-TO-MAKE-YOUR-FIRST-MILLION",
+   "in": 0.0,
+   "out": 65.12,
+   "start_words": "How to make your first",
+   "end_words": "million dollars, you're a millionaire.",
+   "hook": [
+    "Rich people make",
+    "your first million"
+   ]
+  },
+  "ep_v6qh3hy/RICH-PEOPLE-WORK-16-HOURS": {
+   "plan": "ep_v6qh3hy",
+   "source": "v6qh3hy.mp4",
+   "brand": "KT_MINDSET3",
+   "tries": 1,
+   "why": [
+    "FAIL 01_RICH-PEOPLE-WORK-16-HOURS_73s.mp4: [FAIL] 01_RICH-PEOPLE-WORK-16-HOURS_73s.mp4                   20 captions vs the sound  median -0.00s  worst-10% 0.59s  | words captioned 100%"
+   ],
+   "slug": "RICH-PEOPLE-WORK-16-HOURS",
+   "in": 211.68,
+   "out": 291.6,
+   "start_words": "It's easy to make money",
+   "end_words": "welcome to fantasy Island.",
+   "hook": [
+    "The rich make money",
+    "working 16 hours"
+   ]
+  },
+  "ep_v73yyiw_p3/THE-MAGIC-OF-BELIEVING-BOOK": {
+   "plan": "ep_v73yyiw_p3",
+   "source": "v73yyiw.mp4",
+   "brand": "KT_WEALTH3",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-MAGIC-OF-BELIEVING-BOOK_69s.mp4: [FAIL] 01_THE-MAGIC-OF-BELIEVING-BOOK_69s.mp4                 22 captions vs the sound  median +0.00s  worst-10% 0.66s  | words captioned 100%"
+   ],
+   "slug": "THE-MAGIC-OF-BELIEVING-BOOK",
+   "in": 1778.4,
+   "out": 1853.68,
+   "start_words": "There was an artist back",
+   "end_words": "that changed their life.",
+   "hook": [
+    "The rich never pay",
+    "for this in cash"
+   ]
+  },
+  "ep_v7bqmls/THREE-STEPS-TO-ATTRACT-WEALTH-HOME": {
+   "plan": "ep_v7bqmls",
+   "source": "v7bqmls.mp4",
+   "brand": "KT_WEALTH",
+   "tries": 1,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "THREE-STEPS-TO-ATTRACT-WEALTH-HOME",
+   "in": 694.5,
+   "out": 749.5,
+   "start_words": "If a person wants to",
+   "end_words": "abundance, prosperity, and success.",
+   "hook": [
+    "Rich people",
+    "improve your life"
+   ]
   }
  },
  "attempts": {
@@ -1123,7 +1213,7 @@
   "ep_v75l4i8_p2": 2,
   "ep_v76l9y0_p2": 2,
   "ep_v6oq1ll": 2,
-  "ep_v73yyiw_p3": 1,
-  "ep_v7bqmls": 1
+  "ep_v73yyiw_p3": 2,
+  "ep_v7bqmls": 2
  }
 }
