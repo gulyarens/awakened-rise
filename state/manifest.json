@@ -11160,7 +11160,11 @@
    "hook": "Stop trying to live a balanced life",
    "bytes": 17130271,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-17T11:54",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_MINDSET3/02_THOMAS-EDISON-NEVER-WENT-TO-BED_54s.mp4",
@@ -11168,7 +11172,11 @@
    "hook": "Rich people never go to bed",
    "bytes": 17037269,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-17T08:05",
+   "cta_keyword": "MONEY",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   }
  ]
 }
