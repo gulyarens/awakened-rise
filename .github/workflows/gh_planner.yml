@@ -1,0 +1,36 @@
+# THE GITHUB PLANNER (copied from kt-machine 16 Dec 2026, Kamay: "Yes, add it"): clips planned in Actions, no Claude limit.
+# GitHub Models was RETIRED 30 Jul 2026; needs secrets GHP_URL + GHP_KEY and variable GHP_MODELS. Gemini free tier since 15 Dec 2026.
+# Every 6 h + dispatched by the pulse (factory/plan_now.py) when queue + plans < 6. See factory/gh_planner.py.
+name: gh_planner
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 0,6,12,18 * * *"      # WB runs 3 h later: one shared Gemini key
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: gh_planner
+  cancel-in-progress: false
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q opencv-python-headless pillow numpy
+      - name: plan
+        env:
+          GROQ_KEY: ${{ secrets.GROQ_KEY }}
+          GHP_URL: ${{ secrets.GHP_URL }}
+          GHP_KEY: ${{ secrets.GHP_KEY }}
+          GHP_MODELS: ${{ vars.GHP_MODELS }}
+          GH_TOKEN: ${{ github.token }}
+          TRANSCRIPT_KEY: ${{ secrets.TRANSCRIPT_KEY }}
+          GHP_FORCE: ${{ vars.GHP_FORCE }}
+        run: |
+          git config user.name "gh-planner"; git config user.email "actions@github.com"
+          python factory/gh_planner.py
