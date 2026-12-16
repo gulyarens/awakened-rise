@@ -1,0 +1,36 @@
+{
+ "source": "v6oq1ll.mp4",
+ "brand": "KT_CHANCER2",
+ "test": false,
+ "note": "2026-12-16 - second chance, 'The Book That Will Make You Lucky' (Rumble v6oq1ll): hooks shortened to fit the phone. Claude picker.",
+ "clips": [
+  {
+   "slug": "THE-MACHINE-THAT-LISTENED",
+   "in": 175.8,
+   "out": 301.42,
+   "start_words": "They did thousands and thousands",
+   "end_words": "This is how you get lucky",
+   "hook": [
+    "\"I'M JUST UNLUCKY\"",
+    "KEVIN SAYS LUCK BENDS."
+   ],
+   "caption": "If you've ever said 'I'm just unlucky,' this one is for you.\n\nKevin Trudeau describes a test from the book The Field. A random number machine, run thousands of times, always lands near 50/50. Then one person simply wanted more ones. Kevin says the count moved to 51, even 52 percent.\n\nHis point: luck is not as deaf as you were told. Your mind leans on it.\n\nToday, catch yourself saying 'I'm unlucky' and stop mid-sentence.\n\nYour story about luck can change.\n\n#success #successmindset #moneymindset #mindsettraining #financialfreedom #kevintrudeau",
+   "send": "A friend sends it to the friend who always says 'I'm just unlucky' - awe that chance might be listening.",
+   "retry_of": "ep_v6oq1ll/THE-MACHINE-THAT-LISTENED"
+  },
+  {
+   "slug": "HE-WALKED-UP-BEFORE-HIS-NAME",
+   "in": 433.18,
+   "out": 601.5,
+   "start_words": "I first learned about how",
+   "end_words": "You can change your luck",
+   "hook": [
+    "NEVER WIN ANYTHING?",
+    "HE STOOD UP FIRST."
+   ],
+   "caption": "You buy the ticket already sure it won't be you.\n\nKevin Trudeau was a boy at a Boy Scout banquet, about a hundred tickets in the drum, three prizes. He says he put his desire out with his mind. The first two names weren't his. He stood up anyway and started walking to the stage.\n\nThen they called the last name: Kevin Trudeau. He says that night he knew luck can change.\n\nToday, act on one goal as if it's already yours.\n\nCertainty is a skill you can practise.\n\n#success #successmindset #moneymindset #mindsettraining #financialfreedom #kevintrudeau",
+   "send": "A friend sends it to the friend who never enters anything - hope, and a dare to be that certain.",
+   "retry_of": "ep_v6oq1ll/HE-WALKED-UP-BEFORE-HIS-NAME"
+  }
+ ]
+}
