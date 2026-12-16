@@ -275,7 +275,11 @@
      "WATCH WHAT IT BECAME."
     ],
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18116932319612498"
+    "id": "18116932319612498",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__KT_ARENA__THE-WORST-DEAL-HE-TOOK__V2.mp4",
@@ -284,7 +288,11 @@
      "HE WALKED AWAY BROKE."
     ],
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18512077045105500"
+    "id": "18512077045105500",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__KT_ARENA__THE-WORST-DEAL-HE-TOOK__V3.mp4",
@@ -293,7 +301,11 @@
      "THEN CAME $450M."
     ],
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18134956621693169"
+    "id": "18134956621693169",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__KT_ARENA__THE-WORST-DEAL-HE-TOOK__V4.mp4",
@@ -302,7 +314,11 @@
      "THAT WAS THE DOOR."
     ],
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18361006522169031"
+    "id": "18361006522169031",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__KT_ARENA__THE-WORST-DEAL-HE-TOOK__V5.mp4",
@@ -311,7 +327,11 @@
      "HE HAD TO. LOOK NOW."
     ],
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18142770919634867"
+    "id": "18142770919634867",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__KT_ARENA__THE-WORST-DEAL-HE-TOOK__V6.mp4",
@@ -320,7 +340,11 @@
      "IT WAS A GIFT."
     ],
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18082629977431469"
+    "id": "18082629977431469",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__KT_ARENA__THE-WORST-DEAL-HE-TOOK__V7.mp4",
@@ -329,10 +353,50 @@
      "TV CAME CALLING."
     ],
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18032798789925744"
+    "id": "18032798789925744",
+    "views": 1,
+    "reach": 1,
+    "shares": 0,
+    "saved": 0
    }
   ],
-  "posted": "2026-12-14T16:47"
+  "posted": "2026-12-14T16:47",
+  "winner": {
+   "hook": [
+    "NO INCOME, NO PLAN?",
+    "TV CAME CALLING."
+   ],
+   "views": 1,
+   "shares": 0,
+   "reach": 1,
+   "others": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  "scored": "2026-12-16T16:51"
  },
  "KT_SWAP__ATTITUDE-COMES-FIRST": {
   "clip": "KT_SWAP/01_ATTITUDE-COMES-FIRST_97s.mp4",
