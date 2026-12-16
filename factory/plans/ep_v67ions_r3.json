@@ -1,0 +1,22 @@
+{
+ "source": "v67ions.mp4",
+ "brand": "KT_BLESSINGR3",
+ "test": false,
+ "note": "2026-12-16 - second chance: 'Why Bad Things Happen To Good People' (Rumble v67ions), end moved to the whole sentence. Claude picker.",
+ "clips": [
+  {
+   "slug": "THE-SEED-INSIDE-THE-BAD",
+   "in": 2406.88,
+   "out": 2465.04,
+   "start_words": "Always be thankful and grateful",
+   "end_words": "something \"bad\" happened to him.",
+   "hook": [
+    "HAVING A BRUTAL YEAR?",
+    "YOUR GIFT IS IN THERE."
+   ],
+   "caption": "If this year has knocked you down, take a breath before you call it a loss.\n\nKevin Trudeau says to be thankful even for adversity, because the bad things are gifts you can't see yet. He says John D. Rockefeller never called anything bad. He looked for the seed of something greater inside it, and unwrapped it until he found it.\n\nToday, write down one hard thing that happened and one good thing that could grow from it.\n\nYou're not cursed. You're holding a seed.\n\n#success #successmindset #mindsettraining #moneymindset #wealthmindset #kevintrudeau",
+   "send": "A friend sends it to someone who just lost a job or a deal - hope after a hard week.",
+   "retry_of": "ep_v67ions/THE-SEED-INSIDE-THE-BAD"
+  }
+ ]
+}

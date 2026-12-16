@@ -1,0 +1,50 @@
+{
+ "source": "v7ens12.mp4",
+ "brand": "KT_SUGGESTIBLER3",
+ "test": false,
+ "note": "2026-12-16 - second chance: 'Your Thoughts Aren't Yours' (Rumble v7ens12), edges moved. Claude picker.",
+ "clips": [
+  {
+   "slug": "NOT-LIVING-YOUR-OWN-LIFE",
+   "in": 0.0,
+   "out": 63.04,
+   "start_words": "Most people aren't living their",
+   "end_words": "money? Well, it's true.",
+   "hook": [
+    "FEELING STUCK AGAIN?",
+    "OTHERS RUN YOUR MONEY."
+   ],
+   "caption": "If you feel stuck and powerless with money, this might be why.\n\nKevin Trudeau says most people aren't living their own life. They're living the lives of others, picking up their thoughts, words and beliefs without noticing, right down to how they spend their money.\n\nKevin says the moment you stop worrying about what other people think is the moment your life actually begins.\n\nToday, before you buy something, ask: is this my choice, or someone else's?\n\nYou're not weak. You were just never shown this.\n\n#moneymindset #successmindset #mindsettraining #wealthmindset #success #kevintrudeau",
+   "send": "Someone sends it to the friend who keeps spending to keep up with others - recognition, then relief.",
+   "retry_of": "ep_v7ens12/NOT-LIVING-YOUR-OWN-LIFE"
+  },
+  {
+   "slug": "THE-ECONOMY-IN-YOUR-HEAD",
+   "in": 89.12,
+   "out": 177.84,
+   "start_words": "You think that you're making",
+   "end_words": "how you believe things are.",
+   "hook": [
+    "SCARED OF THE ECONOMY?",
+    "CHECK YOUR PAYCHECK."
+   ],
+   "caption": "If the news has you scared about money even though your own paycheck hasn't changed, you're not alone.\n\nKevin Trudeau says when 90% of the headlines say the economy is bad, 90% of people say it's bad too. Ask them if they still have a job. Yes. A raise, even. So how do they know?\n\nKevin says it's programming. Whatever you're fed is how you believe things are.\n\nToday, look at your own numbers before you look at the news.\n\nYou're not behind. You were just never taught to question it.\n\n#moneymindset #financialfreedom #mindsettraining #wealthmindset #success #kevintrudeau",
+   "send": "A friend sends it to the partner who panics after every economy headline - relief, with a flash of anger at being played.",
+   "retry_of": "ep_v7ens12/THE-ECONOMY-IN-YOUR-HEAD"
+  },
+  {
+   "slug": "HE-WASHES-THE-OTHER-MANS-CARS",
+   "in": 833.28,
+   "out": 956.96,
+   "start_words": "Don Storms became a crown",
+   "end_words": "his car 25 years later.",
+   "hook": [
+    "FAMILY LAUGHED AT YOU?",
+    "NOW HE WASHES HIS CARS"
+   ],
+   "caption": "If your family laughed when you shared your plan, this story is for you.\n\nKevin Trudeau tells of Don Storms. Two men heard the same business opportunity on the same day. Both wives called it Mickey Mouse. Don said, honey, this is what we're doing. The other man agreed and stayed out.\n\nDon built a fortune: a private jet, an island, a mansion. The other man washes Don's cars. They're still friends.\n\nToday, share your next goal only with someone who believes in you.\n\nTheir doubt isn't your future.\n\n#success #successmindset #moneymindset #financialfreedom #mindsettraining #kevintrudeau",
+   "send": "Someone sends it to the friend whose family keeps mocking their side business - quiet determination.",
+   "retry_of": "ep_v7ens12/HE-WASHES-THE-OTHER-MANS-CARS"
+  }
+ ]
+}
