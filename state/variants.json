@@ -710,49 +710,66 @@
     "hook": [
      "DOWN A GOAL, SCARED?",
      "COMEBACKS ATTACK."
-    ]
+    ],
+    "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
+    "id": "18021879119992170"
    },
    {
     "rel": "_VARIANTS/VAR__KT_COMEBACK__REACT-VS-RESPOND__V2.mp4",
     "hook": [
      "A LOSS FEELS FINAL?",
      "ATTACK IT INSTEAD."
-    ]
+    ],
+    "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
+    "id": "18204134473385201"
    },
    {
     "rel": "_VARIANTS/VAR__KT_COMEBACK__REACT-VS-RESPOND__V3.mp4",
     "hook": [
      "SCARED OF A SETBACK?",
      "WINNERS RUN AT IT."
-    ]
+    ],
+    "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
+    "id": "18020993159973086"
    },
    {
     "rel": "_VARIANTS/VAR__KT_COMEBACK__REACT-VS-RESPOND__V4.mp4",
     "hook": [
      "LOMBARDI ON LOSING.",
      "KEVIN LIVES BY IT."
-    ]
+    ],
+    "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
+    "id": "18114580372909611"
    },
    {
     "rel": "_VARIANTS/VAR__KT_COMEBACK__REACT-VS-RESPOND__V5.mp4",
     "hook": [
      "HIDING FROM A PROBLEM?",
      "KEVIN SAYS CONFRONT IT"
-    ]
+    ],
+    "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
+    "id": null,
+    "tries": 1
    },
    {
     "rel": "_VARIANTS/VAR__KT_COMEBACK__REACT-VS-RESPOND__V6.mp4",
     "hook": [
      "ONE GOAL DOWN GAME ON?",
      "THAT TEAM USUALLY WINS"
-    ]
+    ],
+    "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
+    "id": null,
+    "tries": 1
    },
    {
     "rel": "_VARIANTS/VAR__KT_COMEBACK__REACT-VS-RESPOND__V7.mp4",
     "hook": [
      "DEFENSE OR ATTACK?",
      "ONE OF THEM WINS."
-    ]
+    ],
+    "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
+    "id": null,
+    "tries": 1
    }
   ],
   "posted": null
