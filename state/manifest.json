@@ -10903,7 +10903,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "scheduled_at": "2026-12-16T07:43",
    "cta_keyword": "SUCCESS",
@@ -10917,8 +10917,8 @@
    },
    "caption_at_post": "You hit a setback and go straight into protect mode.\n\nKevin says that's the real split between successful people and everyone else: not whether you face problems, but whether you react or respond. Watch a soccer team that's winning by a goal - they play not to lose. The team that's down a goal attacks, and the team that's down usually wins. Vince Lombardi put it plainly: show him a good loser and he'll show you a loser.\n\nNext setback, notice the urge to go defensive, and attack the problem instead.\n\n#successmindset #mindsettraining #moneymindset #wealthmindset #financialfreedom #kevintrudeau",
    "posted_at": "2026-12-16T07:53",
-   "tiktok_retry": true,
-   "tiktok_held": true
+   "tiktok_buffer_at": "2026-12-16T13:13",
+   "tiktok_done": true
   },
   {
    "file": "KT_COMEBACK/01_STEVE-JOBS-FIRED_56s.mp4",
