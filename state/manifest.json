@@ -11025,12 +11025,28 @@
    "caption": "You can't afford the room you want to be in yet, so you skip it.\n\nKevin tells it through the Altman Brothers, now stars of Million Dollar Listing LA. Starting out, they shared one bedroom, broke. They'd go to a Beverly Hills bar lined with Rolls Royces and order a club soda - all they could afford - then just sit and listen. They left angry every time: if they can do it, why can't we. That anger became the fuel.\n\nFind one room this week where you can just sit and listen.\n\n#moneymindset #wealthmindset #financialfreedom #successmindset #mindsettraining #kevintrudeau",
    "hook": "CLUB SODA, NO MONEY? SO DID THE ALTMANS.",
    "bytes": 19465195,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+   },
    "scheduled_at": "2026-12-15T21:00",
    "cta_keyword": "MONEY",
    "cta_variant": 6,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1592898956202432/",
+    "instagram": "https://www.instagram.com/reel/Dg_fyv7hJDz/",
+    "youtube": "https://youtube.com/shorts/xsQ_c1c1B0Q"
+   },
+   "caption_at_post": "You can't afford the room you want to be in yet, so you skip it.\n\nKevin tells it through the Altman Brothers, now stars of Million Dollar Listing LA. Starting out, they shared one bedroom, broke. They'd go to a Beverly Hills bar lined with Rolls Royces and order a club soda - all they could afford - then just sit and listen. They left angry every time: if they can do it, why can't we. That anger became the fuel.\n\nFind one room this week where you can just sit and listen.\n\n#moneymindset #wealthmindset #financialfreedom #successmindset #mindsettraining #kevintrudeau",
+   "posted_at": "2026-12-15T21:10",
+   "tiktok_retry": true,
+   "tiktok_held": true
   },
   {
    "file": "KT_SWAP/01_ATTITUDE-COMES-FIRST_97s.mp4",

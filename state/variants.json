@@ -765,49 +765,69 @@
     "hook": [
      "TWO BROKE BROTHERS?",
      "NOW THEY RUN MILLIONS."
-    ]
+    ],
+    "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
+    "id": "18417369202089703"
    },
    {
     "rel": "_VARIANTS/VAR__KT_ROOM__ALTMAN-BROTHERS-CLUB-SODA__V2.mp4",
     "hook": [
      "NO MONEY FOR A DRINK?",
      "THEY SAT THERE ANYWAY."
-    ]
+    ],
+    "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
+    "id": null,
+    "tries": 1
    },
    {
     "rel": "_VARIANTS/VAR__KT_ROOM__ALTMAN-BROTHERS-CLUB-SODA__V3.mp4",
     "hook": [
      "WALKED OUT ANGRY?",
      "IT MADE THEM DREAM BIG"
-    ]
+    ],
+    "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
+    "id": null,
+    "tries": 1
    },
    {
     "rel": "_VARIANTS/VAR__KT_ROOM__ALTMAN-BROTHERS-CLUB-SODA__V4.mp4",
     "hook": [
      "\"THEY CAN. SO CAN WE.\"",
      "THAT'S WHAT THEY DID."
-    ]
+    ],
+    "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
+    "id": null,
+    "tries": 1
    },
    {
     "rel": "_VARIANTS/VAR__KT_ROOM__ALTMAN-BROTHERS-CLUB-SODA__V5.mp4",
     "hook": [
      "ONE BEDROOM, NO MONEY?",
      "SO DID THEY."
-    ]
+    ],
+    "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
+    "id": null,
+    "tries": 1
    },
    {
     "rel": "_VARIANTS/VAR__KT_ROOM__ALTMAN-BROTHERS-CLUB-SODA__V6.mp4",
     "hook": [
      "SITTING NEXT TO MONEY?",
      "KEVIN SAYS IT RUBS OFF"
-    ]
+    ],
+    "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
+    "id": null,
+    "tries": 1
    },
    {
     "rel": "_VARIANTS/VAR__KT_ROOM__ALTMAN-BROTHERS-CLUB-SODA__V7.mp4",
     "hook": [
      "NO MONEY FOR THE BAR?",
      "THE ALTMANS SAT THERE."
-    ]
+    ],
+    "status": "publish failed 400: {'error': {'message': 'User is performing too many actions', 'code': 9, 'type': 'OAuthException', 'error_subcode': 2207078, 'is_transient': ",
+    "id": null,
+    "tries": 1
    }
   ],
   "posted": null
