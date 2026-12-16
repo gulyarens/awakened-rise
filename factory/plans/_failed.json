@@ -1205,6 +1205,24 @@
     "Rich people",
     "improve your life"
    ]
+  },
+  "ep_v7dqhzo/THE-GRADIENT-OF-WEALTH-AFFIRMATIONS": {
+   "plan": "ep_v7dqhzo",
+   "source": "v7dqhzo.mp4",
+   "brand": "KT_WEALTH5",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_THE-GRADIENT-OF-WEALTH-AFFIRMATIONS_89s.mp4` - opens mid-sentence on \"ooh,\""
+   ],
+   "slug": "THE-GRADIENT-OF-WEALTH-AFFIRMATIONS",
+   "in": 646.64,
+   "out": 744.96,
+   "start_words": "\"I can. I can become",
+   "end_words": "whatever your goal is.",
+   "hook": [
+    "The rich",
+    "use this exact gradient"
+   ]
   }
  },
  "attempts": {
@@ -1214,6 +1232,7 @@
   "ep_v76l9y0_p2": 2,
   "ep_v6oq1ll": 2,
   "ep_v73yyiw_p3": 2,
-  "ep_v7bqmls": 2
+  "ep_v7bqmls": 2,
+  "ep_v73yyiw_p4": 1
  }
 }
