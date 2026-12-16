@@ -1043,6 +1043,78 @@
     "Stop being",
     "a STYOP"
    ]
+  },
+  "ep_v79gchk/KEEP-YOUR-ROLLS-ROYCE-GOAL-SECRET": {
+   "plan": "ep_v79gchk",
+   "source": "v79gchk.mp4",
+   "brand": "KT_WEALTH2",
+   "tries": 1,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "KEEP-YOUR-ROLLS-ROYCE-GOAL-SECRET",
+   "in": 604.48,
+   "out": 663.84,
+   "start_words": "I didn't tell anybody I",
+   "end_words": "the moment it begins to die.",
+   "hook": [
+    "Never tell anyone",
+    "about a Rolls Royce"
+   ]
+  },
+  "ep_v7a3nuu/ROCKEFELLERS-TWO-KEYS-TO-WEALTH": {
+   "plan": "ep_v7a3nuu",
+   "source": "v7a3nuu.mp4",
+   "brand": "KT_ADVERSITY",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_ROCKEFELLERS-TWO-KEYS-TO-WEALTH_76s.mp4` - opens mid-sentence on \"benefit.\""
+   ],
+   "slug": "ROCKEFELLERS-TWO-KEYS-TO-WEALTH",
+   "in": 85.12,
+   "out": 164.32,
+   "start_words": "J.D. Rockefeller said, \"There's two",
+   "end_words": "attributed his amazing wealth to.\"",
+   "hook": [
+    "The secret to wealth",
+    "requires 2 things"
+   ]
+  },
+  "ep_v7cfoiq/HUNDREDS-OF-MILLIONS-SECRET-TO-SUCCESS": {
+   "plan": "ep_v7cfoiq",
+   "source": "v7cfoiq.mp4",
+   "brand": "KT_MINDSET",
+   "tries": 1,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "HUNDREDS-OF-MILLIONS-SECRET-TO-SUCCESS",
+   "in": 90.8,
+   "out": 179.76,
+   "start_words": "I know personally hundreds of",
+   "end_words": "accept it and not resist it.",
+   "hook": [
+    "The rich made",
+    "hundreds of millions"
+   ]
+  },
+  "ep_v7cfoiq/THE-THREE-STEPS-TO-ACTUAL-SUCCESS": {
+   "plan": "ep_v7cfoiq",
+   "source": "v7cfoiq.mp4",
+   "brand": "KT_MINDSET",
+   "tries": 1,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "THE-THREE-STEPS-TO-ACTUAL-SUCCESS",
+   "in": 928.24,
+   "out": 985.84,
+   "start_words": "Contract energy, positivity, action.",
+   "end_words": "will absolutely keep you",
+   "hook": [
+    "The only 3 steps",
+    "for real action"
+   ]
   }
  },
  "attempts": {
@@ -1050,6 +1122,8 @@
   "ep_v6tnhm7_p2": 2,
   "ep_v75l4i8_p2": 2,
   "ep_v76l9y0_p2": 2,
-  "ep_v6oq1ll": 2
+  "ep_v6oq1ll": 2,
+  "ep_v73yyiw_p3": 1,
+  "ep_v7bqmls": 1
  }
 }
