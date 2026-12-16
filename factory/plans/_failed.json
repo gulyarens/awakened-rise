@@ -1223,6 +1223,60 @@
     "The rich",
     "use this exact gradient"
    ]
+  },
+  "ep_v73yyiw_p4/THE-MAGIC-OF-BELIEVING-BOOK": {
+   "plan": "ep_v73yyiw_p4",
+   "source": "v73yyiw.mp4",
+   "brand": "KT_WEALTH6",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-MAGIC-OF-BELIEVING-BOOK_69s.mp4: [FAIL] 01_THE-MAGIC-OF-BELIEVING-BOOK_69s.mp4                 22 captions vs the sound  median +0.00s  worst-10% 0.66s  | words captioned 100%"
+   ],
+   "slug": "THE-MAGIC-OF-BELIEVING-BOOK",
+   "in": 1778.4,
+   "out": 1853.68,
+   "start_words": "There was an artist back",
+   "end_words": "their life. I",
+   "hook": [
+    "The rich never pay",
+    "for this in cash"
+   ]
+  },
+  "ep_v7aqp6u/THE-100-MILLION-DOLLAR-STANDARD": {
+   "plan": "ep_v7aqp6u",
+   "source": "v7aqp6u.mp4",
+   "brand": "KT_WEALTH7",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_THE-100-MILLION-DOLLAR-STANDARD_55s.mp4` - sentence starts with no stop: \"billions They\"; sentence starts with no stop: \"here You\"; sentence starts with no stop: \"zero So\""
+   ],
+   "slug": "THE-100-MILLION-DOLLAR-STANDARD",
+   "in": 300.0,
+   "out": 354.0,
+   "start_words": "I mean, he knows what",
+   "end_words": "million or more cash",
+   "hook": [
+    "The rich need",
+    "100 million in cash"
+   ]
+  },
+  "ep_v7ens12_p4/STOP-BEING-A-STYOP": {
+   "plan": "ep_v7ens12_p4",
+   "source": "v7ens12.mp4",
+   "brand": "KT_YOUR2",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_STOP-BEING-A-STYOP_47s.mp4` - opens mid-sentence on \"will stop being\"; ends mid-thought on \"ha\""
+   ],
+   "slug": "STOP-BEING-A-STYOP",
+   "in": 769.28,
+   "out": 817.68,
+   "start_words": "Stop being a STYOP.",
+   "end_words": "you got suckered into that.",
+   "hook": [
+    "Stop being",
+    "a STYOP"
+   ]
   }
  },
  "attempts": {
@@ -1233,6 +1287,6 @@
   "ep_v6oq1ll": 2,
   "ep_v73yyiw_p3": 2,
   "ep_v7bqmls": 2,
-  "ep_v73yyiw_p4": 1
+  "ep_v73yyiw_p4": 2
  }
 }
