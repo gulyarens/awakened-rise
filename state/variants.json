@@ -558,7 +558,11 @@
      "APPLE NEEDED THAT."
     ],
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18113715491370244"
+    "id": "18113715491370244",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__KT_COMEBACK__STEVE-JOBS-FIRED__V2.mp4",
@@ -567,7 +571,11 @@
      "JOBS WAS TOO."
     ],
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "17906668521609654"
+    "id": "17906668521609654",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__KT_COMEBACK__STEVE-JOBS-FIRED__V3.mp4",
@@ -576,7 +584,11 @@
      "IT'S TRUE."
     ],
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18500498296104226"
+    "id": "18500498296104226",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__KT_COMEBACK__STEVE-JOBS-FIRED__V4.mp4",
@@ -585,7 +597,11 @@
      "HE PROVED IT."
     ],
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18037224587906597"
+    "id": "18037224587906597",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__KT_COMEBACK__STEVE-JOBS-FIRED__V5.mp4",
@@ -594,7 +610,11 @@
      "JOBS HAD IT WORSE."
     ],
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "17934923880427811"
+    "id": "17934923880427811",
+    "views": 128,
+    "reach": 112,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__KT_COMEBACK__STEVE-JOBS-FIRED__V6.mp4",
@@ -617,7 +637,35 @@
     "tries": 3
    }
   ],
-  "posted": "2026-12-14T22:45"
+  "posted": "2026-12-14T22:45",
+  "winner": {
+   "hook": [
+    "A BAD DAY AT WORK?",
+    "JOBS HAD IT WORSE."
+   ],
+   "views": 128,
+   "shares": 0,
+   "reach": 112,
+   "others": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  "scored": "2026-12-16T22:52"
  },
  "KT_COMEBACK__LIVING-OUT-OF-HER-CAR": {
   "clip": "KT_COMEBACK/02_LIVING-OUT-OF-HER-CAR_58s.mp4",
