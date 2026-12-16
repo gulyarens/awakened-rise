@@ -9,8 +9,10 @@
 name: weekly-plan
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "0 14 * * 1"   # Monday 14:00 UTC = 9:00 New York
+  # Schedule OFF 16 Dec 2026 (Kamay: not one cent spent on this project until results are abundant).
+  # This bills ANTHROPIC_API_KEY per run; the free GitHub planner (gh_planner.yml) plans instead.
+  # schedule:
+  #   - cron: "0 14 * * 1"   # Monday 14:00 UTC = 9:00 New York
 permissions:
   contents: write
   actions: write
