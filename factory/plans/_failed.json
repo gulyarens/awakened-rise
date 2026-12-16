@@ -1277,6 +1277,60 @@
     "Stop being",
     "a STYOP"
    ]
+  },
+  "ep_v7bf6rm/FORGET-HOW-TO-MAKE-MORE": {
+   "plan": "ep_v7bf6rm",
+   "source": "v7bf6rm.mp4",
+   "brand": "KT_PERSUASION",
+   "tries": 1,
+   "why": [
+    "FAIL 01_FORGET-HOW-TO-MAKE-MORE_59s.mp4: [FAIL] 01_FORGET-HOW-TO-MAKE-MORE_59s.mp4                     19 captions vs the sound  median +0.00s  worst-10% 0.70s  | words captioned 100%"
+   ],
+   "slug": "FORGET-HOW-TO-MAKE-MORE",
+   "in": 983.2,
+   "out": 1042.2,
+   "start_words": "The secret is have a",
+   "end_words": "how much you care.",
+   "hook": [
+    "\"HOW CAN I MAKE MORE?\"",
+    "YOU MUST FORGET IT."
+   ]
+  },
+  "ep_v7e1nwe/THEY-GAVE-WHILE-BROKE": {
+   "plan": "ep_v7e1nwe",
+   "source": "v7e1nwe.mp4",
+   "brand": "KT_GIVING",
+   "tries": 1,
+   "why": [
+    "FAIL 02_THEY-GAVE-WHILE-BROKE_108s.mp4: [FAIL] 02_THEY-GAVE-WHILE-BROKE_108s.mp4                      37 captions vs the sound  median +0.00s  worst-10% 0.53s  | words captioned 98%"
+   ],
+   "slug": "THEY-GAVE-WHILE-BROKE",
+   "in": 481.12,
+   "out": 597.28,
+   "start_words": "Do you realize that the",
+   "end_words": "created in my life.",
+   "hook": [
+    "TOO BROKE TO GIVE?",
+    "THEY GAVE WHILE BROKE."
+   ]
+  },
+  "ep_v7ens12_r3/HE-WASHES-THE-OTHER-MANS-CARS": {
+   "plan": "ep_v7ens12_r3",
+   "source": "v7ens12.mp4",
+   "brand": "KT_SUGGESTIBLER3",
+   "tries": 2,
+   "why": [
+    "NOT QUEUED** `01_HE-WASHES-THE-OTHER-MANS-CARS_115s.mp4` - stray full stop: \"Carolina. this\"; stray full stop: \"man. becomes\"; stray full stop: \"multi-millionaires. guy,\""
+   ],
+   "slug": "HE-WASHES-THE-OTHER-MANS-CARS",
+   "in": 833.28,
+   "out": 956.96,
+   "start_words": "Don Storms became a crown",
+   "end_words": "his car 25 years later.",
+   "hook": [
+    "FAMILY LAUGHED AT YOU?",
+    "NOW HE WASHES HIS CARS"
+   ]
   }
  },
  "attempts": {
@@ -1287,6 +1341,7 @@
   "ep_v6oq1ll": 2,
   "ep_v73yyiw_p3": 2,
   "ep_v7bqmls": 2,
-  "ep_v73yyiw_p4": 2
+  "ep_v73yyiw_p4": 2,
+  "ep_v67ions_r3": 1
  }
 }
