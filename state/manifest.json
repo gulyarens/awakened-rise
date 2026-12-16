@@ -11200,7 +11200,11 @@
    "hook": "Rich people make a million dollars",
    "bytes": 13506305,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-17T14:36",
+   "cta_keyword": "MONEY",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_MINDSET5/01_THE-SUBCONSCIOUS-COUNTER-INTENTION-BRAKE_88s.mp4",
@@ -11208,7 +11212,11 @@
    "hook": "Do you know why you miss $20,000",
    "bytes": 24505228,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-18T11:25",
+   "cta_keyword": "MONEY",
+   "cta_variant": 4,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_MINDSET5/02_BLUE-COLLAR-GENETIC-MONEY-TRAPS_84s.mp4",
@@ -11216,7 +11224,11 @@
    "hook": "Do you know why your mom stays poor",
    "bytes": 24928447,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-17T20:16",
+   "cta_keyword": "MONEY",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_WEALTH4/01_DEGREES-DON-T-CREATE-GENIUS_70s.mp4",
@@ -11224,7 +11236,11 @@
    "hook": "Your brain qualifies you more than degrees",
    "bytes": 17410731,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-17T17:23",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_WEALTH4/02_NAPOLEON-HILL-WITHIN-REASON-SECRET_77s.mp4",
@@ -11232,7 +11248,11 @@
    "hook": "Never ignore what Napoleon Hill said",
    "bytes": 19009759,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-18T08:08",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 3,
+   "cta_kind": "offer"
   }
  ]
 }
