@@ -11112,7 +11112,11 @@
    "hook": "Do you know why manifesting fails",
    "bytes": 13036850,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-16T17:01",
+   "cta_keyword": "TRAINING",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_MINDSET2/01_100-MILLION-IN-THE-BANK_70s.mp4",
@@ -11120,7 +11124,11 @@
    "hook": "The rich have 100 million in bank",
    "bytes": 17975002,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-16T13:55",
+   "cta_keyword": "MONEY",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_WEALTH2/01_THE-AVERAGE-OF-FIVE-FRIENDS_48s.mp4",
@@ -11128,7 +11136,11 @@
    "hook": "Never talk about your goal or dream",
    "bytes": 26311278,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-16T11:24",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_WEALTH2/02_THE-300-POUND-HORSE-RULE_76s.mp4",
@@ -11136,7 +11148,11 @@
    "hook": "Do you know why two people win together",
    "bytes": 37395561,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-16T20:33",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 3,
+   "cta_kind": "offer"
   }
  ]
 }
