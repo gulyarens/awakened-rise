@@ -11500,7 +11500,11 @@
    "hook": "The rich man learns from the fool",
    "bytes": 12135156,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-20T20:44",
+   "cta_keyword": "MONEY",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   }
  ]
 }
