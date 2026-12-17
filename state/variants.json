@@ -483,7 +483,11 @@
      "YOUR FRIENDS ARE IT."
     ],
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18064783832553145"
+    "id": "18064783832553145",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__KT_ROOM__FIVE-BEST-FRIENDS-FORMULA__V2.mp4",
@@ -546,7 +550,18 @@
     "tries": 3
    }
   ],
-  "posted": "2026-12-15T02:45"
+  "posted": "2026-12-15T02:45",
+  "winner": {
+   "hook": [
+    "A 1930S MONEY FORMULA.",
+    "YOUR FRIENDS ARE IT."
+   ],
+   "views": 0,
+   "shares": 0,
+   "reach": 0,
+   "others": []
+  },
+  "scored": "2026-12-17T02:52"
  },
  "KT_COMEBACK__STEVE-JOBS-FIRED": {
   "clip": "KT_COMEBACK/01_STEVE-JOBS-FIRED_56s.mp4",
