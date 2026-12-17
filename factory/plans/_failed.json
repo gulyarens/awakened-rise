@@ -1457,6 +1457,96 @@
     "STRETCHED EVERY MONTH?",
     "LIVE BELOW YOUR MEANS."
    ]
+  },
+  "ep_v6oq1ll_r2/THE-MACHINE-THAT-LISTENED": {
+   "plan": "ep_v6oq1ll_r2",
+   "source": "v6oq1ll.mp4",
+   "brand": "KT_CHANCER2",
+   "tries": 2,
+   "why": [
+    "FAIL 01_THE-MACHINE-THAT-LISTENED_126s.mp4: [FAIL] 01_THE-MACHINE-THAT-LISTENED_126s.mp4                  33 captions vs the sound  median +0.04s  worst-10% 0.67s  | words captioned 96%  UNCAPTIONED SPEECH [(47.1, 49.0)]"
+   ],
+   "slug": "THE-MACHINE-THAT-LISTENED",
+   "in": 175.8,
+   "out": 301.42,
+   "start_words": "They did thousands and thousands",
+   "end_words": "This is how you get lucky",
+   "hook": [
+    "\"I'M JUST UNLUCKY\"",
+    "KEVIN SAYS LUCK BENDS."
+   ]
+  },
+  "ep_v6oq1ll_r2/HE-WALKED-UP-BEFORE-HIS-NAME": {
+   "plan": "ep_v6oq1ll_r2",
+   "source": "v6oq1ll.mp4",
+   "brand": "KT_CHANCER2",
+   "tries": 2,
+   "why": [
+    "FAIL 02_HE-WALKED-UP-BEFORE-HIS-NAME_168s.mp4: [FAIL] 02_HE-WALKED-UP-BEFORE-HIS-NAME_168s.mp4               47 captions vs the sound  median +0.00s  worst-10% 0.55s  | words captioned 98%"
+   ],
+   "slug": "HE-WALKED-UP-BEFORE-HIS-NAME",
+   "in": 433.18,
+   "out": 601.5,
+   "start_words": "I first learned about how",
+   "end_words": "You can change your luck",
+   "hook": [
+    "NEVER WIN ANYTHING?",
+    "HE STOOD UP FIRST."
+   ]
+  },
+  "ep_v77l7um/EVERY-ADVERSITY-IS-A-GREATER-BENEFIT": {
+   "plan": "ep_v77l7um",
+   "source": "v77l7um.mp4",
+   "brand": "KT_POTENTIALS",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_EVERY-ADVERSITY-IS-A-GREATER-BENEFIT_72s.mp4` - stray full stop: \"pipe. a\""
+   ],
+   "slug": "EVERY-ADVERSITY-IS-A-GREATER-BENEFIT",
+   "in": 2500.0,
+   "out": 2573.44,
+   "start_words": "in every adversity is the",
+   "end_words": "seed of a greater benefit",
+   "hook": [
+    "The rich never pay",
+    "for this in cash"
+   ]
+  },
+  "ep_v78i2g6/THREE-CORE-PILLARS-OF-WEALTH": {
+   "plan": "ep_v78i2g6",
+   "source": "v78i2g6.mp4",
+   "brand": "KT_WEALTH9",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_THREE-CORE-PILLARS-OF-WEALTH_67s.mp4` - ends mid-thought on \"itself is good\"; sentence starts with no stop: \"beliefs But\"; sentence starts with no stop: \"earth So\""
+   ],
+   "slug": "THREE-CORE-PILLARS-OF-WEALTH",
+   "in": 618.08,
+   "out": 687.12,
+   "start_words": "Wealthy people, when you look",
+   "end_words": "money itself is good.",
+   "hook": [
+    "The rich never view",
+    "money as evil"
+   ]
+  },
+  "ep_v78i2g6/KEEP-YOUR-DREAMS-TO-YOURSELF": {
+   "plan": "ep_v78i2g6",
+   "source": "v78i2g6.mp4",
+   "brand": "KT_WEALTH9",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `02_KEEP-YOUR-DREAMS-TO-YOURSELF_84s.mp4` - opens mid-sentence on \"don't tell your\"; ends mid-thought on \"to yourself\"; phrase scrambled around \"tell never i tell\""
+   ],
+   "slug": "KEEP-YOUR-DREAMS-TO-YOURSELF",
+   "in": 1870.8,
+   "out": 1958.56,
+   "start_words": "don't tell your dreams to",
+   "end_words": "Always keep your dreams to yourself.",
+   "hook": [
+    "Never tell anyone",
+    "your goals and dreams"
+   ]
   }
  },
  "attempts": {
@@ -1469,6 +1559,6 @@
   "ep_v7bqmls": 2,
   "ep_v73yyiw_p4": 2,
   "ep_v67ions_r3": 2,
-  "ep_v6oq1ll_r2": 1
+  "ep_v6oq1ll_r2": 2
  }
 }
