@@ -11444,7 +11444,11 @@
    "hook": "WANT TO QUIT YOUR JOB? KEEP YOUR WORD FIRST.",
    "bytes": 24408398,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-20T14:53",
+   "cta_keyword": "MONEY",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_MATH/02_800-POUNDS-ON-YOUR-BACK_76s.mp4",
@@ -11452,7 +11456,11 @@
    "hook": "LOST MONEY BEFORE? YOU CARRY 800 POUNDS.",
    "bytes": 21233782,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-20T18:09",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   }
  ]
 }
