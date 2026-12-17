@@ -1041,7 +1041,11 @@
      "KEVIN SAYS LAUGH TODAY"
     ],
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18086445785407300"
+    "id": "18086445785407300",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__KT_COMEBACK__LAUGH-NOW-NOT-LATER__V2.mp4",
@@ -1104,6 +1108,17 @@
     "tries": 3
    }
   ],
-  "posted": "2026-12-15T20:48"
+  "posted": "2026-12-15T20:48",
+  "winner": {
+   "hook": [
+    "\"I'LL LAUGH LATER\"?",
+    "KEVIN SAYS LAUGH TODAY"
+   ],
+   "views": 0,
+   "shares": 0,
+   "reach": 0,
+   "others": []
+  },
+  "scored": "2026-12-17T20:52"
  }
 }
