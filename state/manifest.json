@@ -11420,7 +11420,11 @@
    "hook": "The only 3 things you need",
    "bytes": 6374533,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-20T07:41",
+   "cta_keyword": "MONEY",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_WEALTH11/02_THE-SECRET-CREDIT-CARD-REPORTING-DATE_58s.mp4",
@@ -11428,7 +11432,11 @@
    "hook": "The only 3 revolving lines of credit",
    "bytes": 14092669,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-20T10:57",
+   "cta_keyword": "TRAINING",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   }
  ]
 }
