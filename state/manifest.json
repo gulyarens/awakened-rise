@@ -11217,7 +11217,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "scheduled_at": "2026-12-16T20:33",
    "cta_keyword": "SUCCESS",
@@ -11231,8 +11231,8 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau explains the mastermind principle: when two or more people align on the exact same goal, their output multiplies exponentially.\n\nHe uses the classic illustration of draft horses: one horse can pull 100 pounds, but two horses working in harmony can pull 300 pounds. When you work with someone who shares your exact target, you pull far more than double the weight.\n\nHave you ever found a true mastermind partner for your business goals?\n\n#kevintrudeau #mindset #mastermind #wealthmindset #successhabits #business",
    "posted_at": "2026-12-16T20:37",
-   "tiktok_retry": true,
-   "tiktok_held": true
+   "tiktok_buffer_at": "2026-12-17T02:35",
+   "tiktok_done": true
   },
   {
    "file": "KT_MINDSET3/02_STOP-TRYING-TO-LIVE-A-BALANCED-LIFE_56s.mp4",
