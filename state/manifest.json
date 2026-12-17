@@ -11211,12 +11211,28 @@
    "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau explains the mastermind principle: when two or more people align on the exact same goal, their output multiplies exponentially.\n\nHe uses the classic illustration of draft horses: one horse can pull 100 pounds, but two horses working in harmony can pull 300 pounds. When you work with someone who shares your exact target, you pull far more than double the weight.\n\nHave you ever found a true mastermind partner for your business goals?\n\n#kevintrudeau #mindset #mastermind #wealthmindset #successhabits #business",
    "hook": "Do you know why two people win together",
    "bytes": 37395561,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+   },
    "scheduled_at": "2026-12-16T20:33",
    "cta_keyword": "SUCCESS",
    "cta_variant": 3,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/2723462254764469/",
+    "instagram": "https://www.instagram.com/reel/DhCAvGpgeJv/",
+    "youtube": "https://youtube.com/shorts/22ywYqY1qF4"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau explains the mastermind principle: when two or more people align on the exact same goal, their output multiplies exponentially.\n\nHe uses the classic illustration of draft horses: one horse can pull 100 pounds, but two horses working in harmony can pull 300 pounds. When you work with someone who shares your exact target, you pull far more than double the weight.\n\nHave you ever found a true mastermind partner for your business goals?\n\n#kevintrudeau #mindset #mastermind #wealthmindset #successhabits #business",
+   "posted_at": "2026-12-16T20:37",
+   "tiktok_retry": true,
+   "tiktok_held": true
   },
   {
    "file": "KT_MINDSET3/02_STOP-TRYING-TO-LIVE-A-BALANCED-LIFE_56s.mp4",
