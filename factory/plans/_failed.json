@@ -1691,6 +1691,60 @@
     "LIVING ON YOUR CARD?",
     "THE RICH PAID IN FULL."
    ]
+  },
+  "ep_v72tj4g/THE-NORWEGIAN-CRUISE-PRIVATE-CLUB": {
+   "plan": "ep_v72tj4g",
+   "source": "v72tj4g.mp4",
+   "brand": "KT_WEALTH12",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_THE-NORWEGIAN-CRUISE-PRIVATE-CLUB_48s.mp4` - two subjects together: \"I they\""
+   ],
+   "slug": "THE-NORWEGIAN-CRUISE-PRIVATE-CLUB",
+   "in": 4644.56,
+   "out": 4697.2,
+   "start_words": "I have a few",
+   "end_words": "ship for the week.",
+   "hook": [
+    "The only 3",
+    "thousand people on ship"
+   ]
+  },
+  "ep_v7d2lxy/PUPPET-ON-A-STRING": {
+   "plan": "ep_v7d2lxy",
+   "source": "v7d2lxy.mp4",
+   "brand": "KT_REACTIVE",
+   "tries": 1,
+   "why": [
+    "FAIL 01_PUPPET-ON-A-STRING_55s.mp4: [FAIL] 01_PUPPET-ON-A-STRING_55s.mp4                          21 captions vs the sound  median +0.00s  worst-10% 0.53s  | words captioned 100%"
+   ],
+   "slug": "PUPPET-ON-A-STRING",
+   "in": 83.76,
+   "out": 141.12,
+   "start_words": "If somebody does something and",
+   "end_words": "man, you are in control.",
+   "hook": [
+    "EASILY TRIGGERED?",
+    "YOU'RE THEIR PUPPET."
+   ]
+  },
+  "ep_v7ens12_p5/STOP-BEING-A-STYOP": {
+   "plan": "ep_v7ens12_p5",
+   "source": "v7ens12.mp4",
+   "brand": "KT_YOUR3",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_STOP-BEING-A-STYOP_47s.mp4` - opens mid-sentence on \"will stop being\"; ends mid-thought on \"ha\""
+   ],
+   "slug": "STOP-BEING-A-STYOP",
+   "in": 769.28,
+   "out": 817.68,
+   "start_words": "Stop being a STYOP.",
+   "end_words": "you got suckered into that.",
+   "hook": [
+    "Stop being",
+    "a STYOP"
+   ]
   }
  },
  "attempts": {
@@ -1704,6 +1758,6 @@
   "ep_v73yyiw_p4": 2,
   "ep_v67ions_r3": 2,
   "ep_v6oq1ll_r2": 2,
-  "ep_v7d2lxy": 1
+  "ep_v7d2lxy": 2
  }
 }
