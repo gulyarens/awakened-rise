@@ -1547,6 +1547,42 @@
     "Never tell anyone",
     "your goals and dreams"
    ]
+  },
+  "ep_v759ffq/THE-900-SQUARE-FOOT-APARTMENT-MANSION": {
+   "plan": "ep_v759ffq",
+   "source": "v759ffq.mp4",
+   "brand": "KT_WEALTH10",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-900-SQUARE-FOOT-APARTMENT-MANSION_76s.mp4: ends off the planned words: plan ends 'anything else. So that's the', clip ends 'or the bentley or anything else'"
+   ],
+   "slug": "THE-900-SQUARE-FOOT-APARTMENT-MANSION",
+   "in": 264.88,
+   "out": 351.52,
+   "start_words": "When I was in a",
+   "end_words": "anything else. So that's the",
+   "hook": [
+    "The rich",
+    "lived in mansions"
+   ]
+  },
+  "ep_v79sijs_p2/THE-TRUTH-ABOUT-CREDIT-CARDS": {
+   "plan": "ep_v79sijs_p2",
+   "source": "v79sijs.mp4",
+   "brand": "KT_WEALTH11",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-TRUTH-ABOUT-CREDIT-CARDS_69s.mp4: ends off the planned words: plan ends 'best scam going. The', clip ends 'this was the best scam going'"
+   ],
+   "slug": "THE-TRUTH-ABOUT-CREDIT-CARDS",
+   "in": 278.32,
+   "out": 352.16,
+   "start_words": "Then credit cards magically appeared.",
+   "end_words": "best scam going. The",
+   "hook": [
+    "The rich never pay",
+    "for this in cash"
+   ]
   }
  },
  "attempts": {
