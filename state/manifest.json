@@ -11544,7 +11544,11 @@
    "hook": "\"I'M TOO OLD NOW\" HE WAS BROKE AT 52.",
    "bytes": 20848002,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-21T07:24",
+   "cta_keyword": "MONEY",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   }
  ]
 }
