@@ -1583,6 +1583,114 @@
     "The rich never pay",
     "for this in cash"
    ]
+  },
+  "ep_v75wjxi/MONEY-DOESNT-GROW-ON-TREES": {
+   "plan": "ep_v75wjxi",
+   "source": "v75wjxi.mp4",
+   "brand": "KT_MATH",
+   "tries": 1,
+   "why": [
+    "FAIL 01_MONEY-DOESNT-GROW-ON-TREES_74s.mp4: [FAIL] 01_MONEY-DOESNT-GROW-ON-TREES_74s.mp4                  24 captions vs the sound  median -0.00s  worst-10% 0.55s  | words captioned 100%"
+   ],
+   "slug": "MONEY-DOESNT-GROW-ON-TREES",
+   "in": 496.6,
+   "out": 576.56,
+   "start_words": "If you come from a wealthy",
+   "end_words": "You don't deserve money.",
+   "hook": [
+    "GREW UP WITHOUT MONEY?",
+    "YOU INHERITED A BLOCK."
+   ]
+  },
+  "ep_v75wjxi/EIGHT-WORDS-CANCEL-CANCEL": {
+   "plan": "ep_v75wjxi",
+   "source": "v75wjxi.mp4",
+   "brand": "KT_MATH",
+   "tries": 1,
+   "why": [
+    "FAIL 01_EIGHT-WORDS-CANCEL-CANCEL_67s.mp4: [FAIL] 01_EIGHT-WORDS-CANCEL-CANCEL_67s.mp4                   29 captions vs the sound  median +0.00s  worst-10% 0.59s  | words captioned 98%"
+   ],
+   "slug": "EIGHT-WORDS-CANCEL-CANCEL",
+   "in": 930.68,
+   "out": 1000.2,
+   "start_words": "I do a one-on-one.",
+   "end_words": "replace it with a good habit.",
+   "hook": [
+    "TALKING YOURSELF DOWN?",
+    "YOU CAN CANCEL IT."
+   ]
+  },
+  "ep_v75wjxi/LOVE-YOUR-LIFE-FIRST": {
+   "plan": "ep_v75wjxi",
+   "source": "v75wjxi.mp4",
+   "brand": "KT_MATH",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `02_LOVE-YOUR-LIFE-FIRST_90s.mp4` - sentence starts with no stop: \"applauding) When\"; stray full stop: \"chauffeur. it's\"; stray full stop: \"life. what\""
+   ],
+   "slug": "LOVE-YOUR-LIFE-FIRST",
+   "in": 1178.44,
+   "out": 1272.76,
+   "start_words": "What type of life do you want?",
+   "end_words": "You feel the same way.",
+   "hook": [
+    "HAPPY ONLY WHEN RICH?",
+    "LOVE YOUR LIFE FIRST."
+   ]
+  },
+  "ep_v787nba/GO-AS-FAR-AS-YOU-CAN-SEE": {
+   "plan": "ep_v787nba",
+   "source": "v787nba.mp4",
+   "brand": "KT_DHARMA",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_GO-AS-FAR-AS-YOU-CAN-SEE_91s.mp4` - stray full stop: \"step. a\""
+   ],
+   "slug": "GO-AS-FAR-AS-YOU-CAN-SEE",
+   "in": 399.28,
+   "out": 495.6,
+   "start_words": "The key to life is simply this.",
+   "end_words": "You need to start moving now.",
+   "hook": [
+    "NO MASTER PLAN?",
+    "GO AS FAR AS YOU SEE."
+   ]
+  },
+  "ep_v79sijs_p2_r2/THE-TRUTH-ABOUT-CREDIT-CARDS": {
+   "plan": "ep_v79sijs_p2_r2",
+   "source": "v79sijs.mp4",
+   "brand": "KT_WEALTH11R2",
+   "tries": 2,
+   "why": [
+    "NOT QUEUED** `01_THE-TRUTH-ABOUT-CREDIT-CARDS_66s.mp4` - stray full stop: \"on. let's\"; stray full stop: \"sluggish. involved.\""
+   ],
+   "slug": "THE-TRUTH-ABOUT-CREDIT-CARDS",
+   "in": 278.32,
+   "out": 344.48,
+   "start_words": "Then credit cards magically appeared.",
+   "end_words": "this was the best scam going.",
+   "hook": [
+    "YOUR CARD MAXED OUT?",
+    "IT WAS BUILT THAT WAY."
+   ]
+  },
+  "ep_v79sijs_r2/CHARGE-CARD-VS-CREDIT-CARD": {
+   "plan": "ep_v79sijs_r2",
+   "source": "v79sijs.mp4",
+   "brand": "KT_DEBTTRAPR2",
+   "tries": 2,
+   "why": [
+    "NOT QUEUED** `01_CHARGE-CARD-VS-CREDIT-CARD_147s.mp4` - ends mid-thought on \"month\"; sentence starts with no stop: \"$3,000 And\"; sentence starts with no stop: \"account And\""
+   ],
+   "slug": "CHARGE-CARD-VS-CREDIT-CARD",
+   "in": 87.92,
+   "out": 234.8,
+   "start_words": "Nobody had a credit card.",
+   "end_words": "usually within a week to a month.",
+   "hook": [
+    "LIVING ON YOUR CARD?",
+    "THE RICH PAID IN FULL."
+   ]
   }
  },
  "attempts": {
@@ -1595,6 +1703,7 @@
   "ep_v7bqmls": 2,
   "ep_v73yyiw_p4": 2,
   "ep_v67ions_r3": 2,
-  "ep_v6oq1ll_r2": 2
+  "ep_v6oq1ll_r2": 2,
+  "ep_v7d2lxy": 1
  }
 }
