@@ -692,7 +692,11 @@
      "ROWLING WROTE POTTER."
     ],
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "17925349557242582"
+    "id": "17925349557242582",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__KT_COMEBACK__LIVING-OUT-OF-HER-CAR__V2.mp4",
@@ -701,7 +705,11 @@
      "HER BIGGEST BOOK."
     ],
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18134683006865856"
+    "id": "18134683006865856",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__KT_COMEBACK__LIVING-OUT-OF-HER-CAR__V3.mp4",
@@ -710,7 +718,11 @@
      "SHE STARTED THERE."
     ],
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18101092982665740"
+    "id": "18101092982665740",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__KT_COMEBACK__LIVING-OUT-OF-HER-CAR__V4.mp4",
@@ -719,7 +731,11 @@
      "THEN SHE WROTE POTTER."
     ],
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18589794454077977"
+    "id": "18589794454077977",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__KT_COMEBACK__LIVING-OUT-OF-HER-CAR__V5.mp4",
@@ -752,7 +768,31 @@
     "tries": 3
    }
   ],
-  "posted": "2026-12-15T13:27"
+  "posted": "2026-12-15T13:27",
+  "winner": {
+   "hook": [
+    "BROKE AND DIVORCED?",
+    "ROWLING WROTE POTTER."
+   ],
+   "views": 0,
+   "shares": 0,
+   "reach": 0,
+   "others": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  "scored": "2026-12-17T13:35"
  },
  "KT_SWAP__I-CANT-AFFORD-THAT": {
   "clip": "KT_SWAP/01_I-CANT-AFFORD-THAT_64s.mp4",
