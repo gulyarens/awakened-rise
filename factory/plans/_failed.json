@@ -1745,6 +1745,170 @@
     "Stop being",
     "a STYOP"
    ]
+  },
+  "ep_v6qunfi/LAND-NOT-HAMBURGERS": {
+   "plan": "ep_v6qunfi",
+   "source": "v6qunfi.mp4",
+   "brand": "KT_FOUNDER",
+   "tries": 1,
+   "why": [
+    "FAIL 02_LAND-NOT-HAMBURGERS_78s.mp4: [FAIL] 02_LAND-NOT-HAMBURGERS_78s.mp4                         25 captions vs the sound  median -0.00s  worst-10% 0.51s  | words captioned 99%"
+   ],
+   "slug": "LAND-NOT-HAMBURGERS",
+   "in": 2162.0,
+   "out": 2241.0,
+   "start_words": "Some people don't know this part",
+   "end_words": "not the hamburger business.",
+   "hook": [
+    "FACING FORECLOSURE?",
+    "LAND MADE HIM RICH."
+   ]
+  },
+  "ep_v6qunfi/NINE-TO-FIVE-WEEKENDS-OFF": {
+   "plan": "ep_v6qunfi",
+   "source": "v6qunfi.mp4",
+   "brand": "KT_FOUNDER",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_NINE-TO-FIVE-WEEKENDS-OFF_84s.mp4` - stray full stop: \"about. to\"; stray full stop: \"fun. was\"; stray full stop: \"night. together\""
+   ],
+   "slug": "NINE-TO-FIVE-WEEKENDS-OFF",
+   "in": 1897.0,
+   "out": 1981.0,
+   "start_words": "Working nine to five, that's what",
+   "end_words": "other people are not willing to do.",
+   "hook": [
+    "9 TO 5, WEEKENDS OFF?",
+    "YOUR DREAM NEEDS MORE."
+   ]
+  },
+  "ep_v6qunfi/10000-TRIES-NOT-FAILURES": {
+   "plan": "ep_v6qunfi",
+   "source": "v6qunfi.mp4",
+   "brand": "KT_FOUNDER",
+   "tries": 1,
+   "why": [
+    "note KT_FOUNDER/10000-TRIES-NOT-FAILURES: end snapped 639.23 -> 637.80s (after 'impossible until it's done.')",
+    "note KT_FOUNDER/10000-TRIES-NOT-FAILURES: ending kept on the planner's words 'impossible until it's done.' (cuts mid-sentence)",
+    "WARP 01_10000-TRIES-NOT-FAILURES_90s.mp4: NOT-FAILURES_90s.mp4                    31 captions vs the sound  median +0.04s  worst-10% 0.87s  | words captioned 100% - re-timing each caption once"
+   ],
+   "slug": "10000-TRIES-NOT-FAILURES",
+   "in": 548.0,
+   "out": 638.0,
+   "start_words": "Never confuse a single defeat",
+   "end_words": "impossible until it's done.",
+   "hook": [
+    "FAILED TOO MANY TIMES?",
+    "HE TRIED 10,000 TIMES."
+   ]
+  },
+  "ep_v6t23wt/THE-RICH-LIVE-BELOW-THEIR-MEANS": {
+   "plan": "ep_v6t23wt",
+   "source": "v6t23wt.mp4",
+   "brand": "KT_MEANS",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_THE-RICH-LIVE-BELOW-THEIR-MEANS_162s.mp4` - stray full stop: \"much. live\""
+   ],
+   "slug": "THE-RICH-LIVE-BELOW-THEIR-MEANS",
+   "in": 84.28,
+   "out": 253.76,
+   "start_words": "What most people do is",
+   "end_words": "afford it. Start saving.",
+   "hook": [
+    "SPENDING ALL YOU EARN?",
+    "THE RICH LIVE BELOW."
+   ]
+  },
+  "ep_v6t23wt/TWENTY-SUBSCRIPTIONS-YOU-FORGOT": {
+   "plan": "ep_v6t23wt",
+   "source": "v6t23wt.mp4",
+   "brand": "KT_MEANS",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `02_TWENTY-SUBSCRIPTIONS-YOU-FORGOT_60s.mp4` - sentence starts with no stop: \"charge They\"; sentence starts with no stop: \"charges We\"; sentence starts with no stop: \"here And\""
+   ],
+   "slug": "TWENTY-SUBSCRIPTIONS-YOU-FORGOT",
+   "in": 622.8,
+   "out": 689.8,
+   "start_words": "Another example, I take people",
+   "end_words": "thousands of dollars in savings a year.",
+   "hook": [
+    "$29 HERE, $35 THERE?",
+    "IT'S THOUSANDS A YEAR."
+   ]
+  },
+  "ep_v6t23wt/THE-RICH-BUY-THE-CAR-USED": {
+   "plan": "ep_v6t23wt",
+   "source": "v6t23wt.mp4",
+   "brand": "KT_MEANS",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-RICH-BUY-THE-CAR-USED_120s.mp4: [FAIL] 01_THE-RICH-BUY-THE-CAR-USED_120s.mp4                  41 captions vs the sound  median +0.00s  worst-10% 0.83s  | words captioned 100%"
+   ],
+   "slug": "THE-RICH-BUY-THE-CAR-USED",
+   "in": 889.64,
+   "out": 1017.08,
+   "start_words": "Buying a new car is the big lie",
+   "end_words": "not depreciating assets.",
+   "hook": [
+    "BOUGHT A NEW CAR?",
+    "THE RICH BUY IT USED."
+   ]
+  },
+  "ep_v6t23wt/THE-RICH-BUY-THE-HOME-IN-CASH": {
+   "plan": "ep_v6t23wt",
+   "source": "v6t23wt.mp4",
+   "brand": "KT_MEANS",
+   "tries": 1,
+   "why": [
+    "FAIL 02_THE-RICH-BUY-THE-HOME-IN-CASH_164s.mp4: [FAIL] 02_THE-RICH-BUY-THE-HOME-IN-CASH_164s.mp4              50 captions vs the sound  median -0.00s  worst-10% 0.57s  | words captioned 99%"
+   ],
+   "slug": "THE-RICH-BUY-THE-HOME-IN-CASH",
+   "in": 1142.52,
+   "out": 1316.64,
+   "start_words": "What rich people do, and if",
+   "end_words": "That's how the wealthy buy real estate.",
+   "hook": [
+    "STUCK WITH A MORTGAGE?",
+    "THE RICH PAY CASH."
+   ]
+  },
+  "ep_v6t23wt/YOUR-HOUSE-IS-TOO-BIG": {
+   "plan": "ep_v6t23wt",
+   "source": "v6t23wt.mp4",
+   "brand": "KT_MEANS",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_YOUR-HOUSE-IS-TOO-BIG_114s.mp4` - stray full stop: \"Joneses. gratification.\"; stray full stop: \"bathroom. normal\""
+   ],
+   "slug": "YOUR-HOUSE-IS-TOO-BIG",
+   "in": 1322.92,
+   "out": 1448.32,
+   "start_words": "When you buy a house,",
+   "end_words": "Practice delayed gratification.",
+   "hook": [
+    "\"PRICES ARE TOO HIGH\"",
+    "YOUR HOUSE IS TOO BIG."
+   ]
+  },
+  "ep_v6t23wt/DO-WHAT-YOU-LOVE-IS-HALF-TRUE": {
+   "plan": "ep_v6t23wt",
+   "source": "v6t23wt.mp4",
+   "brand": "KT_MEANS",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `02_DO-WHAT-YOU-LOVE-IS-HALF-TRUE_160s.mp4` - ends mid-thought on \"business\"; phrase scrambled around \"good at really good\"; sentence starts with no stop: \"broke So\""
+   ],
+   "slug": "DO-WHAT-YOU-LOVE-IS-HALF-TRUE",
+   "in": 1567.0,
+   "out": 1728.92,
+   "start_words": "I knew a friend of mine",
+   "end_words": "then you can turn it into a business.",
+   "hook": [
+    "\"FOLLOW YOUR PASSION\"",
+    "IT CAN KEEP YOU BROKE."
+   ]
   }
  },
  "attempts": {
@@ -1758,6 +1922,7 @@
   "ep_v73yyiw_p4": 2,
   "ep_v67ions_r3": 2,
   "ep_v6oq1ll_r2": 2,
-  "ep_v7d2lxy": 2
+  "ep_v7d2lxy": 2,
+  "ep_v6q8y3o": 1
  }
 }
