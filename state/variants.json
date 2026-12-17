@@ -804,7 +804,11 @@
      "KEVIN NAMES IT."
     ],
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18141110488659172"
+    "id": "18141110488659172",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__KT_SWAP__I-CANT-AFFORD-THAT__V2.mp4",
@@ -867,7 +871,18 @@
     "tries": 3
    }
   ],
-  "posted": "2026-12-15T17:09"
+  "posted": "2026-12-15T17:09",
+  "winner": {
+   "hook": [
+    "ONE PHRASE STAYS BROKE",
+    "KEVIN NAMES IT."
+   ],
+   "views": 0,
+   "shares": 0,
+   "reach": 0,
+   "others": []
+  },
+  "scored": "2026-12-17T17:17"
  },
  "KT_COMEBACK__REACT-VS-RESPOND": {
   "clip": "KT_COMEBACK/01_REACT-VS-RESPOND_131s.mp4",
