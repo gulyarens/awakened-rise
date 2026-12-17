@@ -11239,12 +11239,28 @@
    "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau explains why trying to maintain a balanced lifestyle in your early years guarantees failure. Superstars and top athletes do not take weekends off when building their foundation.\n\nThey work 7 days a week, 10 to 12 hours a day with complete singleness of purpose. They develop a magnificent obsession until they win.\n\nWhat area of your life are you willing to focus on completely?\n\n#kevintrudeau #mindset #successhabits #focus #obsession #wealth",
    "hook": "Stop trying to live a balanced life",
    "bytes": 17130271,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+   },
    "scheduled_at": "2026-12-17T11:54",
    "cta_keyword": "SUCCESS",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/2176993589579074/",
+    "instagram": "https://www.instagram.com/reel/DhDp71GwGD1/",
+    "youtube": "https://youtube.com/shorts/nnUR264U8wc"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau explains why trying to maintain a balanced lifestyle in your early years guarantees failure. Superstars and top athletes do not take weekends off when building their foundation.\n\nThey work 7 days a week, 10 to 12 hours a day with complete singleness of purpose. They develop a magnificent obsession until they win.\n\nWhat area of your life are you willing to focus on completely?\n\n#kevintrudeau #mindset #successhabits #focus #obsession #wealth",
+   "posted_at": "2026-12-17T11:56",
+   "tiktok_retry": true,
+   "tiktok_held": true
   },
   {
    "file": "KT_MINDSET3/02_THOMAS-EDISON-NEVER-WENT-TO-BED_54s.mp4",
