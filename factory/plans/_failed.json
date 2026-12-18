@@ -2035,6 +2035,78 @@
     "Stop being",
     "a STYOP"
    ]
+  },
+  "ep_v6mpcxl/WON-BY-A-NOSE-PAID-50X": {
+   "plan": "ep_v6mpcxl",
+   "source": "v6mpcxl.mp4",
+   "brand": "KT_EDGE",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_WON-BY-A-NOSE-PAID-50X_75s.mp4` - sentence starts with no stop: \"finish And\"; stray full stop: \"money. by\"; stray full stop: \"second. win\""
+   ],
+   "slug": "WON-BY-A-NOSE-PAID-50X",
+   "in": 1320.96,
+   "out": 1399.68,
+   "start_words": "Think about this if you",
+   "end_words": "didn't win by 50 times more.",
+   "hook": [
+    "FEEL YOU'RE BEHIND?",
+    "A NOSE WINS 50X MORE."
+   ]
+  },
+  "ep_v6y4es4/HE-STAYS-MENTALLY-BROKE": {
+   "plan": "ep_v6y4es4",
+   "source": "v6y4es4.mp4",
+   "brand": "KT_UNCENSORED",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_HE-STAYS-MENTALLY-BROKE_65s.mp4` - ends mid-thought on \"we got\"; sentence starts with no stop: \"mansions You\"; sentence starts with no stop: \"yet So\""
+   ],
+   "slug": "HE-STAYS-MENTALLY-BROKE",
+   "in": 890.88,
+   "out": 961.04,
+   "start_words": "I was with a guy",
+   "end_words": "let's enjoy what we got.",
+   "hook": [
+    "LOST YOUR DRIVE?",
+    "HE PRETENDS HE'S BROKE"
+   ]
+  },
+  "ep_v6y4es4/THE-25-MILLION-YACHT-TOUR": {
+   "plan": "ep_v6y4es4",
+   "source": "v6y4es4.mp4",
+   "brand": "KT_UNCENSORED",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_THE-25-MILLION-YACHT-TOUR_65s.mp4` - ends mid-thought on \"the money\"; sentence starts with no stop: \"money Because\"; sentence starts with no stop: \"now We\""
+   ],
+   "slug": "THE-25-MILLION-YACHT-TOUR",
+   "in": 2515.28,
+   "out": 2587.52,
+   "start_words": "I was with a friend",
+   "end_words": "They'll never have the money.",
+   "hook": [
+    "TOO BROKE TO DREAM?",
+    "THE MONEY COMES AFTER."
+   ]
+  },
+  "ep_v6y4es4/YOU-WIN-OR-YOU-LEARN": {
+   "plan": "ep_v6y4es4",
+   "source": "v6y4es4.mp4",
+   "brand": "KT_UNCENSORED",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `02_YOU-WIN-OR-YOU-LEARN_56s.mp4` - ends mid-thought on \"perfectly okay\"; sentence starts with no stop: \"fine And\"; sentence starts with no stop: \"it This\""
+   ],
+   "slug": "YOU-WIN-OR-YOU-LEARN",
+   "in": 3266.32,
+   "out": 3325.36,
+   "start_words": "Most people are so concerned",
+   "end_words": "that's perfectly okay.",
+   "hook": [
+    "FEAR THE WRONG CHOICE?",
+    "YOU WIN OR YOU LEARN."
+   ]
   }
  },
  "attempts": {
@@ -2051,6 +2123,8 @@
   "ep_v7d2lxy": 2,
   "ep_v6q8y3o": 2,
   "ep_v73yyiw_p6": 2,
-  "ep_v79sijs_p3": 2
+  "ep_v79sijs_p3": 2,
+  "ep_v6rjcpv": 1,
+  "ep_v79sijs_r3": 1
  }
 }
