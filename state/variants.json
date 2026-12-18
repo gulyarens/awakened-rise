@@ -981,7 +981,11 @@
      "NOW THEY RUN MILLIONS."
     ],
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18417369202089703"
+    "id": "18417369202089703",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__KT_ROOM__ALTMAN-BROTHERS-CLUB-SODA__V2.mp4",
@@ -1044,7 +1048,18 @@
     "tries": 3
    }
   ],
-  "posted": "2026-12-16T02:41"
+  "posted": "2026-12-16T02:41",
+  "winner": {
+   "hook": [
+    "TWO BROKE BROTHERS?",
+    "NOW THEY RUN MILLIONS."
+   ],
+   "views": 0,
+   "shares": 0,
+   "reach": 0,
+   "others": []
+  },
+  "scored": "2026-12-18T02:58"
  },
  "KT_COMEBACK__LAUGH-NOW-NOT-LATER": {
   "clip": "KT_COMEBACK/02_LAUGH-NOW-NOT-LATER_63s.mp4",
