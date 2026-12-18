@@ -1909,6 +1909,78 @@
     "\"FOLLOW YOUR PASSION\"",
     "IT CAN KEEP YOU BROKE."
    ]
+  },
+  "ep_v6q4znk/THE-16-HOUR-WORK-DAY-MYTH": {
+   "plan": "ep_v6q4znk",
+   "source": "v6q4znk.mp4",
+   "brand": "KT_MILLIONAIRE",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-16-HOUR-WORK-DAY-MYTH_49s.mp4: [FAIL] 01_THE-16-HOUR-WORK-DAY-MYTH_49s.mp4                   12 captions vs the sound  median -0.00s  worst-10% 0.59s  | words captioned 100%"
+   ],
+   "slug": "THE-16-HOUR-WORK-DAY-MYTH",
+   "in": 231.04,
+   "out": 275.28,
+   "start_words": "It is called work. They",
+   "end_words": "want to live a balanced",
+   "hook": [
+    "The only 3 people who",
+    "work 16 hours daily"
+   ]
+  },
+  "ep_v6q4znk/RICH-PEOPLE-BUY-APPRECIATING-ASSETS": {
+   "plan": "ep_v6q4znk",
+   "source": "v6q4znk.mp4",
+   "brand": "KT_MILLIONAIRE",
+   "tries": 1,
+   "why": [
+    "FAIL 02_RICH-PEOPLE-BUY-APPRECIATING-ASSETS_49s.mp4: [FAIL] 02_RICH-PEOPLE-BUY-APPRECIATING-ASSETS_49s.mp4         20 captions vs the sound  median -0.03s  worst-10% 0.76s  | words captioned 99%"
+   ],
+   "slug": "RICH-PEOPLE-BUY-APPRECIATING-ASSETS",
+   "in": 2151.2,
+   "out": 2206.08,
+   "start_words": "Rich people spend money on",
+   "end_words": "something that's going to depreciate.",
+   "hook": [
+    "The rich never pay",
+    "for this in cash"
+   ]
+  },
+  "ep_v6q8y3o/ANOTHER-TRAIN-IS-COMING": {
+   "plan": "ep_v6q8y3o",
+   "source": "v6q8y3o.mp4",
+   "brand": "KT_RENEWABLE",
+   "tries": 1,
+   "why": [
+    "FAIL 01_ANOTHER-TRAIN-IS-COMING_136s.mp4: [FAIL] 01_ANOTHER-TRAIN-IS-COMING_136s.mp4                    40 captions vs the sound  median -0.00s  worst-10% 0.58s  | words captioned 100%"
+   ],
+   "slug": "ANOTHER-TRAIN-IS-COMING",
+   "in": 28.96,
+   "out": 172.8,
+   "start_words": "A broke person thinks that",
+   "end_words": "You can create money.",
+   "hook": [
+    "\"I MISSED MY CHANCE\"",
+    "YOUR NEXT ONE IS NEAR."
+   ]
+  },
+  "ep_v6q8y3o/THEY-TOOK-IT-HE-DREW-MICKEY": {
+   "plan": "ep_v6q8y3o",
+   "source": "v6q8y3o.mp4",
+   "brand": "KT_RENEWABLE",
+   "tries": 1,
+   "why": [
+    "FAIL 02_THEY-TOOK-IT-HE-DREW-MICKEY_154s.mp4: [FAIL] 02_THEY-TOOK-IT-HE-DREW-MICKEY_154s.mp4                40 captions vs the sound  median -0.00s  worst-10% 0.55s  | words captioned 100%"
+   ],
+   "slug": "THEY-TOOK-IT-HE-DREW-MICKEY",
+   "in": 164.64,
+   "out": 326.96,
+   "start_words": "Walt Disney was a cartoonist",
+   "end_words": "your ability to create.",
+   "hook": [
+    "LOST WHAT YOU BUILT?",
+    "HE DREW MICKEY NEXT."
+   ]
   }
  },
  "attempts": {
@@ -1923,6 +1995,8 @@
   "ep_v67ions_r3": 2,
   "ep_v6oq1ll_r2": 2,
   "ep_v7d2lxy": 2,
-  "ep_v6q8y3o": 1
+  "ep_v6q8y3o": 2,
+  "ep_v73yyiw_p6": 1,
+  "ep_v79sijs_p3": 1
  }
 }
