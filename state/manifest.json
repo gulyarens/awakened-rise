@@ -11397,7 +11397,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "scheduled_at": "2026-12-18T08:08",
    "cta_keyword": "SUCCESS",
@@ -11411,8 +11411,8 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau explains that people constantly misquote Napoleon Hill's classic Think and Grow Rich. Most gurus claim you can achieve anything you dream, but Hill's original text included three crucial words: within reason.\n\nBelief requires 100% certainty that your target is achievable. If you cannot reach total confidence, the goal fails. Dreaming big is essential, but you must map out your next logical step instead of living in a fantasy.\n\nAre you setting realistic steps for your biggest goals?\n\n#kevintrudeau #mindset #napoleonhill #thinkandgrowrich #successhabits #manifestation",
    "posted_at": "2026-12-18T08:21",
-   "tiktok_retry": true,
-   "tiktok_held": true
+   "tiktok_buffer_at": "2026-12-18T13:40",
+   "tiktok_done": true
   },
   {
    "file": "KT_WEALTH8/01_THE-50000-ALPS-SEMINAR-SECRET_49s.mp4",
