@@ -2107,6 +2107,78 @@
     "FEAR THE WRONG CHOICE?",
     "YOU WIN OR YOU LEARN."
    ]
+  },
+  "ep_v6rjcpv/READ-HOW-THEY-GOT-RICH": {
+   "plan": "ep_v6rjcpv",
+   "source": "v6rjcpv.mp4",
+   "brand": "KT_READER",
+   "tries": 1,
+   "why": [
+    "FAIL 01_READ-HOW-THEY-GOT-RICH_96s.mp4: [FAIL] 01_READ-HOW-THEY-GOT-RICH_96s.mp4                      27 captions vs the sound  median +0.00s  worst-10% 0.58s  | words captioned 100%"
+   ],
+   "slug": "READ-HOW-THEY-GOT-RICH",
+   "in": 1981.0,
+   "out": 2075.96,
+   "start_words": "If you want to increase",
+   "end_words": "to stimulate the hippocampus.",
+   "hook": [
+    "STOPPED READING BOOKS?",
+    "READ HOW THEY GOT RICH"
+   ]
+  },
+  "ep_v6zos3k/THE-TEN-THOUSAND-BITCOIN-PIZZA-DEAL": {
+   "plan": "ep_v6zos3k",
+   "source": "v6zos3k.mp4",
+   "brand": "KT_CRYPTOCURREN",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_THE-TEN-THOUSAND-BITCOIN-PIZZA-DEAL_69s.mp4` - ends mid-thought on \"guess who bought\"; stray full stop: \"$41. you\"; stray full stop: \"calls. about\""
+   ],
+   "slug": "THE-TEN-THOUSAND-BITCOIN-PIZZA-DEAL",
+   "in": 257.52,
+   "out": 334.64,
+   "start_words": "In 2010, and I was",
+   "end_words": "Right. 1.3 billion. Well",
+   "hook": [
+    "The rich know about",
+    "this 1.3 billion deal"
+   ]
+  },
+  "ep_v6zos3k/THE-ONE-POINT-THREE-BILLION-DOLLAR-TECH-STOCK": {
+   "plan": "ep_v6zos3k",
+   "source": "v6zos3k.mp4",
+   "brand": "KT_CRYPTOCURREN",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `02_THE-ONE-POINT-THREE-BILLION-DOLLAR-TECH-STOCK_57s.mp4` - ends mid-thought on \"piling in\"; phrase scrambled around \"start who will start\"; sentence starts with no stop: \"file So\""
+   ],
+   "slug": "THE-ONE-POINT-THREE-BILLION-DOLLAR-TECH-STOCK",
+   "in": 1287.12,
+   "out": 1351.36,
+   "start_words": "Company has a technology that",
+   "end_words": "people will start piling in.",
+   "hook": [
+    "The rich make",
+    "1.3 billion on this"
+   ]
+  },
+  "ep_v79sijs_r3/CHARGE-CARD-VS-CREDIT-CARD": {
+   "plan": "ep_v79sijs_r3",
+   "source": "v79sijs.mp4",
+   "brand": "KT_DEBTTRAPR3",
+   "tries": 3,
+   "why": [
+    "FAIL 01_CHARGE-CARD-VS-CREDIT-CARD_58s.mp4: ends off the planned words: plan ends 'to people who had means.', clip ends 'was only given to people who'"
+   ],
+   "slug": "CHARGE-CARD-VS-CREDIT-CARD",
+   "in": 184.08,
+   "out": 242.4,
+   "start_words": "When you got your American Express",
+   "end_words": "to people who had means.",
+   "hook": [
+    "STUCK PAYING INTEREST?",
+    "THE RICH PAID NONE."
+   ]
   }
  },
  "attempts": {
@@ -2124,7 +2196,7 @@
   "ep_v6q8y3o": 2,
   "ep_v73yyiw_p6": 2,
   "ep_v79sijs_p3": 2,
-  "ep_v6rjcpv": 1,
-  "ep_v79sijs_r3": 1
+  "ep_v6rjcpv": 2,
+  "ep_v79sijs_r3": 2
  }
 }

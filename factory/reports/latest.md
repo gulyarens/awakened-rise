@@ -1,39 +1,7 @@
-## ep_v6epqd7: 1 of 1 clip(s) passed every gate
-
-
-## 2026-12-18 10:48
-  note KT_LETGO/HE-LOST-EVERY-MANSION: end snapped 2944.09 -> 2943.21s (after 'it doesn't affect you.')
-  note KT_LETGO/HE-LOST-EVERY-MANSION: ending kept on the planner's words 'it doesn't affect you.' (next line completes it)
-ep_v6epqd7__s0 (KT_LETGO): 1 of 1 passed pre-render gates
-
-RENDER ep_v6epqd7__s0
-  PASS 01_HE-LOST-EVERY-MANSION_70s.mp4  01_HE-LOST-EVERY-MANSION_70s.mp4                       23 captions vs the sound  median +0
-       FIRST 5s : In my particular life, I had acquired a lot of stuff. | LAST  8s : Because I'm not attached to it. When you have no attachment, when that thing leaves, it doesn't affect you.
-TEST MODE - passing clips NOT uploaded or queued: KT_LETGO
-  test clip kept in previews: TEST_KT_LETGO--01_HE-LOST-EVERY-MANSION_70s.mp4
-
-
-## ep_v6mpcxl: 1 of 1 clip(s) passed every gate
-
-
-## 2026-12-18 10:44
-  note KT_EDGE/WON-BY-A-NOSE-PAID-50X: end snapped 1399.99 -> 1400.52s (after 'didn't win by 50 times more.')
-  note KT_EDGE/WON-BY-A-NOSE-PAID-50X: ending kept on the planner's words 'didn't win by 50 times more.' (ends on 'that', next line completes it)
-ep_v6mpcxl__s0 (KT_EDGE): 1 of 1 passed pre-render gates
-
-RENDER ep_v6mpcxl__s0
-  PASS 01_WON-BY-A-NOSE-PAID-50X_75s.mp4  01_WON-BY-A-NOSE-PAID-50X_75s.mp4                      28 captions vs the sound  median +0
-       FIRST 5s : Think about this. If you want to get rich, | LAST  8s : It goes. But the winner gets 50 times more money. It didn't win by 50 times more. Think about that.
-TEST MODE - passing clips NOT uploaded or queued: KT_EDGE
-  test clip kept in previews: TEST_KT_EDGE--01_WON-BY-A-NOSE-PAID-50X_75s.mp4
-
-
-- **NOT QUEUED** `01_WON-BY-A-NOSE-PAID-50X_75s.mp4` - sentence starts with no stop: "finish And"; stray full stop: "money. by"; stray full stop: "second. win"
-
 ## ep_v6rjcpv: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-18 10:58
+## 2026-12-18 19:18
   note KT_READER/READ-HOW-THEY-GOT-RICH: end snapped 2076.15 -> 2076.86s (after 'to stimulate the hippocampus.')
   note KT_READER/READ-HOW-THEY-GOT-RICH: ending kept on the planner's words 'to stimulate the hippocampus.' (ends on 'more', next line completes it)
 ep_v6rjcpv__s0 (KT_READER): 1 of 1 passed pre-render gates
@@ -43,53 +11,50 @@ RENDER ep_v6rjcpv__s0
   FAIL 01_READ-HOW-THEY-GOT-RICH_96s.mp4: [FAIL] 01_READ-HOW-THEY-GOT-RICH_96s.mp4                      27 captions vs the sound  median +0.00s  worst-10% 0.58s  | words captioned 100%
 
 
-## ep_v6y4es4: 4 of 4 clip(s) passed every gate
+- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
+
+## ep_v6zos3k: 3 of 3 clip(s) passed every gate
 
 
-## 2026-12-18 11:06
-  note KT_UNCENSORED/HE-STAYS-MENTALLY-BROKE: end snapped 958.55 -> 958.01s (after 'let's enjoy what we got.')
-  note KT_UNCENSORED/HE-STAYS-MENTALLY-BROKE: ending kept on the planner's words 'let's enjoy what we got.' (ends on 'got')
-  note KT_UNCENSORED/SET-TARGETS-YOU-BEAT: end snapped 1161.97 -> 1161.25s (after 'You're not winning.')
-  note KT_UNCENSORED/SET-TARGETS-YOU-BEAT: ending kept on the planner's words 'You're not winning.' (cuts mid-sentence)
-ep_v6y4es4__s0 (KT_UNCENSORED): 2 of 2 passed pre-render gates
+## 2026-12-18 19:04
+  note KT_CRYPTOCURREN/THE-FOUR-BILLION-DOLLAR-CRYPTO-FORTUNE: end snapped 3102.11 -> 3101.94s (after 'if it wasn't for me')
+  note KT_CRYPTOCURREN/THE-FOUR-BILLION-DOLLAR-CRYPTO-FORTUNE: ending kept on the planner's words 'if it wasn't for me' (cuts mid-sentence)
+ep_v6zos3k__s1 (KT_CRYPTOCURREN): 1 of 1 passed pre-render gates
 
-RENDER ep_v6y4es4__s0
-  WARP 01_HE-STAYS-MENTALLY-BROKE_65s.mp4: TALLY-BROKE_65s.mp4                     16 captions vs the sound  median +0.05s  worst-10% 0.60s  | words captioned 100% - re-timing each caption once
-  PASS 01_HE-STAYS-MENTALLY-BROKE_65s.mp4  01_HE-STAYS-MENTALLY-BROKE_65s.mp4                     16 captions vs the sound  median -0
-       FIRST 5s : I was with a guy who was worth a couple billion dollars, and I said, "How do you keep motivated?" He says, "Real simple." | LAST  8s : And then you think about that, and you dream that. And then you release attachment to the outcome. Ah, if it never happens, then okay. Let's enjoy what we've go
-  PASS 02_SET-TARGETS-YOU-BEAT_67s.mp4  02_SET-TARGETS-YOU-BEAT_67s.mp4                        25 captions vs the sound  median +0
-       FIRST 5s : Number two, people set their targets wrong. You have to set your goals and targets | LAST  8s : We set our targets high. Shoot for the moon, and even if you miss, you'll still wind up amongst the stars. I go, "No, you're losing. You're not winning."
-TEST MODE - passing clips NOT uploaded or queued: KT_UNCENSORED
-  test clip kept in previews: TEST_KT_UNCENSORED--01_HE-STAYS-MENTALLY-BROKE_65s.mp4
-  test clip kept in previews: TEST_KT_UNCENSORED--02_SET-TARGETS-YOU-BEAT_67s.mp4
+RENDER ep_v6zos3k__s1
+  PASS 01_THE-FOUR-BILLION-DOLLAR-CRYPTO-FORTUNE_37s.mp4  01_THE-FOUR-BILLION-DOLLAR-CRYPTO-FORTUNE_37s.mp4      8 captions vs the sound  median +0.
+       FIRST 5s : I do believe in people, and if somebody is making 10, 20, 30, 40, 50,000 a month at the end of the year, | LAST  8s : Yeah, he goes, "Look, it was because of me." And he said it, not me. Iman didn't say it. He says, "He said if it wasn't for me."
+TEST MODE - passing clips NOT uploaded or queued: KT_CRYPTOCURREN
+  test clip kept in previews: TEST_KT_CRYPTOCURREN--01_THE-FOUR-BILLION-DOLLAR-CRYPTO-FORTUNE_37s.mp4
 
 
 
-## 2026-12-18 11:08
-  note KT_UNCENSORED/THE-25-MILLION-YACHT-TOUR: end snapped 2582.79 -> 2582.54s (after 'They'll never have the money.')
-  note KT_UNCENSORED/YOU-WIN-OR-YOU-LEARN: end snapped 3323.47 -> 3323.02s (after 'that's perfectly okay.')
-ep_v6y4es4__s1 (KT_UNCENSORED): 2 of 2 passed pre-render gates
+## 2026-12-18 19:19
+  note KT_CRYPTOCURREN/THE-TEN-THOUSAND-BITCOIN-PIZZA-DEAL: end snapped 330.97 -> 330.82s (after 'Right. 1.3 billion. Well')
+  note KT_CRYPTOCURREN/THE-TEN-THOUSAND-BITCOIN-PIZZA-DEAL: ending kept on the planner's words 'Right. 1.3 billion. Well' (cuts mid-sentence)
+  note KT_CRYPTOCURREN/THE-ONE-POINT-THREE-BILLION-DOLLAR-TECH-STOCK: end snapped 1347.63 -> 1347.34s (after 'people will start piling in.')
+  note KT_CRYPTOCURREN/THE-ONE-POINT-THREE-BILLION-DOLLAR-TECH-STOCK: ending kept on the planner's words 'people will start piling in.' (ends on 'in')
+ep_v6zos3k__s0 (KT_CRYPTOCURREN): 2 of 2 passed pre-render gates
 
-RENDER ep_v6y4es4__s1
-  PASS 01_THE-25-MILLION-YACHT-TOUR_65s.mp4  01_THE-25-MILLION-YACHT-TOUR_65s.mp4                   23 captions vs the sound  median +0
-       FIRST 5s : I was with a friend of mine 25 years ago. We were in the boat show. | LAST  8s : We are going to talk about that now. We don't have the money. When we have the money, then we'll talk about the yacht. Guess what? They'll never have the money.
-  PASS 02_YOU-WIN-OR-YOU-LEARN_56s.mp4  02_YOU-WIN-OR-YOU-LEARN_56s.mp4                        13 captions vs the sound  median +0
-       FIRST 5s : I'm not concerned about making a bad decision. | LAST  8s : It is just one thing. Relax. If you are not in a financial position to invest or get involved, or if you don't see the potential, that is perfectly okay.
-TEST MODE - passing clips NOT uploaded or queued: KT_UNCENSORED
-  test clip kept in previews: TEST_KT_UNCENSORED--01_THE-25-MILLION-YACHT-TOUR_65s.mp4
-  test clip kept in previews: TEST_KT_UNCENSORED--02_YOU-WIN-OR-YOU-LEARN_56s.mp4
+RENDER ep_v6zos3k__s0
+  PASS 01_THE-TEN-THOUSAND-BITCOIN-PIZZA-DEAL_69s.mp4  01_THE-TEN-THOUSAND-BITCOIN-PIZZA-DEAL_69s.mp4         22 captions vs the sound  median +0
+       FIRST 5s : In 2010, and I was there, I would get them. | LAST  8s : $10,000 Bitcoin is worth today. $1.3 billion. Right. $1.3 billion. Well, guess who--
+  WARP 02_THE-ONE-POINT-THREE-BILLION-DOLLAR-TECH-STOCK_57s.mp4: NT-THREE-BILLION-DOLLAR-TECH-STOCK_57s   20 captions vs the sound  median +0.28s  worst-10% 0.88s  | words captioned 98% - re-timing each caption once
+  PASS 02_THE-ONE-POINT-THREE-BILLION-DOLLAR-TECH-STOCK_57s.mp4  02_THE-ONE-POINT-THREE-BILLION-DOLLAR-TECH-STOCK_57s   20 captions vs the sound  median +0
+       FIRST 5s : Company has a technology that encrypts | LAST  8s : And it's going bigger. Next year, people will start hearing about it. And then people will start piling in.
+TEST MODE - passing clips NOT uploaded or queued: KT_CRYPTOCURREN
+  test clip kept in previews: TEST_KT_CRYPTOCURREN--01_THE-TEN-THOUSAND-BITCOIN-PIZZA-DEAL_69s.mp4
+  test clip kept in previews: TEST_KT_CRYPTOCURREN--02_THE-ONE-POINT-THREE-BILLION-DOLLAR-TECH-STOCK_57s.mp4
 
 
-- **NOT QUEUED** `01_HE-STAYS-MENTALLY-BROKE_65s.mp4` - ends mid-thought on "we got"; sentence starts with no stop: "mansions You"; sentence starts with no stop: "yet So"
+- **NOT QUEUED** `01_THE-TEN-THOUSAND-BITCOIN-PIZZA-DEAL_69s.mp4` - ends mid-thought on "guess who bought"; stray full stop: "$41. you"; stray full stop: "calls. about"
 
-- **NOT QUEUED** `01_THE-25-MILLION-YACHT-TOUR_65s.mp4` - ends mid-thought on "the money"; sentence starts with no stop: "money Because"; sentence starts with no stop: "now We"
-
-- **NOT QUEUED** `02_YOU-WIN-OR-YOU-LEARN_56s.mp4` - ends mid-thought on "perfectly okay"; sentence starts with no stop: "fine And"; sentence starts with no stop: "it This"
+- **NOT QUEUED** `02_THE-ONE-POINT-THREE-BILLION-DOLLAR-TECH-STOCK_57s.mp4` - ends mid-thought on "piling in"; phrase scrambled around "start who will start"; sentence starts with no stop: "file So"
 
 ## ep_v79sijs_r3: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-18 10:43
+## 2026-12-18 19:01
   note KT_DEBTTRAPR3/CHARGE-CARD-VS-CREDIT-CARD: end snapped 242.79 -> 241.84s (after 'to people who had means.')
   note KT_DEBTTRAPR3/CHARGE-CARD-VS-CREDIT-CARD: ending kept on the planner's words 'to people who had means.' (cuts mid-sentence)
 ep_v79sijs_r3__s0 (KT_DEBTTRAPR3): 1 of 1 passed pre-render gates
@@ -98,16 +63,12 @@ RENDER ep_v79sijs_r3__s0
   FAIL 01_CHARGE-CARD-VS-CREDIT-CARD_58s.mp4: ends off the planned words: plan ends 'to people who had means.', clip ends 'was only given to people who'
 
 
-## UPLOAD
-2 clip(s) to add:
-   KT_LETGO/01_HE-LOST-EVERY-MANSION_70s.mp4  (18 MB)
-   KT_UNCENSORED/02_SET-TARGETS-YOU-BEAT_67s.mp4  (17 MB)
-      + 01_HE-LOST-EVERY-MANSION_70s__story.mp4
-      + 01_HE-LOST-EVERY-MANSION_70s__yt59.mp4
-   added KT_LETGO/01_HE-LOST-EVERY-MANSION_70s.mp4
-      + 02_SET-TARGETS-YOU-BEAT_67s__story.mp4
-      + 02_SET-TARGETS-YOU-BEAT_67s__yt59.mp4
-   added KT_UNCENSORED/02_SET-TARGETS-YOU-BEAT_67s.mp4
+- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
 
-manifest now holds 420 clips
+## UPLOAD
+1 clip(s) to add:
+   KT_CRYPTOCURREN/01_THE-FOUR-BILLION-DOLLAR-CRYPTO-FORTUNE_37s.mp4  (11 MB)
+   added KT_CRYPTOCURREN/01_THE-FOUR-BILLION-DOLLAR-CRYPTO-FORTUNE_37s.mp4
+
+manifest now holds 421 clips
 commit and push state/manifest.json to let the machine see them
