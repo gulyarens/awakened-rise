@@ -909,7 +909,11 @@
      "COMEBACKS ATTACK."
     ],
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18021879119992170"
+    "id": "18021879119992170",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__KT_COMEBACK__REACT-VS-RESPOND__V2.mp4",
@@ -918,7 +922,11 @@
      "ATTACK IT INSTEAD."
     ],
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18204134473385201"
+    "id": "18204134473385201",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__KT_COMEBACK__REACT-VS-RESPOND__V3.mp4",
@@ -927,7 +935,11 @@
      "WINNERS RUN AT IT."
     ],
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18020993159973086"
+    "id": "18020993159973086",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__KT_COMEBACK__REACT-VS-RESPOND__V4.mp4",
@@ -936,7 +948,11 @@
      "KEVIN LIVES BY IT."
     ],
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18114580372909611"
+    "id": "18114580372909611",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__KT_COMEBACK__REACT-VS-RESPOND__V5.mp4",
@@ -969,7 +985,31 @@
     "tries": 3
    }
   ],
-  "posted": "2026-12-16T13:21"
+  "posted": "2026-12-16T13:21",
+  "winner": {
+   "hook": [
+    "DOWN A GOAL, SCARED?",
+    "COMEBACKS ATTACK."
+   ],
+   "views": 0,
+   "shares": 0,
+   "reach": 0,
+   "others": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  "scored": "2026-12-18T13:21"
  },
  "KT_ROOM__ALTMAN-BROTHERS-CLUB-SODA": {
   "clip": "KT_ROOM/02_ALTMAN-BROTHERS-CLUB-SODA_81s.mp4",
