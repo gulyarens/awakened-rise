@@ -11481,7 +11481,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "scheduled_at": "2026-12-18T17:31",
    "cta_keyword": "SUCCESS",
@@ -11495,8 +11495,8 @@
    },
    "caption_at_post": "If you've ever skipped a job because the ad said experienced only, watch this.\n\nKevin Trudeau says he stuttered and was terrified of rejection. The car dealership wanted experienced salesmen. He had none.\n\nSo he asked: if the guy was so good, why is he looking for a job? Maybe he had problems. Do you want somebody with problems? He was hired on the spot, on straight commission. He didn't sell himself. He asked two questions.\n\nToday, turn one doubt into a question.\n\nYour fear isn't the end of the story.\n\n#success #successmindset #moneymindset #mindsettraining #financialfreedom #kevintrudeau",
    "posted_at": "2026-12-18T17:40",
-   "tiktok_retry": true,
-   "tiktok_held": true
+   "tiktok_buffer_at": "2026-12-18T23:49",
+   "tiktok_done": true
   },
   {
    "file": "KT_PERSUASION/02_JUST-SAY-WHY-IS-THAT_118s.mp4",
@@ -11708,7 +11708,11 @@
    "hook": "WORKING HARD, NO GOAL? YOU'RE SHOOTING BLIND.",
    "bytes": 31537663,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-22T21:02",
+   "cta_keyword": "MONEY",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_DRIVEN/01_MY-DAD-THE-WELDER_138s.mp4",
@@ -11716,7 +11720,11 @@
    "hook": "COMPARING YOUR LIFE? COMPARE TO YOUR BEST.",
    "bytes": 36271399,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-23T11:11",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 4,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_DRIVEN/01_THE-RICH-TRAIN-FIRST_60s.mp4",
@@ -11724,7 +11732,11 @@
    "hook": "NO TIME FOR YOURSELF? THE RICH TRAIN FIRST.",
    "bytes": 16439197,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-22T14:51",
+   "cta_keyword": "TRAINING",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_GOLDMINE/02_BOUGHT-OUT-TO-450-MILLION_163s.mp4",
@@ -11732,7 +11744,11 @@
    "hook": "LOST YOUR INCOME? HIS TURNED INTO $450M.",
    "bytes": 43533742,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-23T07:21",
+   "cta_keyword": "TRAINING",
+   "cta_variant": 3,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_GOLDMINE/02_STOP-FEEDING-NEGATIVE_77s.mp4",
@@ -11740,7 +11756,11 @@
    "hook": "\"NOTHING WORKS FOR ME\" STOP FEEDING THAT.",
    "bytes": 20768078,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-22T17:14",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   }
  ]
 }
