@@ -11596,7 +11596,11 @@
    "hook": "The only 3 steps to $100,000 a month",
    "bytes": 21546328,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-21T17:09",
+   "cta_keyword": "MONEY",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   }
  ]
 }
