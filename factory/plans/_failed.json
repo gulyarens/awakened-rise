@@ -2179,6 +2179,114 @@
     "STUCK PAYING INTEREST?",
     "THE RICH PAID NONE."
    ]
+  },
+  "ep_v6h8ik7/RICHEST-NEARLY-WENT-BROKE": {
+   "plan": "ep_v6h8ik7",
+   "source": "v6h8ik7.mp4",
+   "brand": "KT_GOLDMINE",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_RICHEST-NEARLY-WENT-BROKE_76s.mp4` - ends mid-thought on \"out there this\"; phrase scrambled around \"faced adversity they faced\"; sentence starts with no stop: \"anymore He\""
+   ],
+   "slug": "RICHEST-NEARLY-WENT-BROKE",
+   "in": 750.94,
+   "out": 830.58,
+   "start_words": "You name the person",
+   "end_words": "successful people out there.",
+   "hook": [
+    "ON THE BRINK OF BROKE?",
+    "THE RICHEST WERE TOO."
+   ]
+  },
+  "ep_v6h8ik7/EYES-ON-THE-GOAL": {
+   "plan": "ep_v6h8ik7",
+   "source": "v6h8ik7.mp4",
+   "brand": "KT_GOLDMINE",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_EYES-ON-THE-GOAL_108s.mp4` - phrase scrambled around \"your eye on your\""
+   ],
+   "slug": "EYES-ON-THE-GOAL",
+   "in": 1236.78,
+   "out": 1344.18,
+   "start_words": "Henry Ford said, obstacles are",
+   "end_words": "don't resist the problem.",
+   "hook": [
+    "STUCK ON YOUR PROBLEM?",
+    "EYES ON THE GOAL."
+   ]
+  },
+  "ep_v6w8h8e/TALK-IS-NOT-RESULTS": {
+   "plan": "ep_v6w8h8e",
+   "source": "v6w8h8e.mp4",
+   "brand": "KT_DRIVEN",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `02_TALK-IS-NOT-RESULTS_67s.mp4` - ends mid-thought on \"achieve\"; sentence starts with no stop: \"bodybuilding That\"; sentence starts with no stop: \"cigars And\""
+   ],
+   "slug": "TALK-IS-NOT-RESULTS",
+   "in": 708.24,
+   "out": 778.8,
+   "start_words": "Talk doesn't matter. So",
+   "end_words": "what he wanted to achieve.",
+   "hook": [
+    "YOUR FRIENDS ALL TALK?",
+    "CHECK THEIR INCOME."
+   ]
+  },
+  "ep_v6w8h8e/THIS-FAMILY-GOT-RICH": {
+   "plan": "ep_v6w8h8e",
+   "source": "v6w8h8e.mp4",
+   "brand": "KT_DRIVEN",
+   "tries": 1,
+   "why": [
+    "FAIL 02_THIS-FAMILY-GOT-RICH_68s.mp4: ends off the planned words: plan ends 'a harvest for 10 years', clip ends 'ai getting a harvest for 10'"
+   ],
+   "slug": "THIS-FAMILY-GOT-RICH",
+   "in": 2596.56,
+   "out": 2668.88,
+   "start_words": "i grew up i worked",
+   "end_words": "a harvest for 10 years",
+   "hook": [
+    "\"I'LL NEVER GET AHEAD\"",
+    "THIS FAMILY GOT RICH."
+   ]
+  },
+  "ep_v6w8h8e/SAME-AGE-JUST-BROKER": {
+   "plan": "ep_v6w8h8e",
+   "source": "v6w8h8e.mp4",
+   "brand": "KT_DRIVEN",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `02_SAME-AGE-JUST-BROKER_76s.mp4` - sentence starts with no stop: \"(laughing) He\"; stray full stop: \"results. gonna\""
+   ],
+   "slug": "SAME-AGE-JUST-BROKER",
+   "in": 2681.52,
+   "out": 2757.28,
+   "start_words": "you look in the mirror",
+   "end_words": "same age except just broker",
+   "hook": [
+    "\"IT'LL TAKE 3 YEARS\"",
+    "SAME AGE, JUST BROKER."
+   ]
+  },
+  "ep_v6w8h8e/NO-BAD-DECISIONS": {
+   "plan": "ep_v6w8h8e",
+   "source": "v6w8h8e.mp4",
+   "brand": "KT_DRIVEN",
+   "tries": 1,
+   "why": [
+    "FAIL 01_NO-BAD-DECISIONS_59s.mp4: [FAIL] 01_NO-BAD-DECISIONS_59s.mp4                            20 captions vs the sound  median +0.00s  worst-10% 0.54s  | words captioned 100%"
+   ],
+   "slug": "NO-BAD-DECISIONS",
+   "in": 2873.28,
+   "out": 2935.92,
+   "start_words": "the big mistake is indecision",
+   "end_words": "take action now and be decisive",
+   "hook": [
+    "AFRAID TO PICK WRONG?",
+    "YOU CAN'T PICK WRONG."
+   ]
   }
  },
  "attempts": {
