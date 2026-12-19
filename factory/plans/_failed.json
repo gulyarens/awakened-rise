@@ -2323,6 +2323,78 @@
     "Stop being",
     "a STYOP"
    ]
+  },
+  "ep_v5ky1ig/HARVEST-COMES-LATER": {
+   "plan": "ep_v5ky1ig",
+   "source": "v5ky1ig.mp4",
+   "brand": "KT_THROTTLE",
+   "tries": 1,
+   "why": [
+    "FAIL 01_HARVEST-COMES-LATER_164s.mp4: [FAIL] 01_HARVEST-COMES-LATER_164s.mp4                        57 captions vs the sound  median +0.00s  worst-10% 0.65s  | words captioned 99%"
+   ],
+   "slug": "HARVEST-COMES-LATER",
+   "in": 75.12,
+   "out": 240.48,
+   "start_words": "In order to get paid more",
+   "end_words": "That's the beautiful thing.",
+   "hook": [
+    "GRINDING, NOTHING YET?",
+    "THE MONEY COMES LATER."
+   ]
+  },
+  "ep_v5ky1ig/NINETY-HOUR-WEEKS": {
+   "plan": "ep_v5ky1ig",
+   "source": "v5ky1ig.mp4",
+   "brand": "KT_THROTTLE",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `02_NINETY-HOUR-WEEKS_80s.mp4` - ends mid-thought on \"the time\"; sentence starts with no stop: \"boats The\"; sentence starts with no stop: \"dollars And\""
+   ],
+   "slug": "NINETY-HOUR-WEEKS",
+   "in": 460.32,
+   "out": 542.96,
+   "start_words": "Successful people are always willing",
+   "end_words": "it's putting in the time.",
+   "hook": [
+    "NO CASH FOR YOUR IDEA?",
+    "HE DID 90-HOUR WEEKS."
+   ]
+  },
+  "ep_v5ky1ig/SOLD-IN-ONE-WEEK": {
+   "plan": "ep_v5ky1ig",
+   "source": "v5ky1ig.mp4",
+   "brand": "KT_THROTTLE",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_SOLD-IN-ONE-WEEK_95s.mp4` - opens mid-sentence on \"is I'm trying\"; stray full stop: \"customer. is\""
+   ],
+   "slug": "SOLD-IN-ONE-WEEK",
+   "in": 1440.0,
+   "out": 1534.56,
+   "start_words": "I'm trying to sell a home",
+   "end_words": "Like, no kidding.",
+   "hook": [
+    "HOUSE WON'T SELL?",
+    "HE SOLD IT IN A WEEK."
+   ]
+  },
+  "ep_v6sr8uf/MOST-OF-IT-CAN-WAIT": {
+   "plan": "ep_v6sr8uf",
+   "source": "v6sr8uf.mp4",
+   "brand": "KT_PRIORITIES",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `02_MOST-OF-IT-CAN-WAIT_174s.mp4` - stray full stop: \"tomorrow. it\""
+   ],
+   "slug": "MOST-OF-IT-CAN-WAIT",
+   "in": 1781.68,
+   "out": 1960.32,
+   "start_words": "Is this something that absolutely positively",
+   "end_words": "and success builds confidence.",
+   "hook": [
+    "BURIED IN YOUR TO-DOS?",
+    "MOST OF IT CAN WAIT."
+   ]
   }
  },
  "attempts": {
@@ -2341,6 +2413,7 @@
   "ep_v73yyiw_p6": 2,
   "ep_v79sijs_p3": 2,
   "ep_v6rjcpv": 2,
-  "ep_v79sijs_r3": 2
+  "ep_v79sijs_r3": 2,
+  "ep_v733zpw": 1
  }
 }
