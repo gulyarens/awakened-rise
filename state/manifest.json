@@ -11932,7 +11932,11 @@
    "hook": "FEEL LIKE IT'S OVER? CHAMPIONS DON'T.",
    "bytes": 16522353,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-25T12:02",
+   "cta_keyword": "MONEY",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_CONCERN/02_ONE-WORD-KILLED-HIS-DEALS_66s.mp4",
@@ -11940,7 +11944,11 @@
    "hook": "\"I HAVE A CONCERN...\" THAT WORD KILLS DEALS.",
    "bytes": 21794876,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-25T08:16",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_TOUCHDOWN/01_TOLD-YOUD-BE-BROKE_68s.mp4",
@@ -11949,7 +11957,10 @@
    "bytes": 17456387,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-24T20:32",
+   "cta_keyword": "MONEY",
+   "cta_variant": 0
   },
   {
    "file": "KT_TOUCHDOWN/02_I-AM-A-MILLIONAIRE-TOO-SOON_106s.mp4",
@@ -11958,7 +11969,10 @@
    "bytes": 31349091,
    "done": false,
    "status": {},
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "scheduled_at": "2026-12-25T14:13",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 3
   }
  ]
 }
