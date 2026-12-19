@@ -2395,6 +2395,24 @@
     "BURIED IN YOUR TO-DOS?",
     "MOST OF IT CAN WAIT."
    ]
+  },
+  "ep_v733zpw/WE-PAY-TO-BE-SCARED": {
+   "plan": "ep_v733zpw",
+   "source": "v733zpw.mp4",
+   "brand": "KT_ADVENTURE",
+   "tries": 1,
+   "why": [
+    "FAIL 01_WE-PAY-TO-BE-SCARED_76s.mp4: [FAIL] 01_WE-PAY-TO-BE-SCARED_76s.mp4                         6 captions vs the sound  median -0.00s  worst-10% 0.68s  | words captioned 99%"
+   ],
+   "slug": "WE-PAY-TO-BE-SCARED",
+   "in": 301.44,
+   "out": 389.52,
+   "start_words": "When we were kids,",
+   "end_words": "Isn't that goofy?",
+   "hook": [
+    "PAY TO GET SCARED?",
+    "LIFE GIVES IT FREE."
+   ]
   }
  },
  "attempts": {
@@ -2414,6 +2432,7 @@
   "ep_v79sijs_p3": 2,
   "ep_v6rjcpv": 2,
   "ep_v79sijs_r3": 2,
-  "ep_v733zpw": 1
+  "ep_v733zpw": 2,
+  "ep_v73yyiw_p7": 1
  }
 }

@@ -1,63 +1,53 @@
-## ep_v5ky1ig: 2 of 3 clip(s) passed every gate
+## ep_v6vm6pp: 1 of 1 clip(s) passed every gate
 
 
-## 2026-12-19 11:13
-  note KT_THROTTLE/HARVEST-COMES-LATER: end snapped 239.21 -> 239.15s (after 'That's the beautiful thing.')
-  note KT_THROTTLE/NINETY-HOUR-WEEKS: end snapped 543.55 -> 543.38s (after 'it's putting in the time.')
-  note KT_THROTTLE/NINETY-HOUR-WEEKS: ending kept on the planner's words 'it's putting in the time.' (next line completes it)
-ep_v5ky1ig__s0 (KT_THROTTLE): 2 of 2 passed pre-render gates
+## 2026-12-19 13:37
+  note KT_WEALTH18/THE-200-MILLION-DOLLAR-BUSINESS-MISTAKE: end snapped 493.31 -> 493.58s (after 'penniless when he left.')
+ep_v6vm6pp__s0 (KT_WEALTH18): 1 of 1 passed pre-render gates
 
-RENDER ep_v5ky1ig__s0
-  WARP 01_HARVEST-COMES-LATER_164s.mp4: ES-LATER_164s.mp4                        57 captions vs the sound  median +0.04s  worst-10% 1.02s  | words captioned 99% - re-timing each caption once
-  FAIL 01_HARVEST-COMES-LATER_164s.mp4: [FAIL] 01_HARVEST-COMES-LATER_164s.mp4                        57 captions vs the sound  median +0.00s  worst-10% 0.65s  | words captioned 99%
-  PASS 02_NINETY-HOUR-WEEKS_80s.mp4  02_NINETY-HOUR-WEEKS_80s.mp4                           24 captions vs the sound  median +0
-       FIRST 5s : Successful people are always willing to do what the other guys ain't willing to do. | LAST  8s : The point is, successful people are always willing to do what the other guys are not willing to do, and it's putting in the time.
-TEST MODE - passing clips NOT uploaded or queued: KT_THROTTLE
-  test clip kept in previews: TEST_KT_THROTTLE--02_NINETY-HOUR-WEEKS_80s.mp4
+RENDER ep_v6vm6pp__s0
+  PASS 01_THE-200-MILLION-DOLLAR-BUSINESS-MISTAKE_59s.mp4  01_THE-200-MILLION-DOLLAR-BUSINESS-MISTAKE_59s.mp4     15 captions vs the sound  median +0
+       FIRST 5s : One particular guy had a $200 million of business, started from zero. | LAST  8s : It was over. Bankruptcy. And, of course, the problem was he never took any money out. He was penniless when he left.
+TEST MODE - passing clips NOT uploaded or queued: KT_WEALTH18
+  test clip kept in previews: TEST_KT_WEALTH18--01_THE-200-MILLION-DOLLAR-BUSINESS-MISTAKE_59s.mp4
 
 
-
-## 2026-12-19 10:43
-  note KT_THROTTLE/SOLD-IN-ONE-WEEK: ending kept on the planner's words 'Like, no kidding.' (ends inside a quote)
-ep_v5ky1ig__s1 (KT_THROTTLE): 1 of 1 passed pre-render gates
-
-RENDER ep_v5ky1ig__s1
-  PASS 01_SOLD-IN-ONE-WEEK_95s.mp4  01_SOLD-IN-ONE-WEEK_95s.mp4                            34 captions vs the sound  median +0
-       FIRST 5s : I'm trying to sell a home and I hire a realtor and that realtor takes pictures. | LAST  8s : Realtor is saying, "This is the living room. Notice the carpet. Notice the walls. It also has a ceiling." Like, no kidding.
-TEST MODE - passing clips NOT uploaded or queued: KT_THROTTLE
-  test clip kept in previews: TEST_KT_THROTTLE--01_SOLD-IN-ONE-WEEK_95s.mp4
+## ep_v6xt8s2: 3 of 3 clip(s) passed every gate
 
 
-- **NOT QUEUED** `02_NINETY-HOUR-WEEKS_80s.mp4` - ends mid-thought on "the time"; sentence starts with no stop: "boats The"; sentence starts with no stop: "dollars And"
+## 2026-12-19 13:35
+  note KT_WEALTH17/MAKE-253000-WORKING-FROM-HOME: end snapped 2439.34 -> 2439.26s (after 'higher now than ever before.')
+  note KT_WEALTH17/MAKE-253000-WORKING-FROM-HOME: ending kept on the planner's words 'higher now than ever before.' (ends inside a quote)
+ep_v6xt8s2__s1 (KT_WEALTH17): 1 of 1 passed pre-render gates
 
-- **NOT QUEUED** `01_SOLD-IN-ONE-WEEK_95s.mp4` - opens mid-sentence on "is I'm trying"; stray full stop: "customer. is"
-
-## ep_v6sr8uf: 2 of 2 clip(s) passed every gate
-
-
-## 2026-12-19 11:25
-  note KT_PRIORITIES/SIX-THINGS-250K: end snapped 458.59 -> 456.74s (after '$5 million in today's money.')
-  note KT_PRIORITIES/SIX-THINGS-250K: ending kept on the planner's words '$5 million in today's money.' (cuts mid-sentence)
-  note KT_PRIORITIES/MOST-OF-IT-CAN-WAIT: end snapped 1958.47 -> 1958.78s (after 'and success builds confidence.')
-  note KT_PRIORITIES/MOST-OF-IT-CAN-WAIT: ending kept on the planner's words 'and success builds confidence.' (cuts mid-sentence)
-ep_v6sr8uf__s0 (KT_PRIORITIES): 2 of 2 passed pre-render gates
-
-RENDER ep_v6sr8uf__s0
-  PASS 01_SIX-THINGS-250K_171s.mp4  01_SIX-THINGS-250K_171s.mp4                            51 captions vs the sound  median +0
-       FIRST 5s : Write down the six most important things you need to do tomorrow and list them | LAST  8s : In today's money, that is well over $5 million in today's money.
-  PASS 02_MOST-OF-IT-CAN-WAIT_174s.mp4  02_MOST-OF-IT-CAN-WAIT_174s.mp4                        44 captions vs the sound  median +0
-       FIRST 5s : Is this something that absolutely, positively, has | LAST  8s : You're going to feel confidence. You feel like you had a successful day, and success builds confidence.
-TEST MODE - passing clips NOT uploaded or queued: KT_PRIORITIES
-  test clip kept in previews: TEST_KT_PRIORITIES--01_SIX-THINGS-250K_171s.mp4
-  test clip kept in previews: TEST_KT_PRIORITIES--02_MOST-OF-IT-CAN-WAIT_174s.mp4
+RENDER ep_v6xt8s2__s1
+  PASS 01_MAKE-253000-WORKING-FROM-HOME_44s.mp4  01_MAKE-253000-WORKING-FROM-HOME_44s.mp4               13 captions vs the sound  median +0
+       FIRST 5s : I was just on the phone with a member, and I said, "How are you doing this year financially-wise?" He goes, "I made $250,000." | LAST  8s : The sense of purpose and fulfillment that I have. My self-confidence is higher now than ever before.
+TEST MODE - passing clips NOT uploaded or queued: KT_WEALTH17
+  test clip kept in previews: TEST_KT_WEALTH17--01_MAKE-253000-WORKING-FROM-HOME_44s.mp4
 
 
-- **NOT QUEUED** `02_MOST-OF-IT-CAN-WAIT_174s.mp4` - stray full stop: "tomorrow. it"
+
+## 2026-12-19 13:53
+  note KT_WEALTH17/AVERAGE-OF-YOUR-FIVE-BEST-FRIENDS: end snapped 215.39 -> 214.95s (after 'That is the critical key.')
+  note KT_WEALTH17/AVERAGE-OF-YOUR-FIVE-BEST-FRIENDS: ending kept on the planner's words 'That is the critical key.' (introduces, does not claim)
+  note KT_WEALTH17/WHY-FAMOUS-SUCCESS-GURUS-FAIL: end snapped 1386.31 -> 1385.70s (after 'but they're technically different.')
+ep_v6xt8s2__s0 (KT_WEALTH17): 2 of 2 passed pre-render gates
+
+RENDER ep_v6xt8s2__s0
+  PASS 01_AVERAGE-OF-YOUR-FIVE-BEST-FRIENDS_54s.mp4  01_AVERAGE-OF-YOUR-FIVE-BEST-FRIENDS_54s.mp4           15 captions vs the sound  median +0
+       FIRST 5s : A person's income is always the average of their five best friends. | LAST  8s : He would try to figure out how they think and how they act, and he would mimic that success. That is the critical key.
+  PASS 02_WHY-FAMOUS-SUCCESS-GURUS-FAIL_55s.mp4  02_WHY-FAMOUS-SUCCESS-GURUS-FAIL_55s.mp4               13 captions vs the sound  median +0
+       FIRST 5s : I've had people who've gone through every one of Joe Dispenser and Tony Robbins and Bob Proctor's seminars. | LAST  8s : Learn and use your mind, not your brain. Your mind. You can say it's the brain and they're the same, but they're technically different.
+TEST MODE - passing clips NOT uploaded or queued: KT_WEALTH17
+  test clip kept in previews: TEST_KT_WEALTH17--01_AVERAGE-OF-YOUR-FIVE-BEST-FRIENDS_54s.mp4
+  test clip kept in previews: TEST_KT_WEALTH17--02_WHY-FAMOUS-SUCCESS-GURUS-FAIL_55s.mp4
+
 
 ## ep_v733zpw: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-19 10:49
+## 2026-12-19 13:49
   note KT_ADVENTURE/WE-PAY-TO-BE-SCARED: end snapped 382.31 -> 381.96s (after 'Isn't that goofy?')
   note KT_ADVENTURE/WE-PAY-TO-BE-SCARED: ending kept on the planner's words 'Isn't that goofy?' (next line completes it)
 ep_v733zpw__s0 (KT_ADVENTURE): 1 of 1 passed pre-render gates
@@ -67,12 +57,31 @@ RENDER ep_v733zpw__s0
   FAIL 01_WE-PAY-TO-BE-SCARED_76s.mp4: [FAIL] 01_WE-PAY-TO-BE-SCARED_76s.mp4                         6 captions vs the sound  median -0.00s  worst-10% 0.68s  | words captioned 99%
 
 
-## UPLOAD
-1 clip(s) to add:
-   KT_PRIORITIES/01_SIX-THINGS-250K_171s.mp4  (39 MB)
-      + 01_SIX-THINGS-250K_171s__story.mp4
-      + 01_SIX-THINGS-250K_171s__yt59.mp4
-   added KT_PRIORITIES/01_SIX-THINGS-250K_171s.mp4
+- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
 
-manifest now holds 428 clips
+## ep_v73yyiw_p7: 0 of 1 clip(s) passed every gate
+
+
+## 2026-12-19 13:40
+  note KT_MINDSET6/THE-MAGIC-OF-BELIEVING-BOOK: end snapped 1848.83 -> 1848.92s (after 'that changed their life.')
+  note KT_MINDSET6/THE-MAGIC-OF-BELIEVING-BOOK: ending kept on the planner's words 'that changed their life.' (cuts mid-sentence)
+ep_v73yyiw_p7__s0 (KT_MINDSET6): 1 of 1 passed pre-render gates
+
+RENDER ep_v73yyiw_p7__s0
+  WARP 01_THE-MAGIC-OF-BELIEVING-BOOK_69s.mp4: -BELIEVING-BOOK_69s.mp4                 22 captions vs the sound  median +0.20s  worst-10% 0.87s  | words captioned 100% - re-timing each caption once
+  FAIL 01_THE-MAGIC-OF-BELIEVING-BOOK_69s.mp4: [FAIL] 01_THE-MAGIC-OF-BELIEVING-BOOK_69s.mp4                 22 captions vs the sound  median +0.00s  worst-10% 0.66s  | words captioned 100%
+
+
+## UPLOAD
+4 clip(s) to add:
+   KT_WEALTH17/01_AVERAGE-OF-YOUR-FIVE-BEST-FRIENDS_54s.mp4  (18 MB)
+   KT_WEALTH17/01_MAKE-253000-WORKING-FROM-HOME_44s.mp4  (13 MB)
+   KT_WEALTH17/02_WHY-FAMOUS-SUCCESS-GURUS-FAIL_55s.mp4  (18 MB)
+   KT_WEALTH18/01_THE-200-MILLION-DOLLAR-BUSINESS-MISTAKE_59s.mp4  (14 MB)
+   added KT_WEALTH17/01_AVERAGE-OF-YOUR-FIVE-BEST-FRIENDS_54s.mp4
+   added KT_WEALTH17/01_MAKE-253000-WORKING-FROM-HOME_44s.mp4
+   added KT_WEALTH17/02_WHY-FAMOUS-SUCCESS-GURUS-FAIL_55s.mp4
+   added KT_WEALTH18/01_THE-200-MILLION-DOLLAR-BUSINESS-MISTAKE_59s.mp4
+
+manifest now holds 432 clips
 commit and push state/manifest.json to let the machine see them
