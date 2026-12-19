@@ -11824,7 +11824,11 @@
    "hook": "All wealthy people have 5 rich friends",
    "bytes": 17641445,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-24T11:39",
+   "cta_keyword": "MONEY",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_WEALTH17/01_MAKE-253000-WORKING-FROM-HOME_44s.mp4",
@@ -11832,7 +11836,11 @@
    "hook": "Do you know why a phone made $253k",
    "bytes": 13211281,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-23T20:06",
+   "cta_keyword": "MONEY",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_WEALTH17/02_WHY-FAMOUS-SUCCESS-GURUS-FAIL_55s.mp4",
@@ -11840,7 +11848,11 @@
    "hook": "Do you know why Joe Dispenza fails",
    "bytes": 18009238,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-24T14:25",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 3,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_WEALTH18/01_THE-200-MILLION-DOLLAR-BUSINESS-MISTAKE_59s.mp4",
@@ -11848,7 +11860,11 @@
    "hook": "The rich never keep $200 million",
    "bytes": 14480309,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-24T08:17",
+   "cta_keyword": "TRAINING",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   }
  ]
 }
