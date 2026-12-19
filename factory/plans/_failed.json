@@ -2413,6 +2413,60 @@
     "PAY TO GET SCARED?",
     "LIFE GIVES IT FREE."
    ]
+  },
+  "ep_v6v9urd/CALCULUS-STUDENT-SCORED-100-PERCENT": {
+   "plan": "ep_v6v9urd",
+   "source": "v6v9urd.mp4",
+   "brand": "KT_MEMORY",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `02_CALCULUS-STUDENT-SCORED-100-PERCENT_50s.mp4` - stray full stop: \"tomorrow. know\""
+   ],
+   "slug": "CALCULUS-STUDENT-SCORED-100-PERCENT",
+   "in": 1370.96,
+   "out": 1430.88,
+   "start_words": "he said, \"Let me tell",
+   "end_words": "remembered them all and I",
+   "hook": [
+    "The rich never pay",
+    "for this in cash"
+   ]
+  },
+  "ep_v6v9urd/MADE-250000-BLACKJACK-MEMORY-SYSTEM": {
+   "plan": "ep_v6v9urd",
+   "source": "v6v9urd.mp4",
+   "brand": "KT_MEMORY",
+   "tries": 1,
+   "why": [
+    "FAIL 01_MADE-250000-BLACKJACK-MEMORY-SYSTEM_113s.mp4: [FAIL] 01_MADE-250000-BLACKJACK-MEMORY-SYSTEM_113s.mp4        21 captions vs the sound  median +0.00s  worst-10% 0.55s  | words captioned 99%"
+   ],
+   "slug": "MADE-250000-BLACKJACK-MEMORY-SYSTEM",
+   "in": 1810.24,
+   "out": 1927.68,
+   "start_words": "I get a four, 21",
+   "end_words": "too good for us.",
+   "hook": [
+    "The rich never pay",
+    "for this in cash"
+   ]
+  },
+  "ep_v73yyiw_p7/THE-MAGIC-OF-BELIEVING-BOOK": {
+   "plan": "ep_v73yyiw_p7",
+   "source": "v73yyiw.mp4",
+   "brand": "KT_MINDSET6",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-MAGIC-OF-BELIEVING-BOOK_69s.mp4: [FAIL] 01_THE-MAGIC-OF-BELIEVING-BOOK_69s.mp4                 22 captions vs the sound  median +0.00s  worst-10% 0.66s  | words captioned 100%"
+   ],
+   "slug": "THE-MAGIC-OF-BELIEVING-BOOK",
+   "in": 1778.4,
+   "out": 1853.68,
+   "start_words": "There was an artist back",
+   "end_words": "that changed their life.",
+   "hook": [
+    "This is why you should",
+    "read this book"
+   ]
   }
  },
  "attempts": {
@@ -2433,6 +2487,6 @@
   "ep_v6rjcpv": 2,
   "ep_v79sijs_r3": 2,
   "ep_v733zpw": 2,
-  "ep_v73yyiw_p7": 1
+  "ep_v73yyiw_p7": 2
  }
 }
