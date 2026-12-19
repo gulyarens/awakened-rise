@@ -11888,7 +11888,11 @@
    "hook": "This is why you should remember all 1500 stocks",
    "bytes": 21793658,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-24T17:42",
+   "cta_keyword": "MONEY",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   }
  ]
 }
