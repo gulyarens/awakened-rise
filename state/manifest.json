@@ -11521,7 +11521,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "scheduled_at": "2026-12-18T20:05",
    "cta_keyword": "MONEY",
@@ -11535,8 +11535,8 @@
    },
    "caption_at_post": "If you feel stuck and powerless with money, this might be why.\n\nKevin Trudeau says most people aren't living their own life. They're living the lives of others, picking up their thoughts, words and beliefs without noticing, right down to how they spend their money.\n\nKevin says the moment you stop worrying about what other people think is the moment your life actually begins.\n\nToday, before you buy something, ask: is this my choice, or someone else's?\n\nYou're not weak. You were just never shown this.\n\n#moneymindset #successmindset #mindsettraining #wealthmindset #success #kevintrudeau",
    "posted_at": "2026-12-18T20:21",
-   "tiktok_retry": true,
-   "tiktok_held": true
+   "tiktok_buffer_at": "2026-12-19T03:01",
+   "tiktok_done": true
   },
   {
    "file": "KT_SUGGESTIBLER3/02_THE-ECONOMY-IN-YOUR-HEAD_79s.mp4",
