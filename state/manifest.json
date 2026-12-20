@@ -11631,12 +11631,28 @@
    "caption": "No money, and no idea where to start. Kevin Trudeau was a kid in a 1970s blizzard.\n\nHe saw an old neighbor struggling to dig out, grabbed a shovel and helped, wanting nothing back. She paid him anyway. So he borrowed her shovel and knocked on every door on the street.\n\nThat weekend he made more money than his dad made all week. One shovel, and a need nobody else was filling.\n\nToday, notice one thing people around you need help with.\n\nYour first step can be small.\n\n#success #successmindset #moneymindset #mindsettraining #financialfreedom #kevintrudeau",
    "hook": "BROKE AND NO IDEAS? HE OUT-EARNED HIS DAD.",
    "bytes": 17360342,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+   },
    "scheduled_at": "2026-12-19T20:49",
    "cta_keyword": "SUCCESS",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1342497444670319/",
+    "instagram": "https://www.instagram.com/reel/DhJxbNYRl3B/",
+    "youtube": "https://youtube.com/shorts/691lRkjSmPE"
+   },
+   "caption_at_post": "No money, and no idea where to start. Kevin Trudeau was a kid in a 1970s blizzard.\n\nHe saw an old neighbor struggling to dig out, grabbed a shovel and helped, wanting nothing back. She paid him anyway. So he borrowed her shovel and knocked on every door on the street.\n\nThat weekend he made more money than his dad made all week. One shovel, and a need nobody else was filling.\n\nToday, notice one thing people around you need help with.\n\nYour first step can be small.\n\n#success #successmindset #moneymindset #mindsettraining #financialfreedom #kevintrudeau",
+   "posted_at": "2026-12-19T20:57",
+   "tiktok_retry": true,
+   "tiktok_held": true
   },
   {
    "file": "KT_WEALTH10/02_THE-100-MILLION-LOAN-MYTH_34s.mp4",
