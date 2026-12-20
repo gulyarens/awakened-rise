@@ -2575,6 +2575,42 @@
     "Stop being",
     "a STYOP"
    ]
+  },
+  "ep_v73yyiw_p8/THE-2-TRILLION-DOLLAR-SECRET-FUNDS": {
+   "plan": "ep_v73yyiw_p8",
+   "source": "v73yyiw.mp4",
+   "brand": "KT_MINDSET8",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-2-TRILLION-DOLLAR-SECRET-FUNDS_37s.mp4: ends off the planned words: plan ends 'their money is not public.', clip ends 'do know they exist because th'"
+   ],
+   "slug": "THE-2-TRILLION-DOLLAR-SECRET-FUNDS",
+   "in": 636.96,
+   "out": 678.8,
+   "start_words": "Norway has $2 trillion sovereign",
+   "end_words": "their money is not public.",
+   "hook": [
+    "The rich hide",
+    "$2 trillion funds"
+   ]
+  },
+  "ep_v73yyiw_p8/BEFORE-AGE-20-MILLIONS-AND-RESIDUAL-INCOME": {
+   "plan": "ep_v73yyiw_p8",
+   "source": "v73yyiw.mp4",
+   "brand": "KT_MINDSET8",
+   "tries": 1,
+   "why": [
+    "FAIL 01_BEFORE-AGE-20-MILLIONS-AND-RESIDUAL-INCOME_45s.mp4: [FAIL] 01_BEFORE-AGE-20-MILLIONS-AND-RESIDUAL-INCOME_45s.mp   14 captions vs the sound  median +0.00s  worst-10% 0.61s  | words captioned 99%"
+   ],
+   "slug": "BEFORE-AGE-20-MILLIONS-AND-RESIDUAL-INCOME",
+   "in": 191.6,
+   "out": 241.6,
+   "start_words": "Before I was 20 years",
+   "end_words": "made huge amounts of money.",
+   "hook": [
+    "The rich",
+    "make millions at 20"
+   ]
   }
  },
  "attempts": {
