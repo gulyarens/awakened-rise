@@ -11609,7 +11609,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "scheduled_at": "2026-12-19T17:41",
    "cta_keyword": "MONEY",
@@ -11623,8 +11623,8 @@
    },
    "caption_at_post": "Card debt can feel like a life sentence. Kevin Trudeau says it can be one year.\n\nHis plan is blunt: a home at half the price, or cheaper rent. A car with a third of the payment. Insurance, gas and utilities drop with it. Every freed dollar goes to the cards.\n\nHe says within a year you can be debt free, and feel strong because you chose a short sacrifice for a long freedom.\n\nToday, write down your two biggest bills.\n\nThis is a season, not your whole life.\n\n#moneymindset #financialfreedom #wealthmindset #success #mindsettraining #kevintrudeau",
    "posted_at": "2026-12-19T17:44",
-   "tiktok_retry": true,
-   "tiktok_held": true
+   "tiktok_buffer_at": "2026-12-20T00:04",
+   "tiktok_done": true
   },
   {
    "file": "KT_SHOVEL/02_A-SHOVEL-BEAT-DADS-PAYCHECK_66s.mp4",
