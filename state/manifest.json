@@ -12024,7 +12024,11 @@
    "hook": "Rich people know how to make more money",
    "bytes": 11588267,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-26T07:48",
+   "cta_keyword": "MONEY",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_MINDSET8/01_KNOWLEDGE-IS-ONLY-POWER-IF-REMEMBERED_47s.mp4",
@@ -12032,7 +12036,11 @@
    "hook": "This is why you should write things down",
    "bytes": 11971599,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-25T21:05",
+   "cta_keyword": "TRAINING",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_MINDSET8/02_HOW-TO-MAKE-100000-A-WEEK_102s.mp4",
@@ -12040,7 +12048,11 @@
    "hook": "$100,000 a week coming in without working",
    "bytes": 28175427,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-26T16:57",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 4,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_MINDSET8/02_NAPOLEON-HILL-CONCEIVE-AND-BELIEVE_47s.mp4",
@@ -12048,7 +12060,11 @@
    "hook": "The rich follow Napoleon Hill",
    "bytes": 11875182,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-26T11:34",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_MINDSET8/02_WORKING-18-HOURS-A-DAY-FOR-SUCCESS_66s.mp4",
@@ -12056,7 +12072,11 @@
    "hook": "The rich never work two hours a week",
    "bytes": 16961107,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-26T15:00",
+   "cta_keyword": "MONEY",
+   "cta_variant": 3,
+   "cta_kind": "offer"
   }
  ]
 }
