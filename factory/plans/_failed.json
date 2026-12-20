@@ -2503,6 +2503,60 @@
     "CAN'T GET OUT OF BED?",
     "IT'S NOT LAZINESS."
    ]
+  },
+  "ep_v6t23wt_p3/THE-FIRST-TWO-PLACES-HE-LIVED": {
+   "plan": "ep_v6t23wt_p3",
+   "source": "v6t23wt.mp4",
+   "brand": "KT_WEALTH19",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_THE-FIRST-TWO-PLACES-HE-LIVED_44s.mp4` - ends mid-thought on \"live in\"; sentence starts with no stop: \"house He\"; sentence starts with no stop: \"house We\""
+   ],
+   "slug": "THE-FIRST-TWO-PLACES-HE-LIVED",
+   "in": 1477.72,
+   "out": 1525.88,
+   "start_words": "If you look at somebody who",
+   "end_words": "you wouldn't live in.",
+   "hook": [
+    "The rich never pay",
+    "for this in cash"
+   ]
+  },
+  "ep_v7aqp6u_p2/THE-100-HABITS-CHECKLIST": {
+   "plan": "ep_v7aqp6u_p2",
+   "source": "v7aqp6u.mp4",
+   "brand": "KT_GETTYHABITS",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-100-HABITS-CHECKLIST_109s.mp4: ends off the planned words: plan ends 'start making things happen.', clip ends 'you attack and you start mak'"
+   ],
+   "slug": "THE-100-HABITS-CHECKLIST",
+   "in": 1031.0,
+   "out": 1140.0,
+   "start_words": "There's a great book by",
+   "end_words": "start making things happen.",
+   "hook": [
+    "ALWAYS RUNNING LATE?",
+    "IT'S A HABIT, NOT YOU."
+   ]
+  },
+  "ep_v7ens12_p9/STOP-BEING-A-STYOP": {
+   "plan": "ep_v7ens12_p9",
+   "source": "v7ens12.mp4",
+   "brand": "KT_YOUR7",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_STOP-BEING-A-STYOP_47s.mp4` - opens mid-sentence on \"will stop being\"; ends mid-thought on \"ha\""
+   ],
+   "slug": "STOP-BEING-A-STYOP",
+   "in": 769.28,
+   "out": 817.68,
+   "start_words": "Stop being a STYOP.",
+   "end_words": "you got suckered into that.",
+   "hook": [
+    "Stop being",
+    "a STYOP"
+   ]
   }
  },
  "attempts": {
@@ -2524,6 +2578,6 @@
   "ep_v79sijs_r3": 2,
   "ep_v733zpw": 2,
   "ep_v73yyiw_p7": 2,
-  "ep_v7aqp6u_p2": 1
+  "ep_v7aqp6u_p2": 2
  }
 }
