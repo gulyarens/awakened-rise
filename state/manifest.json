@@ -11637,7 +11637,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "scheduled_at": "2026-12-19T20:49",
    "cta_keyword": "SUCCESS",
@@ -11651,8 +11651,8 @@
    },
    "caption_at_post": "No money, and no idea where to start. Kevin Trudeau was a kid in a 1970s blizzard.\n\nHe saw an old neighbor struggling to dig out, grabbed a shovel and helped, wanting nothing back. She paid him anyway. So he borrowed her shovel and knocked on every door on the street.\n\nThat weekend he made more money than his dad made all week. One shovel, and a need nobody else was filling.\n\nToday, notice one thing people around you need help with.\n\nYour first step can be small.\n\n#success #successmindset #moneymindset #mindsettraining #financialfreedom #kevintrudeau",
    "posted_at": "2026-12-19T20:57",
-   "tiktok_retry": true,
-   "tiktok_held": true
+   "tiktok_buffer_at": "2026-12-20T03:15",
+   "tiktok_done": true
   },
   {
    "file": "KT_WEALTH10/02_THE-100-MILLION-LOAN-MYTH_34s.mp4",
