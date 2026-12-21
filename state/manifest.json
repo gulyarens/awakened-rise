@@ -11749,7 +11749,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "scheduled_at": "2026-12-20T18:09",
    "cta_keyword": "SUCCESS",
@@ -11763,8 +11763,8 @@
    },
    "caption_at_post": "If you once lost money on a business or an investment, you might still be carrying it.\n\nKevin Trudeau says a failure leaves a fear below your awareness. You walk up the hill toward everything you want and wonder why it's so hard. His answer: you have 800 pounds on your back, and you can't see it.\n\nOr it's a 100-mile-an-hour wind pushing against you while you try to move forward.\n\nToday, name one money loss you still carry, and say: that was then.\n\nYou're not weak. You're carrying weight.\n\n#moneymindset #wealthmindset #financialfreedom #success #mindsettraining #kevintrudeau",
    "posted_at": "2026-12-20T18:26",
-   "tiktok_retry": true,
-   "tiktok_held": true
+   "tiktok_buffer_at": "2026-12-21T00:16",
+   "tiktok_done": true
   },
   {
    "file": "KT_WHY/01_THE-RICH-MAN-LEARNS-FROM-THE-FOOL_48s.mp4",
