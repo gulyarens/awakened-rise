@@ -2665,6 +2665,42 @@
     "Stop being",
     "a STYOP"
    ]
+  },
+  "ep_v6t23wt_p5/THE-COFFEE-CAN-DRYER-FUND-RULE": {
+   "plan": "ep_v6t23wt_p5",
+   "source": "v6t23wt.mp4",
+   "brand": "KT_MONEY2",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_THE-COFFEE-CAN-DRYER-FUND-RULE_132s.mp4` - stray full stop: \"dryer. this\"; stray full stop: \"terms. it\""
+   ],
+   "slug": "THE-COFFEE-CAN-DRYER-FUND-RULE",
+   "in": 278.6,
+   "out": 417.56,
+   "start_words": "There was a little coffee",
+   "end_words": "means you can't afford it.",
+   "hook": [
+    "This is why you",
+    "can't afford it in cash"
+   ]
+  },
+  "ep_v7ens12_p14/STOP-BEING-A-STYOP": {
+   "plan": "ep_v7ens12_p14",
+   "source": "v7ens12.mp4",
+   "brand": "KT_YOUR11",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_STOP-BEING-A-STYOP_47s.mp4` - opens mid-sentence on \"will stop being\"; ends mid-thought on \"ha\""
+   ],
+   "slug": "STOP-BEING-A-STYOP",
+   "in": 769.28,
+   "out": 817.68,
+   "start_words": "Stop being a STYOP.",
+   "end_words": "you got suckered into that.",
+   "hook": [
+    "Stop being",
+    "a STYOP"
+   ]
   }
  },
  "attempts": {
