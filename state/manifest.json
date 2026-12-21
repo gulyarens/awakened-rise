@@ -11861,7 +11861,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "scheduled_at": "2026-12-21T14:59",
    "cta_keyword": "TRAINING",
@@ -11875,8 +11875,8 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau tells the story of Walt Disney, who created a character he knew would make him rich and famous. His unscrupulous business partners in New York used legal maneuvers to fire him and steal the rights to the character, Oswald the Rabbit, leaving Disney a completely busted man in California.\n\nAfter a year of depression, Disney woke up and realized Oswald didn't create him; he created Oswald. In just 30 minutes, he drew a new character known today as Mickey Mouse.\n\nWhat could you create right now if you knew no one could take away your ability?\n\n#kevintrudeau #mindset #manifestation #wealthmindset #successhabits #wish",
    "posted_at": "2026-12-21T15:10",
-   "tiktok_retry": true,
-   "tiktok_held": true
+   "tiktok_buffer_at": "2026-12-21T21:30",
+   "tiktok_done": true
   },
   {
    "file": "KT_WEALTH15/01_PRISON-TO-100000-A-MONTH_53s.mp4",
