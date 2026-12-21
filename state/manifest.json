@@ -11805,7 +11805,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "scheduled_at": "2026-12-21T07:24",
    "cta_keyword": "MONEY",
@@ -11819,8 +11819,8 @@
    },
    "caption_at_post": "If you think your time has passed, hear this.\n\nKevin Trudeau says the founder of McDonald's was broke at 52, driving around, sleeping in cheap motels, selling milkshake mixers and getting doors slammed in his face.\n\nWhat he did every morning and every night was listen to recordings that built his attitude. He decided nothing would stop him.\n\nToday, pick one thing you'll listen to every morning this week.\n\nIt's not too late. It never was.\n\n#successmindset #mindsettraining #success #moneymindset #wealthmindset #kevintrudeau",
    "posted_at": "2026-12-21T07:29",
-   "tiktok_retry": true,
-   "tiktok_held": true
+   "tiktok_buffer_at": "2026-12-21T14:29",
+   "tiktok_done": true
   },
   {
    "file": "KT_MILLIONAIRE/01_EVERY-WORD-YOU-SPEAK-HAS-POWER_44s.mp4",
