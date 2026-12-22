@@ -2755,6 +2755,44 @@
     "Stop being",
     "a STYOP"
    ]
+  },
+  "ep_v70wvnu/THE-SECRET-TO-CONTROLLING-EMOTION": {
+   "plan": "ep_v70wvnu",
+   "source": "v70wvnu.mp4",
+   "brand": "KT_THE",
+   "tries": 1,
+   "why": [
+    "FAIL 02_THE-SECRET-TO-CONTROLLING-EMOTION_55s.mp4: ends off the planned words: plan ends 'also in your DNA.', clip ends 'it important it'"
+   ],
+   "slug": "THE-SECRET-TO-CONTROLLING-EMOTION",
+   "in": 535.68,
+   "out": 601.28,
+   "start_words": "I exhibit a full range",
+   "end_words": "also in your DNA.",
+   "hook": [
+    "I control my emotion",
+    "by choice"
+   ]
+  },
+  "ep_v73yyiw_p9/THE-SUCCESS-SYSTEM-THAT-NEVER-FAILS": {
+   "plan": "ep_v73yyiw_p9",
+   "source": "v73yyiw.mp4",
+   "brand": "KT_WEALTH20",
+   "tries": 1,
+   "why": [
+    "note KT_WEALTH20/THE-SUCCESS-SYSTEM-THAT-NEVER-FAILS: end snapped 3266.59 -> 3266.01s (after 'that's steaming the mushrooms.')",
+    "note KT_WEALTH20/THE-SUCCESS-SYSTEM-THAT-NEVER-FAILS: ending kept on the planner's words 'that's steaming the mushrooms.' (cuts mid-sentence)",
+    "PASS 01_THE-SUCCESS-SYSTEM-THAT-NEVER-FAILS_59s.mp4  01_THE-SUCCESS-SYSTEM-THAT-NEVER-FAILS_59s.mp4         18 captions vs the sound  median +0"
+   ],
+   "slug": "THE-SUCCESS-SYSTEM-THAT-NEVER-FAILS",
+   "in": 3203.36,
+   "out": 3270.88,
+   "start_words": "this is the success system",
+   "end_words": "that's steaming the mushrooms.",
+   "hook": [
+    "This is the success system",
+    "that never fails"
+   ]
   }
  },
  "attempts": {
