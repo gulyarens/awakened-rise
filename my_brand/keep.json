@@ -16,7 +16,8 @@
   "factory/pipeline/kt_batch_build.py",
   "factory/pipeline/kt_payoff.py",
   "factory/pipeline/kt_sync_check.py",
-  "engine/poster.py"
+  "engine/poster.py",
+  "factory/gh_planner.py"
  ],
  "auto_update": true
 }
