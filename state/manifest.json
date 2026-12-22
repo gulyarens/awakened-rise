@@ -12272,7 +12272,11 @@
    "hook": "Alcohol is a crusher for testosterone",
    "bytes": 13383648,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-27T11:23",
+   "cta_keyword": "TRAINING",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_THE/01_HOW-TO-CONTROL-YOUR-EMOTIONS_59s.mp4",
@@ -12280,7 +12284,11 @@
    "hook": "I'm in control of the emotion",
    "bytes": 19635642,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-27T15:01",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_THE/01_THE-HIDDEN-FORCE-OF-SAMSKARA_47s.mp4",
@@ -12288,7 +12296,11 @@
    "hook": "This is what's stopping people",
    "bytes": 14958060,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-27T08:19",
+   "cta_keyword": "MONEY",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   }
  ]
 }
