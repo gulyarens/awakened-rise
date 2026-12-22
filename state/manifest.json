@@ -11939,12 +11939,28 @@
    "caption": "If you set big goals every month and miss them every month, it's not because you're weak.\n\nKevin Trudeau says people set their targets wrong. Like a football team throwing two-yard passes to get momentum, you set a goal you can hit ahead of schedule. Aim for 80,000 instead of 100,000, hit it in week one, and you're winning.\n\nShoot for the moon and miss, he says, and you're just losing.\n\nToday, cut one goal down to a size you can beat this week.\n\nSmall wins build the momentum big ones need.\n\n#moneymindset #wealthmindset #successmindset #mindsettraining #success #kevintrudeau",
    "hook": "MISSING EVERY GOAL? SET ONES YOU'LL BEAT.",
    "bytes": 17123824,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+   },
    "scheduled_at": "2026-12-22T07:38",
    "cta_keyword": "SUCCESS",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1161820516746568/",
+    "instagram": "https://www.instagram.com/reel/DhQEpv6h5I6/",
+    "youtube": "https://youtube.com/shorts/noLFsr4c9Jg"
+   },
+   "caption_at_post": "If you set big goals every month and miss them every month, it's not because you're weak.\n\nKevin Trudeau says people set their targets wrong. Like a football team throwing two-yard passes to get momentum, you set a goal you can hit ahead of schedule. Aim for 80,000 instead of 100,000, hit it in week one, and you're winning.\n\nShoot for the moon and miss, he says, and you're just losing.\n\nToday, cut one goal down to a size you can beat this week.\n\nSmall wins build the momentum big ones need.\n\n#moneymindset #wealthmindset #successmindset #mindsettraining #success #kevintrudeau",
+   "posted_at": "2026-12-22T07:41",
+   "tiktok_retry": true,
+   "tiktok_held": true
   },
   {
    "file": "KT_CRYPTOCURREN/01_THE-FOUR-BILLION-DOLLAR-CRYPTO-FORTUNE_37s.mp4",
