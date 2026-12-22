@@ -11917,7 +11917,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "scheduled_at": "2026-12-21T20:29",
    "cta_keyword": "MONEY",
@@ -11931,8 +11931,8 @@
    },
    "caption_at_post": "If you're scared that the little you've built could vanish, listen to this.\n\nKevin Trudeau had homes in Zurich, Sydney, New York, Chicago, Beverly Hills, dozens of cars, fine art. Then it was all taken away. People asked how he could stand it.\n\nHe says he felt nothing, because he was never attached to any of it. He just enjoyed it while it was his.\n\nToday, name one thing you own and say: I enjoy you, I don't need you.\n\nYou are more than what you have.\n\n#moneymindset #wealthmindset #successmindset #mindsettraining #success #kevintrudeau",
    "posted_at": "2026-12-21T20:50",
-   "tiktok_retry": true,
-   "tiktok_held": true
+   "tiktok_buffer_at": "2026-12-22T03:30",
+   "tiktok_done": true
   },
   {
    "file": "KT_UNCENSORED/02_SET-TARGETS-YOU-BEAT_67s.mp4",
