@@ -12059,12 +12059,28 @@
    "caption": "If you catch yourself saying \"why does nothing ever work out for me,\" listen to what you're feeding your mind.\n\nKevin Trudeau says your mind gets fed every day anyway. Usually it's junk: negative people, negative news and your own self-talk calling you dumb.\n\nThe most successful people have strong minds, Kevin says. When a big problem hits, they roll up their sleeves and attack it.\n\nToday, read one page of a positive book or listen to one good audio.\n\nBe kind to yourself. You're listening.\n\n#successmindset #success #mindsettraining #moneymindset #wealthmindset #kevintrudeau",
    "hook": "\"NOTHING WORKS FOR ME\" STOP FEEDING THAT.",
    "bytes": 20768078,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+   },
    "scheduled_at": "2026-12-22T17:14",
    "cta_keyword": "SUCCESS",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1718791540031396/",
+    "instagram": "https://www.instagram.com/reel/DhRIEWChpCz/",
+    "youtube": "https://youtube.com/shorts/ITammNDAcJs"
+   },
+   "caption_at_post": "If you catch yourself saying \"why does nothing ever work out for me,\" listen to what you're feeding your mind.\n\nKevin Trudeau says your mind gets fed every day anyway. Usually it's junk: negative people, negative news and your own self-talk calling you dumb.\n\nThe most successful people have strong minds, Kevin says. When a big problem hits, they roll up their sleeves and attack it.\n\nToday, read one page of a positive book or listen to one good audio.\n\nBe kind to yourself. You're listening.\n\n#successmindset #success #mindsettraining #moneymindset #wealthmindset #kevintrudeau",
+   "posted_at": "2026-12-22T17:29",
+   "tiktok_retry": true,
+   "tiktok_held": true
   },
   {
    "file": "KT_WEALTH16/01_THE-100000-A-WEEK-MANIFESTATION-DEAL_162s.mp4",
