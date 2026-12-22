@@ -12025,7 +12025,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "scheduled_at": "2026-12-22T14:51",
    "cta_keyword": "TRAINING",
@@ -12039,8 +12039,8 @@
    },
    "caption_at_post": "If you spend on everyone and everything except your own growth, read this.\n\nKevin Trudeau says Warren Buffett noticed that successful people, when they start out, put most of their money and time into personal development, because it pays the biggest dividends for the longest time.\n\nTraining isn't only the gym, Kevin says. It's training your mind and swapping failure habits for success habits.\n\nToday, give 15 minutes to a book or audio that makes you better.\n\nInvesting in you is never wasted.\n\n#moneymindset #wealthmindset #financialfreedom #success #mindsettraining #kevintrudeau",
    "posted_at": "2026-12-22T15:01",
-   "tiktok_retry": true,
-   "tiktok_held": true
+   "tiktok_buffer_at": "2026-12-22T21:52",
+   "tiktok_done": true
   },
   {
    "file": "KT_GOLDMINE/02_BOUGHT-OUT-TO-450-MILLION_163s.mp4",
