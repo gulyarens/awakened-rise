@@ -572,8 +572,18 @@ def fallback_clips(v, used):
 
 
 def fallback_episode(v, title, need):
+    # 22 Dec 2026 (as KT/WB since 16 Dec): the rule cut re-planned the same refused window of v7ens12 three times
+    # (p15-p17). Two rule cuts per episode at most, and never a window an earlier plan of it already holds.
+    prior = [f for f in glob.glob(os.path.join(PLANS, f"ep_{v}*.json")) if "no-AI rule cut" in open(f, errors="ignore").read()]
+    if len(prior) >= 2:
+        print(f"  {v} rule cut: skipped - {len(prior)} earlier rule cuts of this episode"); return 0
     blk = open(os.path.join(WORK, f"{v}_blocks.txt"), errors="ignore").read()
     used = [(float(a), float(b)) for a, b in re.findall(r"USED by \S+ \((\d+(?:\.\d+)?)-(\d+(?:\.\d+)?)", blk)]
+    for f in glob.glob(os.path.join(PLANS, f"ep_{v}*.json")):
+        try:
+            used += [(float(c["in"]), float(c["out"])) for c in json.load(open(f)).get("clips", []) if c.get("in") is not None]
+        except Exception:
+            pass
     words, seen = load_srt(v), set()
     cand = []
     for c in fallback_clips(v, used):
