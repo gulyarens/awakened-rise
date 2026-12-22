@@ -11945,7 +11945,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "scheduled_at": "2026-12-22T07:38",
    "cta_keyword": "SUCCESS",
@@ -11959,8 +11959,8 @@
    },
    "caption_at_post": "If you set big goals every month and miss them every month, it's not because you're weak.\n\nKevin Trudeau says people set their targets wrong. Like a football team throwing two-yard passes to get momentum, you set a goal you can hit ahead of schedule. Aim for 80,000 instead of 100,000, hit it in week one, and you're winning.\n\nShoot for the moon and miss, he says, and you're just losing.\n\nToday, cut one goal down to a size you can beat this week.\n\nSmall wins build the momentum big ones need.\n\n#moneymindset #wealthmindset #successmindset #mindsettraining #success #kevintrudeau",
    "posted_at": "2026-12-22T07:41",
-   "tiktok_retry": true,
-   "tiktok_held": true
+   "tiktok_buffer_at": "2026-12-22T14:40",
+   "tiktok_done": true
   },
   {
    "file": "KT_CRYPTOCURREN/01_THE-FOUR-BILLION-DOLLAR-CRYPTO-FORTUNE_37s.mp4",
