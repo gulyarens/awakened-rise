@@ -26,14 +26,38 @@ if os.environ.get("GROQ_KEY"):
 if os.environ.get("GHP_URL") and os.environ.get("GHP_KEY"):
     PROVIDERS.append({"name": "gemini", "url": os.environ["GHP_URL"], "key": os.environ["GHP_KEY"],
                       "models": [m.strip() for m in os.environ.get("GHP_MODELS", "").split(",") if m.strip()], "prefer": None})
+# GEMINI FIRST, WHOLE EPISODE AT ONCE (16 Dec 2026, Kamay: run fully, never a cent). Gemini's free models read
+# a million tokens per call, so an episode goes in 1-2 calls instead of 7-10 Groq-sized ones: each model's
+# 20 free requests a day plan far more clips. Groq (8K tokens a minute) keeps the small chunks, as fallback.
+PROVIDERS.sort(key=lambda pv: pv["name"] != "gemini")
+BIG_CHUNK = int(os.environ.get("GHP_BIG_CHUNK", 60000))
 CHUNK = int(os.environ.get("GHP_CHUNK", 9000))     # chars of blocks per call: Groq free caps tokens PER MINUTE (~8K)
-MAX_CALLS = int(os.environ.get("GHP_MAX_CALLS", 60))
+MAX_CALLS = int(os.environ.get("GHP_MAX_CALLS", 90))   # 21 Dec: each brand has its own free key now
+# WALL CLOCK (16 Dec 2026): busy (5xx) retries no longer count as calls, so the run also stops asking
+# after GHP_MINUTES and still commits what it planned before the job's 60-minute limit kills it.
+T0 = time.time(); MINUTES = float(os.environ.get("GHP_MINUTES", 42))
 TARGET = int(os.environ.get("GHP_TARGET", 12))       # clips per run, then stop
 TRIES = 3
 DRY = bool(os.environ.get("GHP_DRY"))
 calls = 0; dead = set(); last = [0.0]; USED = []
 PACE = float(os.environ.get("GHP_PACE", 8))
 RULES = open(os.path.join(HERE, "gh_planner_rules.md")).read()
+# THE CHECK'S OWN HOOK RULES, HERE (19 Dec 2026): small failures are repaired in code, not thrown away.
+sys.path[:0] = [HERE, os.path.join(HERE, "pipeline")]
+try:
+    import hook_spoken as HS
+except Exception:
+    HS = None
+try:
+    import kt_hooks
+    kt_hooks.problems(["How rich people", "actually buy houses"], "KT_TEST")
+    HOOKLINT = kt_hooks.problems
+except Exception:
+    HOOKLINT = None
+try:
+    import hook_sense
+except Exception:
+    hook_sense = None
 
 
 def sh(*a, **k):
@@ -49,27 +73,33 @@ def live_models(pv):
         print(f"  {pv['name']} model list failed:", e); return []
     print(f"  {pv['name']} models:", ", ".join(ids)[:600])
     bad = ("image", "tts", "audio", "live", "embed", "vision", "thinking", "exp", "native", "robotics", "computer", "aqa",
-           "nano", "whisper", "guard", "safeguard", "prompt", "compound", "orpheus", "playai")
+           "nano", "lyria", "whisper", "guard", "safeguard", "prompt", "compound", "orpheus", "playai")
     ids = [i for i in ids if not any(x in i.lower() for x in bad)]
     if pv["prefer"]:
         return [i for p in pv["prefer"] for i in ids if p in i][:4]
     short = [i.split("/")[-1] for i in ids]
     ver = lambda i: [float(x) for x in re.findall(r"(\d+(?:\.\d+)?)", i)[:1]] or [0]
-    flash = sorted([i for i in short if "flash" in i and "lite" not in i], key=lambda i: (ver(i), "preview" not in i), reverse=True)[:3]
-    lite = sorted([i for i in short if "flash" in i and "lite" in i], key=lambda i: (ver(i), "preview" not in i), reverse=True)[:3]
+    # STRONGEST FREE MODEL FIRST (19 Dec 2026): on 16 Dec flash-latest was spent by call 1 and flash-lite wrote most
+    # clips (all failed). Each Gemini model has its OWN 20 free calls a day, so pro (if the free tier serves it),
+    # then every full flash, then lite and gemma: more calls a day AND the better writer first.
+    pro = sorted([i for i in short if "pro" in i and "customtools" not in i], key=lambda i: (ver(i), "preview" not in i), reverse=True)[:2]
+    flash = sorted([i for i in short if "flash" in i and "lite" not in i], key=lambda i: (ver(i), "preview" not in i), reverse=True)[:5]
+    lite = sorted([i for i in short if "flash" in i and "lite" in i], key=lambda i: (ver(i), "preview" not in i), reverse=True)[:2]
     gemma = sorted([i for i in short if "gemma" in i], key=lambda i: (ver(i), "31b" in i or "27b" in i), reverse=True)[:2]
-    return flash + lite + gemma
+    return pro + flash + lite + gemma
 
 
 def out_of_models():
-    return calls >= MAX_CALLS or all(pv.get("listed") and all((pv["name"], m) in dead for m in pv["models"]) for pv in PROVIDERS)
+    return calls >= MAX_CALLS or time.time() - T0 > MINUTES * 60 or all(pv.get("listed") and all((pv["name"], m) in dead for m in pv["models"]) for pv in PROVIDERS)
 
 
 def call(pv, model, messages):
     """One model: returns dict, {} (bad reply), or None (model out for today / broken)."""
     global calls
-    payload = {"model": model, "messages": messages, "temperature": 0.4, "max_tokens": int(os.environ.get("GHP_MAX_TOKENS", 8192)), "response_format": {"type": "json_object"}}
-    wait = 0
+    payload = {"model": model, "messages": messages, "temperature": 0.4, "max_tokens": int(os.environ.get("GHP_MAX_TOKENS", 16384 if pv["name"] == "gemini" else 8192)), "response_format": {"type": "json_object"}}
+    if pv["name"] == "gemini":   # thinking eats the reply's room (19 Dec 2026: a 3.7-flash answer was cut mid-JSON)
+        payload["reasoning_effort"] = "low"
+    wait = 0; busy = 0
     for attempt in range(6):   # per-minute limits: wait what the server says, never drop the work
         time.sleep(max(wait, PACE - (time.time() - last[0])))
         last[0] = time.time(); calls += 1
@@ -86,8 +116,18 @@ def call(pv, model, messages):
             txt = re.sub(r"^```(?:json)?|```$", "", txt).strip()
             try:
                 j = json.loads(txt)
-                return {"clips": j} if isinstance(j, list) else j if isinstance(j, dict) else {}
+                j = {"clips": j} if isinstance(j, list) else j if isinstance(j, dict) else {}
+                print(f"  {model}: {len(j.get('clips') or [])} clip(s) offered")
+                return j
             except ValueError:
+                # A CUT-OFF REPLY KEEPS ITS WHOLE CLIPS (19 Dec 2026): the model ran out of room mid-JSON;
+                # every clip object that closed before the cut is still good work.
+                for k in [m.start() for m in re.finditer(r"\}", txt)][::-1][:40]:
+                    try:
+                        j = json.loads(txt[:k + 1] + "]}")
+                        print(f"  {model}: reply cut off - kept {len(j.get('clips') or [])} whole clip(s)"); return j
+                    except ValueError:
+                        continue
                 print(f"  {model}: reply not JSON ({txt[:60]!r})"); return {}
         except urllib.error.HTTPError as e:
             msg = e.read().decode()[:3000]
@@ -100,45 +140,75 @@ def call(pv, model, messages):
                 wait = min(sec + 2, 120); print(f"  {model}: 429 per-minute - waiting {wait:.0f}s"); continue
             q = re.findall(r'"quota(?:Id|Value)"\s*:\s*"([^"]+)"', msg)
             print(f"  {model}: HTTP {e.code} {' '.join(q[:2]) or msg[:200]}")
+            if e.code == 400 and "reasoning_effort" in payload and re.search(r"reasoning|thinking", msg, re.I):
+                payload.pop("reasoning_effort"); wait = 0; continue
             if e.code == 400 and "response_format" in payload and re.search(r"json|response_format|mime", msg, re.I):
                 payload.pop("response_format"); wait = 0; continue
             if e.code == 413 or (e.code == 400 and re.search(r"too large|context|tokens", msg, re.I)):
                 return {}          # this request too big for this model; the next chunk is fine
             if e.code < 500:
                 return None
+            # A BUSY SERVER IS NOT AN ANSWER (16 Dec 2026): Gemini's 503 "overloaded" ate 36 of WB's 60
+            # calls and the run planned nothing. A 5xx no longer uses up the run's calls, and after 3 in
+            # a row this model rests for the run so the next free model answers instead.
+            calls -= 1; busy += 1
+            if busy >= 3:   # 22 Dec 2026: busy is not "out for today" - it rests 4 min, then answers again
+                print(f"  {model}: busy 3 times - resting 4 min"); REST[(pv["name"], model)] = time.time() + 240; return None
             wait = 20
         except (KeyError, IndexError, OSError) as e:
             print(f"  {model}: {e}"); wait = 20
     return None
 
 
-# STRONG MODELS FIRST (22 Dec 2026, as KT/WB): flash-lite / gemma / Groq answered most calls and almost none of
-# their clips passed, so Gemini's strong models get the calls first and the small ones go last.
+# STRONG MODELS FIRST, ACROSS PROVIDERS (21 Dec 2026): flash-lite / gemma answered most calls and almost none of
+# their clips passed (Dec 20-21: 0 of ~150 offers), so Groq's big models were never reached. Small models go last.
 WEAK = re.compile(r"lite|gemma|(?<![0-9])(?:8b|20b)|instant|tts|image", re.I)
 answers = [0]
+REST = {}   # (provider, model) -> when a busy model may answer again (22 Dec 2026)
+
+
+def strong_resting():
+    now = time.time()
+    return any(t > now for (pn, m), t in REST.items() if (pn, m) not in dead and pn == "gemini" and not WEAK.search(m))
 
 
 def ask(messages):
-    """First live provider/model in the chain answers; JSON object back, or None when all are out."""
-    for weak_ok in (False, True):
-        for pv in sorted(PROVIDERS, key=lambda p: p["name"] != "gemini"):
-            while True:
-                for model in pv["models"]:
-                    if (pv["name"], model) in dead or calls >= MAX_CALLS:
-                        continue
-                    if not weak_ok and (WEAK.search(model) or pv["name"] != "gemini"):
-                        continue
-                    r = call(pv, model, messages)
-                    if r is not None:
-                        if model not in USED:
-                            USED.append(model)
-                        answers[0] += 1
-                        return r
-                    dead.add((pv["name"], model))
-                if pv.get("listed"):
-                    break
-                pv["listed"] = True
-                pv["models"] += [m for m in live_models(pv) if m not in pv["models"]]
+    """First live provider/model in the chain answers; JSON object back, or None when all are out.
+    22 Dec 2026: a strong model that is only busy (503) rests 4 min and is waited for, instead of handing
+    the call to a small model whose clips almost never pass - its daily free calls are the clips."""
+    for attempt in range(3):
+        for weak_ok in (False, True):
+            if weak_ok and attempt < 2 and strong_resting():
+                break
+            for pv in PROVIDERS:
+                while True:
+                    for model in pv["models"]:
+                        key = (pv["name"], model)
+                        if key in dead or calls >= MAX_CALLS or time.time() - T0 > MINUTES * 60:
+                            continue
+                        if REST.get(key, 0) > time.time():
+                            continue
+                        if not weak_ok and (WEAK.search(model) or pv["name"] != "gemini"):
+                            continue   # 21 Dec: Groq gave 0 passing clips in ~80 calls - it goes last too
+                        if pv["name"] != "gemini" and sum(len(str(m.get("content", ""))) for m in messages) > len(RULES) + CHUNK * 2:
+                            continue   # a whole-episode Gemini prompt would only hit Groq's per-minute token cap
+                        r = call(pv, model, messages)
+                        if r is not None:
+                            if model not in USED:
+                                USED.append(model)
+                            answers[0] += 1
+                            return r
+                        if REST.get(key, 0) <= time.time():
+                            dead.add(key)
+                    if pv.get("listed"):
+                        break
+                    pv["listed"] = True
+                    pv["models"] += [m for m in live_models(pv) if m not in pv["models"]]
+        soon = [t for k, t in REST.items() if t > time.time() and k not in dead]
+        if not soon or time.time() - T0 + (min(soon) - time.time()) > MINUTES * 60:
+            break
+        print(f"  strong models busy - waiting {min(soon) - time.time():.0f}s for them")
+        time.sleep(min(soon) - time.time() + 1)
     return None
 
 
@@ -246,9 +316,8 @@ def gate_words(clips, words):
         if ow:
             print(f"  drop {c.get('slug')}: {ow}"); continue
         hf = health_flag(c)
-        if hf:
-            c["compliance_review"] = f"health word '{hf}' in the hook (the speaker's own words) - check before posting"
-            print(f"  COMPLIANCE REVIEW {c.get('slug')}: hook {c.get('hook')} names '{hf}' - queued HELD until cleared")
+        if hf:   # 21 Dec 2026, Kamay: nothing waits on him - a health-word hook is dropped, never held or posted
+            print(f"  drop {c.get('slug')}: hook {c.get('hook')} names '{hf}' (health word) - other moments instead"); continue
         out.append(c)
     return out
 
@@ -285,10 +354,141 @@ def place(clip, words):
     e = [h for h in find(words, clip.get("end_words", ""), after=t0) if 20 <= words[h[0] + h[1] - 1][2] - t0 <= 180]
     hit = e[0] if e else fuzzy(words, clip.get("end_words", ""), t0 + 15, t0 + 180)
     if not hit or not 20 <= words[hit[0] + hit[1] - 1][2] - t0 <= 180:
-        return f"end_words '{clip.get('end_words')}' not found 20-180 s after the start - copy the last 3-5 words of the payoff exactly"
+        # END WORDS MISSED (19 Dec 2026): the end goes to the sentence end nearest the model's approx_end
+        # (else ~60 s in) instead of throwing the clip away; check_plan still judges it.
+        k = end_near(words, i, float(clip.get("approx_end") or 0) or t0 + 60)
+        if k is None:
+            return f"end_words '{clip.get('end_words')}' not found 20-180 s after the start - copy the last 3-5 words of the payoff exactly"
+        clip["end_words"] = raw(words, max(i, k - 3), 4); clip["in"], clip["out"] = round(t0, 2), round(words[k][2], 2)
+        clip.setdefault("_fixed", []).append("end snapped to a sentence end")
+        return None
     j, n = hit; clip["end_words"] = raw(words, j, max(n, 3))
     clip["in"], clip["out"] = round(t0, 2), round(words[j + n - 1][2], 2)
     return None
+
+
+# ---- REPAIR, NOT REJECT (19 Dec 2026, Kamay: the free planner must pass real clips at $0) ----
+# On 16 Dec the free models' clips died on small things: 22-38 s long, captions of 780-870 chars, a hook line
+# ending on "to", end words not found, a start a sentence before the hook line. Each is fixed here with his own
+# words and cue times; what code cannot fix honestly (a weak hook, no stakes) still goes back to the model.
+LO, HI = 45, 150
+WEAK_END = {"the", "a", "an", "your", "my", "his", "her", "our", "their", "its", "this", "that", "these", "those", "of",
+            "to", "in", "on", "at", "for", "with", "from", "by", "into", "and", "or", "but", "so", "as", "than", "every",
+            "each", "no", "any", "some"}
+WIND_UP = re.compile(r"(well|so|and|but|now|because|okay|ok|um|uh|look|listen|anyway|alright|all right)\b"
+                     r"|let me (tell|explain|show)|here'?s the thing|the reason (is|why)|that'?s why"
+                     r"|there'?s (two|three|four|five|six|seven|\d+) (reasons|things|ways|steps|keys)"
+                     r"|there are (two|three|four|five|six|seven|\d+) (reasons|things|ways|steps|keys)"
+                     r"|(first|number one|step one)\b", re.I)
+
+
+def ends(words, k):
+    return bool(re.search(r"[.!?][\"')]*$", words[k][3]))
+
+
+def starts(words, k):
+    return k == 0 or ends(words, k - 1)
+
+
+def end_near(words, i, want):
+    """Index of the sentence end nearest `want` s, 45-150 s after word i; None if there is none."""
+    t0 = words[i][1]
+    ks = [k for k in range(i, len(words)) if words[k][2] - t0 <= HI and words[k][2] - t0 >= LO and ends(words, k)]
+    return min(ks, key=lambda k: abs(words[k][2] - want)) if ks else None
+
+
+def hook_errs(lines):
+    e = []
+    try:
+        e += HOOKLINT(lines, "KT_GHPLAN") if HOOKLINT else []
+        e += hook_sense.problems(lines) if hook_sense else []
+    except Exception:
+        pass
+    w0 = str(lines[0]).split() if lines else []
+    if w0 and not w0[-1].endswith((".", "!", "?", ":", ",")) and re.sub(r"[^a-z']", "", w0[-1].lower()) in WEAK_END:
+        e.append("line 1 ends weak")
+    return e
+
+
+def fix_hook(h):
+    """Same words, better line break: line 1 never ends on 'to'/'a', no 1-2 word line, no full stop."""
+    h = [str(x).strip() for x in (h or []) if str(x).strip()]
+    w = " ".join(h).rstrip(".").split()
+    if len(w) < 3:
+        return h
+    now = hook_errs(h)
+    if not now and not " ".join(h).endswith("."):
+        return h
+    cands = [[" ".join(w)]] + [[" ".join(w[:k]), " ".join(w[k:])] for k in range(1, len(w))]   # one line if it fits
+    best = min(cands,
+               key=lambda c: (len(hook_errs(c)), len(c) == 1, abs(len(c[0]) - len(c[-1]))))
+    return best if len(hook_errs(best)) < len(now) or " ".join(h).endswith(".") else h
+
+
+def fit_caption(cap, top=600):
+    """Over 600 chars: drop whole sentences from the story paragraphs; keep the CTA line, the question, the tags."""
+    cap = str(cap or "").strip()
+    if len(cap) <= top:
+        return cap
+    ps = [p.strip() for p in re.split(r"\n\s*\n", cap) if p.strip()]
+    keep = lambda k: (k == 0 and ps[0].lower().startswith("comment")) or "#" in ps[k] or ps[k].rstrip().endswith("?")
+    while len("\n\n".join(ps)) > top:
+        mid = [k for k in range(len(ps)) if not keep(k)]
+        if not mid:
+            break
+        k = max(mid, key=lambda k: len(ps[k]))
+        sen = re.split(r"(?:(?<=[.!?])|(?<=[.!?][\"']))\s+(?=[A-Z\"])", ps[k])
+        if len(sen) > 1:
+            ps[k] = " ".join(sen[:-1])
+        elif len(mid) > 1:
+            ps.pop(k)
+        else:
+            break
+    out = "\n\n".join(ps)
+    return out if len(out) >= 320 else cap
+
+
+def at(words, t):
+    return next((k for k in range(len(words)) if words[k][1] >= t - 0.01), len(words) - 1)
+
+
+def clear(t0, t1, used):
+    return all(min(t1, b) - max(t0, a) <= 10 for a, b in used)
+
+
+def repair(c, words, used):
+    """Fix what code can fix honestly; log it. c has in/out from place()."""
+    fx = c.setdefault("_fixed", [])
+    h = fix_hook(c.get("hook"))
+    if h != c.get("hook"):
+        c["hook"] = h; fx.append("hook line break")
+    cap = fit_caption(c.get("caption"))
+    if cap != c.get("caption"):
+        fx.append(f"caption {len(c.get('caption') or '')}->{len(cap)}"); c["caption"] = cap
+    i = at(words, c["in"])
+    good = lambda k: (not WIND_UP.match(raw(words, k, 5)) and
+                      (HS is None or not KT or HS.spoken(c.get("hook"), raw(words, k, 12))))
+    if not good(i):   # the hook line is said a little later (or earlier): start the clip on it
+        ks = [k for k in range(len(words)) if starts(words, k) and c["in"] - 30 <= words[k][1] <= c["out"] - 30
+              and good(k) and clear(words[k][1], words[k][1] + LO, used)]
+        if ks:
+            keys = HS.subject_keys(c.get("hook")) if HS else set()
+            first = lambda k: next((n for n in range(1, 13) if keys & {HS._key(w) for w in HS._toks(raw(words, k, n))}), 13) if keys else 0
+            i = min(ks, key=lambda k: (first(k) > 6, abs(words[k][1] - c["in"])))   # he says it in his first ~6 words
+            c["in"], c["start_words"] = round(words[i][1], 2), raw(words, i, 5)
+            fx.append(f"start moved to '{c['start_words']}'")
+    if not LO <= c["out"] - c["in"] <= HI or c["out"] <= c["in"]:
+        k = end_near(words, i, min(max(c["out"], c["in"] + LO + 5), c["in"] + HI))
+        if k is not None and clear(c["in"], words[k][2], used):
+            fx.append(f"length {c['out'] - c['in']:.0f}->{words[k][2] - c['in']:.0f}s")
+            c["out"], c["end_words"] = round(words[k][2], 2), raw(words, max(i, k - 3), 4)
+    j = max([k for k in range(len(words)) if words[k][2] <= c["out"] + 0.01] or [0])
+    if not ends(words, j):   # never stop mid-sentence: run on to the sentence end (up to 20 s more)
+        k = next((k for k in range(j, len(words)) if ends(words, k)), None)
+        if k is not None and words[k][2] - c["out"] <= 20 and words[k][2] - c["in"] <= HI and clear(c["in"], words[k][2], used):
+            c["out"], c["end_words"] = round(words[k][2], 2), raw(words, max(i, k - 3), 4); fx.append("end finishes the sentence")
+    if "#kevintrudeau" not in c.get("caption", "") and c.get("caption"):
+        c["caption"] = c["caption"].rstrip() + " #kevintrudeau"
 
 
 def trim(clip, words, msgs):
@@ -382,8 +582,11 @@ def plan_episode(v, title):
     words = load_srt(v)
     used = used_ranges(v, blocks)
     chunks, cur = [], []
+    gem = any(pv["name"] == "gemini" and not (pv.get("listed") and all(("gemini", m) in dead for m in pv["models"] if not WEAK.search(m)))
+              for pv in PROVIDERS)
+    size = BIG_CHUNK if gem else CHUNK
     for l in blocks:
-        if cur and sum(len(x) for x in cur) + len(l) > CHUNK:
+        if cur and sum(len(x) for x in cur) + len(l) > size:
             chunks.append(cur); cur = []
         cur.append(l)
     if cur:
@@ -403,13 +606,15 @@ def plan_episode(v, title):
         if not r:
             continue
         brand_word = brand_word or r.get("brand_word")
-        for c in [x for x in r.get("clips", []) if isinstance(x, dict)][:3]:
+        for c in [x for x in r.get("clips", []) if isinstance(x, dict)][:8 if size > CHUNK else 3]:
             c = dict(c); c["slug"] = clean(c)["slug"]
             if c["slug"] in {x["slug"] for x in clips}:
                 c["slug"] += f"-{len(clips) + 1}"
             c["_why"] = off_lane(c) or place(c, words)
             if c["_why"] and c["_why"].startswith("off the KT lane"):
                 print(f"  {c['slug']}: {c['_why'][:60]} - dropped"); continue
+            if not c["_why"]:
+                repair(c, words, used)
             clips.append(c)
     if not clips:
         return 0
@@ -436,6 +641,15 @@ def plan_episode(v, title):
         for c in list(clips):
             if c["slug"] not in probs:
                 continue
+            # 22 Dec 2026: "too wide for the phone" alone is fixed here with the same words on two lines
+            # (Dec 22 WB run: 5 of 12 drops were one-line hooks like "Never buy anything all natural").
+            if all("px wide" in x or "safe zone" in x for x in probs[c["slug"]]) and not c.get("_split"):
+                w = " ".join(str(x) for x in (c.get("hook") or [])).split()
+                ks = [k for k in range(2, len(w) - 1) if re.sub(r"[^a-z']", "", w[k - 1].lower()) not in WEAK_END]
+                if ks:
+                    k = min(ks, key=lambda k: max(len(" ".join(w[:k])), len(" ".join(w[k:]))))
+                    c["hook"] = [" ".join(w[:k]), " ".join(w[k:])]; c["_split"] = True
+                    print(f"  split {c['slug']} hook onto two lines: {c['hook']}"); continue
             if c.get("in") and trim(c, words, probs[c["slug"]]) and not off_lane(c):
                 print(f"  trimmed {c['slug']} off used minutes -> {c['in']}-{c['out']}"); continue
             if any("re-uses" in x for x in probs[c["slug"]]):
@@ -453,6 +667,8 @@ def plan_episode(v, title):
             if fixed:
                 f = dict(fixed[0]); f["slug"] = c["slug"]; f.setdefault("approx_start", t0)
                 f["_why"] = off_lane(f) or place(f, words)
+                if not f["_why"]:
+                    repair(f, words, used)
                 clips.append(f)
     plan["clips"] = [clean(c) for c in clips if not c.get("_why")]
     plan["clips"] = gate_words(plan["clips"], words)
@@ -466,6 +682,11 @@ def plan_episode(v, title):
         os.path.exists(path) and os.remove(path)
         print(f"  {v}: 0 clips passed")
         return 0
+    for c in clips:
+        if c.get("_fixed") and c["slug"] in {x["slug"] for x in plan["clips"]}:
+            print(f"  repaired {c['slug']}: {'; '.join(c['_fixed'])}")
+    if DRY:
+        print(json.dumps(plan, indent=1, ensure_ascii=False))
     print(f"  {v}: {len(plan['clips'])} clips -> factory/plans/{name}.json: " + ", ".join(c["slug"] for c in plan["clips"]))
     return len(plan["clips"])
 
@@ -572,18 +793,13 @@ def fallback_clips(v, used):
 
 
 def fallback_episode(v, title, need):
-    # 22 Dec 2026 (as KT/WB since 16 Dec): the rule cut re-planned the same refused window of v7ens12 three times
-    # (p15-p17). Two rule cuts per episode at most, and never a window an earlier plan of it already holds.
+    # ONE EPISODE, NOT FOREVER (16 Dec 2026): the rule cut kept re-cutting the same windows of a guest
+    # show (v5hsmvp, plans p2-p8) and every clip failed the face check. Two rule cuts per episode at most.
     prior = [f for f in glob.glob(os.path.join(PLANS, f"ep_{v}*.json")) if "no-AI rule cut" in open(f, errors="ignore").read()]
     if len(prior) >= 2:
         print(f"  {v} rule cut: skipped - {len(prior)} earlier rule cuts of this episode"); return 0
     blk = open(os.path.join(WORK, f"{v}_blocks.txt"), errors="ignore").read()
     used = [(float(a), float(b)) for a, b in re.findall(r"USED by \S+ \((\d+(?:\.\d+)?)-(\d+(?:\.\d+)?)", blk)]
-    for f in glob.glob(os.path.join(PLANS, f"ep_{v}*.json")):
-        try:
-            used += [(float(c["in"]), float(c["out"])) for c in json.load(open(f)).get("clips", []) if c.get("in") is not None]
-        except Exception:
-            pass
     words, seen = load_srt(v), set()
     cand = []
     for c in fallback_clips(v, used):
@@ -615,10 +831,38 @@ def fallback_episode(v, title, need):
     return 0
 
 
+def money_rules():
+    """THE MONEY SCORE IN FRONT OF THE MODEL (20 Dec 2026, Kamay: "stop what doesn't, do more of what does, NOW").
+    factory/money_score.py scores every posted clip by link DMs (the money signal), then views and early skip.
+    Its winners' topics and hook shapes go after the rules, so the model picks more moments like the ones that
+    brought DMs. No score, or any error: the rules stay exactly as they were."""
+    global RULES
+    try:
+        import contextlib, io, money_score
+        with contextlib.redirect_stdout(io.StringIO()):
+            money_score.main()
+        add = money_score.planner_block(rules=RULES)
+        if add:
+            RULES = RULES + add
+            print("money score added to the rules:", add.strip().splitlines()[0][:160])
+    except Exception as e:
+        print("money score skipped:", e)
+
+
 def main():
+    global RULES
+    if not KT:   # 21 Dec 2026: health-word hooks are dropped (gate_words), so the model is told up front
+        RULES += ("\n\nHOOK WORDS THAT DROP A CLIP: never put any of these in a hook: cleanse, detox, testosterone, burn, "
+                  "belly fat, fat loss, lose weight, weight loss, vitamin, supplement, cure, heal, immune, disease, cancer, "
+                  "liver, kidney, blood pressure, cholesterol, diabetes, hormone, inflammation, metabolism, cramp. Choose "
+                  "moments whose hook (his own words) is about food, ingredients, labels, cooking, water, sleep or habits.\n")
+    money_rules()
+    for pv in PROVIDERS:   # the live list leads; GHP_MODELS is only the fallback when the list call fails (19 Dec 2026)
+        if pv["name"] == "gemini":
+            pv["models"] = [m for m in live_models(pv) if m not in pv["models"]] + pv["models"]; pv["listed"] = True
     gate = sh(sys.executable, os.path.join(HERE, "queue_gate.py"), cwd=ROOT).stdout.strip()
     print("gate:", gate[:200])
-    if gate.startswith(("SKIP", "MOVIE ONLY")) and not os.environ.get("GHP_FORCE"):
+    if gate.startswith(("SKIP", "MOVIE ONLY")) and not os.environ.get("GHP_FORCE") and not DRY:   # a dry test always plans
         return
     start = time.time() - 5
     prep = sh(sys.executable, os.path.join(HERE, "routine_prep.py"), "--max", "5", cwd=ROOT).stdout
@@ -671,6 +915,7 @@ def main():
         json.dump(tried, open(tried_path, "w"), indent=0, sort_keys=True)
         sh("git", "add", tried_path, cwd=ROOT)
     sh("git", "add", "factory/plans", cwd=ROOT)
+    sh("git", "add", "factory/reports/money_score.md", "factory/reports/money_score.json", cwd=ROOT)   # the day's score is kept
     sh("git", "commit", "-m", f"gh planner: {total} clips ({', '.join(done) or 'rotation memory'})", cwd=ROOT)
     for _ in range(4):
         sh("git", "pull", "-q", "--rebase", "--autostash", cwd=ROOT)
