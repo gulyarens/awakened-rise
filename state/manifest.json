@@ -12001,7 +12001,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "scheduled_at": "2026-12-22T21:02",
    "cta_keyword": "MONEY",
@@ -12015,8 +12015,8 @@
    },
    "caption_at_post": "If you work hard but can't say exactly what you're working toward, this is for you.\n\nKevin Trudeau tells Zig Ziglar's story: he could beat the world's greatest archer every time. All he had to do was blindfold him. Most people, Zig said, try to hit a target they don't have.\n\nKevin says you need a clearly defined goal and a burning desire to reach it.\n\nToday, write down one goal with a number and a date.\n\nYou're not lazy. You just haven't picked your target yet.\n\n#successmindset #success #mindsettraining #moneymindset #wealthmindset #kevintrudeau",
    "posted_at": "2026-12-22T21:13",
-   "tiktok_retry": true,
-   "tiktok_held": true
+   "tiktok_buffer_at": "2026-12-23T03:34",
+   "tiktok_done": true
   },
   {
    "file": "KT_DRIVEN/01_MY-DAD-THE-WELDER_138s.mp4",
