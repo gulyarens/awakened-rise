@@ -2811,6 +2811,44 @@
     "The best liquidity event",
     "is going public"
    ]
+  },
+  "ep_v73yyiw_p10/THE-SECRET-FORMULA-FOR-SUCCESS": {
+   "plan": "ep_v73yyiw_p10",
+   "source": "v73yyiw.mp4",
+   "brand": "KT_WEALTH21",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-SECRET-FORMULA-FOR-SUCCESS_109s.mp4: [FAIL] 01_THE-SECRET-FORMULA-FOR-SUCCESS_109s.mp4             28 captions vs the sound  median +0.00s  worst-10% 0.55s  | words captioned 100%"
+   ],
+   "slug": "THE-SECRET-FORMULA-FOR-SUCCESS",
+   "in": 1347.6,
+   "out": 1458.0,
+   "start_words": "The secret formula for success",
+   "end_words": "does reduce the workload.",
+   "hook": [
+    "The secret to success",
+    "is define your dream"
+   ]
+  },
+  "ep_v73yyiw_p10/THE-SUCCESS-SYSTEM-THAT-NEVER-FAILS": {
+   "plan": "ep_v73yyiw_p10",
+   "source": "v73yyiw.mp4",
+   "brand": "KT_WEALTH21",
+   "tries": 1,
+   "why": [
+    "note KT_WEALTH21/THE-SUCCESS-SYSTEM-THAT-NEVER-FAILS: end snapped 3264.03 -> 3263.52s (after 'cover on the pan.')",
+    "PASS 02_THE-SUCCESS-SYSTEM-THAT-NEVER-FAILS_56s.mp4  02_THE-SUCCESS-SYSTEM-THAT-NEVER-FAILS_56s.mp4         18 captions vs the sound  median +0",
+    "test clip kept in previews: TEST_KT_WEALTH21--02_THE-SUCCESS-SYSTEM-THAT-NEVER-FAILS_56s.mp4"
+   ],
+   "slug": "THE-SUCCESS-SYSTEM-THAT-NEVER-FAILS",
+   "in": 3203.36,
+   "out": 3265.04,
+   "start_words": "this is the success system",
+   "end_words": "cover on the pan.",
+   "hook": [
+    "This is the success",
+    "system that never fails"
+   ]
   }
  },
  "attempts": {
@@ -2832,6 +2870,7 @@
   "ep_v79sijs_r3": 2,
   "ep_v733zpw": 2,
   "ep_v73yyiw_p7": 2,
-  "ep_v7aqp6u_p2": 2
+  "ep_v7aqp6u_p2": 2,
+  "ep_v6qmko0": 1
  }
 }

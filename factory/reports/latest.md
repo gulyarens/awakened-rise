@@ -1,43 +1,56 @@
-## ep_v6tccff: 1 of 2 clip(s) passed every gate
+## ep_v6qmko0: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-23 01:17
-  note KT_PUBLIC/THE-SECRET-TO-FINDING-WINNING-LEADERS: end snapped 2206.35 -> 2205.96s (after 'know how to win.')
-  note KT_PUBLIC/THE-SECRET-TO-FINDING-WINNING-LEADERS: ending kept on the planner's words 'know how to win.' (next line completes it)
-  note KT_PUBLIC/THE-SECRET-TO-GETTING-RICH: ending kept on the planner's words 'a private valuation, right?' (cuts mid-sentence)
-ep_v6tccff__s0 (KT_PUBLIC): 2 of 2 passed pre-render gates
+## 2026-12-23 07:23
+  note KT_LET/CLIP: end snapped 292.39 -> 291.51s (after 'to these foundational needs.')
+  note KT_LET/CLIP: ending kept on the planner's words 'to these foundational needs.' (cuts mid-sentence)
+ep_v6qmko0__s0 (KT_LET): 1 of 1 passed pre-render gates
 
-RENDER ep_v6tccff__s0
-  WARP 01_THE-SECRET-TO-GETTING-RICH_48s.mp4: TO-GETTING-RICH_48s.mp4                  9 captions vs the sound  median +0.43s  worst-10% 0.95s  | words captioned 101% - re-timing each caption once
-  FAIL 01_THE-SECRET-TO-GETTING-RICH_48s.mp4: ends off the planned words: plan ends 'a private valuation, right?', clip ends 'dramatically higher than a private valuation'
-  PASS 02_THE-SECRET-TO-FINDING-WINNING-LEADERS_46s.mp4  02_THE-SECRET-TO-FINDING-WINNING-LEADERS_46s.mp4       9 captions vs the sound  median +0.
-       FIRST 5s : Your four guys are verifying and documenting and substantiating the pitch. | LAST  8s : The football league, but he knows how to win. Certain guys know how to win. Other guys may be great players, but don't know how to win.
-TEST MODE - passing clips NOT uploaded or queued: KT_PUBLIC
-  test clip kept in previews: TEST_KT_PUBLIC--02_THE-SECRET-TO-FINDING-WINNING-LEADERS_46s.mp4
+RENDER ep_v6qmko0__s0
+  WARP 01_CLIP_58s.mp4: 4                                        20 captions vs the sound  median +0.04s  worst-10% 0.55s  | words captioned 99% - re-timing each caption once
+  FAIL 01_CLIP_58s.mp4: [FAIL] 01_CLIP_58s.mp4                                        20 captions vs the sound  median -0.00s  worst-10% 0.52s  | words captioned 99%
 
 
-## ep_v6tccff_p2: 1 of 1 clip(s) passed every gate
+## ep_v6sg6dz: 1 of 1 clip(s) passed every gate
 
 
-## 2026-12-23 01:02
-  note KT_ONEMAN/NEVER-EVEN-HEARD-OF-MALTA: end snapped 1631.66 -> 1631.33s (after 'my three competitors above me.')
-  note KT_ONEMAN/NEVER-EVEN-HEARD-OF-MALTA: ending kept on the planner's words 'my three competitors above me.' (cuts mid-sentence)
-ep_v6tccff_p2__s0 (KT_ONEMAN): 1 of 1 passed pre-render gates
+## 2026-12-23 07:24
+  note KT_SEAL/THE-SECRET-TO-HAVING-A-DREAM: end snapped 909.47 -> 908.95s (after 'from starvation and famine.')
+ep_v6sg6dz__s0 (KT_SEAL): 1 of 1 passed pre-render gates
 
-RENDER ep_v6tccff_p2__s0
-  WARP 01_NEVER-EVEN-HEARD-OF-MALTA_47s.mp4: EARD-OF-MALTA_47s.mp4                   14 captions vs the sound  median +0.10s  worst-10% 0.57s  | words captioned 101% - re-timing each caption once
-  PASS 01_NEVER-EVEN-HEARD-OF-MALTA_47s.mp4  01_NEVER-EVEN-HEARD-OF-MALTA_47s.mp4                   14 captions vs the sound  median -0
-       FIRST 5s : Never even heard them all to put on my backpack, went there. Ten weeks later, my online poker site was | LAST  8s : On April 15, at 10, 10 in the morning, the FBI and the federal government seized the bank accounts of my three competitors above me.
-TEST MODE - passing clips NOT uploaded or queued: KT_ONEMAN
-  test clip kept in previews: TEST_KT_ONEMAN--01_NEVER-EVEN-HEARD-OF-MALTA_47s.mp4
+RENDER ep_v6sg6dz__s0
+  PASS 01_THE-SECRET-TO-HAVING-A-DREAM_67s.mp4  01_THE-SECRET-TO-HAVING-A-DREAM_67s.mp4                11 captions vs the sound  median +0
+       FIRST 5s : You can have anything you want in life if you are willing to pay the price for it. | LAST  8s : Joseph's actual purpose was to save all of the Israelites from starvation and famine.
+TEST MODE - passing clips NOT uploaded or queued: KT_SEAL
+  test clip kept in previews: TEST_KT_SEAL--01_THE-SECRET-TO-HAVING-A-DREAM_67s.mp4
 
+
+## ep_v73yyiw_p10: 1 of 2 clip(s) passed every gate
+
+
+## 2026-12-23 07:49
+  note KT_WEALTH21/THE-SECRET-FORMULA-FOR-SUCCESS: end snapped 1458.27 -> 1458.19s (after 'does reduce the workload.')
+  note KT_WEALTH21/THE-SECRET-FORMULA-FOR-SUCCESS: ending kept on the planner's words 'does reduce the workload.' (next line completes it)
+  note KT_WEALTH21/THE-SUCCESS-SYSTEM-THAT-NEVER-FAILS: end snapped 3264.03 -> 3263.52s (after 'cover on the pan.')
+ep_v73yyiw_p10__s0 (KT_WEALTH21): 2 of 2 passed pre-render gates
+
+RENDER ep_v73yyiw_p10__s0
+  WARP 01_THE-SECRET-FORMULA-FOR-SUCCESS_109s.mp4: ORMULA-FOR-SUCCESS_109s.mp4             28 captions vs the sound  median -0.01s  worst-10% 0.65s  | words captioned 100% - re-timing each caption once
+  FAIL 01_THE-SECRET-FORMULA-FOR-SUCCESS_109s.mp4: [FAIL] 01_THE-SECRET-FORMULA-FOR-SUCCESS_109s.mp4             28 captions vs the sound  median +0.00s  worst-10% 0.55s  | words captioned 100%
+  PASS 02_THE-SUCCESS-SYSTEM-THAT-NEVER-FAILS_56s.mp4  02_THE-SUCCESS-SYSTEM-THAT-NEVER-FAILS_56s.mp4         18 captions vs the sound  median +0
+       FIRST 5s : Which is why this is the success system that never fails. The only thing is you may not | LAST  8s : So, one of the things with it says, "Saw, taste some mushrooms." So, the first woman takes some mushrooms, throws them in a pan, puts the cover on the pan.
+TEST MODE - passing clips NOT uploaded or queued: KT_WEALTH21
+  test clip kept in previews: TEST_KT_WEALTH21--02_THE-SUCCESS-SYSTEM-THAT-NEVER-FAILS_56s.mp4
+
+
+- **NOT QUEUED** `02_THE-SUCCESS-SYSTEM-THAT-NEVER-FAILS_56s.mp4` - opens mid-sentence on "which is why"
 
 ## UPLOAD
-2 clip(s) to add:
-   KT_ONEMAN/01_NEVER-EVEN-HEARD-OF-MALTA_47s.mp4  (15 MB)
-   KT_PUBLIC/02_THE-SECRET-TO-FINDING-WINNING-LEADERS_46s.mp4  (16 MB)
-   added KT_ONEMAN/01_NEVER-EVEN-HEARD-OF-MALTA_47s.mp4
-   added KT_PUBLIC/02_THE-SECRET-TO-FINDING-WINNING-LEADERS_46s.mp4
+1 clip(s) to add:
+   KT_SEAL/01_THE-SECRET-TO-HAVING-A-DREAM_67s.mp4  (14 MB)
+      + 01_THE-SECRET-TO-HAVING-A-DREAM_67s__story.mp4
+      + 01_THE-SECRET-TO-HAVING-A-DREAM_67s__yt59.mp4
+   added KT_SEAL/01_THE-SECRET-TO-HAVING-A-DREAM_67s.mp4
 
-manifest now holds 449 clips
+manifest now holds 450 clips
 commit and push state/manifest.json to let the machine see them
