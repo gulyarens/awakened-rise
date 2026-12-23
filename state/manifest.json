@@ -12340,7 +12340,11 @@
    "hook": "Never even heard of Malta",
    "bytes": 15275012,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-27T17:56",
+   "cta_keyword": "MONEY",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_PUBLIC/02_THE-SECRET-TO-FINDING-WINNING-LEADERS_46s.mp4",
@@ -12348,7 +12352,11 @@
    "hook": "Michael Jordan was a winner",
    "bytes": 15993418,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-27T21:03",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   }
  ]
 }
