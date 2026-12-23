@@ -2849,6 +2849,24 @@
     "This is the success",
     "system that never fails"
    ]
+  },
+  "ep_v6qmko0/CLIP": {
+   "plan": "ep_v6qmko0",
+   "source": "v6qmko0.mp4",
+   "brand": "KT_LET",
+   "tries": 1,
+   "why": [
+    "FAIL 01_CLIP_58s.mp4: [FAIL] 01_CLIP_58s.mp4                                        20 captions vs the sound  median -0.00s  worst-10% 0.52s  | words captioned 99%"
+   ],
+   "slug": "CLIP",
+   "in": 230.48,
+   "out": 295.52,
+   "start_words": "Having is better because it",
+   "end_words": "to these foundational needs.",
+   "hook": [
+    "Having is better",
+    "because it gives power"
+   ]
   }
  },
  "attempts": {
@@ -2871,6 +2889,6 @@
   "ep_v733zpw": 2,
   "ep_v73yyiw_p7": 2,
   "ep_v7aqp6u_p2": 2,
-  "ep_v6qmko0": 1
+  "ep_v6qmko0": 2
  }
 }
