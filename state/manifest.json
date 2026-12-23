@@ -12023,12 +12023,28 @@
    "caption": "If you keep measuring your life against everyone else's, this story is for you.\n\nKevin Trudeau's dad was a union welder at GE. He built his own 900 square foot house, drove a Ford and had the family over for dinner every week. Kevin calls him one of the most successful men he ever met, because his needs were met and he had no regrets.\n\nTrue success, Kevin says, is what you've done compared to what you could have done.\n\nToday, write one thing you're proud of.\n\nYou're not behind.\n\n#successmindset #success #mindsettraining #moneymindset #wealthmindset #kevintrudeau",
    "hook": "COMPARING YOUR LIFE? COMPARE TO YOUR BEST.",
    "bytes": 36271399,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+   },
    "scheduled_at": "2026-12-23T11:11",
    "cta_keyword": "SUCCESS",
    "cta_variant": 4,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1194057526405814/",
+    "instagram": "https://www.instagram.com/reel/DhTB9x_NeBw/",
+    "youtube": "https://youtube.com/shorts/S062xEC0TzE"
+   },
+   "caption_at_post": "If you keep measuring your life against everyone else's, this story is for you.\n\nKevin Trudeau's dad was a union welder at GE. He built his own 900 square foot house, drove a Ford and had the family over for dinner every week. Kevin calls him one of the most successful men he ever met, because his needs were met and he had no regrets.\n\nTrue success, Kevin says, is what you've done compared to what you could have done.\n\nToday, write one thing you're proud of.\n\nYou're not behind.\n\n#successmindset #success #mindsettraining #moneymindset #wealthmindset #kevintrudeau",
+   "posted_at": "2026-12-23T11:15",
+   "tiktok_retry": true,
+   "tiktok_held": true
   },
   {
    "file": "KT_DRIVEN/01_THE-RICH-TRAIN-FIRST_60s.mp4",
