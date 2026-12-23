@@ -12069,7 +12069,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "scheduled_at": "2026-12-23T07:21",
    "cta_keyword": "TRAINING",
@@ -12083,8 +12083,8 @@
    },
    "caption_at_post": "If you've ever lost your income and thought it was the end, Kevin Trudeau has been there.\n\nHis business partner bought him out for next to nothing and banned him from teaching the seminars he was known for. No income. Everything gone.\n\nKevin says he told himself this held the seed of something bigger. Within months someone put him on TV, and Mega Memory went on to sell $450 million.\n\nToday, write down one door a setback opened for you.\n\nThe loss isn't the end of your story.\n\n#moneymindset #wealthmindset #financialfreedom #success #mindsettraining #kevintrudeau",
    "posted_at": "2026-12-23T07:34",
-   "tiktok_retry": true,
-   "tiktok_held": true
+   "tiktok_buffer_at": "2026-12-23T14:56",
+   "tiktok_done": true
   },
   {
    "file": "KT_GOLDMINE/02_STOP-FEEDING-NEGATIVE_77s.mp4",
