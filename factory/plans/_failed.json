@@ -2867,6 +2867,77 @@
     "Having is better",
     "because it gives power"
    ]
+  },
+  "ep_v6mb9h9/STOP-POINTING-THE-FINGER": {
+   "plan": "ep_v6mb9h9",
+   "source": "v6mb9h9.mp4",
+   "brand": "KT_RELATIONSHIP",
+   "tries": 1,
+   "why": [
+    "FAIL 01_STOP-POINTING-THE-FINGER_78s.mp4: [FAIL] 01_STOP-POINTING-THE-FINGER_78s.mp4                    18 captions vs the sound  median -0.00s  worst-10% 0.69s  | words captioned 100%"
+   ],
+   "slug": "STOP-POINTING-THE-FINGER",
+   "in": 685.0,
+   "out": 764.0,
+   "start_words": "If you want things in",
+   "end_words": "around you will change.",
+   "hook": [
+    "Stop pointing the finger",
+    "at everybody else"
+   ]
+  },
+  "ep_v6pdgp9/THE-WALKING-CURE-FOR-STRESS": {
+   "plan": "ep_v6pdgp9",
+   "source": "v6pdgp9.mp4",
+   "brand": "KT_HOW3",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `02_THE-WALKING-CURE-FOR-STRESS_61s.mp4` - opens mid-sentence on \"out and you're\""
+   ],
+   "slug": "THE-WALKING-CURE-FOR-STRESS",
+   "in": 1873.0,
+   "out": 1936.0,
+   "start_words": "You're touching that building. Look",
+   "end_words": "which is resistance training.",
+   "hook": [
+    "You will feel like",
+    "a million bucks"
+   ]
+  },
+  "ep_v6s6277/WHAT-TITANS-OF-INDUSTRY-ACTUALLY-DID": {
+   "plan": "ep_v6s6277",
+   "source": "v6s6277.mp4",
+   "brand": "KT_THE2",
+   "tries": 1,
+   "why": [
+    "drop KT_THE2/WHAT-TITANS-OF-INDUSTRY-ACTUALLY-DID: hook - 937px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "WHAT-TITANS-OF-INDUSTRY-ACTUALLY-DID",
+   "in": 379.04,
+   "out": 488.88,
+   "start_words": "The wealthy people like J.P. Morgan",
+   "end_words": "and got the same results.",
+   "hook": [
+    "Never heard the word meditation"
+   ]
+  },
+  "ep_v73yyiw_p11/THE-SECRET-FORMULA-FOR-SUCCESS": {
+   "plan": "ep_v73yyiw_p11",
+   "source": "v73yyiw.mp4",
+   "brand": "KT_WEALTH22",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-SECRET-FORMULA-FOR-SUCCESS_128s.mp4: [FAIL] 01_THE-SECRET-FORMULA-FOR-SUCCESS_128s.mp4             32 captions vs the sound  median +0.00s  worst-10% 0.54s  | words captioned 100%"
+   ],
+   "slug": "THE-SECRET-FORMULA-FOR-SUCCESS",
+   "in": 1347.6,
+   "out": 1475.6,
+   "start_words": "The secret formula for success",
+   "end_words": "formula. It's number based.",
+   "hook": [
+    "The secret formula",
+    "for success is"
+   ]
   }
  },
  "attempts": {
@@ -2890,8 +2961,8 @@
   "ep_v73yyiw_p7": 2,
   "ep_v7aqp6u_p2": 2,
   "ep_v6qmko0": 2,
-  "ep_v6mb9h9": 1,
-  "ep_v6s6277": 1,
-  "ep_v73yyiw_p11": 1
+  "ep_v6mb9h9": 2,
+  "ep_v6s6277": 2,
+  "ep_v73yyiw_p11": 2
  }
 }
