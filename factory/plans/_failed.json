@@ -2793,6 +2793,24 @@
     "This is the success system",
     "that never fails"
    ]
+  },
+  "ep_v6tccff/THE-SECRET-TO-GETTING-RICH": {
+   "plan": "ep_v6tccff",
+   "source": "v6tccff.mp4",
+   "brand": "KT_PUBLIC",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-SECRET-TO-GETTING-RICH_48s.mp4: ends off the planned words: plan ends 'a private valuation, right?', clip ends 'dramatically higher than a private valuation'"
+   ],
+   "slug": "THE-SECRET-TO-GETTING-RICH",
+   "in": 813.0,
+   "out": 860.0,
+   "start_words": "We don't play together that",
+   "end_words": "a private valuation, right?",
+   "hook": [
+    "The best liquidity event",
+    "is going public"
+   ]
   }
  },
  "attempts": {
