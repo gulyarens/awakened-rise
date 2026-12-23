@@ -12135,12 +12135,28 @@
    "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau shares a wild story from when he decided to manifest one hundred thousand dollars a week without working for it. Within a week in New York City, a chance meeting at a deli led to a massive infomercial deal for his Mega Memory course.\n\nThe resulting television campaigns generated four hundred fifty million dollars in sales, and his royalty checks cleared over one hundred thousand dollars every single week.\n\nWhat would you do if a single week brought you six figures?\n\n#kevintrudeau #manifestation #wealthmindset #successhabits #passiveincome #wish",
    "hook": "The secret to making 100k every single week",
    "bytes": 39658614,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+   },
    "scheduled_at": "2026-12-23T14:49",
    "cta_keyword": "MONEY",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/4817055255238725/",
+    "instagram": "https://www.instagram.com/reel/DhTbN44zg5u/",
+    "youtube": "https://youtube.com/shorts/L_WN8qWQnnE"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau shares a wild story from when he decided to manifest one hundred thousand dollars a week without working for it. Within a week in New York City, a chance meeting at a deli led to a massive infomercial deal for his Mega Memory course.\n\nThe resulting television campaigns generated four hundred fifty million dollars in sales, and his royalty checks cleared over one hundred thousand dollars every single week.\n\nWhat would you do if a single week brought you six figures?\n\n#kevintrudeau #manifestation #wealthmindset #successhabits #passiveincome #wish",
+   "posted_at": "2026-12-23T14:56",
+   "tiktok_retry": true,
+   "tiktok_held": true
   },
   {
    "file": "KT_PRIORITIES/01_SIX-THINGS-250K_171s.mp4",
@@ -12424,7 +12440,11 @@
    "hook": "The rich are fanatics about business",
    "bytes": 14923381,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-28T10:52",
+   "cta_keyword": "MONEY",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_HOW3/01_THE-FIVE-MINUTE-DEPRESSION-CURE_78s.mp4",
@@ -12432,7 +12452,11 @@
    "hook": "This is a five-minute cure",
    "bytes": 21965022,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-28T17:29",
+   "cta_keyword": "TRAINING",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_YOUR15/01_THE-MAN-WHO-WASHES-CARS_49s.mp4",
@@ -12440,7 +12464,11 @@
    "hook": "Stop being susceptible to other people",
    "bytes": 11834428,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-28T14:04",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   }
  ]
 }
