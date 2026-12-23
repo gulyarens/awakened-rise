@@ -4,7 +4,7 @@
 2. **The proven style, made from his words.** Choose moments where he himself says a winning opener (The secret to / This is why you should / How to / Never / Stop / You need to / If you want ...). Cut his own sentence into two short lines that fit the 780px safe zone. If no honest hook fits the moment, it is not a clip.
 3. **Second zero is the hook.** Start on the sentence where he says it, never on a wind-up. End on the payoff, on a finished sentence.
 4. **The caption says only what the clip says.** His words and his facts from inside this clip. No added facts, names, numbers or promises.
-5. **Health and earnings claims wait for a person.** Our own words never claim a cure, a health result or an income. If the speaker says one (cleanse, detox, testosterone, burn fat, vitamins, supplements, heal, cure, cancer, disease, "you will make $..."), mark the clip `"compliance_review": "<why>"` in the plan. It is held before posting (`done` + `held` in state/manifest.json) until Kamay clears it.
+5. **Health and earnings claims wait for a person.** Our own words never claim a cure, a health result or an income. If the speaker says one (cleanse, detox, testosterone, burn fat, vitamins, supplements, heal, cure, cancer, disease, "you will make $..."), mark the clip `"compliance_review": "<why>"` in the plan. It is held before posting (`done` + `held` in state/manifest.json) until its owner clears it (the free planner simply drops such a hook and picks another moment).
 6. **The brand's speaker on camera, clean words, the brand's lane.**
 7. **A posted clip is never re-cut. A queued clip with a wrong hook is held and rebuilt** (a plan with `"replaces"`), never posted as it is.
 8. **Every planner (Claude, the free planner, a member's copy) follows this same block.** The code gates enforce it. Nobody works around another's gate.
@@ -27,7 +27,7 @@ EDGES (the #1 thing viewers notice):
 - approx_start: the second number of the transcript line where start_words are.
 
 HOOK = two short lines, 5-9 words in all, each line at most 20 characters. It MUST start with one of these openers:
-"The secret to ...", "This is why you should ...", "All wealthy people ...", "Never ...", "Stop ...", "Be careful ...", "The only 3 ...", "Do these 3 things if you want ...", "How to ...", "The rich ...", "Rich people ...", "Do you know why ...".
+"The secret to ...", "This is why you should ...", "Never ...", "Stop ...", "Be careful ...", "The only 3 ...", "Do these 3 things if you want ...", "How to ...", "The rich ...", "Rich people ...". (Your copy refuses "All wealthy people" and "Do you know why" as openers unless my_brand/hooks.json says rule stab.)
 - HIS WORDS ONLY (checked in code against the transcript; a hook that breaks it is dropped): EVERY word of the hook must be a word the speaker SAYS between start_words and end_words. You may add only a / an / the / and / of / to. Never add a number, a sum, a claim, "rich", "secret", "never" or any phrase he does not say there. So choose moments where he himself says an opener like the ones below, and cut his own sentence into the two lines. If no honest hook fits, return no clip.
 - Plus ONE concrete thing from the clip (a number, a sum, a named thing). No wordplay, riddle, story teaser or names.
 - The hook must use a subject word or number that Kevin says in his first ~12 words of the clip: hook and voice say the same thing at second zero.
