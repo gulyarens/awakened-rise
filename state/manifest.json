@@ -12508,7 +12508,11 @@
    "hook": "The success system that never fails",
    "bytes": 14894229,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-28T20:04",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   }
  ]
 }
