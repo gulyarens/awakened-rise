@@ -1,34 +1,43 @@
 ## ep_v6j5tha: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-24 01:02
+## 2026-12-24 07:04
   drop KT_ADVERSITY2/THE-10-YEARS-IN-FEDERAL-PRISON: hook - 813px wide at 44px - over the 780px safe zone, will be cut off on a phone
 ep_v6j5tha__s0 (KT_ADVERSITY2): 0 of 1 passed pre-render gates
 nothing to build
 
 
-## ep_v6t23wt_p6: 2 of 2 clip(s) passed every gate
+- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
+
+## ep_v6jjx1s: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-24 01:03
-  note KT_MONEY3/THE-BIG-LIE-ABOUT-LIVING-WITHIN-YOUR-MEANS: end snapped 85.43 -> 85.36s (after 'That sounds reasonable, Kevin.')
-  note KT_MONEY3/WHY-A-MORTGAGE-IS-A-SCAM: end snapped 1134.74 -> 1134.96s (after 'down your principal at all.')
-  note KT_MONEY3/WHY-A-MORTGAGE-IS-A-SCAM: ending kept on the planner's words 'down your principal at all.' (cuts mid-sentence)
-ep_v6t23wt_p6__s0 (KT_MONEY3): 2 of 2 passed pre-render gates
-
-RENDER ep_v6t23wt_p6__s0
-  PASS 01_THE-BIG-LIE-ABOUT-LIVING-WITHIN-YOUR-MEANS_46s.mp4  01_THE-BIG-LIE-ABOUT-LIVING-WITHIN-YOUR-MEANS_46s.mp   15 captions vs the sound  median +0
-       FIRST 5s : The first lie. This is going to shock and surprise you. | LAST  8s : Because not spending more than you make. That sounds reasonable, Kevin.
-  PASS 02_WHY-A-MORTGAGE-IS-A-SCAM_47s.mp4  02_WHY-A-MORTGAGE-IS-A-SCAM_47s.mp4                    14 captions vs the sound  median +0
-       FIRST 5s : When you get a mortgage, unlike a regular loan, like a car loan or something, | LAST  8s : It is your mortgage. After the first year of making the payments, you still owe $100,000. You haven't paid down your principal at all.
-TEST MODE - passing clips NOT uploaded or queued: KT_MONEY3
-  test clip kept in previews: TEST_KT_MONEY3--01_THE-BIG-LIE-ABOUT-LIVING-WITHIN-YOUR-MEANS_46s.mp4
-  test clip kept in previews: TEST_KT_MONEY3--02_WHY-A-MORTGAGE-IS-A-SCAM_47s.mp4
+## 2026-12-24 07:01
+  drop KT_MINDSET9/OBSTACLES-ARE-STEPPING-STONES: hook - 785px wide at 44px - over the 780px safe zone, will be cut off on a phone
+ep_v6jjx1s__s0 (KT_MINDSET9): 0 of 1 passed pre-render gates
+nothing to build
 
 
-- **NOT QUEUED** `01_THE-BIG-LIE-ABOUT-LIVING-WITHIN-YOUR-MEANS_46s.mp4` - ends mid-thought on "Kevin what"; sentence starts with no stop: "lie This"; sentence starts with no stop: "make That"
+## ep_v73yyiw_p12: 1 of 2 clip(s) passed every gate
 
-- **NOT QUEUED** `02_WHY-A-MORTGAGE-IS-A-SCAM_47s.mp4` - ends mid-thought on "at all"; sentence starts with no stop: "fraud And"; sentence starts with no stop: "principal So"
+
+## 2026-12-24 07:30
+  note KT_WEALTH23/THE-FIRST-WEEKLY-ROYALTY-CHECK: ending kept on the planner's words 'the Swiss Alps, right?' (cuts mid-sentence)
+  note KT_WEALTH23/THE-SUCCESS-SYSTEM-THAT-NEVER-FAILS: end snapped 3255.99 -> 3254.96s (after 'instructions weren't good enough.')
+ep_v73yyiw_p12__s0 (KT_WEALTH23): 2 of 2 passed pre-render gates
+
+RENDER ep_v73yyiw_p12__s0
+  FAIL 01_THE-FIRST-WEEKLY-ROYALTY-CHECK_62s.mp4: ends off the planned words: plan ends 'the Swiss Alps, right?', clip ends 'command audio of the swiss alps'
+  PASS 02_THE-SUCCESS-SYSTEM-THAT-NEVER-FAILS_57s.mp4  02_THE-SUCCESS-SYSTEM-THAT-NEVER-FAILS_57s.mp4         18 captions vs the sound  median +0
+       FIRST 5s : But I know the mechanics of the mind. I know exactly. I don't think anything. | LAST  8s : We are going to watch you. And nobody did it right. It wasn't that they were doing it wrong. Her instructions weren't good enough.
+TEST MODE - passing clips NOT uploaded or queued: KT_WEALTH23
+  test clip kept in previews: TEST_KT_WEALTH23--02_THE-SUCCESS-SYSTEM-THAT-NEVER-FAILS_57s.mp4
+
 
 ## UPLOAD
-nothing new to add
+1 clip(s) to add:
+   KT_WEALTH23/02_THE-SUCCESS-SYSTEM-THAT-NEVER-FAILS_57s.mp4  (15 MB)
+   added KT_WEALTH23/02_THE-SUCCESS-SYSTEM-THAT-NEVER-FAILS_57s.mp4
+
+manifest now holds 454 clips
+commit and push state/manifest.json to let the machine see them
