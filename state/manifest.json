@@ -12247,12 +12247,28 @@
    "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says people spend hundreds of thousands on seminars by Joe Dispenza, Tony Robbins, and Bob Proctor after reading 500 books without seeing real change.\n\nHe explains that most gurus teach theory because they do not understand how the mind operates. True success comes from training your mind rather than just your brain.\n\nHave you spent money on success seminars that didn't deliver?\n\n#kevintrudeau #mindset #manifestation #wealthmindset #successhabits #wish",
    "hook": "Do you know why Joe Dispenza fails",
    "bytes": 18009238,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+   },
    "scheduled_at": "2026-12-24T14:25",
    "cta_keyword": "SUCCESS",
    "cta_variant": 3,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1185073293901619/",
+    "instagram": "https://www.instagram.com/reel/DhV-GMZhrJM/",
+    "youtube": "https://youtube.com/shorts/jglt1xhM6BU"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says people spend hundreds of thousands on seminars by Joe Dispenza, Tony Robbins, and Bob Proctor after reading 500 books without seeing real change.\n\nHe explains that most gurus teach theory because they do not understand how the mind operates. True success comes from training your mind rather than just your brain.\n\nHave you spent money on success seminars that didn't deliver?\n\n#kevintrudeau #mindset #manifestation #wealthmindset #successhabits #wish",
+   "posted_at": "2026-12-24T14:38",
+   "tiktok_retry": true,
+   "tiktok_held": true
   },
   {
    "file": "KT_WEALTH18/01_THE-200-MILLION-DOLLAR-BUSINESS-MISTAKE_59s.mp4",
