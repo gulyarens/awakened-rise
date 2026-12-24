@@ -3010,6 +3010,24 @@
     "My first weekly",
     "check was 280000 dollars"
    ]
+  },
+  "ep_v6jjx1s/OBSTACLES-ARE-STEPPING-STONES": {
+   "plan": "ep_v6jjx1s",
+   "source": "v6jjx1s.mp4",
+   "brand": "KT_MINDSET9",
+   "tries": 1,
+   "why": [
+    "drop KT_MINDSET9/OBSTACLES-ARE-STEPPING-STONES: hook - 785px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "OBSTACLES-ARE-STEPPING-STONES",
+   "in": 693.78,
+   "out": 744.52,
+   "start_words": "Obstacles are simply stepping",
+   "end_words": "Call it a gift.",
+   "hook": [
+    "Obstacles are simply",
+    "stepping stones on the road"
+   ]
   }
  },
  "attempts": {
@@ -3037,6 +3055,6 @@
   "ep_v6s6277": 2,
   "ep_v73yyiw_p11": 2,
   "ep_v6j5tha": 2,
-  "ep_v6jjx1s": 1
+  "ep_v6jjx1s": 2
  }
 }
