@@ -2938,6 +2938,42 @@
     "The secret formula",
     "for success is"
    ]
+  },
+  "ep_v6t23wt_p6/THE-BIG-LIE-ABOUT-LIVING-WITHIN-YOUR-MEANS": {
+   "plan": "ep_v6t23wt_p6",
+   "source": "v6t23wt.mp4",
+   "brand": "KT_MONEY3",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_THE-BIG-LIE-ABOUT-LIVING-WITHIN-YOUR-MEANS_46s.mp4` - ends mid-thought on \"Kevin what\"; sentence starts with no stop: \"lie This\"; sentence starts with no stop: \"make That\""
+   ],
+   "slug": "THE-BIG-LIE-ABOUT-LIVING-WITHIN-YOUR-MEANS",
+   "in": 39.12,
+   "out": 93.72,
+   "start_words": "The first lie, this is",
+   "end_words": "That sounds reasonable, Kevin.",
+   "hook": [
+    "Live within",
+    "your means is a lie"
+   ]
+  },
+  "ep_v6t23wt_p6/WHY-A-MORTGAGE-IS-A-SCAM": {
+   "plan": "ep_v6t23wt_p6",
+   "source": "v6t23wt.mp4",
+   "brand": "KT_MONEY3",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `02_WHY-A-MORTGAGE-IS-A-SCAM_47s.mp4` - ends mid-thought on \"at all\"; sentence starts with no stop: \"fraud And\"; sentence starts with no stop: \"principal So\""
+   ],
+   "slug": "WHY-A-MORTGAGE-IS-A-SCAM",
+   "in": 1085.44,
+   "out": 1137.88,
+   "start_words": "when you get a mortgage",
+   "end_words": "down your principal at all.",
+   "hook": [
+    "This is why",
+    "a mortgage is a scam"
+   ]
   }
  },
  "attempts": {
@@ -2963,6 +2999,7 @@
   "ep_v6qmko0": 2,
   "ep_v6mb9h9": 2,
   "ep_v6s6277": 2,
-  "ep_v73yyiw_p11": 2
+  "ep_v73yyiw_p11": 2,
+  "ep_v6j5tha": 1
  }
 }
