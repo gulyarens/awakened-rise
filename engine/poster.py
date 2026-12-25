@@ -157,7 +157,7 @@ def body_lines(caption):
     out = []
     for l in (caption or "").split("\n"):
         l = l.strip()
-        if not l or l.startswith("#") or l.lower().startswith("comment "):
+        if not l or l.startswith("#") or is_comment_line(l):
             continue
         # A LINE WITH A LINK IS NEVER THE HOOK. 10 Sept 2026: two of Yaren's
         # YouTube videos were TITLED with the affiliate URL -
@@ -299,7 +299,7 @@ def ar_ask(body_text, kw, url, platform, variant=None):
         # nothing - so every ask here was comment-only. She has since put the
         # audios link in the Instagram bio, so a third of the asks offer the
         # tap as well: some people will never comment but will happily tap.
-        pool = AR_ASK_COMMENT + (AR_ASK_BIO if url else [])
+        pool = AR_ASK_COMMENT     # no bio link on this account (Yaren, 25 Dec 2026)
         return pool[h % len(pool)].format(kw=kw)
     if url:
         pool = AR_ASK_LINK
@@ -341,6 +341,31 @@ def keyword_for_clip(clip, allowed, previous=None):
 
 # Questions that end a post instead of selling it. Deliberately about THEM and
 # about the clip they just watched, never about us.
+# YAREN'S COMMENT ASK (25 Dec 2026, her words): say WHAT they get, an emoji up front,
+# never "link in bio" (her bio has no link, she delivers by DM). The two lines take
+# turns per platform; MONEY is the word whenever the Meta rule answers it.
+YAREN_ASK = [
+    "\U0001F3A7 Comment {kw} to get access to Kevin\u2019s 14-day audio course before it\u2019s gone",
+    "\U0001F525 Comment {kw} to receive Kevin\u2019s free training course",
+]
+YAREN_LINK = "\U0001F3A7 Get Kevin\u2019s 14-day audio course here: {url}"
+
+
+def yaren_ask(kw, variant):
+    v = variant if isinstance(variant, int) else 0
+    return YAREN_ASK[(v // 2) % len(YAREN_ASK)].format(kw=kw)
+
+
+def is_comment_line(line):
+    """'Comment X ...' even when an emoji leads the line."""
+    return re.sub(r"^[^A-Za-z]+", "", line.strip()).lower().startswith("comment ")
+
+
+def is_link_line(line):
+    t = re.sub(r"^[^A-Za-z]+", "", line.strip()).lower()
+    return t.startswith("get access here:") or t.startswith("get kevin\u2019s 14-day audio course here:")
+
+
 ASK_LINES = [
     "What did you take from this one?",
     "What did you take from this one? Tell me below.",
@@ -424,9 +449,9 @@ def caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
     lines = cap.split("\n")
     asks = {a.lower() for a in ASK_LINES}
     body = [l for l in lines
-            if not l.strip().lower().startswith("comment ")
+            if not is_comment_line(l)
             and l.strip().lower() not in asks
-            and not l.strip().lower().startswith("get access here:")]
+            and not is_link_line(l)]
     tags = [l for l in body if l.strip().startswith("#")]
     body = [l for l in body if not l.strip().startswith("#")]
     offers = brand_offers(brand)
@@ -461,6 +486,8 @@ def caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
         kw = ""          # fenced brand, no keywords configured -> no ask
     elif kw not in {k.upper() for k in allowed}:
         kw = allowed[0].upper()
+    if kw and "MONEY" in {k.upper() for k in allowed}:
+        kw = "MONEY"     # Yaren, 25 Dec 2026: "comment MONEY"
 
     # NOT EVERY POST SELLS. 4 Sept 2026, from kevins_apprentice - same material,
     # same offer, 4,609 followers to our 119, and reels at 16K/42K/3.9K likes.
@@ -493,7 +520,7 @@ def caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
         elif (platform == "tiktok" and TIKTOK_COMMENT_ASK) or (
                 platform in ("instagram", "facebook")
                 and (platform == "instagram") == (v % 2 == 0)):
-            cta = f"{cta}\n\nComment {kw} to get access."
+            cta = f"{cta}\n\n{yaren_ask(kw, variant)}"
     elif cred_prefix(brand) == "AR":
         cta = ar_ask("\n".join(body), kw, url, platform, variant)
     elif platform in ("instagram", "facebook"):
@@ -522,14 +549,14 @@ def caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
             # free bs". Only point at the bio if there IS something in it, and
             # only on Instagram - "link in my bio" means nothing on a Facebook
             # page. Yaren's bio has no link at all; she delivers by DM.
-            if url and platform == "instagram":
-                cta = f"Comment {kw} to get access \u2014 or tap the link in my bio."
-            else:
-                cta = f"Comment {kw} and I\u2019ll send it to you."
+            # 25 Dec 2026, Yaren: "remove the tap the link in bio because i do
+            # not put link in bio" and "it only says get access, get access to
+            # what" - the ask now names the course.
+            cta = yaren_ask(kw, variant)
     elif platform == "tiktok":
-        cta = f"Comment {kw} to get access." if TIKTOK_COMMENT_ASK else ASK_LINES[0]
+        cta = yaren_ask(kw, variant) if TIKTOK_COMMENT_ASK else ASK_LINES[0]
     elif url:
-        cta = f"Get access here: {url}"
+        cta = YAREN_LINK.format(url=url)
     else:
         # NO LINK CONFIGURED -> ASK FOR THE COMMENT, never "link in bio".
         #
@@ -570,7 +597,7 @@ def caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
     # YouTube descriptions take a working link and it costs nothing (RULES #24) - a
     # question post used to leave it out there.
     if platform == "youtube" and url and url not in (cta or "") and cred_prefix(brand) != "AR":
-        cta = ((cta or "") + f"\n\nGet access here: {url}").strip()
+        cta = ((cta or "") + "\n\n" + YAREN_LINK.format(url=url)).strip()
     if mine_only:
         body = [soften(l) for l in body]
     if not (cta or "").strip():
@@ -583,7 +610,7 @@ def caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
         # video, which is a spam signal. 10 Sept 2026.
         out = [cta, ""] + body
     elif COMMENT_ASK_AT_TOP and platform in ("instagram", "facebook") and any(
-            l.strip().lower().startswith("comment ") for l in cta.split("\n")):
+            is_comment_line(l) for l in cta.split("\n")):
         # THE COMMENT WORD LEADS, ON THIS ACCOUNT (Yaren, 14 Dec 2026): "most
         # people don't read the whole description, so put it on the top." Her
         # clips post as KT_ brands, so the AR rule above never reached them and
@@ -591,9 +618,9 @@ def caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
         # closing question stays at the end. It is still every other post per
         # platform: the variant alternates in posting order, Instagram asks on
         # even variants, Facebook on odd ones.
-        lead = [l for l in cta.split("\n") if l.strip().lower().startswith("comment ")]
+        lead = [l for l in cta.split("\n") if is_comment_line(l)]
         rest = "\n".join(l for l in cta.split("\n")
-                         if l.strip() and not l.strip().lower().startswith("comment ")).strip()
+                         if l.strip() and not is_comment_line(l)).strip()
         out = lead + [""] + body + (["", rest] if rest else [])
     else:
         out = body + ["", cta]
