@@ -460,6 +460,8 @@ def caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
         body = [l for k, l in enumerate(body) if l.strip() or (k and body[k - 1].strip())]
     while body and not body[-1].strip():
         body.pop()
+    while body and not body[0].strip():
+        body.pop(0)          # a re-run must not stack blank lines under the ask
 
     (url,), missing = _cfg("OFFER_URL", brand=brand)
     if missing:
