@@ -474,7 +474,7 @@ def _snap(words, t_out, end_words, reach=3.0):
     if not best:
         return None
     _start, end, nxt = best
-    return round(min(end + 0.35, max(end + 0.05, nxt - 0.08)), 2)
+    return _clear_fade(round(min(end + 0.35, max(end + 0.05, nxt - 0.08)), 2), end, nxt)
 
 
 def _match(ws, want, t_out, reach):
@@ -545,8 +545,50 @@ def snap_end(src, t_out, end_words, reach=3.0):
     start, end, nxt = hit
     gap = first_pause(src, start + 0.10, max(end, nxt) + 0.60)
     if gap is not None:
-        return round(gap + 0.15, 2)
-    return round(min(end + 0.35, max(end + 0.05, nxt - 0.08)), 2)
+        return _clear_fade(round(gap + 0.15, 2), end, nxt)
+    return _clear_fade(round(min(end + 0.35, max(end + 0.05, nxt - 0.08)), 2), end, nxt)
+
+
+# THE LAST WORD SITS OUTSIDE THE FADE (23 Dec 2026). Every clip fades out, picture and sound,
+# over its last FADE_OUT = 0.9 s (kt_render.py). The cut used to land 0.15-0.35 s after the last
+# word, so that word was inside the fade: the viewer hears it fading away and the finished-file
+# check (closes_wrong) hears nothing - 3 clean WB clips were refused 3 builds running ("plan ends
+# 'not going to absorb them', clip ends 'you goi'"). The cut now lands a full fade after the last
+# word, but never into the next word: a tail that reached into "And that's why" was refused as
+# ending mid-thought (23 Dec, DONT-SWALLOW-YOUR-FOOD). A fast speaker keeps the old, shorter cut.
+TAIL = 0.9
+
+
+def _clear_fade(cut, end, nxt):
+    want = round(min(end + TAIL, nxt - 0.05), 2)
+    return max(cut, want)
+
+
+def snap_start(src, t_in, start_words, reach=2.5):
+    """Move a clip's IN to just before the planner's named first word (23 Dec 2026).
+
+    The start came from the drifting 3-minute word pass minus 0.10 s, so a clip could open a syllable late:
+    STOP-DRINKING-THE-WATER was refused twice for opening on "drinking" - the "stop" was cut off. Like
+    snap_end, a short listen finds the first two named words and the cut lands 0.15 s before the first,
+    never into the word before it. None = not found within reach, the old start stands."""
+    want = [word_key(w) for w in (start_words or "").split() if word_key(w)][:2]
+    if not want:
+        return None
+    ws = [(a, b, word_key(w)) for a, b, w in heard_words(src, t_in - 4.0, t_in + 6.0) if word_key(w)]
+    best = None
+    for i in range(len(ws) - len(want) + 1):
+        if [x[2] for x in ws[i:i + len(want)]] != want or abs(ws[i][0] - t_in) > reach:
+            continue
+        if best is None or abs(ws[i][0] - t_in) < abs(ws[best][0] - t_in):
+            best = i
+    if best is None:
+        return None
+    first = ws[best][0]
+    prev_end = ws[best - 1][1] if best > 0 else first - 1.0
+    # 23 Dec: a cut 0.02 s after the word before still caught it ("is drink" for "drink minimum") - whisper's
+    # word ends wander. Keep a clear 0.12 s after the word before; with no room, start just before the first word.
+    cut = max(first - 0.15, prev_end + 0.12)
+    return round(max(min(cut, first - 0.02), 0.0), 2)
 
 
 def payoff_end(src, t_in, t_out, look=LOOK):

@@ -18,7 +18,8 @@
   "factory/pipeline/kt_sync_check.py",
   "engine/poster.py",
   "factory/gh_planner.py",
-  "factory/queue_gate.py"
+  "factory/queue_gate.py",
+  ".github/workflows/gh_planner.yml"
  ],
  "auto_update": true
 }

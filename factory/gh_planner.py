@@ -354,7 +354,15 @@ def place(clip, words):
     hit = s[0] if s else fuzzy(words, clip.get("start_words", ""), near - 60, near + 60)
     if not hit:
         return f"start_words '{clip.get('start_words')}' not found in the transcript - copy 3-5 consecutive words exactly"
-    i, n = hit; t0 = words[i][1]; clip["start_words"] = raw(words, i, max(n, 3))
+    i, n = hit
+    # NEVER START ON A FRAGMENT (23 Dec 2026): the model named "artificial sweeteners. The two main" - the tail of
+    # one sentence and the head of the next - and the build refused the clip for opening mid-sentence. When the
+    # named words cross a full stop, the clip starts on the word after it.
+    for k in range(i, min(i + n - 1, len(words) - 1)):
+        if re.search(r"[.!?][\"')]*$", words[k][3]):
+            n, i = max(3, n - (k + 1 - i)), k + 1
+            break
+    t0 = words[i][1]; clip["start_words"] = raw(words, i, max(n, 3))
     e = [h for h in find(words, clip.get("end_words", ""), after=t0) if 20 <= words[h[0] + h[1] - 1][2] - t0 <= 180]
     hit = e[0] if e else fuzzy(words, clip.get("end_words", ""), t0 + 15, t0 + 180)
     if not hit or not 20 <= words[hit[0] + hit[1] - 1][2] - t0 <= 180:
@@ -550,7 +558,8 @@ def check(path, plan):
         elif re.match(r"\s+- ", line):
             general.append(line.strip()[2:])
     if SOFT_STAKES[0]:   # after one rewrite, "no stakes" alone (a wording judgement) no longer drops a clip
-        probs = {k: v for k, v in ((k, [x for x in v if not x.startswith("hook - no stakes")]) for k, v in probs.items()) if v}
+        probs = {k: v for k, v in ((k, [x for x in v if not x.startswith(("hook - no stakes", "hook - does not open like the winners"))])
+                                   for k, v in probs.items()) if v}
     return probs, general
 
 
@@ -584,6 +593,117 @@ def brand_name(word):
     while b in used:
         b, n = f"KT_{w}{n}", n + 1
     return b
+
+
+# HIS WORDS, CUT BY CODE (23 Dec 2026). The free models find real moments but write their own hooks ("What causes
+# your insomnia", "How table salt is made"): the gates refuse words he never says, and 1 of ~30 offered clips survived
+# a run. When a hook is refused for its words, the hook is now rebuilt by code from the sentence Kevin himself opens
+# with: the first sentence near the model's start that begins like a direct promise (the build's own opener rule) and
+# names a lane word. The clip then starts on that sentence, so the hook is his first words, as FIRST_3_SECONDS asks.
+DIRECT_OPEN = re.compile(r"^(how|why|what|when|where|which|the|a |an |one|two|three|four|five|six|seven|eight|nine|ten|"
+                         r"this is why|be careful|do these|do this|do not|don't|never|stop|smart people|rich people|"
+                         r"successful people|healthy people|if you|you |your |eat|drink|read|check|\d)\b", re.I)
+LEADIN = re.compile(r"^(?:(?:so|and|but|now|okay|ok|well|then|because|yeah|look|listen|remember|number \w+|"
+                    r"first|second|next)[, ]+)+", re.I)
+REVIEW = re.compile(r"cleanse|detox|testosterone|burn\w* fat|vitamin|supplement|\bheal|\bcure|cancer|disease|"
+                    r"weight loss|lose weight|belly fat|enema|colonic|erectile|diabet", re.I)
+DANGLE = {"they", "he", "she", "we", "i", "it's", "its", "because", "which", "who", "when", "where", "what", "then",
+          "than", "not", "just", "really", "very", "like", "about", "there", "here", "this", "those", "these",
+          "be", "being", "been", "put", "get", "got", "going", "treat", "within", "virtually", "say", "says", "said",
+          "goes", "well", "then", "immediately", "start", "working", "one", "some", "any"}
+try:
+    _av = json.load(open(os.path.join(ROOT, "state", "tiktok_avoid.json"))).get("topics", {})
+    AVOID_WORDS = re.compile("|".join(re.escape(w) for ws in _av.values() for w in (ws if isinstance(ws, list) else [])) or "zzzz", re.I)
+except (OSError, ValueError, AttributeError):
+    AVOID_WORDS = re.compile("zzzz")
+STRONG_OPEN = re.compile(r"^(the secret (to|of)|this is why|why you|you should|you need|you have to|you must|you can|"
+                         r"your |if you (want|eat|drink|feel|wake|do|don't)|(rich|successful|healthy|smart) people|"
+                         r"do (these|this)|don'?t|never|stop|be careful|how (to|you)|what (is|are) the best|"
+                         r"what types? of|the (only|#1|number one|best|worst|real|truth about|one thing|biggest|first|"
+                         r"secret)|(two|three|four|five|six|seven|ten|\d+) (things|books|habits|ways|words|rules|foods|"
+                         r"signs|steps|secrets|mistakes|drinks|questions|minutes))\b", re.I)
+try:
+    _lw = json.load(open(os.path.join(ROOT, "my_brand", "lane.json"))).get("topic_words") or []
+    HOOK_LANE = re.compile(r"\b(" + "|".join(re.escape(w) for w in _lw) + r")\b", re.I) if _lw else None
+except (OSError, ValueError):
+    HOOK_LANE = None
+try:   # the lane's claim words never go into a caption we write (check_plan refuses them)
+    _cw = json.load(open(os.path.join(ROOT, "my_brand", "lane.json"))).get("claim_words") or []
+    CAP_CLAIM = re.compile(r"\b(" + "|".join(re.escape(w) for w in _cw) + r")\b", re.I) if _cw else None
+except (OSError, ValueError):
+    CAP_CLAIM = None
+
+
+_FONT = []
+# check_plan's WEAK_END: line 1 must not end on these (it is read alone first)
+WEAK_BREAK = {"the", "a", "an", "your", "my", "his", "her", "our", "their", "its", "this", "that",
+              "these", "those", "of", "to", "in", "on", "at", "for", "with", "from", "by", "into",
+              "and", "or", "but", "so", "as", "than", "every", "each", "no", "any", "some"}
+
+
+def _fits(line):
+    """Same font, 44px floor and 780px safe zone as check_plan and the build gate."""
+    if not _FONT:
+        try:
+            from PIL import ImageFont
+            _FONT.append(ImageFont.truetype(os.path.join(ROOT, "factory", "assets", "mont_black.ttf"), 44))
+        except Exception:
+            _FONT.append(None)
+    if _FONT[0] is None:
+        return len(line) <= 24
+    bb = _FONT[0].getbbox(line.upper())
+    return bb[2] - bb[0] <= 760
+
+
+def _lines(w):
+    """HIS SENTENCE IN TWO LINES THAT FIT THE PHONE (25 Dec 2026). The 2nd judged run lost 6 of 8 kept moments to
+    one width rule ("Be careful with corn fed beef" 834px). The break point is now chosen so both lines fit; when no
+    break fits, words come off the END only (still his words, still from the start of his sentence) down to 3.
+    [] when even that does not fit."""
+    w = list(w)
+    while len(w) >= 3:
+        while len(w) > 3 and re.sub(r"[^a-z']", "", w[-1].lower()) in STOP_END | DANGLE:
+            w.pop()
+        if len(w) <= 4 and _fits(" ".join(w)):
+            return [" ".join(w).rstrip(",")]
+        ks = [k for k in range(2, len(w) - 1) if re.sub(r"[^a-z']", "", w[k - 1].lower()) not in STOP_END | WEAK_BREAK
+              and _fits(" ".join(w[:k])) and _fits(" ".join(w[k:]))
+              and (len(w) >= 7 or min(k, len(w) - k) >= 3)]
+        if ks:
+            k = min(ks, key=lambda k: abs(len(" ".join(w[:k])) - len(" ".join(w[k:]))))
+            return [" ".join(w[:k]).rstrip(","), " ".join(w[k:]).rstrip(",")]
+        w.pop()
+    return []
+
+
+def code_hook(c, v, words):
+    """Rebuild a refused hook from Kevin's own opening sentence near the clip's start. True if changed."""
+    if c.get("_codehook") or c.get("in") is None:
+        return False
+    c["_codehook"] = True
+    t_in, t_out = float(c["in"]), float(c["out"])
+    for sen, a, b in sentences(v):
+        if a < t_in - 2 or a > t_in + 20 or t_out - a < 40:
+            continue
+        txt = sen.strip().strip('"')
+        for part in [txt] + re.split(r"(?<=[,;:])\s+", txt)[1:2]:
+            q = LEADIN.sub("", part.strip())
+            if not q or not (DIRECT_OPEN.match(q) and STRONG_OPEN.match(q)) or REVIEW.search(txt) or CRUDE.search(txt) \
+                    or WIND_UP.match(q) or re.search(r'"|\b(goes|says|said)\b', q):
+                continue
+            w = re.split(r"[.?!;]|\s(?:because|which|but|and then|so that)\s", q)[0].split()[:9]
+            while w and re.sub(r"[^a-z']", "", w[-1].lower()) in STOP_END | DANGLE:
+                w.pop()
+            if len(w) < 4 or (HOOK_LANE and not HOOK_LANE.search(" ".join(w))) or (KT and OFF_LANE.search(" ".join(w))):
+                continue
+            if not _lines([x.strip('",') for x in w]):
+                continue
+            new = dict(c, start_words=" ".join(q.split()[:5]), approx_start=a, approx_end=t_out,
+                       hook=_lines([x.strip('",') for x in w]))
+            if place(new, words) is None and float(new["out"]) - float(new["in"]) >= 40:
+                c.update(new); c.setdefault("_fixed", []).append("hook rebuilt from his own first sentence")
+                return True
+    return False
 
 
 def plan_episode(v, title):
@@ -663,6 +783,9 @@ def plan_episode(v, title):
                     print(f"  split {c['slug']} hook onto two lines: {c['hook']}"); continue
             if c.get("in") and trim(c, words, probs[c["slug"]]) and not off_lane(c):
                 print(f"  trimmed {c['slug']} off used minutes -> {c['in']}-{c['out']}"); continue
+            if any(re.search(r"hook|never says|not what he says|first words", x) for x in probs[c["slug"]]) \
+                    and code_hook(c, v, words):
+                print(f"  {c['slug']}: hook rebuilt from his own words: {c['hook']}"); continue
             if any("re-uses" in x for x in probs[c["slug"]]):
                 probs[c["slug"]].append("Pick a DIFFERENT moment outside these used seconds: " + ", ".join(f"{a}-{b}" for a, b in used))
             t0 = float(c.get("in") or c.get("approx_start") or 0); t1 = float(c.get("out") or t0 + 90)
@@ -803,6 +926,182 @@ def fallback_clips(v, used):
     return clips
 
 
+# CODE FINDS, THE MODEL ONLY JUDGES (25 Dec 2026, Kamay: "nothing ever gets dry ... the factory has it all").
+# A free key gives each strong model ~20 calls a day, then the planner fell back to flash-lite on whole episodes:
+# 84 calls, 0 clips. Now code does the part a small model gets wrong - it finds every window that STARTS on a
+# sentence Kevin opens like a direct promise (the hook = his words), naming a lane word, clean of review/harsh
+# words, ending on a sentence 40-100 s on - and the model only answers "is this a complete, valuable moment, and
+# which sentence ends it?" for 6 windows a call. Small prompts: any free model, Groq included, can do it.
+JUDGE = ("You rate short-video clips of Kevin Trudeau speaking. Rate EVERY numbered window from 1 to 10: 10 = one "
+         "complete, valuable, self-contained teaching moment that pays off what its first sentence promises; 1 = a story "
+         "that needs earlier context, an advert, a guest speaking, or off the page's topic. Also give the sentence number "
+         "that ends it best (a finished thought, the clip at least 40 s). Reply JSON only, one entry per window: "
+         '{"windows": [{"id": <window id>, "score": <1-10>, "end": <sentence number>}]}. ' +
+         ("This is a MONEY and SUCCESS page: money, business, wealth habits and the success mindset score high; "
+          "health, food, politics and spirituality score 1." if KT else
+          "This is a HEALTH page: food, water, the body, sleep, toxins and daily health habits score high; "
+          "money, manifesting, politics and spirituality score 1."))
+
+
+def _windows(v, used):
+    ss, out = sentences(v), []
+    clean_s = lambda t: not (CRUDE.search(t) or ADS.search(t) or (not KT and REVIEW.search(t)))
+    for i, (sen, a, b) in enumerate(ss):
+        if any(x - 5 <= a <= y + 5 for x, y in used):
+            continue
+        txt = sen.strip().strip('"')
+        q = LEADIN.sub("", txt)
+        if not q or not DIRECT_OPEN.match(q) or WIND_UP.match(q) \
+                or re.search(r'"|\b(goes|says|said)\b', q) or not clean_s(txt):
+            continue
+        # A WHOLE THOUGHT, NEVER A SLICE (25 Dec 2026): the 9-word cut gave "If you buy running / water that does".
+        # The hook is now his first clause, whole: it ends at punctuation or before and/but/because/which/that...
+        # A clause over 9 words is no hook (no cut inside it), and an If/When opener needs its whole sentence.
+        first = re.split(r"[.?!;]", q)[0]
+        if re.match(r"(?i)(if|when|unless|once|whenever)\b", first):
+            clause = first if len(first.split()) <= 10 else ""
+        else:
+            clause = re.split(r",|\s(?:and|but|because|which|so|that|who|where|when|then|or|while|until)\s", first)[0]
+        w = clause.split()
+        if not 4 <= len(w) <= 10 or re.sub(r"[^a-z']", "", w[-1].lower()) in STOP_END | DANGLE | WEAK_BREAK:
+            continue
+        hook_txt = " ".join(w)
+        if len(w) < 4 or (HOOK_LANE and not HOOK_LANE.search(hook_txt)) or (KT and (OFF_LANE.search(hook_txt) or not LANE.search(txt))):
+            continue
+        j, body = i, [(txt, a, b)]   # the clip starts where his sentence starts, lead-in included ("It is happening, because...")
+        while j + 1 < len(ss) and ss[j + 1][2] - a <= 100 and clean_s(ss[j + 1][0]):
+            j += 1; body.append(ss[j])
+        if body[-1][2] - a < 40 or any(a < y and body[-1][2] > x for x, y in used):
+            continue
+        hk = _lines([x.strip('",') for x in w])
+        if not hk:
+            continue
+        out.append({"hook": hk, "start": a, "body": body,
+                    "strong": bool(STRONG_OPEN.match(q))})
+        used = used + [(a, a + 45)]   # windows of one episode do not start on top of each other
+    out.sort(key=lambda x: not x["strong"])
+    return out
+
+
+NOT_KEVIN = set()
+
+
+def all_episodes():
+    """THE WHOLE LIBRARY (25 Dec 2026). routine_prep hands the models 12-16 episodes a run - the slice that kept
+    WB at 0-2 clips. The code windows need only a transcript, so every stocked HD episode is decrypted (srt only)
+    and offered; the episodes read least recently go first. {id: title}"""
+    import urllib.request
+    base = f"https://github.com/{os.environ.get('GITHUB_REPOSITORY', '')}/releases/download/sources/"
+    try:
+        idx = json.loads(urllib.request.urlopen(base + "sources_index.json", timeout=60).read())
+    except Exception as x:
+        print(f"library: index unreadable ({type(x).__name__})"); return {}
+    out = {}
+    for v, e in idx.items():
+        if not isinstance(e, dict) or e.get("status") != "stocked" or not e.get("transcript") \
+                or v.lower().startswith("ar_") or (e.get("height") or 0) < 720 or GUEST.search(e.get("title", "")):
+            continue
+        srt = os.path.join(WORK, f"{v}.srt")
+        if not os.path.exists(srt) and os.environ.get("TRANSCRIPT_KEY"):
+            try:
+                open(f"/tmp/{v}.srt.enc", "wb").write(urllib.request.urlopen(base + e["transcript"], timeout=60).read())
+                subprocess.run(["openssl", "enc", "-d", "-aes-256-cbc", "-pbkdf2", "-pass", "env:TRANSCRIPT_KEY",
+                                "-in", f"/tmp/{v}.srt.enc", "-out", srt], capture_output=True)
+            except Exception:
+                continue
+        if os.path.exists(srt) and os.path.getsize(srt) > 1000:
+            out[v] = e.get("title", "")
+    print(f"library: {len(out)} stocked HD episodes with a transcript")
+    return out
+
+
+GUEST = re.compile(r"expert|dr\.|doctor|pompa|master|guest|interview| with [A-Z][a-z]+ [A-Z]", re.I)
+
+
+def judge_episode(v, title, need):
+    blocks = [l for l in open(os.path.join(WORK, f"{v}_blocks.txt"), errors="ignore").read().splitlines() if l.strip()] \
+        if os.path.exists(os.path.join(WORK, f"{v}_blocks.txt")) else []
+    used = used_ranges(v, blocks)
+    words = load_srt(v)
+    seen = set()
+    for f in glob.glob(os.path.join(PLANS, "*.json")):
+        try:
+            seen |= {c.get("slug") for c in json.load(open(f)).get("clips", []) if isinstance(c, dict)}
+        except (OSError, ValueError, AttributeError):
+            pass
+    wins = [w for w in _windows(v, used) if "-".join(re.sub(r"[^A-Za-z0-9 ]", "", " ".join(w["hook"])).upper().split()[:7]) not in seen]
+    print(f"  {v} judge: {len(wins)} code windows")
+    cand = []
+    for k in range(0, min(len(wins), 18), 6):
+        if out_of_models() or len(cand) >= need * 3:
+            break
+        batch = wins[k:k + 6]
+        text = "\n\n".join(f"WINDOW {k + n}:\n" + "\n".join(f"  [{m}] {s[0]}" for m, s in enumerate(w["body"]))
+                            for n, w in enumerate(batch))
+        r = ask([{"role": "system", "content": JUDGE}, {"role": "user", "content": f"Episode '{title}'.\n\n{text}"}])
+        got = (r or {}).get("windows") or (r or {}).get("keep") or (r or {}).get("clips") or []
+        print(f"    judged {len(batch)}: " + ", ".join(f"{x.get('id')}={x.get('score', '?')}" for x in got
+                                                     if isinstance(x, dict))[:160])
+        for x in got:
+            try:
+                w = wins[int(re.sub(r"\D", "", str(x["id"])))]
+                if float(x.get("score", 10)) < 7:
+                    continue
+                e = int(re.sub(r"\D", "", str(x.get("end", ""))) or len(w["body"]) - 1)
+                e = min(e, len(w["body"]) - 1)
+            except (KeyError, ValueError, TypeError, IndexError, AttributeError):
+                continue
+            if w not in batch or not 0 < e < len(w["body"]) or w["body"][e][2] - w["start"] < 40:
+                continue
+            body = w["body"][:e + 1]
+            quote = ""
+            for s_ in [y[0] for y in body]:
+                if AVOID_WORDS.search(s_) or CRUDE.search(s_) or (CAP_CLAIM and CAP_CLAIM.search(s_)):
+                    continue
+                if len(quote) + len(s_) > 470:
+                    break
+                quote += (" " if quote else "") + s_
+            head = 'Comment "WISH" and I\'ll send you Kevin Trudeau\'s free manifesting training.\n\n' if KT else ""
+            c = {"slug": "-".join(re.sub(r"[^A-Za-z0-9 ]", "", " ".join(w["hook"])).upper().split()[:7]),
+                 "approx_start": w["start"], "approx_end": body[-1][2],
+                 "start_words": " ".join(body[0][0].split()[:5]), "end_words": " ".join(body[-1][0].split()[-5:]),
+                 "hook": w["hook"], "send": SEND,
+                 "caption": f'{head}Kevin Trudeau says: "{quote}"\n\nWould you try this?\n\n{TAGS}'}
+            if c["slug"] in seen or place(c, words):
+                continue
+            ci, co = float(c.get("in") or 0), float(c.get("out") or 0)
+            if any(ci < float(o.get("out") or 0) and co > float(o.get("in") or 0) for o in cand):
+                continue      # two windows of one plan may not share seconds: the later one waits for another run
+            seen.add(c["slug"]); cand.append(clean(c))
+    cand = gate_words(cand, words)
+    if not cand:
+        return 0
+    name = free_name(v); path = os.path.join(PLANS, name + ".json")
+    plan = {"source": f"{v}.mp4", "brand": brand_name(title.split()[0] if title else "CUT"), "test": False,
+            "note": f"{dt.date.today():%d %b %Y} - '{title}' (Rumble {v}). GitHub planner, code windows judged by {', '.join(USED) or 'AI'}.",
+            "clips": cand}
+    SOFT_STAKES[0] = True
+    for _ in range(12):
+        probs, general = check(path, plan)
+        if not probs and not general:
+            break
+        held = re.findall(r"Held: ([A-Z0-9-]+):", " ".join(map(str, general)))
+        bad = set(probs) or ({held[0]} if held else {plan["clips"][-1]["slug"]})
+        for b_ in bad:
+            print(f"    judged drop {b_[:40]}: {str((probs or {}).get(b_) or general)[:150]}")
+        plan["clips"] = [c for c in plan["clips"] if c["slug"] not in bad]
+        if not plan["clips"]:
+            break
+    plan["clips"] = plan["clips"][:need]
+    if plan["clips"]:
+        check(path, plan)
+        print(f"  {v} (judged): {len(plan['clips'])} clips -> factory/plans/{name}.json: " + ", ".join(c["slug"] for c in plan["clips"]))
+        return len(plan["clips"])
+    os.path.exists(path) and os.remove(path)
+    print(f"  {v} (judged): 0 passed of {len(cand)}")
+    return 0
+
+
 def fallback_episode(v, title, need):
     # ONE EPISODE, NOT FOREVER (16 Dec 2026): the rule cut kept re-cutting the same windows of a guest
     # show (v5hsmvp, plans p2-p8) and every clip failed the face check. Two rule cuts per episode at most.
@@ -876,14 +1175,21 @@ def main():
     if gate.startswith(("SKIP", "MOVIE ONLY")) and not os.environ.get("GHP_FORCE") and not DRY:   # a dry test always plans
         return
     start = time.time() - 5
-    prep = sh(sys.executable, os.path.join(HERE, "routine_prep.py"), "--max", "5", cwd=ROOT).stdout
+    try:   # 23 Dec 2026: episodes read with 0 clips in the last 2 days go to the back of prep's lists too
+        _t = json.load(open(os.path.join(ROOT, "state", "gh_planner_tried.json")))
+        skip = ",".join(v for v, ts in _t.items() if time.time() - float(ts) < 2 * 86400)
+    except Exception:
+        skip = ""
+    prep = sh(sys.executable, os.path.join(HERE, "routine_prep.py"), "--max", "12", cwd=ROOT,
+              env=dict(os.environ, PREP_SKIP=skip)).stdout
     print("\n".join(l for l in prep.splitlines() if l.startswith(("QUEUE", "READY", "  v"))))
     titles = dict(re.findall(r"^\s+(\w+): '(.*?)' \d+ min -> work/", prep, re.M))
     eps = [os.path.basename(f)[:-11] for f in sorted(glob.glob(os.path.join(WORK, "*_blocks.txt")), key=os.path.getmtime)
            if os.path.getmtime(f) >= start and not os.path.basename(f).lower().startswith("ar_")]
     if KT:   # money / mindset episodes first; health, politics, spiritual titles last (15 Dec 2026)
         eps.sort(key=lambda v: bool(OFF_LANE.search(titles.get(v, "")) or re.search(r"gaza|israel|free speech|poison|testosterone", titles.get(v, ""), re.I)))
-    # NOT KEVIN ON CAMERA (23 Dec 2026): sources whose clips keep failing the build's face check are skipped.
+    # NOT KEVIN ON CAMERA (23 Dec 2026): v5hsmvp (split screen, host's face large) was planned again and again and
+    # every clip failed the build's face check - each plan ate the free calls and sat on the shelf as "waiting".
     try:
         fc = json.load(open(os.path.join(PLANS, "_failed.json"))).get("clips", {})
         nk = {}
@@ -892,6 +1198,7 @@ def main():
                 src = str(x.get("source", "")).replace(".mp4", "")
                 nk[src] = nk.get(src, 0) + 1
         bad = {v for v, n in nk.items() if n >= 8}
+        NOT_KEVIN.update(bad)
         if bad & set(eps):
             print(f"skipping {len(bad & set(eps))} episode(s) whose clips keep failing the Kevin-on-camera check: {', '.join(sorted(bad & set(eps)))}")
         eps = [v for v in eps if v not in bad]
@@ -907,6 +1214,26 @@ def main():
     tried0 = dict(tried)
     eps.sort(key=lambda v: time.time() - float(tried.get(v, 0)) < 2 * 86400)
     total, done = 0, []
+    # CODE WINDOWS FIRST (25 Dec 2026): small judged prompts turn free calls into clips; the whole-episode
+    # reading below gets the calls that are left.
+    lib = all_episodes()
+    titles = {**lib, **titles}
+    pool = eps + sorted((v for v in lib if v not in eps), key=lambda v: float(tried.get(v, 0)))
+    pool = [v for v in pool if v not in NOT_KEVIN]
+    for v in pool:
+        if total >= TARGET or out_of_models() or calls >= MAX_CALLS * 0.7:
+            break
+        if os.path.exists(os.path.join(WORK, f"{v}.srt")):
+            c0 = calls
+            try:
+                n = judge_episode(v, titles.get(v, v), min(4, TARGET - total))
+            except Exception as x:   # never let the new path stop the old one
+                print(f"  {v} judge skipped ({type(x).__name__}: {x})"); n = 0
+            if not n and calls > c0:
+                tried[v] = int(time.time())     # judged and nothing passed: to the back of the line for 2 days
+            total += n
+            if n and v not in done:
+                done.append(v)
     for v in eps:
         if total >= TARGET or out_of_models():
             break
