@@ -12612,7 +12612,11 @@
    "hook": "I got a marriage proposal",
    "bytes": 9476404,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-29T11:02",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_MONEY4/01_THE-RICH-LIVE-BELOW-THEIR-MEANS_49s.mp4",
@@ -12620,7 +12624,11 @@
    "hook": "The rich guys back then",
    "bytes": 17826682,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-29T17:56",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_WEALTH24/01_CLIP_65s.mp4",
@@ -12628,7 +12636,11 @@
    "hook": "The rich used their mind to create their wealth",
    "bytes": 18041861,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-29T14:22",
+   "cta_keyword": "MONEY",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   }
  ]
 }
