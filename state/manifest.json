@@ -12421,7 +12421,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "cta_kind": "offer",
    "scheduled_at": "2026-12-25T14:13",
@@ -12435,8 +12435,8 @@
    },
    "caption_at_post": "Said \"I am a millionaire\" in the mirror and felt nothing? Here's why.\n\nKevin Trudeau says most affirmation books start where you should finish. You say it last, not first.\n\nWhile you still owe $100,000 and make $50,000 a year, Kevin says you are in the process. Then the debt goes, the income climbs, and you can see the goal line. That's when you say it, because now you know it.\n\nToday, say \"I am in the process of becoming...\" with your goal, out loud.\n\nYou're not behind. You were just never taught the order.\n\n#moneymindset #wealthmindset #financialfreedom #success #mindsettraining #kevintrudeau",
    "posted_at": "2026-12-25T14:25",
-   "tiktok_retry": true,
-   "tiktok_held": true
+   "tiktok_buffer_at": "2026-12-25T22:23",
+   "tiktok_done": true
   },
   {
    "file": "KT_PARTNERSHIP/01_ROCKEFELLER-800-BILLION-TITHING-SECRET_44s.mp4",
