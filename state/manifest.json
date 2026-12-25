@@ -12349,7 +12349,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "scheduled_at": "2026-12-25T08:16",
    "cta_keyword": "SUCCESS",
@@ -12363,8 +12363,8 @@
    },
    "caption_at_post": "If money keeps slipping away right before the finish line, listen to this.\n\nKevin Trudeau tells the story of a friend who started every deal with \"I have a concern.\" Kevin says that word carries fear, and his deals kept going sideways.\n\nKevin told him to say \"I have a question\" instead. Three weeks later, his friend signed a $10 million deal.\n\nToday, catch one fear word you use about money and swap it for a calm one.\n\nYou're not unlucky. You were just never taught this.\n\n#moneymindset #wealthmindset #success #mindsettraining #successmindset #kevintrudeau",
    "posted_at": "2026-12-25T08:21",
-   "tiktok_retry": true,
-   "tiktok_held": true
+   "tiktok_buffer_at": "2026-12-25T15:22",
+   "tiktok_done": true
   },
   {
    "file": "KT_TOUCHDOWN/01_TOLD-YOUD-BE-BROKE_68s.mp4",
