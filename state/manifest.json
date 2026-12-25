@@ -12337,7 +12337,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "scheduled_at": "2026-12-25T12:02",
    "cta_keyword": "MONEY",
@@ -12351,8 +12351,8 @@
    },
    "caption_at_post": "If it feels like you're too far behind to win now, watch this.\n\nKevin Trudeau was at the US Open Pool Championship with a world champion friend. One player needed a single game, and he had the break. A man next to them said it's over.\n\nHis friend said you don't know that. The player scratched, and Earl Strickland came back and won. That's the difference between a champion and a loser: he never thought he was out of it.\n\nToday, write down one thing you gave up on too early.\n\nIt's not over until you say it is.\n\n#successmindset #success #mindsettraining #moneymindset #wealthmindset #kevintrudeau",
    "posted_at": "2026-12-25T12:22",
-   "tiktok_retry": true,
-   "tiktok_held": true
+   "tiktok_buffer_at": "2026-12-25T19:22",
+   "tiktok_done": true
   },
   {
    "file": "KT_CONCERN/02_ONE-WORD-KILLED-HIS-DEALS_66s.mp4",
@@ -12415,12 +12415,28 @@
    "caption": "Said \"I am a millionaire\" in the mirror and felt nothing? Here's why.\n\nKevin Trudeau says most affirmation books start where you should finish. You say it last, not first.\n\nWhile you still owe $100,000 and make $50,000 a year, Kevin says you are in the process. Then the debt goes, the income climbs, and you can see the goal line. That's when you say it, because now you know it.\n\nToday, say \"I am in the process of becoming...\" with your goal, out loud.\n\nYou're not behind. You were just never taught the order.\n\n#moneymindset #wealthmindset #financialfreedom #success #mindsettraining #kevintrudeau",
    "hook": "\"I AM A MILLIONAIRE\" DON'T START THERE.",
    "bytes": 31349091,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+   },
    "cta_kind": "offer",
    "scheduled_at": "2026-12-25T14:13",
    "cta_keyword": "SUCCESS",
-   "cta_variant": 3
+   "cta_variant": 3,
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1721453016196095/",
+    "instagram": "https://www.instagram.com/reel/DhYhQX3yKYm/",
+    "youtube": "https://youtube.com/shorts/Jxhnc1-eLA4"
+   },
+   "caption_at_post": "Said \"I am a millionaire\" in the mirror and felt nothing? Here's why.\n\nKevin Trudeau says most affirmation books start where you should finish. You say it last, not first.\n\nWhile you still owe $100,000 and make $50,000 a year, Kevin says you are in the process. Then the debt goes, the income climbs, and you can see the goal line. That's when you say it, because now you know it.\n\nToday, say \"I am in the process of becoming...\" with your goal, out loud.\n\nYou're not behind. You were just never taught the order.\n\n#moneymindset #wealthmindset #financialfreedom #success #mindsettraining #kevintrudeau",
+   "posted_at": "2026-12-25T14:25",
+   "tiktok_retry": true,
+   "tiktok_held": true
   },
   {
    "file": "KT_PARTNERSHIP/01_ROCKEFELLER-800-BILLION-TITHING-SECRET_44s.mp4",
