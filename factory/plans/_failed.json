@@ -3028,6 +3028,41 @@
     "Obstacles are simply",
     "stepping stones on the road"
    ]
+  },
+  "ep_v73yyiw_p13/STOP-BEING-AFRAID-AND-START-DESIRING": {
+   "plan": "ep_v73yyiw_p13",
+   "source": "v73yyiw.mp4",
+   "brand": "KT_WEALTH24",
+   "tries": 1,
+   "why": [
+    "FAIL 01_STOP-BEING-AFRAID-AND-START-DESIRING_61s.mp4: ends off the planned words: plan ends 'up a little bit.', clip ends 'that energy and with move it'"
+   ],
+   "slug": "STOP-BEING-AFRAID-AND-START-DESIRING",
+   "in": 4044.88,
+   "out": 4112.96,
+   "start_words": "the people that survive stop",
+   "end_words": "up a little bit.",
+   "hook": [
+    "Stop being afraid",
+    "and start desiring"
+   ]
+  },
+  "ep_v73yyiw_p13/THE-50000-ALPS-SECRETS-SEMINAR": {
+   "plan": "ep_v73yyiw_p13",
+   "source": "v73yyiw.mp4",
+   "brand": "KT_WEALTH24",
+   "tries": 1,
+   "why": [
+    "drop KT_WEALTH24/THE-50000-ALPS-SECRETS-SEMINAR: hook - 794px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "THE-50000-ALPS-SECRETS-SEMINAR",
+   "in": 383.28,
+   "out": 449.76,
+   "start_words": "It's really just an algorithm.",
+   "end_words": "through that audio series.",
+   "hook": [
+    "It's really just an algorithm"
+   ]
   }
  },
  "attempts": {
