@@ -12788,7 +12788,11 @@
    "hook": "You hit those four",
    "bytes": 25158943,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-30T20:23",
+   "cta_keyword": "MONEY",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_I/02_ONE-IS-AN-INVESTOR_100s.mp4",
@@ -12796,7 +12800,11 @@
    "hook": "One is an investor",
    "bytes": 34258517,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-31T14:34",
+   "cta_keyword": "MONEY",
+   "cta_variant": 3,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_THE7/01_YOU-CAN-MEET-MILLIONAIRES_62s.mp4",
@@ -12804,7 +12812,11 @@
    "hook": "You can meet millionaires",
    "bytes": 18535951,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-31T17:59",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 4,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_THE9/01_SUCCESSFUL-PEOPLE-ARE-NOT-PEOPLE-WITHOUT-PROBLEMS_100s.mp4",
@@ -12812,7 +12824,11 @@
    "hook": "Successful people are not people without problems",
    "bytes": 25687129,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-31T11:19",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_WHY2/01_THE-FIRST-GROUP-ARE-THE-PEOPLE_88s.mp4",
@@ -12820,7 +12836,11 @@
    "hook": "The first group are the people",
    "bytes": 32767933,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-31T07:55",
+   "cta_keyword": "TRAINING",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_WHY2/01_THE-MEGA-SPEED-READING-I-THINK-DID_98s.mp4",
@@ -12828,7 +12848,11 @@
    "hook": "The mega speed reading I think did 30",
    "bytes": 50374373,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-31T19:53",
+   "cta_keyword": "MONEY",
+   "cta_variant": 5,
+   "cta_kind": "question"
   }
  ]
 }
