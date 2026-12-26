@@ -3350,7 +3350,7 @@
    "plan": "ep_v5hfvrp",
    "source": "v5hfvrp.mp4",
    "brand": "KT_THE10",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "FAIL 01_AN-AMERICAN-EXPRESS-CARD-IS-NOT-A_80s.mp4: [FAIL] 01_AN-AMERICAN-EXPRESS-CARD-IS-NOT-A_80s.mp4           27 captions vs the sound  median -0.00s  worst-10% 0.54s  | words captioned 100%"
    ],
@@ -3368,7 +3368,7 @@
    "plan": "ep_v6sr8uf_p2",
    "source": "v6sr8uf.mp4",
    "brand": "KT_HOW9",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "FAIL 02_YOU-CAN-HAVE-A-SMALL-BUSINESS-WITH_109s.mp4: [FAIL] 02_YOU-CAN-HAVE-A-SMALL-BUSINESS-WITH_109s.mp4         34 captions vs the sound  median +0.00s  worst-10% 0.54s  | words captioned 99%"
    ],
@@ -3386,7 +3386,7 @@
    "plan": "ep_v6sr8uf_p2",
    "source": "v6sr8uf.mp4",
    "brand": "KT_HOW9",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "FAIL 01_YOU-SCORE-THE-GOAL_99s.mp4: ends off the planned words: plan ends 'probably feel the same way.', clip ends 'overwhelmed some of you probably f'"
    ],
@@ -3403,7 +3403,7 @@
    "plan": "ep_v6sr8uf_p2",
    "source": "v6sr8uf.mp4",
    "brand": "KT_HOW9",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "NOT QUEUED** `01_THE-KEY-IS-ALL-THE-KEY-PEOPLE_94s.mp4` - stray full stop: \"top. a\""
    ],
@@ -3421,7 +3421,7 @@
    "plan": "ep_v6tccff_p3",
    "source": "v6tccff.mp4",
    "brand": "KT_ONEMAN2",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "FAIL 01_YOU-OBVIOUSLY-BECAME_97s.mp4: [FAIL] 01_YOU-OBVIOUSLY-BECAME_97s.mp4                        17 captions vs the sound  median +0.04s  worst-10% 0.64s  | words captioned 98%  UNCAPTIONED SPEECH [(58.5, 60.0)]"
    ],
@@ -3438,7 +3438,7 @@
    "plan": "ep_v6tccff_p3",
    "source": "v6tccff.mp4",
    "brand": "KT_ONEMAN2",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "FAIL 02_THE-COSTCO-OWES-ME-2-MILLION_100s.mp4: [FAIL] 02_THE-COSTCO-OWES-ME-2-MILLION_100s.mp4               22 captions vs the sound  median -0.00s  worst-10% 0.44s  | words captioned 99%  UNCAPTIONED SPEECH [(92.5, 93.9)]"
    ],
@@ -3456,7 +3456,7 @@
    "plan": "ep_v6tccff_p3",
    "source": "v6tccff.mp4",
    "brand": "KT_ONEMAN2",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "NOT QUEUED** `01_YOU-CANNOT-PROCRASTINATE_85s.mp4` - sentence starts with no stop: \"\"Do It\"; stray full stop: \"procrastinate. trait\""
    ],
@@ -3473,7 +3473,7 @@
    "plan": "ep_v6v9urd_p2",
    "source": "v6v9urd.mp4",
    "brand": "KT_HOW8",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "NOT QUEUED** `01_THE-REASON-I-ACTUALLY-FOUNDED-THE-INSTITUTE_97s.mp4` - opens mid-sentence on \"memory.\"; phrase scrambled around \"business because in business\""
    ],
@@ -3491,7 +3491,7 @@
    "plan": "ep_v6v9urd_p2",
    "source": "v6v9urd.mp4",
    "brand": "KT_HOW8",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "FAIL 02_SIX-WAS-A-HOUSE_99s.mp4: [FAIL] 02_SIX-WAS-A-HOUSE_99s.mp4                             9 captions vs the sound  median +0.03s  worst-10% 0.60s  | words captioned 100%  UNCAPTIONED SPEECH [(27.6, 29.6)]"
    ],
@@ -3508,7 +3508,7 @@
    "plan": "ep_v6vm6pp_p2",
    "source": "v6vm6pp.mp4",
    "brand": "KT_HOW6",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "FAIL 01_YOU-KNOW-HOW-MUCH-MONEY-I-SAVED_92s.mp4: speaker not in the posted frame (face in only 1 of 4 moments of the posted frame)"
    ],
@@ -3526,7 +3526,7 @@
    "plan": "ep_v6y4es4_p2",
    "source": "v6y4es4.mp4",
    "brand": "KT_KEVIN3",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "FAIL 01_YOU-DONT-NEED-MONEY-TO-MAKE-MONEY_97s.mp4: ends off the planned words: plan ends 'who have never made it.', clip ends 'with marketing we overwhelmed with these'"
    ],
@@ -3544,7 +3544,7 @@
    "plan": "ep_v6zos3k_p3",
    "source": "v6zos3k.mp4",
    "brand": "KT_KEVIN4",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "NOT QUEUED** `01_YOU-HAVE-ALL_99s.mp4` - ends mid-thought on \"investment\"; sentence starts with no stop: \"and Now\"; sentence starts with no stop: \"have If\""
    ],
@@ -3585,8 +3585,8 @@
   "ep_v6j5tha": 2,
   "ep_v6jjx1s": 2,
   "ep_v75wjxi_p2": 2,
-  "ep_v5hfvrp": 2,
-  "ep_v6vm6pp_p2": 2,
-  "ep_v6y4es4_p2": 2
+  "ep_v5hfvrp": 3,
+  "ep_v6vm6pp_p2": 3,
+  "ep_v6y4es4_p2": 3
  }
 }
