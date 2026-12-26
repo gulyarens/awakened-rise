@@ -3345,6 +3345,217 @@
     "You get there by applying",
     "the manifesting formula"
    ]
+  },
+  "ep_v5hfvrp/AN-AMERICAN-EXPRESS-CARD-IS-NOT-A": {
+   "plan": "ep_v5hfvrp",
+   "source": "v5hfvrp.mp4",
+   "brand": "KT_THE10",
+   "tries": 1,
+   "why": [
+    "FAIL 01_AN-AMERICAN-EXPRESS-CARD-IS-NOT-A_80s.mp4: [FAIL] 01_AN-AMERICAN-EXPRESS-CARD-IS-NOT-A_80s.mp4           27 captions vs the sound  median -0.00s  worst-10% 0.54s  | words captioned 100%"
+   ],
+   "slug": "AN-AMERICAN-EXPRESS-CARD-IS-NOT-A",
+   "in": 957.68,
+   "out": 1042.88,
+   "start_words": "An American Express card is",
+   "end_words": "charge interest on the balance.",
+   "hook": [
+    "An American Express card",
+    "is not a credit card"
+   ]
+  },
+  "ep_v6sr8uf_p2/YOU-CAN-HAVE-A-SMALL-BUSINESS-WITH": {
+   "plan": "ep_v6sr8uf_p2",
+   "source": "v6sr8uf.mp4",
+   "brand": "KT_HOW9",
+   "tries": 1,
+   "why": [
+    "FAIL 02_YOU-CAN-HAVE-A-SMALL-BUSINESS-WITH_109s.mp4: [FAIL] 02_YOU-CAN-HAVE-A-SMALL-BUSINESS-WITH_109s.mp4         34 captions vs the sound  median +0.00s  worst-10% 0.54s  | words captioned 99%"
+   ],
+   "slug": "YOU-CAN-HAVE-A-SMALL-BUSINESS-WITH",
+   "in": 151.84,
+   "out": 262.8,
+   "start_words": "You can have a small",
+   "end_words": "you have to do tomorrow.",
+   "hook": [
+    "You can have a small",
+    "business with three"
+   ]
+  },
+  "ep_v6sr8uf_p2/YOU-SCORE-THE-GOAL": {
+   "plan": "ep_v6sr8uf_p2",
+   "source": "v6sr8uf.mp4",
+   "brand": "KT_HOW9",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOU-SCORE-THE-GOAL_99s.mp4: ends off the planned words: plan ends 'probably feel the same way.', clip ends 'overwhelmed some of you probably f'"
+   ],
+   "slug": "YOU-SCORE-THE-GOAL",
+   "in": 47.2,
+   "out": 151.84,
+   "start_words": "You score the goal.",
+   "end_words": "probably feel the same way.",
+   "hook": [
+    "You score the goal"
+   ]
+  },
+  "ep_v6sr8uf_p2/THE-KEY-IS-ALL-THE-KEY-PEOPLE": {
+   "plan": "ep_v6sr8uf_p2",
+   "source": "v6sr8uf.mp4",
+   "brand": "KT_HOW9",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_THE-KEY-IS-ALL-THE-KEY-PEOPLE_94s.mp4` - stray full stop: \"top. a\""
+   ],
+   "slug": "THE-KEY-IS-ALL-THE-KEY-PEOPLE",
+   "in": 2155.28,
+   "out": 2255.84,
+   "start_words": "The key is all the",
+   "end_words": "I flip to the D.",
+   "hook": [
+    "The key is all",
+    "the key people"
+   ]
+  },
+  "ep_v6tccff_p3/YOU-OBVIOUSLY-BECAME": {
+   "plan": "ep_v6tccff_p3",
+   "source": "v6tccff.mp4",
+   "brand": "KT_ONEMAN2",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOU-OBVIOUSLY-BECAME_97s.mp4: [FAIL] 01_YOU-OBVIOUSLY-BECAME_97s.mp4                        17 captions vs the sound  median +0.04s  worst-10% 0.64s  | words captioned 98%  UNCAPTIONED SPEECH [(58.5, 60.0)]"
+   ],
+   "slug": "YOU-OBVIOUSLY-BECAME",
+   "in": 985.0,
+   "out": 1082.0,
+   "start_words": "You obviously became very successful",
+   "end_words": "million other kids that year.",
+   "hook": [
+    "You obviously became"
+   ]
+  },
+  "ep_v6tccff_p3/THE-COSTCO-OWES-ME-2-MILLION": {
+   "plan": "ep_v6tccff_p3",
+   "source": "v6tccff.mp4",
+   "brand": "KT_ONEMAN2",
+   "tries": 1,
+   "why": [
+    "FAIL 02_THE-COSTCO-OWES-ME-2-MILLION_100s.mp4: [FAIL] 02_THE-COSTCO-OWES-ME-2-MILLION_100s.mp4               22 captions vs the sound  median -0.00s  worst-10% 0.44s  | words captioned 99%  UNCAPTIONED SPEECH [(92.5, 93.9)]"
+   ],
+   "slug": "THE-COSTCO-OWES-ME-2-MILLION",
+   "in": 1164.0,
+   "out": 1263.0,
+   "start_words": "The Costco owes me $2",
+   "end_words": "and figuring it out, right?",
+   "hook": [
+    "The Costco owes",
+    "me $2 million"
+   ]
+  },
+  "ep_v6tccff_p3/YOU-CANNOT-PROCRASTINATE": {
+   "plan": "ep_v6tccff_p3",
+   "source": "v6tccff.mp4",
+   "brand": "KT_ONEMAN2",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_YOU-CANNOT-PROCRASTINATE_85s.mp4` - sentence starts with no stop: \"\"Do It\"; stray full stop: \"procrastinate. trait\""
+   ],
+   "slug": "YOU-CANNOT-PROCRASTINATE",
+   "in": 2405.0,
+   "out": 2491.0,
+   "start_words": "You cannot procrastinate in business",
+   "end_words": "best, that just doesn't work.",
+   "hook": [
+    "You cannot procrastinate"
+   ]
+  },
+  "ep_v6v9urd_p2/THE-REASON-I-ACTUALLY-FOUNDED-THE-INSTITUTE": {
+   "plan": "ep_v6v9urd_p2",
+   "source": "v6v9urd.mp4",
+   "brand": "KT_HOW8",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_THE-REASON-I-ACTUALLY-FOUNDED-THE-INSTITUTE_97s.mp4` - opens mid-sentence on \"memory.\"; phrase scrambled around \"business because in business\""
+   ],
+   "slug": "THE-REASON-I-ACTUALLY-FOUNDED-THE-INSTITUTE",
+   "in": 95.36,
+   "out": 196.72,
+   "start_words": "The reason I actually founded",
+   "end_words": "thing you're selling is yourself.",
+   "hook": [
+    "The reason I actually",
+    "founded the Institute"
+   ]
+  },
+  "ep_v6v9urd_p2/SIX-WAS-A-HOUSE": {
+   "plan": "ep_v6v9urd_p2",
+   "source": "v6v9urd.mp4",
+   "brand": "KT_HOW8",
+   "tries": 1,
+   "why": [
+    "FAIL 02_SIX-WAS-A-HOUSE_99s.mp4: [FAIL] 02_SIX-WAS-A-HOUSE_99s.mp4                             9 captions vs the sound  median +0.03s  worst-10% 0.60s  | words captioned 100%  UNCAPTIONED SPEECH [(27.6, 29.6)]"
+   ],
+   "slug": "SIX-WAS-A-HOUSE",
+   "in": 2085.92,
+   "out": 2184.48,
+   "start_words": "Six was a house and",
+   "end_words": "a series of live events.",
+   "hook": [
+    "Six was a house"
+   ]
+  },
+  "ep_v6vm6pp_p2/YOU-KNOW-HOW-MUCH-MONEY-I-SAVED": {
+   "plan": "ep_v6vm6pp_p2",
+   "source": "v6vm6pp.mp4",
+   "brand": "KT_HOW6",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOU-KNOW-HOW-MUCH-MONEY-I-SAVED_92s.mp4: speaker not in the posted frame (face in only 1 of 4 moments of the posted frame)"
+   ],
+   "slug": "YOU-KNOW-HOW-MUCH-MONEY-I-SAVED",
+   "in": 1034.08,
+   "out": 1129.6,
+   "start_words": "You know how much money",
+   "end_words": "now I'm paying on $90,000.",
+   "hook": [
+    "You know how much",
+    "money I saved you today"
+   ]
+  },
+  "ep_v6y4es4_p2/YOU-DONT-NEED-MONEY-TO-MAKE-MONEY": {
+   "plan": "ep_v6y4es4_p2",
+   "source": "v6y4es4.mp4",
+   "brand": "KT_KEVIN3",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOU-DONT-NEED-MONEY-TO-MAKE-MONEY_97s.mp4: ends off the planned words: plan ends 'who have never made it.', clip ends 'with marketing we overwhelmed with these'"
+   ],
+   "slug": "YOU-DONT-NEED-MONEY-TO-MAKE-MONEY",
+   "in": 715.6,
+   "out": 813.04,
+   "start_words": "You don't need money to",
+   "end_words": "who have never made it.",
+   "hook": [
+    "You don't need money",
+    "to make money today"
+   ]
+  },
+  "ep_v6zos3k_p3/YOU-HAVE-ALL": {
+   "plan": "ep_v6zos3k_p3",
+   "source": "v6zos3k.mp4",
+   "brand": "KT_KEVIN4",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_YOU-HAVE-ALL_99s.mp4` - ends mid-thought on \"investment\"; sentence starts with no stop: \"and Now\"; sentence starts with no stop: \"have If\""
+   ],
+   "slug": "YOU-HAVE-ALL",
+   "in": 12.0,
+   "out": 114.96,
+   "start_words": "You have all these accolades",
+   "end_words": "100, 500 times your investment.",
+   "hook": [
+    "You have all"
+   ]
   }
  },
  "attempts": {
@@ -3374,8 +3585,8 @@
   "ep_v6j5tha": 2,
   "ep_v6jjx1s": 2,
   "ep_v75wjxi_p2": 2,
-  "ep_v5hfvrp": 1,
-  "ep_v6vm6pp_p2": 1,
-  "ep_v6y4es4_p2": 1
+  "ep_v5hfvrp": 2,
+  "ep_v6vm6pp_p2": 2,
+  "ep_v6y4es4_p2": 2
  }
 }
