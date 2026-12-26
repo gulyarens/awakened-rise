@@ -3063,6 +3063,128 @@
    "hook": [
     "It's really just an algorithm"
    ]
+  },
+  "ep_v6zdmb0_p2/YOU-CANT-MAKE-MONEY": {
+   "plan": "ep_v6zdmb0_p2",
+   "source": "v6zdmb0.mp4",
+   "brand": "KT_HOW5",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOU-CANT-MAKE-MONEY_106s.mp4: ends off the planned words: plan ends 'or ROAS, four and fives.', clip ends 'do he told me the number'"
+   ],
+   "slug": "YOU-CANT-MAKE-MONEY",
+   "in": 1085.6,
+   "out": 1187.2,
+   "start_words": "You can't make money because",
+   "end_words": "or ROAS, four and fives.",
+   "hook": [
+    "You can't make money"
+   ]
+  },
+  "ep_v6zdmb0_p2/THIS-IS-WHY-WEALTHY-PEOPLE-SUCCESS-BREEDS": {
+   "plan": "ep_v6zdmb0_p2",
+   "source": "v6zdmb0.mp4",
+   "brand": "KT_HOW5",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `02_THIS-IS-WHY-WEALTHY-PEOPLE-SUCCESS-BREEDS_97s.mp4` - ends mid-thought on \"you an example\"; phrase scrambled around \"then you start then\"; sentence starts with no stop: \"finishing The\""
+   ],
+   "slug": "THIS-IS-WHY-WEALTHY-PEOPLE-SUCCESS-BREEDS",
+   "in": 2437.92,
+   "out": 2538.08,
+   "start_words": "This is why wealthy people",
+   "end_words": "the rest of your life.",
+   "hook": [
+    "This is why wealthy people",
+    "success breeds success"
+   ]
+  },
+  "ep_v73yyiw_p14/THE-POOR-WILL-INHERIT": {
+   "plan": "ep_v73yyiw_p14",
+   "source": "v73yyiw.mp4",
+   "brand": "KT_THE4",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_THE-POOR-WILL-INHERIT_99s.mp4` - ends mid-thought on \"make\"; sentence starts with no stop: \"no You\"; sentence starts with no stop: \"why People\""
+   ],
+   "slug": "THE-POOR-WILL-INHERIT",
+   "in": 1579.12,
+   "out": 1679.68,
+   "start_words": "The poor will inherit the",
+   "end_words": "you want in your life.",
+   "hook": [
+    "The poor will inherit"
+   ]
+  },
+  "ep_v76l9y0_p3/THE-BEST-SUCCESS-BOOK-OF-ALL-TIME": {
+   "plan": "ep_v76l9y0_p3",
+   "source": "v76l9y0.mp4",
+   "brand": "KT_THE5",
+   "tries": 1,
+   "why": [
+    "FAIL 02_THE-BEST-SUCCESS-BOOK-OF-ALL-TIME_100s.mp4: ends off the planned words: plan ends 'You're something. What', clip ends 'goes i do know my whole'"
+   ],
+   "slug": "THE-BEST-SUCCESS-BOOK-OF-ALL-TIME",
+   "in": 3497.6,
+   "out": 3598.6,
+   "start_words": "The best success book of",
+   "end_words": "You're something. What",
+   "hook": [
+    "The best success book",
+    "of all time does talk"
+   ]
+  },
+  "ep_v76l9y0_p3/YOU-DONT-HAVE": {
+   "plan": "ep_v76l9y0_p3",
+   "source": "v76l9y0.mp4",
+   "brand": "KT_THE5",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_YOU-DONT-HAVE_76s.mp4` - ends mid-thought on \"successful in life\"; sentence starts with no stop: \"dream But\"; sentence starts with no stop: \"it But\""
+   ],
+   "slug": "YOU-DONT-HAVE",
+   "in": 655.6,
+   "out": 733.6,
+   "start_words": "You don't have a job.",
+   "end_words": "of being successful in life.",
+   "hook": [
+    "You don't have"
+   ]
+  },
+  "ep_v7aqp6u_p3/YOU-CAN-DO-SOME-WONDERFUL-THINGS": {
+   "plan": "ep_v7aqp6u_p3",
+   "source": "v7aqp6u.mp4",
+   "brand": "KT_THIS",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_YOU-CAN-DO-SOME-WONDERFUL-THINGS_100s.mp4` - stray full stop: \"money. in\"; stray full stop: \"stealing. a\""
+   ],
+   "slug": "YOU-CAN-DO-SOME-WONDERFUL-THINGS",
+   "in": 841.0,
+   "out": 942.0,
+   "start_words": "You can do some wonderful",
+   "end_words": "and adding value to society.",
+   "hook": [
+    "You can do",
+    "some wonderful things"
+   ]
+  },
+  "ep_v7gisy0_p2/YOU-WONT-MAKE-MORE": {
+   "plan": "ep_v7gisy0_p2",
+   "source": "v7gisy0.mp4",
+   "brand": "KT_YOURE",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_YOU-WONT-MAKE-MORE_97s.mp4` - stray full stop: \"world. come\""
+   ],
+   "slug": "YOU-WONT-MAKE-MORE",
+   "in": 203.4,
+   "out": 302.04,
+   "start_words": "You won't make more money.",
+   "end_words": "to come back to reality.",
+   "hook": [
+    "You won't make more"
+   ]
   }
  },
  "attempts": {
