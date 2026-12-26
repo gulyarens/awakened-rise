@@ -12545,7 +12545,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "scheduled_at": "2026-12-26T11:34",
    "cta_keyword": "SUCCESS",
@@ -12559,8 +12559,8 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says Napoleon Hill put it best: whatever the mind of man can conceive and bring itself to believe, it can achieve. You might conceive driving a Ferrari, a Lamborghini, a Rolls Royce, or flying in a private jet.\n\nHowever, if you cannot actually believe you will have it, you will never get it. The key to manifesting wealth is bridging the gap between imagining a goal and building total confidence that you can achieve it.\n\nWhat luxury goal can you conceive right now that you need more belief to reach?\n\n#kevintrudeau #napoleonhill #mindset #manifestation #wealthmindset #success",
    "posted_at": "2026-12-26T11:44",
-   "tiktok_retry": true,
-   "tiktok_held": true
+   "tiktok_buffer_at": "2026-12-26T19:44",
+   "tiktok_done": true
   },
   {
    "file": "KT_MINDSET8/02_WORKING-18-HOURS-A-DAY-FOR-SUCCESS_66s.mp4",
@@ -13048,7 +13048,11 @@
    "hook": "If you're in business your plant burns down",
    "bytes": 25480593,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-04T18:10",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 5,
+   "cta_kind": "question"
   },
   {
    "file": "KT_HOW11/01_THIS-IS-WHY-WEALTHY-PEOPLE-HAVE-COMPLETE_95s.mp4",
@@ -13056,7 +13060,11 @@
    "hook": "This is why wealthy people have complete faith",
    "bytes": 30394436,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-05T10:52",
+   "cta_keyword": "MONEY",
+   "cta_variant": 8,
+   "cta_kind": "question"
   },
   {
    "file": "KT_IF/01_DONT-TELL-ANYONE_100s.mp4",
@@ -13064,7 +13072,11 @@
    "hook": "Don't tell anyone",
    "bytes": 53093662,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-05T07:25",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 7,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_SPIRITUAL/01_THE-FACT-IS_90s.mp4",
@@ -13072,7 +13084,11 @@
    "hook": "The fact is",
    "bytes": 23417155,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-04T19:55",
+   "cta_keyword": "MONEY",
+   "cta_variant": 6,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_SPIRITUAL/01_THE-NEXT-CONCEPT-IS-LETS-BREAK-THE_37s.mp4",
@@ -13080,7 +13096,11 @@
    "hook": "The next concept is let's break the money myth",
    "bytes": 9103370,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-03T16:50",
+   "cta_keyword": "MONEY",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_SPIRITUAL/02_YOU-CAN-BE-RICH_60s.mp4",
@@ -13088,7 +13108,11 @@
    "hook": "You can be rich",
    "bytes": 16733565,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-04T08:26",
+   "cta_keyword": "MONEY",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_YOU2/01_YOU-DONT-DESERVE-MORE_52s.mp4",
@@ -13096,7 +13120,11 @@
    "hook": "You don't deserve more",
    "bytes": 14186740,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-03T20:29",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_YOU2/02_THE-COUNTERINTENTION-IS_96s.mp4",
@@ -13104,7 +13132,11 @@
    "hook": "The counter-intention is",
    "bytes": 27319978,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-04T12:08",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 3,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_YOUR17/01_SUCCESSFUL-PEOPLE-ARE_100s.mp4",
@@ -13112,7 +13144,11 @@
    "hook": "Successful people are",
    "bytes": 39051012,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-04T13:57",
+   "cta_keyword": "MONEY",
+   "cta_variant": 4,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_YOUR18/01_THE-SIMPLEST-PLACES_69s.mp4",
@@ -13120,7 +13156,11 @@
    "hook": "The simplest places",
    "bytes": 16908508,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-05T14:52",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 9,
+   "cta_kind": "offer"
   }
  ]
 }
