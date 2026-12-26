@@ -12489,7 +12489,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "scheduled_at": "2026-12-25T21:05",
    "cta_keyword": "TRAINING",
@@ -12503,8 +12503,8 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says he writes his lists down 20 different times to lock them into his brain. Typing on a phone only uses a few movements, leaving your memory blank when you need it most.\n\nKnowledge is only power when you can recall it instantly. Relying on your computer leaves you helpless, but keeping data at your mental fingertips makes you powerful.\n\nDo you write your goals by hand or type them into a phone?\n\n#kevintrudeau #mindset #successhabits #wealthmindset #knowledge #power",
    "posted_at": "2026-12-25T21:09",
-   "tiktok_retry": true,
-   "tiktok_held": true
+   "tiktok_buffer_at": "2026-12-26T04:22",
+   "tiktok_done": true
   },
   {
    "file": "KT_MINDSET8/02_HOW-TO-MAKE-100000-A-WEEK_102s.mp4",
