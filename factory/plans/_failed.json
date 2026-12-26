@@ -3556,6 +3556,130 @@
    "hook": [
     "You have all"
    ]
+  },
+  "ep_v5ky2q7_p2/THE-IDEA-IS-YOU-LISTEN-TO-SOMEONE": {
+   "plan": "ep_v5ky2q7_p2",
+   "source": "v5ky2q7.mp4",
+   "brand": "KT_WHAT2",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_THE-IDEA-IS-YOU-LISTEN-TO-SOMEONE_66s.mp4` - stray full stop: \"ago. ask\"; stray full stop: \"are. track\""
+   ],
+   "slug": "THE-IDEA-IS-YOU-LISTEN-TO-SOMEONE",
+   "in": 45.12,
+   "out": 118.08,
+   "start_words": "The idea is you listen",
+   "end_words": "and they can't find it.",
+   "hook": [
+    "The idea is you listen",
+    "to someone"
+   ]
+  },
+  "ep_v67ions_p2/YOU-CAN-ONLY-SELL-INFORMATIONAL-FIRST": {
+   "plan": "ep_v67ions_p2",
+   "source": "v67ions.mp4",
+   "brand": "KT_WHY4",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_YOU-CAN-ONLY-SELL-INFORMATIONAL-FIRST_65s.mp4` - stray full stop: \"happened. the\"; stray full stop: \"television. that's\""
+   ],
+   "slug": "YOU-CAN-ONLY-SELL-INFORMATIONAL-FIRST",
+   "in": 2129.12,
+   "out": 2202.32,
+   "start_words": "You can only sell informational",
+   "end_words": "of the success mastery course.",
+   "hook": [
+    "You can only",
+    "sell informational First"
+   ]
+  },
+  "ep_v6h8ik7_p2/YOU-CAN-TRAIN-YOUR-MIND-TO-GET": {
+   "plan": "ep_v6h8ik7_p2",
+   "source": "v6h8ik7.mp4",
+   "brand": "KT_GOING",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_YOU-CAN-TRAIN-YOUR-MIND-TO-GET_87s.mp4` - ends mid-thought on \"thought of before\"; phrase scrambled around \"things about adversity things\"; sentence starts with no stop: \"bottom When\""
+   ],
+   "slug": "YOU-CAN-TRAIN-YOUR-MIND-TO-GET",
+   "in": 540.82,
+   "out": 633.56,
+   "start_words": "You can train your mind",
+   "end_words": "you haven't thought of before.",
+   "hook": [
+    "You can train your mind",
+    "to get excited"
+   ]
+  },
+  "ep_v6jxezj_p2/YOU-MAY-DO-YOGA": {
+   "plan": "ep_v6jxezj_p2",
+   "source": "v6jxezj.mp4",
+   "brand": "KT_LOSE",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_YOU-MAY-DO-YOGA_89s.mp4` - phrase scrambled around \"you're taking But you're\"; sentence starts with no stop: \"changes You\"; sentence starts with no stop: \"diet But\""
+   ],
+   "slug": "YOU-MAY-DO-YOGA",
+   "in": 1895.28,
+   "out": 1993.44,
+   "start_words": "You may do yoga, somebody",
+   "end_words": "is bigger than your bank.",
+   "hook": [
+    "You may do yoga"
+   ]
+  },
+  "ep_v6p4et6_p2/THE-MOMENTUM-CYCLE": {
+   "plan": "ep_v6p4et6_p2",
+   "source": "v6p4et6.mp4",
+   "brand": "KT_WHAT",
+   "tries": 1,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "THE-MOMENTUM-CYCLE",
+   "in": 764.84,
+   "out": 871.48,
+   "start_words": "The momentum cycle is success.",
+   "end_words": "immediate action, nothing will produce.",
+   "hook": [
+    "The momentum cycle"
+   ]
+  },
+  "ep_v6qunfi_p2/YOU-JUST-LEARNED-THE-SECRET-TO-MY": {
+   "plan": "ep_v6qunfi_p2",
+   "source": "v6qunfi.mp4",
+   "brand": "KT_FROM",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_YOU-JUST-LEARNED-THE-SECRET-TO-MY_99s.mp4` - ends mid-thought on \"an answer\"; phrase scrambled around \"some mentoring today Some\"; sentence starts with no stop: \"it This\""
+   ],
+   "slug": "YOU-JUST-LEARNED-THE-SECRET-TO-MY",
+   "in": 328.0,
+   "out": 432.0,
+   "start_words": "You just learned the secret",
+   "end_words": "taking no for an answer.",
+   "hook": [
+    "You just learned",
+    "the secret to my success"
+   ]
+  },
+  "ep_v6qunfi_p2/YOU-COULD-SAY-ITS-BYPASSING-THE-ANALYTICAL": {
+   "plan": "ep_v6qunfi_p2",
+   "source": "v6qunfi.mp4",
+   "brand": "KT_FROM",
+   "tries": 1,
+   "why": [
+    "FAIL 02_YOU-COULD-SAY-ITS-BYPASSING-THE-ANALYTICAL_98s.mp4: [FAIL] 02_YOU-COULD-SAY-ITS-BYPASSING-THE-ANALYTICAL_98s.mp   28 captions vs the sound  median +0.00s  worst-10% 0.64s  | words captioned 100%"
+   ],
+   "slug": "YOU-COULD-SAY-ITS-BYPASSING-THE-ANALYTICAL",
+   "in": 826.0,
+   "out": 924.0,
+   "start_words": "You could say it's bypassing",
+   "end_words": "and fantastic.\" Something like that.",
+   "hook": [
+    "You could say it's",
+    "bypassing the analytical"
+   ]
   }
  },
  "attempts": {
@@ -3587,6 +3711,7 @@
   "ep_v75wjxi_p2": 2,
   "ep_v5hfvrp": 3,
   "ep_v6vm6pp_p2": 3,
-  "ep_v6y4es4_p2": 3
+  "ep_v6y4es4_p2": 3,
+  "ep_v6hqxya_p2": 1
  }
 }
