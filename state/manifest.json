@@ -12932,7 +12932,11 @@
    "hook": "The accountants are",
    "bytes": 15171289,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-02T11:30",
+   "cta_keyword": "MONEY",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_HOW7/02_THE-ROTH-IRA-IS-LIKE-A-401K_87s.mp4",
@@ -12940,7 +12944,11 @@
    "hook": "The Roth IRA is like a 401k at work",
    "bytes": 20395044,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-02T17:14",
+   "cta_keyword": "MONEY",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_INSIDE2/01_YOU-HAVE-A-WEALTH_98s.mp4",
@@ -12948,7 +12956,11 @@
    "hook": "You have a wealth",
    "bytes": 25002534,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-02T14:22",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   }
  ]
 }
