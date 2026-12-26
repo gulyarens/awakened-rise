@@ -3068,7 +3068,7 @@
    "plan": "ep_v6zdmb0_p2",
    "source": "v6zdmb0.mp4",
    "brand": "KT_HOW5",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "FAIL 01_YOU-CANT-MAKE-MONEY_106s.mp4: ends off the planned words: plan ends 'or ROAS, four and fives.', clip ends 'do he told me the number'"
    ],
@@ -3085,7 +3085,7 @@
    "plan": "ep_v6zdmb0_p2",
    "source": "v6zdmb0.mp4",
    "brand": "KT_HOW5",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "NOT QUEUED** `02_THIS-IS-WHY-WEALTHY-PEOPLE-SUCCESS-BREEDS_97s.mp4` - ends mid-thought on \"you an example\"; phrase scrambled around \"then you start then\"; sentence starts with no stop: \"finishing The\""
    ],
@@ -3103,7 +3103,7 @@
    "plan": "ep_v73yyiw_p14",
    "source": "v73yyiw.mp4",
    "brand": "KT_THE4",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "NOT QUEUED** `01_THE-POOR-WILL-INHERIT_99s.mp4` - ends mid-thought on \"make\"; sentence starts with no stop: \"no You\"; sentence starts with no stop: \"why People\""
    ],
@@ -3120,7 +3120,7 @@
    "plan": "ep_v76l9y0_p3",
    "source": "v76l9y0.mp4",
    "brand": "KT_THE5",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "FAIL 02_THE-BEST-SUCCESS-BOOK-OF-ALL-TIME_100s.mp4: ends off the planned words: plan ends 'You're something. What', clip ends 'goes i do know my whole'"
    ],
@@ -3138,7 +3138,7 @@
    "plan": "ep_v76l9y0_p3",
    "source": "v76l9y0.mp4",
    "brand": "KT_THE5",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "NOT QUEUED** `01_YOU-DONT-HAVE_76s.mp4` - ends mid-thought on \"successful in life\"; sentence starts with no stop: \"dream But\"; sentence starts with no stop: \"it But\""
    ],
@@ -3155,7 +3155,7 @@
    "plan": "ep_v7aqp6u_p3",
    "source": "v7aqp6u.mp4",
    "brand": "KT_THIS",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "NOT QUEUED** `01_YOU-CAN-DO-SOME-WONDERFUL-THINGS_100s.mp4` - stray full stop: \"money. in\"; stray full stop: \"stealing. a\""
    ],
@@ -3173,7 +3173,7 @@
    "plan": "ep_v7gisy0_p2",
    "source": "v7gisy0.mp4",
    "brand": "KT_YOURE",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "NOT QUEUED** `01_YOU-WONT-MAKE-MORE_97s.mp4` - stray full stop: \"world. come\""
    ],
@@ -3184,6 +3184,77 @@
    "end_words": "to come back to reality.",
    "hook": [
     "You won't make more"
+   ]
+  },
+  "ep_v700gbc_p2/YOU-CAN-BE-SOMEBODY": {
+   "plan": "ep_v700gbc_p2",
+   "source": "v700gbc.mp4",
+   "brand": "KT_WHY2",
+   "tries": 1,
+   "why": [
+    "FAIL 02_YOU-CAN-BE-SOMEBODY_94s.mp4: ends off the planned words: plan ends 'market for soup, canned soup?', clip ends 'for there a market for soup'"
+   ],
+   "slug": "YOU-CAN-BE-SOMEBODY",
+   "in": 1318.0,
+   "out": 1412.0,
+   "start_words": "You can be somebody who",
+   "end_words": "market for soup, canned soup?",
+   "hook": [
+    "You can be somebody"
+   ]
+  },
+  "ep_v77l7um_p2/YOU-CAN-MAKE-MONEY-IN-ALL-THOSE": {
+   "plan": "ep_v77l7um_p2",
+   "source": "v77l7um.mp4",
+   "brand": "KT_I",
+   "tries": 1,
+   "why": [
+    "FAIL 02_YOU-CAN-MAKE-MONEY-IN-ALL-THOSE_106s.mp4: ends off the planned words: plan ends 'five dollars and fifty cents.', clip ends 'may want to take some profits'"
+   ],
+   "slug": "YOU-CAN-MAKE-MONEY-IN-ALL-THOSE",
+   "in": 1757.36,
+   "out": 1861.52,
+   "start_words": "You can make money in",
+   "end_words": "five dollars and fifty cents.",
+   "hook": [
+    "You can make money",
+    "in all those areas"
+   ]
+  },
+  "ep_v77l7um_p2/THE-MONEY-DOESNT-GIVE-YOU-THE-ATTITUDE": {
+   "plan": "ep_v77l7um_p2",
+   "source": "v77l7um.mp4",
+   "brand": "KT_I",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-MONEY-DOESNT-GIVE-YOU-THE-ATTITUDE_99s.mp4: ends off the planned words: plan ends 'to success at the time.', clip ends 'talking about the keys to success'"
+   ],
+   "slug": "THE-MONEY-DOESNT-GIVE-YOU-THE-ATTITUDE",
+   "in": 5.52,
+   "out": 108.08,
+   "start_words": "The money doesn't give you",
+   "end_words": "to success at the time.",
+   "hook": [
+    "The money doesn't",
+    "give you the attitude"
+   ]
+  },
+  "ep_v78um7w_p3/A-TOTAL-NET-WORTH-IS-IN-THE": {
+   "plan": "ep_v78um7w_p3",
+   "source": "v78um7w.mp4",
+   "brand": "KT_THE8",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_A-TOTAL-NET-WORTH-IS-IN-THE_97s.mp4` - ends mid-thought on \"possession of it\"; sentence starts with no stop: \"dance So\"; sentence starts with no stop: \"it But\""
+   ],
+   "slug": "A-TOTAL-NET-WORTH-IS-IN-THE",
+   "in": 908.64,
+   "out": 1007.76,
+   "start_words": "A total net worth is",
+   "end_words": "yourself in possession of it.",
+   "hook": [
+    "A total net worth",
+    "is in the billions"
    ]
   }
  },
@@ -3212,6 +3283,7 @@
   "ep_v6s6277": 2,
   "ep_v73yyiw_p11": 2,
   "ep_v6j5tha": 2,
-  "ep_v6jjx1s": 2
+  "ep_v6jjx1s": 2,
+  "ep_v75wjxi_p2": 1
  }
 }
