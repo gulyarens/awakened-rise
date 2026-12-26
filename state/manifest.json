@@ -12712,7 +12712,11 @@
    "hook": "You set your goal",
    "bytes": 17918114,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-30T17:57",
+   "cta_keyword": "MONEY",
+   "cta_variant": 4,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_THE4/02_YOU-WANT-TO-BE-A-PERSON-WHOS_88s.mp4",
@@ -12720,7 +12724,11 @@
    "hook": "You want to be a person who's wealthy",
    "bytes": 22075431,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-30T08:01",
+   "cta_keyword": "MONEY",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_THE6/01_YOU-CANT-JUST-BE-THE-DREAM-JUNKIE_97s.mp4",
@@ -12728,7 +12736,11 @@
    "hook": "you can't just be the dream junkie",
    "bytes": 22562770,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-30T14:18",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 3,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_YOU/01_YOU-CANT-ELIMINATE_92s.mp4",
@@ -12736,7 +12748,11 @@
    "hook": "You can't eliminate",
    "bytes": 24788784,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-29T20:46",
+   "cta_keyword": "TRAINING",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_YOU/02_SUCCESSFUL-PEOPLE-HAVE-THE-HABIT-OF-CONSISTENT_97s.mp4",
@@ -12744,7 +12760,11 @@
    "hook": "Successful people have the habit of consistent",
    "bytes": 23232671,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2026-12-30T11:04",
+   "cta_keyword": "TRAINING",
+   "cta_variant": 2,
+   "cta_kind": "question"
   }
  ]
 }
