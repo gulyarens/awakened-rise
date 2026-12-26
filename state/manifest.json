@@ -12984,7 +12984,11 @@
    "hook": "Your company generated a million dollars in sales",
    "bytes": 29536527,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-02T20:38",
+   "cta_keyword": "MONEY",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_HOW10/02_A-BROKE-PERSON-THINKS_101s.mp4",
@@ -12992,7 +12996,11 @@
    "hook": "A broke person thinks",
    "bytes": 31512465,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-03T11:05",
+   "cta_keyword": "MONEY",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_NEURO/01_THE-LAW-OF-SUCCESS-IN-16-LESSONS_81s.mp4",
@@ -13000,7 +13008,11 @@
    "hook": "The Law of Success in 16 Lessons",
    "bytes": 26478674,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-03T07:29",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_WHAT/01_YOU-NEED-TO-EXPAND_69s.mp4",
@@ -13008,7 +13020,11 @@
    "hook": "You need to expand",
    "bytes": 28679761,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-03T15:06",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 3,
+   "cta_kind": "offer"
   }
  ]
 }
