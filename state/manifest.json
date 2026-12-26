@@ -12483,12 +12483,28 @@
    "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says he writes his lists down 20 different times to lock them into his brain. Typing on a phone only uses a few movements, leaving your memory blank when you need it most.\n\nKnowledge is only power when you can recall it instantly. Relying on your computer leaves you helpless, but keeping data at your mental fingertips makes you powerful.\n\nDo you write your goals by hand or type them into a phone?\n\n#kevintrudeau #mindset #successhabits #wealthmindset #knowledge #power",
    "hook": "This is why you should write things down",
    "bytes": 11971599,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+   },
    "scheduled_at": "2026-12-25T21:05",
    "cta_keyword": "TRAINING",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1149121074816246/",
+    "instagram": "https://www.instagram.com/reel/DhZPda_B8al/",
+    "youtube": "https://youtube.com/shorts/26VKzkj8z3I"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says he writes his lists down 20 different times to lock them into his brain. Typing on a phone only uses a few movements, leaving your memory blank when you need it most.\n\nKnowledge is only power when you can recall it instantly. Relying on your computer leaves you helpless, but keeping data at your mental fingertips makes you powerful.\n\nDo you write your goals by hand or type them into a phone?\n\n#kevintrudeau #mindset #successhabits #wealthmindset #knowledge #power",
+   "posted_at": "2026-12-25T21:09",
+   "tiktok_retry": true,
+   "tiktok_held": true
   },
   {
    "file": "KT_MINDSET8/02_HOW-TO-MAKE-100000-A-WEEK_102s.mp4",
