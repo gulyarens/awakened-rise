@@ -3256,6 +3256,95 @@
     "A total net worth",
     "is in the billions"
    ]
+  },
+  "ep_v6xt8s2_p2/YOU-COULDNT-WRITE-THE-SUCCESS-STORIES": {
+   "plan": "ep_v6xt8s2_p2",
+   "source": "v6xt8s2.mp4",
+   "brand": "KT_INSIDE",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_YOU-COULDNT-WRITE-THE-SUCCESS-STORIES_100s.mp4` - stray full stop: \"results. me\""
+   ],
+   "slug": "YOU-COULDNT-WRITE-THE-SUCCESS-STORIES",
+   "in": 2260.5,
+   "out": 2360.78,
+   "start_words": "You couldn't write the success",
+   "end_words": "it's not me saying it.",
+   "hook": [
+    "You couldn't write",
+    "the success stories"
+   ]
+  },
+  "ep_v6z25lm_p2/RICH-PEOPLE-BROADCAST": {
+   "plan": "ep_v6z25lm_p2",
+   "source": "v6z25lm.mp4",
+   "brand": "KT_YOUR16",
+   "tries": 1,
+   "why": [
+    "FAIL 01_RICH-PEOPLE-BROADCAST_74s.mp4: ends off the planned words: plan ends 'other brains and physical matter.', clip ends 'actually affects other brains and physical'"
+   ],
+   "slug": "RICH-PEOPLE-BROADCAST",
+   "in": 365.04,
+   "out": 440.96,
+   "start_words": "Rich people broadcast between alpha",
+   "end_words": "other brains and physical matter.",
+   "hook": [
+    "Rich people broadcast"
+   ]
+  },
+  "ep_v6zos3k_p2/YOU-NEVER-HAVE-TO-PAY-ANOTHER-NICKEL": {
+   "plan": "ep_v6zos3k_p2",
+   "source": "v6zos3k.mp4",
+   "brand": "KT_KEVIN2",
+   "tries": 1,
+   "why": [
+    "FAIL 02_YOU-NEVER-HAVE-TO-PAY-ANOTHER-NICKEL_95s.mp4: [FAIL] 02_YOU-NEVER-HAVE-TO-PAY-ANOTHER-NICKEL_95s.mp4        25 captions vs the sound  median -0.02s  worst-10% 0.50s  | words captioned 92%  UNCAPTIONED SPEECH [(72.8, 74.3)]"
+   ],
+   "slug": "YOU-NEVER-HAVE-TO-PAY-ANOTHER-NICKEL",
+   "in": 2330.08,
+   "out": 2440.0,
+   "start_words": "You never have to pay",
+   "end_words": "I mean, here's another guy.",
+   "hook": [
+    "You never have",
+    "to pay another nickel"
+   ]
+  },
+  "ep_v75wjxi_p2/THE-TWO-BIGGEST-ONES-ARE-MONEY": {
+   "plan": "ep_v75wjxi_p2",
+   "source": "v75wjxi.mp4",
+   "brand": "KT_SUCCESS",
+   "tries": 1,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "THE-TWO-BIGGEST-ONES-ARE-MONEY",
+   "in": 667.68,
+   "out": 768.46,
+   "start_words": "The two biggest ones are",
+   "end_words": "families, the elites, the bloodlines.",
+   "hook": [
+    "The two biggest",
+    "ones are money"
+   ]
+  },
+  "ep_v75wjxi_p2/YOU-GET-THERE-BY-APPLYING-THE-MANIFESTING": {
+   "plan": "ep_v75wjxi_p2",
+   "source": "v75wjxi.mp4",
+   "brand": "KT_SUCCESS",
+   "tries": 1,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "YOU-GET-THERE-BY-APPLYING-THE-MANIFESTING",
+   "in": 1310.48,
+   "out": 1385.76,
+   "start_words": "You get there by applying",
+   "end_words": "your wish is your command.",
+   "hook": [
+    "You get there by applying",
+    "the manifesting formula"
+   ]
   }
  },
  "attempts": {
@@ -3284,6 +3373,9 @@
   "ep_v73yyiw_p11": 2,
   "ep_v6j5tha": 2,
   "ep_v6jjx1s": 2,
-  "ep_v75wjxi_p2": 1
+  "ep_v75wjxi_p2": 2,
+  "ep_v5hfvrp": 1,
+  "ep_v6vm6pp_p2": 1,
+  "ep_v6y4es4_p2": 1
  }
 }
