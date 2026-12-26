@@ -12860,7 +12860,11 @@
    "hook": "You want to have",
    "bytes": 21266061,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-01T17:59",
+   "cta_keyword": "MONEY",
+   "cta_variant": 3,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_INSIDE/01_YOU-HAVE-MANY_84s.mp4",
@@ -12868,7 +12872,11 @@
    "hook": "You have many",
    "bytes": 28057309,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-01T20:04",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 4,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_INSIDE/02_YOU-GET-ACCESS-TO-THE-SUCCESS-MASTERY_73s.mp4",
@@ -12876,7 +12884,11 @@
    "hook": "you get access to the success mastery",
    "bytes": 22559508,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-01T08:23",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_KEVIN2/01_YOU-WILL-LOSE-MONEY-TRADING-COINS_88s.mp4",
@@ -12884,7 +12896,11 @@
    "hook": "You will lose money trading coins",
    "bytes": 26059005,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-01T11:47",
+   "cta_keyword": "MONEY",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_WHY3/01_YOU-CAN-CALL-IT-A-SUCCESS-FORMULA_89s.mp4",
@@ -12892,7 +12908,11 @@
    "hook": "You can call it a success formula",
    "bytes": 25217861,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-01T14:00",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_YOUR16/02_YOUR-ABILITY-TO-CONTROL_85s.mp4",
@@ -12900,7 +12920,11 @@
    "hook": "Your ability to control",
    "bytes": 22291877,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-02T07:29",
+   "cta_keyword": "TRAINING",
+   "cta_variant": 5,
+   "cta_kind": "question"
   }
  ]
 }
