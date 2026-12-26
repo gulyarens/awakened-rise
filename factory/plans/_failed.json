@@ -3680,6 +3680,60 @@
     "You could say it's",
     "bypassing the analytical"
    ]
+  },
+  "ep_v5ky1ig_p2/YOU-COULD-CALL-IT-THE-ART-OF": {
+   "plan": "ep_v5ky1ig_p2",
+   "source": "v5ky1ig.mp4",
+   "brand": "KT_HOW12",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_YOU-COULD-CALL-IT-THE-ART-OF_100s.mp4` - stray full stop: \"clip. you\"; stray full stop: \"communicating. communication\""
+   ],
+   "slug": "YOU-COULD-CALL-IT-THE-ART-OF",
+   "in": 846.0,
+   "out": 946.48,
+   "start_words": "You could call it the",
+   "end_words": "I remember the memos.",
+   "hook": [
+    "You could call",
+    "it the art of selling"
+   ]
+  },
+  "ep_v6h8ik7_p3/THE-PROBLEM-WAS-I-WAS-BANNED-FROM": {
+   "plan": "ep_v6h8ik7_p3",
+   "source": "v6h8ik7.mp4",
+   "brand": "KT_GOING2",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `02_THE-PROBLEM-WAS-I-WAS-BANNED-FROM_79s.mp4` - stray full stop: \"business. made\"; stray full stop: \"deal. was\"; stray full stop: \"problem. it's\""
+   ],
+   "slug": "THE-PROBLEM-WAS-I-WAS-BANNED-FROM",
+   "in": 1537.22,
+   "out": 1620.98,
+   "start_words": "The problem was I was",
+   "end_words": "No one's done that before.",
+   "hook": [
+    "The problem was I",
+    "was banned from doing TV"
+   ]
+  },
+  "ep_v6hqxya_p2/YOU-LOOK-AT-ALL-OF-THESE-PEOPLE": {
+   "plan": "ep_v6hqxya_p2",
+   "source": "v6hqxya.mp4",
+   "brand": "KT_WHY5",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOU-LOOK-AT-ALL-OF-THESE-PEOPLE_74s.mp4: ends off the planned words: plan ends 'So many horrible things happen.', clip ends 'he ca make a car anymore'"
+   ],
+   "slug": "YOU-LOOK-AT-ALL-OF-THESE-PEOPLE",
+   "in": 690.16,
+   "out": 761.64,
+   "start_words": "You look at all of",
+   "end_words": "So many horrible things happen.",
+   "hook": [
+    "You look at all",
+    "of these people"
+   ]
   }
  },
  "attempts": {
@@ -3712,6 +3766,6 @@
   "ep_v5hfvrp": 3,
   "ep_v6vm6pp_p2": 3,
   "ep_v6y4es4_p2": 3,
-  "ep_v6hqxya_p2": 1
+  "ep_v6hqxya_p2": 2
  }
 }

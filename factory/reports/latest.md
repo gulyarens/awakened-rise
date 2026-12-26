@@ -1,173 +1,203 @@
-## ep_v5ky2q7_p2: 1 of 1 clip(s) passed every gate
+## ep_v5ky1ig_p2: 1 of 1 clip(s) passed every gate
 
 
-## 2026-12-26 13:07
-  note KT_WHAT2/THE-IDEA-IS-YOU-LISTEN-TO-SOMEONE: end snapped 118.41 -> 117.60s (after 'and they can't find it.')
-  note KT_WHAT2/THE-IDEA-IS-YOU-LISTEN-TO-SOMEONE: ending kept on the planner's words 'and they can't find it.' (cuts mid-sentence)
-ep_v5ky2q7_p2__s0 (KT_WHAT2): 1 of 1 passed pre-render gates
+## 2026-12-26 18:54
+  note KT_HOW12/YOU-COULD-CALL-IT-THE-ART-OF: ending kept on the planner's words 'I remember the memos.' (ends inside a quote)
+ep_v5ky1ig_p2__s0 (KT_HOW12): 1 of 1 passed pre-render gates
 
-RENDER ep_v5ky2q7_p2__s0
-  PASS 01_THE-IDEA-IS-YOU-LISTEN-TO-SOMEONE_66s.mp4  01_THE-IDEA-IS-YOU-LISTEN-TO-SOMEONE_66s.mp4           19 captions vs the sound  median +0
-       FIRST 5s : The idea is you listen to someone who has what you want and has been where you are. | LAST  8s : Show me the text where that's true. Who you listen to is critical, and being teachable is critical, and they can't find it.
-TEST MODE - passing clips NOT uploaded or queued: KT_WHAT2
-  test clip kept in previews: TEST_KT_WHAT2--01_THE-IDEA-IS-YOU-LISTEN-TO-SOMEONE_66s.mp4
-
-
-- **NOT QUEUED** `01_THE-IDEA-IS-YOU-LISTEN-TO-SOMEONE_66s.mp4` - stray full stop: "ago. ask"; stray full stop: "are. track"
-
-## ep_v67ions_p2: 1 of 1 clip(s) passed every gate
+RENDER ep_v5ky1ig_p2__s0
+  PASS 01_YOU-COULD-CALL-IT-THE-ART-OF_100s.mp4  01_YOU-COULD-CALL-IT-THE-ART-OF_100s.mp4               12 captions vs the sound  median +0
+       FIRST 5s : You could call it the art of selling, but really, it's not selling. It's communicating. As a matter of fact, | LAST  8s : I got three promotions since then. He says now I can go into meetings without paper, without notes. I can make presentations without notes. I remember the memos
+TEST MODE - passing clips NOT uploaded or queued: KT_HOW12
+  test clip kept in previews: TEST_KT_HOW12--01_YOU-COULD-CALL-IT-THE-ART-OF_100s.mp4
 
 
-## 2026-12-26 13:17
-  note KT_WHY4/YOU-CAN-ONLY-SELL-INFORMATIONAL-FIRST: end snapped 2196.58 -> 2196.80s (after 'of the success mastery course.')
-  note KT_WHY4/YOU-CAN-ONLY-SELL-INFORMATIONAL-FIRST: ending kept on the planner's words 'of the success mastery course.' (cuts mid-sentence)
-ep_v67ions_p2__s0 (KT_WHY4): 1 of 1 passed pre-render gates
+- **NOT QUEUED** `01_YOU-COULD-CALL-IT-THE-ART-OF_100s.mp4` - stray full stop: "clip. you"; stray full stop: "communicating. communication"
 
-RENDER ep_v67ions_p2__s0
-  WARP 01_YOU-CAN-ONLY-SELL-INFORMATIONAL-FIRST_65s.mp4: Y-SELL-INFORMATIONAL-FIRST_65s.mp4       16 captions vs the sound  median +0.04s  worst-10% 0.51s  | words captioned 99% - re-timing each caption once
-  PASS 01_YOU-CAN-ONLY-SELL-INFORMATIONAL-FIRST_65s.mp4  01_YOU-CAN-ONLY-SELL-INFORMATIONAL-FIRST_65s.mp4       15 captions vs the sound  median +0
-       === 01_YOU-CAN-ONLY-SELL-INFORMATIONAL-FIRST_65s.mp4  (65s) | FIRST 5s : You can only sell informational First Amendment protected publications. | LAST  8s : This is the techniques that I teach in the higher levels of the science of personal mastery course and in the higher levels of the success mastery course.
-TEST MODE - passing clips NOT uploaded or queued: KT_WHY4
-  test clip kept in previews: TEST_KT_WHY4--01_YOU-CAN-ONLY-SELL-INFORMATIONAL-FIRST_65s.mp4
+## ep_v6epqd7_p2: 3 of 3 clip(s) passed every gate
 
 
-- **NOT QUEUED** `01_YOU-CAN-ONLY-SELL-INFORMATIONAL-FIRST_65s.mp4` - stray full stop: "happened. the"; stray full stop: "television. that's"
+## 2026-12-26 18:57
+  note KT_SPIRITUAL/THE-FACT-IS: ending kept on the planner's words 'That needs to be corrected.' (next line completes it)
+ep_v6epqd7_p2__s1 (KT_SPIRITUAL): 1 of 1 passed pre-render gates
 
-## ep_v6h8ik7_p2: 1 of 1 clip(s) passed every gate
-
-
-## 2026-12-26 13:21
-  note KT_GOING/YOU-CAN-TRAIN-YOUR-MIND-TO-GET: end snapped 627.93 -> 629.44s (after 'you haven't thought of before.')
-  note KT_GOING/YOU-CAN-TRAIN-YOUR-MIND-TO-GET: ending kept on the planner's words 'you haven't thought of before.' (cuts mid-sentence)
-ep_v6h8ik7_p2__s0 (KT_GOING): 1 of 1 passed pre-render gates
-
-RENDER ep_v6h8ik7_p2__s0
-  WARP 01_YOU-CAN-TRAIN-YOUR-MIND-TO-GET_87s.mp4: IN-YOUR-MIND-TO-GET_87s.mp4              25 captions vs the sound  median +0.04s  worst-10% 0.90s  | words captioned 99% - re-timing each caption once
-  PASS 01_YOU-CAN-TRAIN-YOUR-MIND-TO-GET_87s.mp4  01_YOU-CAN-TRAIN-YOUR-MIND-TO-GET_87s.mp4              26 captions vs the sound  median -0
-       FIRST 5s : You can train your mind to get excited. You can train your brain | LAST  8s : As an opportunity to learn, to grow, to find something that you haven't thought of before.
-TEST MODE - passing clips NOT uploaded or queued: KT_GOING
-  test clip kept in previews: TEST_KT_GOING--01_YOU-CAN-TRAIN-YOUR-MIND-TO-GET_87s.mp4
+RENDER ep_v6epqd7_p2__s1
+  WARP 01_THE-FACT-IS_90s.mp4: 90s.mp4                                 29 captions vs the sound  median +0.04s  worst-10% 0.60s  | words captioned 100% - re-timing each caption once
+  PASS 01_THE-FACT-IS_90s.mp4  01_THE-FACT-IS_90s.mp4                                 29 captions vs the sound  median -0
+       FIRST 5s : The fact is you deserve money because you deserve to help people. | LAST  8s : What you are going to maximize, what you are going to attract, and what you are going to manifest in this life. So you could have a reversal. That needs to be c
+TEST MODE - passing clips NOT uploaded or queued: KT_SPIRITUAL
+  test clip kept in previews: TEST_KT_SPIRITUAL--01_THE-FACT-IS_90s.mp4
 
 
-- **NOT QUEUED** `01_YOU-CAN-TRAIN-YOUR-MIND-TO-GET_87s.mp4` - ends mid-thought on "thought of before"; phrase scrambled around "things about adversity things"; sentence starts with no stop: "bottom When"
+
+## 2026-12-26 18:59
+  note KT_SPIRITUAL/YOU-CAN-BE-RICH: end snapped 2584.15 -> 2582.49s (after 'to understand, the word attachment.')
+  note KT_SPIRITUAL/THE-NEXT-CONCEPT-IS-LETS-BREAK-THE: end snapped 1382.55 -> 1382.40s (after 'the root of all evil.')
+  note KT_SPIRITUAL/THE-NEXT-CONCEPT-IS-LETS-BREAK-THE: ending kept on the planner's words 'the root of all evil.' (cuts mid-sentence)
+ep_v6epqd7_p2__s0 (KT_SPIRITUAL): 2 of 2 passed pre-render gates
+
+RENDER ep_v6epqd7_p2__s0
+  WARP 01_THE-NEXT-CONCEPT-IS-LETS-BREAK-THE_37s.mp4: CEPT-IS-LETS-BREAK-THE_37s.mp4          12 captions vs the sound  median +0.04s  worst-10% 0.94s  | words captioned 100% - re-timing each caption once
+  PASS 01_THE-NEXT-CONCEPT-IS-LETS-BREAK-THE_37s.mp4  01_THE-NEXT-CONCEPT-IS-LETS-BREAK-THE_37s.mp4          12 captions vs the sound  median +0
+       FIRST 5s : The next concept is let's break the money myth. | LAST  8s : The money myth is that money is the root of all evil.
+  PASS 02_YOU-CAN-BE-RICH_60s.mp4  02_YOU-CAN-BE-RICH_60s.mp4                             22 captions vs the sound  median +0
+       FIRST 5s : You can be rich and you can be enlightened. | LAST  8s : We have both. One simple dynamic for you to understand. The word attachment.
+TEST MODE - passing clips NOT uploaded or queued: KT_SPIRITUAL
+  test clip kept in previews: TEST_KT_SPIRITUAL--01_THE-NEXT-CONCEPT-IS-LETS-BREAK-THE_37s.mp4
+  test clip kept in previews: TEST_KT_SPIRITUAL--02_YOU-CAN-BE-RICH_60s.mp4
+
+
+## ep_v6h8ik7_p3: 2 of 2 clip(s) passed every gate
+
+
+## 2026-12-26 19:06
+  note KT_GOING2/IF-YOURE-IN-BUSINESS-YOUR-PLANT-BURNS: start snapped 46.34 -> 46.31s (before 'If you're in business, your')
+  note KT_GOING2/IF-YOURE-IN-BUSINESS-YOUR-PLANT-BURNS: ending kept on the planner's words 'situations that I'm facing with.' (ends on 'with', next line completes it)
+  note KT_GOING2/THE-PROBLEM-WAS-I-WAS-BANNED-FROM: end snapped 1619.91 -> 1620.28s (after 'No one's done that before.')
+ep_v6h8ik7_p3__s0 (KT_GOING2): 2 of 2 passed pre-render gates
+
+RENDER ep_v6h8ik7_p3__s0
+  PASS 01_IF-YOURE-IN-BUSINESS-YOUR-PLANT-BURNS_96s.mp4  01_IF-YOURE-IN-BUSINESS-YOUR-PLANT-BURNS_96s.mp4       26 captions vs the sound  median +0
+       FIRST 5s : If you are in business, your plant burns down. | LAST  8s : The list of things that they could say. These are adversity situations that I'm facing with.
+  PASS 02_THE-PROBLEM-WAS-I-WAS-BANNED-FROM_79s.mp4  02_THE-PROBLEM-WAS-I-WAS-BANNED-FROM_79s.mp4           21 captions vs the sound  median +0
+       FIRST 5s : The problem was I was banned from doing TV infomercials. | LAST  8s : There is not enough price product. There is not enough margin. It is impossible to be profitable trying to sell a book on TV. No one has done that before.
+TEST MODE - passing clips NOT uploaded or queued: KT_GOING2
+  test clip kept in previews: TEST_KT_GOING2--01_IF-YOURE-IN-BUSINESS-YOUR-PLANT-BURNS_96s.mp4
+  test clip kept in previews: TEST_KT_GOING2--02_THE-PROBLEM-WAS-I-WAS-BANNED-FROM_79s.mp4
+
+
+- **NOT QUEUED** `02_THE-PROBLEM-WAS-I-WAS-BANNED-FROM_79s.mp4` - stray full stop: "business. made"; stray full stop: "deal. was"; stray full stop: "problem. it's"
 
 ## ep_v6hqxya_p2: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-26 13:15
+## 2026-12-26 18:51
 ep_v6hqxya_p2__s0 (KT_WHY5): 1 of 1 passed pre-render gates
 
 RENDER ep_v6hqxya_p2__s0
   FAIL 01_YOU-LOOK-AT-ALL-OF-THESE-PEOPLE_74s.mp4: ends off the planned words: plan ends 'So many horrible things happen.', clip ends 'he ca make a car anymore'
 
 
-## ep_v6jxezj_p2: 1 of 1 clip(s) passed every gate
+- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
+
+## ep_v6q4znk_p3: 1 of 1 clip(s) passed every gate
 
 
-## 2026-12-26 13:20
-  note KT_LOSE/YOU-MAY-DO-YOGA: end snapped 1989.07 -> 1989.00s (after 'is bigger than your bank.')
-  note KT_LOSE/YOU-MAY-DO-YOGA: ending kept on the planner's words 'is bigger than your bank.' (introduces, does not claim)
-ep_v6jxezj_p2__s0 (KT_LOSE): 1 of 1 passed pre-render gates
+## 2026-12-26 19:00
+  note KT_HOW11/THIS-IS-WHY-WEALTHY-PEOPLE-HAVE-COMPLETE: start snapped 1230.38 -> 1229.36s (before 'This is why wealthy people')
+  note KT_HOW11/THIS-IS-WHY-WEALTHY-PEOPLE-HAVE-COMPLETE: end snapped 1323.86 -> 1323.91s (after 'to make money, business ideas.')
+ep_v6q4znk_p3__s0 (KT_HOW11): 1 of 1 passed pre-render gates
 
-RENDER ep_v6jxezj_p2__s0
-  WARP 01_YOU-MAY-DO-YOGA_89s.mp4: OGA_89s.mp4                             25 captions vs the sound  median +0.27s  worst-10% 0.89s  | words captioned 101% - re-timing each caption once
-  PASS 01_YOU-MAY-DO-YOGA_89s.mp4  01_YOU-MAY-DO-YOGA_89s.mp4                             26 captions vs the sound  median +0
-       FIRST 5s : You may do yoga, somebody else may drink, you may be a vegetarian, somebody else | LAST  8s : There's an axiom which says one mind plus another mind is bigger than your bank.
-TEST MODE - passing clips NOT uploaded or queued: KT_LOSE
-  test clip kept in previews: TEST_KT_LOSE--01_YOU-MAY-DO-YOGA_89s.mp4
-
-
-- **NOT QUEUED** `01_YOU-MAY-DO-YOGA_89s.mp4` - phrase scrambled around "you're taking But you're"; sentence starts with no stop: "changes You"; sentence starts with no stop: "diet But"
-
-## ep_v6p4et6_p2: 1 of 2 clip(s) passed every gate
+RENDER ep_v6q4znk_p3__s0
+  WARP 01_THIS-IS-WHY-WEALTHY-PEOPLE-HAVE-COMPLETE_95s.mp4: WEALTHY-PEOPLE-HAVE-COMPLETE_95s.mp4    26 captions vs the sound  median +0.04s  worst-10% 1.17s  | words captioned 100% - re-timing each caption once
+  PASS 01_THIS-IS-WHY-WEALTHY-PEOPLE-HAVE-COMPLETE_95s.mp4  01_THIS-IS-WHY-WEALTHY-PEOPLE-HAVE-COMPLETE_95s.mp4    24 captions vs the sound  median +0
+       FIRST 5s : This is why wealthy people have complete money. | LAST  8s : We have bubble up ideas about how to make money, business ideas.
+TEST MODE - passing clips NOT uploaded or queued: KT_HOW11
+  test clip kept in previews: TEST_KT_HOW11--01_THIS-IS-WHY-WEALTHY-PEOPLE-HAVE-COMPLETE_95s.mp4
 
 
-## 2026-12-26 13:24
-  note KT_WHAT/YOU-NEED-TO-EXPAND: end snapped 706.23 -> 707.90s (after 'will start growing your imagination.')
-  note KT_WHAT/YOU-NEED-TO-EXPAND: ending kept on the planner's words 'will start growing your imagination.' (next line completes it)
-ep_v6p4et6_p2__s0 (KT_WHAT): 1 of 1 passed pre-render gates
-
-RENDER ep_v6p4et6_p2__s0
-  PASS 01_YOU-NEED-TO-EXPAND_69s.mp4  01_YOU-NEED-TO-EXPAND_69s.mp4                          11 captions vs the sound  median +0
-       FIRST 5s : You need to expand your mind. You need to expand the realm | LAST  8s : To read what these people had and about how they think. That will start growing your imagination.
-TEST MODE - passing clips NOT uploaded or queued: KT_WHAT
-  test clip kept in previews: TEST_KT_WHAT--01_YOU-NEED-TO-EXPAND_69s.mp4
+## ep_v79gchk_p2: 1 of 1 clip(s) passed every gate
 
 
-## ep_v6q4znk_p2: 2 of 2 clip(s) passed every gate
+## 2026-12-26 18:56
+  note KT_IF/DONT-TELL-ANYONE: end snapped 318.01 -> 317.96s (after 'of doubt in your mind.')
+ep_v79gchk_p2__s0 (KT_IF): 1 of 1 passed pre-render gates
+
+RENDER ep_v79gchk_p2__s0
+  PASS 01_DONT-TELL-ANYONE_100s.mp4  01_DONT-TELL-ANYONE_100s.mp4                           31 captions vs the sound  median +0
+       FIRST 5s : Don't tell anyone your goal. Don't tell anyone your dream or | LAST  8s : They're criticizing, they're listening to them telling you that you can't do it, and they're putting all these seeds of doubt in your mind.
+TEST MODE - passing clips NOT uploaded or queued: KT_IF
+  test clip kept in previews: TEST_KT_IF--01_DONT-TELL-ANYONE_100s.mp4
 
 
-## 2026-12-26 13:28
-  note KT_HOW10/YOUR-COMPANY-GENERATED-A-MILLION-DOLLARS-IN: end snapped 182.49 -> 182.02s (after 'than ever before in history.')
-  note KT_HOW10/YOUR-COMPANY-GENERATED-A-MILLION-DOLLARS-IN: ending kept on the planner's words 'than ever before in history.' (cuts mid-sentence)
-  note KT_HOW10/A-BROKE-PERSON-THINKS: end snapped 935.47 -> 936.10s (after 'to you in this lifetime.')
-  note KT_HOW10/A-BROKE-PERSON-THINKS: ending kept on the planner's words 'to you in this lifetime.' (introduces, does not claim)
-ep_v6q4znk_p2__s0 (KT_HOW10): 2 of 2 passed pre-render gates
-
-RENDER ep_v6q4znk_p2__s0
-  PASS 01_YOUR-COMPANY-GENERATED-A-MILLION-DOLLARS-IN_94s.mp4  01_YOUR-COMPANY-GENERATED-A-MILLION-DOLLARS-IN_94s.m   18 captions vs the sound  median +0
-       FIRST 5s : That your company generated a million dollars in sales, but you had $2 million in expenses. | LAST  8s : It is an obvious financial difficulty. You're doing a lot of things wrong. It is easier today to make money than ever before in history.
-  PASS 02_A-BROKE-PERSON-THINKS_101s.mp4  02_A-BROKE-PERSON-THINKS_101s.mp4                      31 captions vs the sound  median +0
-       FIRST 5s : A broke person thinks that there's a | LAST  8s : There's no one coming. It's not like this is the last opportunity that will ever present itself to you in this lifetime.
-TEST MODE - passing clips NOT uploaded or queued: KT_HOW10
-  test clip kept in previews: TEST_KT_HOW10--01_YOUR-COMPANY-GENERATED-A-MILLION-DOLLARS-IN_94s.mp4
-  test clip kept in previews: TEST_KT_HOW10--02_A-BROKE-PERSON-THINKS_101s.mp4
+## ep_v7dfhw8_p2: 1 of 1 clip(s) passed every gate
 
 
-## ep_v6qunfi_p2: 1 of 2 clip(s) passed every gate
+## 2026-12-26 18:53
+  note KT_YOUR18/THE-SIMPLEST-PLACES: start snapped 832.86 -> 832.74s (before 'The simplest places are bars')
+  note KT_YOUR18/THE-SIMPLEST-PLACES: end snapped 900.92 -> 901.54s (after 'financial situation, change the room.')
+ep_v7dfhw8_p2__s0 (KT_YOUR18): 1 of 1 passed pre-render gates
+
+RENDER ep_v7dfhw8_p2__s0
+  PASS 01_THE-SIMPLEST-PLACES_69s.mp4  01_THE-SIMPLEST-PLACES_69s.mp4                         13 captions vs the sound  median +0
+       FIRST 5s : The simplest places are bars or restaurants where wealthy people go. | LAST  8s : In their physical presence. If you want to change your income and your financial situation, change the room you live in.
+TEST MODE - passing clips NOT uploaded or queued: KT_YOUR18
+  test clip kept in previews: TEST_KT_YOUR18--01_THE-SIMPLEST-PLACES_69s.mp4
 
 
-## 2026-12-26 13:35
-  note KT_FROM/YOU-JUST-LEARNED-THE-SECRET-TO-MY: end snapped 427.11 -> 427.30s (after 'taking no for an answer.')
-  note KT_FROM/YOU-COULD-SAY-ITS-BYPASSING-THE-ANALYTICAL: end snapped 924.09 -> 924.29s (after 'and fantastic." Something like that.')
-  note KT_FROM/YOU-COULD-SAY-ITS-BYPASSING-THE-ANALYTICAL: ending kept on the planner's words 'and fantastic." Something like that.' (ends on 'that', ends inside a quote)
-ep_v6qunfi_p2__s0 (KT_FROM): 2 of 2 passed pre-render gates
-
-RENDER ep_v6qunfi_p2__s0
-  PASS 01_YOU-JUST-LEARNED-THE-SECRET-TO-MY_99s.mp4  01_YOU-JUST-LEARNED-THE-SECRET-TO-MY_99s.mp4           28 captions vs the sound  median +0
-       FIRST 5s : You just learned the secret to my success, the secret to | LAST  8s : Stop. Never stopping. Relentless. Relentless. Persistence. Persistence. Persistence. Never taking no for an answer.
-  WARP 02_YOU-COULD-SAY-ITS-BYPASSING-THE-ANALYTICAL_98s.mp4: Y-ITS-BYPASSING-THE-ANALYTICAL_98s.mp   28 captions vs the sound  median +0.04s  worst-10% 0.82s  | words captioned 100% - re-timing each caption once
-  FAIL 02_YOU-COULD-SAY-ITS-BYPASSING-THE-ANALYTICAL_98s.mp4: [FAIL] 02_YOU-COULD-SAY-ITS-BYPASSING-THE-ANALYTICAL_98s.mp   28 captions vs the sound  median +0.00s  worst-10% 0.64s  | words captioned 100%
-TEST MODE - passing clips NOT uploaded or queued: KT_FROM
-  test clip kept in previews: TEST_KT_FROM--01_YOU-JUST-LEARNED-THE-SECRET-TO-MY_99s.mp4
+## ep_v7ed2gy_p2: 1 of 1 clip(s) passed every gate
 
 
-- **NOT QUEUED** `01_YOU-JUST-LEARNED-THE-SECRET-TO-MY_99s.mp4` - ends mid-thought on "an answer"; phrase scrambled around "some mentoring today Some"; sentence starts with no stop: "it This"
+## 2026-12-26 19:10
+  note KT_YOUR17/SUCCESSFUL-PEOPLE-ARE: end snapped 1044.95 -> 1045.26s (after 'Without pain, there's no growth.')
+  note KT_YOUR17/SUCCESSFUL-PEOPLE-ARE: ending kept on the planner's words 'Without pain, there's no growth.' (cuts mid-sentence)
+ep_v7ed2gy_p2__s0 (KT_YOUR17): 1 of 1 passed pre-render gates
 
-## ep_v6rjcpv_p2: 1 of 1 clip(s) passed every gate
+RENDER ep_v7ed2gy_p2__s0
+  WARP 01_SUCCESSFUL-PEOPLE-ARE_100s.mp4: EOPLE-ARE_100s.mp4                      30 captions vs the sound  median +0.04s  worst-10% 0.70s  | words captioned 100% - re-timing each caption once
+  PASS 01_SUCCESSFUL-PEOPLE-ARE_100s.mp4  01_SUCCESSFUL-PEOPLE-ARE_100s.mp4                      30 captions vs the sound  median -0
+       FIRST 5s : Successful people are not affected by | LAST  8s : They're focused on looking for the gold. Without setbacks, there's no breakthroughs. Without pain, there's no growth.
+TEST MODE - passing clips NOT uploaded or queued: KT_YOUR17
+  test clip kept in previews: TEST_KT_YOUR17--01_SUCCESSFUL-PEOPLE-ARE_100s.mp4
 
 
-## 2026-12-26 13:23
-  note KT_NEURO/THE-LAW-OF-SUCCESS-IN-16-LESSONS: end snapped 1915.43 -> 1916.11s (after 'writing actually stimulates the hippocampus.')
-  note KT_NEURO/THE-LAW-OF-SUCCESS-IN-16-LESSONS: ending kept on the planner's words 'writing actually stimulates the hippocampus.' (cuts mid-sentence)
-ep_v6rjcpv_p2__s0 (KT_NEURO): 1 of 1 passed pre-render gates
+## ep_v7gukou_p2: 2 of 2 clip(s) passed every gate
 
-RENDER ep_v6rjcpv_p2__s0
-  WARP 01_THE-LAW-OF-SUCCESS-IN-16-LESSONS_81s.mp4: UCCESS-IN-16-LESSONS_81s.mp4            26 captions vs the sound  median +0.43s  worst-10% 0.94s  | words captioned 100% - re-timing each caption once
-  PASS 01_THE-LAW-OF-SUCCESS-IN-16-LESSONS_81s.mp4  01_THE-LAW-OF-SUCCESS-IN-16-LESSONS_81s.mp4            26 captions vs the sound  median +0
-       FIRST 5s : The evidence is how many tens of millions of people have read those books? | LAST  8s : I'm able to read and write. There's a reason, because they know that reading and writing actually stimulates the hippocampus.
-TEST MODE - passing clips NOT uploaded or queued: KT_NEURO
-  test clip kept in previews: TEST_KT_NEURO--01_THE-LAW-OF-SUCCESS-IN-16-LESSONS_81s.mp4
+
+## 2026-12-26 19:13
+  note KT_YOU2/YOU-DONT-DESERVE-MORE: start snapped 345.22 -> 345.14s (before 'You don't deserve more money.')
+  note KT_YOU2/YOU-DONT-DESERVE-MORE: end snapped 396.39 -> 397.34s (after 'make money leads to pain')
+  note KT_YOU2/YOU-DONT-DESERVE-MORE: ending kept on the planner's words 'make money leads to pain' (cuts mid-sentence)
+ep_v7gukou_p2__s0 (KT_YOU2): 2 of 2 passed pre-render gates
+
+RENDER ep_v7gukou_p2__s0
+  PASS 01_YOU-DONT-DESERVE-MORE_52s.mp4  01_YOU-DONT-DESERVE-MORE_52s.mp4                       5 captions vs the sound  median +0.
+       FIRST 5s : You don't deserve more money. You've put in your hours. You don't deserve it. So these are the type of | LAST  8s : As a truism that making money or trying to make money leads to pain.
+  PASS 02_THE-COUNTERINTENTION-IS_96s.mp4  02_THE-COUNTERINTENTION-IS_96s.mp4                     28 captions vs the sound  median +0
+       FIRST 5s : The counter intention is causing him to self-sabotage his potential success. | LAST  8s : Whether how to make money formula or how to set a goal and achieve it formula. So you start applying these things, following the techniques and thinking grow ri
+TEST MODE - passing clips NOT uploaded or queued: KT_YOU2
+  test clip kept in previews: TEST_KT_YOU2--01_YOU-DONT-DESERVE-MORE_52s.mp4
+  test clip kept in previews: TEST_KT_YOU2--02_THE-COUNTERINTENTION-IS_96s.mp4
 
 
 ## UPLOAD
-4 clip(s) to add:
-   KT_HOW10/01_YOUR-COMPANY-GENERATED-A-MILLION-DOLLARS-IN_94s.mp4  (30 MB)
-   KT_HOW10/02_A-BROKE-PERSON-THINKS_101s.mp4  (32 MB)
-   KT_NEURO/01_THE-LAW-OF-SUCCESS-IN-16-LESSONS_81s.mp4  (26 MB)
-   KT_WHAT/01_YOU-NEED-TO-EXPAND_69s.mp4  (29 MB)
-      + 01_YOUR-COMPANY-GENERATED-A-MILLION-DOLLARS-IN_94s__story.mp4
-      + 01_YOUR-COMPANY-GENERATED-A-MILLION-DOLLARS-IN_94s__yt59.mp4
-   added KT_HOW10/01_YOUR-COMPANY-GENERATED-A-MILLION-DOLLARS-IN_94s.mp4
-      + 02_A-BROKE-PERSON-THINKS_101s__story.mp4
-      + 02_A-BROKE-PERSON-THINKS_101s__yt59.mp4
-   added KT_HOW10/02_A-BROKE-PERSON-THINKS_101s.mp4
-      + 01_THE-LAW-OF-SUCCESS-IN-16-LESSONS_81s__story.mp4
-      + 01_THE-LAW-OF-SUCCESS-IN-16-LESSONS_81s__yt59.mp4
-   added KT_NEURO/01_THE-LAW-OF-SUCCESS-IN-16-LESSONS_81s.mp4
-      + 01_YOU-NEED-TO-EXPAND_69s__story.mp4
-      + 01_YOU-NEED-TO-EXPAND_69s__yt59.mp4
-   added KT_WHAT/01_YOU-NEED-TO-EXPAND_69s.mp4
+10 clip(s) to add:
+   KT_GOING2/01_IF-YOURE-IN-BUSINESS-YOUR-PLANT-BURNS_96s.mp4  (25 MB)
+   KT_HOW11/01_THIS-IS-WHY-WEALTHY-PEOPLE-HAVE-COMPLETE_95s.mp4  (30 MB)
+   KT_IF/01_DONT-TELL-ANYONE_100s.mp4  (53 MB)
+   KT_SPIRITUAL/01_THE-FACT-IS_90s.mp4  (23 MB)
+   KT_SPIRITUAL/01_THE-NEXT-CONCEPT-IS-LETS-BREAK-THE_37s.mp4  (9 MB)
+   KT_SPIRITUAL/02_YOU-CAN-BE-RICH_60s.mp4  (17 MB)
+   KT_YOU2/01_YOU-DONT-DESERVE-MORE_52s.mp4  (14 MB)
+   KT_YOU2/02_THE-COUNTERINTENTION-IS_96s.mp4  (27 MB)
+   KT_YOUR17/01_SUCCESSFUL-PEOPLE-ARE_100s.mp4  (39 MB)
+   KT_YOUR18/01_THE-SIMPLEST-PLACES_69s.mp4  (17 MB)
+      + 01_IF-YOURE-IN-BUSINESS-YOUR-PLANT-BURNS_96s__story.mp4
+      + 01_IF-YOURE-IN-BUSINESS-YOUR-PLANT-BURNS_96s__yt59.mp4
+   added KT_GOING2/01_IF-YOURE-IN-BUSINESS-YOUR-PLANT-BURNS_96s.mp4
+      + 01_THIS-IS-WHY-WEALTHY-PEOPLE-HAVE-COMPLETE_95s__story.mp4
+      + 01_THIS-IS-WHY-WEALTHY-PEOPLE-HAVE-COMPLETE_95s__yt59.mp4
+   added KT_HOW11/01_THIS-IS-WHY-WEALTHY-PEOPLE-HAVE-COMPLETE_95s.mp4
+      + 01_DONT-TELL-ANYONE_100s__story.mp4
+      + 01_DONT-TELL-ANYONE_100s__yt59.mp4
+   added KT_IF/01_DONT-TELL-ANYONE_100s.mp4
+      + 01_THE-FACT-IS_90s__story.mp4
+      + 01_THE-FACT-IS_90s__yt59.mp4
+   added KT_SPIRITUAL/01_THE-FACT-IS_90s.mp4
+   added KT_SPIRITUAL/01_THE-NEXT-CONCEPT-IS-LETS-BREAK-THE_37s.mp4
+      + 02_YOU-CAN-BE-RICH_60s__story.mp4
+      + 02_YOU-CAN-BE-RICH_60s__yt59.mp4
+   added KT_SPIRITUAL/02_YOU-CAN-BE-RICH_60s.mp4
+   added KT_YOU2/01_YOU-DONT-DESERVE-MORE_52s.mp4
+      + 02_THE-COUNTERINTENTION-IS_96s__story.mp4
+      + 02_THE-COUNTERINTENTION-IS_96s__yt59.mp4
+   added KT_YOU2/02_THE-COUNTERINTENTION-IS_96s.mp4
+      + 01_SUCCESSFUL-PEOPLE-ARE_100s__story.mp4
+      + 01_SUCCESSFUL-PEOPLE-ARE_100s__yt59.mp4
+   added KT_YOUR17/01_SUCCESSFUL-PEOPLE-ARE_100s.mp4
+      + 01_THE-SIMPLEST-PLACES_69s__story.mp4
+      + 01_THE-SIMPLEST-PLACES_69s__yt59.mp4
+   added KT_YOUR18/01_THE-SIMPLEST-PLACES_69s.mp4
 
-manifest now holds 482 clips
+manifest now holds 492 clips
 commit and push state/manifest.json to let the machine see them
