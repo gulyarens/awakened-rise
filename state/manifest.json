@@ -12669,7 +12669,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "scheduled_at": "2026-12-27T08:19",
    "cta_keyword": "MONEY",
@@ -12683,8 +12683,8 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says there is a hidden force called a samskara or energetic imprint that causes people to self-sabotage.\n\nKevin Trudeau explains that this is why people ruin great relationships or throw away money without knowing why. It is not about the current event; it is about an old imprint being activated from your memory bank.\n\nHave you ever had a reaction to something small that you couldn't explain?\n\n#kevintrudeau #successhabits #mindset #wealthmindset #selfsabotage #wish",
    "posted_at": "2026-12-27T08:27",
-   "tiktok_retry": true,
-   "tiktok_held": true
+   "tiktok_buffer_at": "2026-12-27T15:47",
+   "tiktok_done": true
   },
   {
    "file": "KT_ONEMAN/01_NEVER-EVEN-HEARD-OF-MALTA_47s.mp4",
