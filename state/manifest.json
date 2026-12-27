@@ -12667,12 +12667,28 @@
    "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says that being in control of your emotions gives you total power throughout life.\n\nHe explains that once you clear out energetic imprints, you can navigate life as the commander of your ship. This shift in determinism allows you to stay focused on your goals regardless of external circumstances.\n\nWhat would you achieve if your emotions never stopped you again?\n\n#kevintrudeau #emotionalintelligence #success #mindset #leadership #wish",
    "hook": "I'm in control of the emotion",
    "bytes": 19635642,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+   },
    "scheduled_at": "2026-12-27T15:01",
    "cta_keyword": "SUCCESS",
    "cta_variant": 2,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1225342127115542/",
+    "instagram": "https://www.instagram.com/reel/DhdvyChvxex/",
+    "youtube": "https://youtube.com/shorts/7P2EsmlJA1Q"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says that being in control of your emotions gives you total power throughout life.\n\nHe explains that once you clear out energetic imprints, you can navigate life as the commander of your ship. This shift in determinism allows you to stay focused on your goals regardless of external circumstances.\n\nWhat would you achieve if your emotions never stopped you again?\n\n#kevintrudeau #emotionalintelligence #success #mindset #leadership #wish",
+   "posted_at": "2026-12-27T15:08",
+   "tiktok_retry": true,
+   "tiktok_held": true
   },
   {
    "file": "KT_THE/01_THE-HIDDEN-FORCE-OF-SAMSKARA_47s.mp4",
