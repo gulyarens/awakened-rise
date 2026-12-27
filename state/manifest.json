@@ -12639,12 +12639,28 @@
    "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau highlights a fact that many people don't want to hear: alcohol is a massive crusher of testosterone. Even one drink puts poison into the body that wrecks hormone levels and halts muscle growth.\n\nBeyond alcohol, Kevin Trudeau points out that high sugar diets, low sleep, and lack of sunlight are the real culprits.\n\nIs the social drink worth the hit to your vitality?\n\n#kevintrudeau #testosterone #menshealth #fitnesshabits #vitality #wish",
    "hook": "Alcohol is a crusher for testosterone",
    "bytes": 13383648,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+   },
    "scheduled_at": "2026-12-27T11:23",
    "cta_keyword": "TRAINING",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/30383347154585122/",
+    "instagram": "https://www.instagram.com/reel/DhdWTpzJ9fj/",
+    "youtube": "https://youtube.com/shorts/FYli4_Eatjo"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau highlights a fact that many people don't want to hear: alcohol is a massive crusher of testosterone. Even one drink puts poison into the body that wrecks hormone levels and halts muscle growth.\n\nBeyond alcohol, Kevin Trudeau points out that high sugar diets, low sleep, and lack of sunlight are the real culprits.\n\nIs the social drink worth the hit to your vitality?\n\n#kevintrudeau #testosterone #menshealth #fitnesshabits #vitality #wish",
+   "posted_at": "2026-12-27T11:25",
+   "tiktok_retry": true,
+   "tiktok_held": true
   },
   {
    "file": "KT_THE/01_HOW-TO-CONTROL-YOUR-EMOTIONS_59s.mp4",
