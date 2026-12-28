@@ -3734,6 +3734,42 @@
     "You look at all",
     "of these people"
    ]
+  },
+  "ep_v6h8ik7_p4/YOU-NEED-ADVERSITY-IF-YOU-WANT": {
+   "plan": "ep_v6h8ik7_p4",
+   "source": "v6h8ik7.mp4",
+   "brand": "KT_GOING3",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_YOU-NEED-ADVERSITY-IF-YOU-WANT_100s.mp4` - stray full stop: \"away. decision,\"; stray full stop: \"nature. that.\"; stray full stop: \"will. overcome\""
+   ],
+   "slug": "YOU-NEED-ADVERSITY-IF-YOU-WANT",
+   "in": 1128.22,
+   "out": 1236.78,
+   "start_words": "you need adversity if you",
+   "end_words": "Who are you?",
+   "hook": [
+    "you need adversity",
+    "if you want"
+   ]
+  },
+  "ep_v728q1q_p2/IF-YOU-SEE-ANYBODY-IN-YOUR-LIFE": {
+   "plan": "ep_v728q1q_p2",
+   "source": "v728q1q.mp4",
+   "brand": "KT_THE12",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_IF-YOU-SEE-ANYBODY-IN-YOUR-LIFE_48s.mp4` - word repeated after one: \"life in life,\""
+   ],
+   "slug": "IF-YOU-SEE-ANYBODY-IN-YOUR-LIFE",
+   "in": 524.88,
+   "out": 571.6,
+   "start_words": "If you see anybody in",
+   "end_words": "inside and your outside changes.",
+   "hook": [
+    "If you see anybody",
+    "in your life"
+   ]
   }
  },
  "attempts": {
@@ -3766,6 +3802,9 @@
   "ep_v5hfvrp": 3,
   "ep_v6vm6pp_p2": 3,
   "ep_v6y4es4_p2": 3,
-  "ep_v6hqxya_p2": 2
+  "ep_v6hqxya_p2": 2,
+  "ep_v6epqd7_p3": 1,
+  "ep_v6sg6dz_p2": 1,
+  "ep_v6yeuyc_p2": 1
  }
 }
