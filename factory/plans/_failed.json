@@ -3770,6 +3770,113 @@
     "If you see anybody",
     "in your life"
    ]
+  },
+  "ep_v5i6mk4_p2/YOUR-INCOME-IS-ALWAYS-THE-AVERAGE-OF": {
+   "plan": "ep_v5i6mk4_p2",
+   "source": "v5i6mk4.mp4",
+   "brand": "KT_THE18",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `02_YOUR-INCOME-IS-ALWAYS-THE-AVERAGE-OF_100s.mp4` - opens mid-sentence on \"also said the\""
+   ],
+   "slug": "YOUR-INCOME-IS-ALWAYS-THE-AVERAGE-OF",
+   "in": 360.24,
+   "out": 459.44,
+   "start_words": "Your income is always the",
+   "end_words": "other people makes the difference.",
+   "hook": [
+    "Your income is always",
+    "the average of your five"
+   ]
+  },
+  "ep_v5i6mk4_p2/NEVER-MADE-ANY-MONEY": {
+   "plan": "ep_v5i6mk4_p2",
+   "source": "v5i6mk4.mp4",
+   "brand": "KT_THE18",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_NEVER-MADE-ANY-MONEY_93s.mp4` - word repeated after one: \"your Wishes Your\""
+   ],
+   "slug": "NEVER-MADE-ANY-MONEY",
+   "in": 85.44,
+   "out": 178.88,
+   "start_words": "In the same way, when",
+   "end_words": "it and got great success.",
+   "hook": [
+    "never made any money"
+   ]
+  },
+  "ep_v6epqd7_p3/THE-MYTH-IS-THAT-MONEY-ITSELF-IS": {
+   "plan": "ep_v6epqd7_p3",
+   "source": "v6epqd7.mp4",
+   "brand": "KT_SPIRITUAL2",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-MYTH-IS-THAT-MONEY-ITSELF-IS_106s.mp4: ends off the planned words: plan ends 'current intentions to make money.', clip ends 'he was shot up with arrows'"
+   ],
+   "slug": "THE-MYTH-IS-THAT-MONEY-ITSELF-IS",
+   "in": 1645.0,
+   "out": 1752.0,
+   "start_words": "the myth is that money",
+   "end_words": "current intentions to make money.",
+   "hook": [
+    "the myth is that money",
+    "itself is bad"
+   ]
+  },
+  "ep_v6sg6dz_p2/YOU-CAN-CONSUME-AND-MONEY-AS-AS": {
+   "plan": "ep_v6sg6dz_p2",
+   "source": "v6sg6dz.mp4",
+   "brand": "KT_FORMER",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOU-CAN-CONSUME-AND-MONEY-AS-AS_91s.mp4: ends off the planned words: plan ends 'to grow along that path.', clip ends 'forever and you continue to grow'"
+   ],
+   "slug": "YOU-CAN-CONSUME-AND-MONEY-AS-AS",
+   "in": 2258.16,
+   "out": 2352.16,
+   "start_words": "There's only so much that",
+   "end_words": "to grow along that path.",
+   "hook": [
+    "you can consume",
+    "and money as as I'm sure"
+   ]
+  },
+  "ep_v6yeuyc_p2/YOU-CAN-DO-THAT-AND-YOU-DO": {
+   "plan": "ep_v6yeuyc_p2",
+   "source": "v6yeuyc.mp4",
+   "brand": "KT_CLASSIFIED",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOU-CAN-DO-THAT-AND-YOU-DO_78s.mp4: [FAIL] 01_YOU-CAN-DO-THAT-AND-YOU-DO_78s.mp4                  16 captions vs the sound  median -0.00s  worst-10% 0.55s  | words captioned 99%  UNCAPTIONED SPEECH [(71.1, 72.5)]"
+   ],
+   "slug": "YOU-CAN-DO-THAT-AND-YOU-DO",
+   "in": 179.0,
+   "out": 257.0,
+   "start_words": "This is important because when",
+   "end_words": "broadcasting on that beta wave.",
+   "hook": [
+    "you can do",
+    "that and you do"
+   ]
+  },
+  "ep_v733zpw_p2/YOUR-MIND-ALLOWS-YOU-TO-RESPOND": {
+   "plan": "ep_v733zpw_p2",
+   "source": "v733zpw.mp4",
+   "brand": "KT_BEYOND",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_YOUR-MIND-ALLOWS-YOU-TO-RESPOND_77s.mp4` - opens mid-sentence on \"uncontrollably.\""
+   ],
+   "slug": "YOUR-MIND-ALLOWS-YOU-TO-RESPOND",
+   "in": 629.2,
+   "out": 709.28,
+   "start_words": "Being in control of your",
+   "end_words": "wisdom to know the difference.",
+   "hook": [
+    "your mind allows",
+    "you to respond"
+   ]
   }
  },
  "attempts": {
@@ -3803,8 +3910,13 @@
   "ep_v6vm6pp_p2": 3,
   "ep_v6y4es4_p2": 3,
   "ep_v6hqxya_p2": 2,
-  "ep_v6epqd7_p3": 1,
-  "ep_v6sg6dz_p2": 1,
-  "ep_v6yeuyc_p2": 1
+  "ep_v6epqd7_p3": 2,
+  "ep_v6sg6dz_p2": 2,
+  "ep_v6yeuyc_p2": 2,
+  "ep_v5hfvrp_p2": 1,
+  "ep_v6qh3hy_p2": 1,
+  "ep_v73obcq_p2": 1,
+  "ep_v74afc8_p2": 1,
+  "ep_v7bf6rm_p2": 1
  }
 }
