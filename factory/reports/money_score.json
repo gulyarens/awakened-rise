@@ -1,0 +1,330 @@
+{
+ "made_at": "2026-12-28T09:51Z",
+ "days": 30,
+ "clips": 91,
+ "dms": 0,
+ "dms_per_clip": 0.0,
+ "clips_with_dms": 0,
+ "keywords": {},
+ "winning_topics": [],
+ "losing_topics": [
+  "goals, asking, wishes",
+  "secrets",
+  "rich people habits",
+  "money system (banks, credit, taxes)",
+  "famous person story",
+  "words and thoughts"
+ ],
+ "winning_openers": [],
+ "losing_openers": [
+  "the rich",
+  "do you know",
+  "never"
+ ],
+ "best_length": null,
+ "by": {
+  "topic": [
+   {
+    "group": "goals, asking, wishes",
+    "clips": 28,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 139
+   },
+   {
+    "group": "secrets",
+    "clips": 6,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 139
+   },
+   {
+    "group": "rich people habits",
+    "clips": 5,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 138
+   },
+   {
+    "group": "money system (banks, credit, taxes)",
+    "clips": 5,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 134
+   },
+   {
+    "group": "other",
+    "clips": 29,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 129
+   },
+   {
+    "group": "famous person story",
+    "clips": 6,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 85
+   },
+   {
+    "group": "words and thoughts",
+    "clips": 12,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 39
+   }
+  ],
+  "opener": [
+   {
+    "group": "the secret to",
+    "clips": 1,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 157
+   },
+   {
+    "group": "your",
+    "clips": 2,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 149
+   },
+   {
+    "group": "rich people",
+    "clips": 3,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 140
+   },
+   {
+    "group": "the only",
+    "clips": 3,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 140
+   },
+   {
+    "group": "the rich",
+    "clips": 9,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 138
+   },
+   {
+    "group": "other",
+    "clips": 58,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 134
+   },
+   {
+    "group": "do you know",
+    "clips": 6,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 90
+   },
+   {
+    "group": "never",
+    "clips": 5,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 32
+   },
+   {
+    "group": "stop",
+    "clips": 1,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 22
+   },
+   {
+    "group": "all wealthy",
+    "clips": 1,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 20
+   },
+   {
+    "group": "this is why",
+    "clips": 2,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 10
+   }
+  ],
+  "len_b": [
+   {
+    "group": "under 45 s",
+    "clips": 7,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 147
+   },
+   {
+    "group": "60-89 s",
+    "clips": 35,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 138
+   },
+   {
+    "group": "45-59 s",
+    "clips": 25,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 118
+   },
+   {
+    "group": "90 s and up",
+    "clips": 24,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 99
+   }
+  ],
+  "skip_b": [
+   {
+    "group": "skip 40-60%",
+    "clips": 61,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 137
+   },
+   {
+    "group": "skip under 40%",
+    "clips": 6,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 93
+   },
+   {
+    "group": "skip over 60%",
+    "clips": 22,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 30
+   },
+   {
+    "group": "unknown",
+    "clips": 2,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 0
+   }
+  ]
+ },
+ "platform_views": {
+  "instagram": 12662,
+  "youtube": 75,
+  "facebook": 45185,
+  "tiktok": 0
+ },
+ "last_7_days": {
+  "clips": 34,
+  "dms": 0
+ },
+ "winners": [],
+ "losers": [
+  {
+   "file": "KT_MEMORY/01_WALL-STREET-GUY-REMEMBERED-1500-STOCKS_65s.mp4",
+   "hook": "This is why you should remember all 1500 stocks",
+   "ig_views": 7,
+   "skip": 57.1,
+   "len": 65,
+   "topic": "other"
+  },
+  {
+   "file": "KT_MINDSET8/02_WORKING-18-HOURS-A-DAY-FOR-SUCCESS_66s.mp4",
+   "hook": "The rich never work two hours a week",
+   "ig_views": 10,
+   "skip": 37.5,
+   "len": 66,
+   "topic": "goals, asking, wishes"
+  },
+  {
+   "file": "KT_DRIVEN/01_MY-DAD-THE-WELDER_138s.mp4",
+   "hook": "COMPARING YOUR LIFE? COMPARE TO YOUR BEST.",
+   "ig_views": 12,
+   "skip": 62.5,
+   "len": 138,
+   "topic": "famous person story"
+  },
+  {
+   "file": "KT_MINDSET8/01_KNOWLEDGE-IS-ONLY-POWER-IF-REMEMBERED_47s.mp4",
+   "hook": "This is why you should write things down",
+   "ig_views": 14,
+   "skip": 63.6,
+   "len": 47,
+   "topic": "other"
+  },
+  {
+   "file": "KT_PERSUASION/02_JUST-SAY-WHY-IS-THAT_118s.mp4",
+   "hook": "TOO SHY TO SELL? YOU NEED 3 WORDS.",
+   "ig_views": 14,
+   "skip": 50,
+   "len": 118,
+   "topic": "words and thoughts"
+  },
+  {
+   "file": "KT_PERSUASION/01_TWO-QUESTIONS-GOT-HIM-HIRED_103s.mp4",
+   "hook": "\"I HAVE NO EXPERIENCE\" YOU NEED 2 QUESTIONS.",
+   "ig_views": 15,
+   "skip": 66.7,
+   "len": 103,
+   "topic": "other"
+  }
+ ]
+}
