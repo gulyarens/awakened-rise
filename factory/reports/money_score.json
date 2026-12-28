@@ -1,7 +1,7 @@
 {
- "made_at": "2026-12-28T18:39Z",
+ "made_at": "2026-12-28T21:30Z",
  "days": 30,
- "clips": 93,
+ "clips": 94,
  "dms": 0,
  "dms_per_clip": 0.0,
  "clips_with_dms": 0,
@@ -80,7 +80,7 @@
    },
    {
     "group": "words and thoughts",
-    "clips": 12,
+    "clips": 13,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -136,7 +136,7 @@
    },
    {
     "group": "other",
-    "clips": 58,
+    "clips": 59,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -201,12 +201,12 @@
    },
    {
     "group": "60-89 s",
-    "clips": 35,
+    "clips": 36,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 138
+    "median_ig_views": 136
    },
    {
     "group": "90 s and up",
@@ -257,7 +257,7 @@
    },
    {
     "group": "unknown",
-    "clips": 3,
+    "clips": 4,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
