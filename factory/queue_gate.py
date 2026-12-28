@@ -10,7 +10,7 @@ KT's daily movie clip is kept: full queue but under 3 movie clips in stock -> "M
 import json, os
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
-FULL = 42   # 11 Dec: 30 -> 42 = ~7-8 days at 5-6 posts a day, the longest a used-up weekly Claude limit can stop the planner
+FULL = int(os.environ.get("QUEUE_FULL", 42))   # 11 Dec: 30 -> 42 = ~7-8 days at 5-6 posts a day, the longest a used-up weekly Claude limit can stop the planner
 AR = lambda f: str(f).startswith(("AR_", "ar_")) or os.path.basename(str(f)).startswith(("AR_", "ar_"))
 man = json.load(open(os.path.join(ROOT, "state", "manifest.json")))["clips"]
 queue = [c for c in man if not c.get("done") and not c.get("posted_at") and not AR(c["file"])]
@@ -30,7 +30,8 @@ for f in os.listdir(plans) if os.path.isdir(plans) else []:
         except (OSError, ValueError, AttributeError):
             pass
 movies_low = False
-if not os.path.exists(os.path.join(ROOT, "my_brand", "lane.json")) and os.path.isdir(os.path.join(HERE, "movies")):
+# MOVIE ONLY IS OFF WITH THE MOVIE CLIPS (20 Dec 2026, Kamay "Both": 10 KT_EPISODE movie clips in 30 days brought 0 link DMs and 224 median IG views against 365 for single clips - their slots go to single clips. MOVIES=on brings them back)
+if os.environ.get("MOVIES", "off").lower() == "on" and not os.path.exists(os.path.join(ROOT, "my_brand", "lane.json")) and os.path.isdir(os.path.join(HERE, "movies")):
     try:
         md = json.load(open(os.path.join(HERE, "movies", "_done.json")))
     except (OSError, ValueError):

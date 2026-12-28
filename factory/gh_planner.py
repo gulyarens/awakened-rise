@@ -58,6 +58,16 @@ try:
     import hook_sense
 except Exception:
     hook_sense = None
+try:
+    import hot_topics      # REPLICATE WHAT BREAKS OUT (26 Dec 2026)
+except Exception:
+    hot_topics = None
+HOT = {"topics": [], "cold": []}
+HOT_ONLY = [False]
+HOT_NOT = re.compile(r"available now|copies|shipped|leather.?bound|order (it|yours|now|today)|call now|"
+                     r"(his|her) (explosive )?books|he's built|she's built|welcome to", re.I)
+HOT_EXTRA = int(os.environ.get("HOT_EXTRA", 4))    # clips a run may still plan on hot topics when the queue is full
+HOT_ROOM = int(os.environ.get("HOT_ROOM", 12))      # ...until the queue is this far over full
 
 
 def sh(*a, **k):
@@ -526,13 +536,50 @@ def trim(clip, words, msgs):
     return True
 
 
+_POSTED = {}
+try:
+    for _m in json.load(open(os.path.join(ROOT, "state", "manifest.json"))).get("clips", []):
+        _sl = re.sub(r"^\d+_|_\d+s\.mp4$", "", os.path.basename(str(_m.get("file", ""))))
+        if _sl:
+            _POSTED[_sl] = _m.get("posted_at") or ""
+except Exception:
+    pass
+RECUT_DAYS, RECUT_SHIFT = 45, 20.0   # same numbers as check_plan.fresh_recut
+try:
+    _FAILED = set(json.load(open(os.path.join(PLANS, "_failed.json"))).get("clips", {}).keys())
+except Exception:
+    _FAILED = set()
+
+
+def _recut_free(slug):
+    """A clip posted RECUT_DAYS or more ago: its minutes may be cut again as a new, different clip (27 Dec 2026)."""
+    at = _POSTED.get(str(slug)) or ""
+    try:
+        return bool(at) and (dt.datetime.now() - dt.datetime.fromisoformat(at[:16])).days >= RECUT_DAYS
+    except ValueError:
+        return False
+
+
 def used_ranges(v, blocks):
-    r = [(float(a), float(b)) for a, b in re.findall(r"USED by \S+ \((\d+(?:\.\d+)?)-(\d+(?:\.\d+)?)", "\n".join(blocks))]
+    """Minutes a new clip may not use. A clip posted 45+ days ago no longer locks its minutes - only a 20 s zone
+    around its start, so a fresh cut there has another start and another hook (27 Dec 2026, Kamay: "cut with
+    differences and improvements the same videos"). Prep's USED lines carry no slug, so plan files decide here."""
+    r = []
+    planned = False
     for f in glob.glob(os.path.join(PLANS, f"ep_{v}*.json")):
         try:
-            r += [(float(c["in"]), float(c["out"])) for c in json.load(open(f)).get("clips", []) if "in" in c and "out" in c]
+            for c in json.load(open(f)).get("clips", []):
+                if "in" not in c or "out" not in c:
+                    continue
+                planned = True
+                a, b = float(c["in"]), float(c["out"])
+                if f"{os.path.basename(f)[:-5]}/{c.get('slug')}" in _FAILED and not _POSTED.get(str(c.get("slug"))):
+                    continue                     # retired after failed builds, never posted: its minutes are free
+                r.append((a - RECUT_SHIFT, a + RECUT_SHIFT) if _recut_free(c.get("slug")) else (a, b))
         except (OSError, ValueError, KeyError, TypeError):
             pass
+    if not planned:
+        r += [(float(a), float(b)) for a, b in re.findall(r"USED by \S+ \((\d+(?:\.\d+)?)-(\d+(?:\.\d+)?)", "\n".join(blocks))]
     return sorted(set((round(a), round(b)) for a, b in r))
 
 
@@ -943,15 +990,14 @@ JUDGE = ("You rate short-video clips of Kevin Trudeau speaking. Rate EVERY numbe
          'one entry per window: {"windows": [{"id": <window id>, "score": <1-10>, "end": <sentence number>, '
          '"words": <4-9>}]}. ' +
          ("This is a MONEY and SUCCESS page: money, business, wealth habits and the success mindset score high; "
-          "health, food, politics and spirituality score 1." if KT else
+          "health, food, politics and spirituality score 1. Score 9-10 only when the first sentence names a problem "
+          "the viewer has and Kevin then gives a surprising answer to it (what broke out: the little voice in your "
+          "head, living below your means, Bruce Lee's written goal, the cheeseburger exchange); a general statement "
+          "about wealth with no problem in it scores 7 at most." if KT else
           "This is a HEALTH page: food, water, the body, sleep, toxins and daily health habits score high; "
           "money, manifesting, politics and spirituality score 1."))
 
 
-try:   # my_brand/hooks.json {"any_open": true}: any of his words may open the hook (27 Dec 2026, Kamay's yes)
-    ANY_OPEN = bool(json.load(open(os.path.join(ROOT, "my_brand", "hooks.json"))).get("any_open"))
-except (OSError, ValueError, AttributeError):
-    ANY_OPEN = False
 FILLER = re.compile(r"^(?:(?:so|and|but|now|okay|ok|well|yeah|look|listen|alright)[, ]+)+", re.I)
 RIDDLE_OPEN = re.compile(r"(?i)(some|there('s| is| are)|nobody|everyone|no one|this is what|it (is|was)|i )\b")
 STRONG_MID = re.compile(r"(?i)(you (?:can|can't|need|should|have to|want|don't|must|will|are going to|never) |your |how |why |never |stop |don't |do not |if you |be careful|this is why|"
@@ -989,9 +1035,7 @@ def _windows(v, used):
         first = ""
         for p_ in range(0, min(len(ws_) - 3, 12)):
             tail = " ".join(ws_[p_:])
-            opens = (DIRECT_OPEN.match(tail) or ANY_OPEN) if p_ == 0 else \
-                (STRONG_MID.match(tail + " ") or (ANY_OPEN and HOOK_LANE and HOOK_LANE.match(tail)))
-            if opens and not WIND_UP.match(tail) \
+            if (DIRECT_OPEN.match(tail) if p_ == 0 else STRONG_MID.match(tail + " ")) and not WIND_UP.match(tail) \
                     and not NOT_YOU.match(tail) and not NUMBER_START.match(tail) and not RIDDLE_OPEN.match(tail):
                 first = tail; break
         if not first:
@@ -1119,8 +1163,17 @@ def judge_library(pool, titles, target):
                 w.update(v=v, key=key); w["hook"] = w["hook"] or code_span(w["src"], w.get("whole"))
                 if w["hook"]:
                     cached.append(w)     # rated 7+ before and never planned: used now, at no new call
-    print(f"library: {len(allw)} code windows no run has judged yet ({len(judged)} judged before), "
-          f"{len(cached)} rated 7+ earlier and still unused")
+    if HOT["topics"]:   # REPLICATE WHAT BREAKS OUT (26 Dec 2026): his moments on a topic that broke out are judged first
+        for w in allw:
+            body_txt = " ".join(x[0] for x in w["body"])
+            # never a sales pitch or a second voice (">>" = someone else speaking), however hot the words
+            w["hot"] = 0 if (">>" in body_txt or HOT_NOT.search(body_txt)) else hot_topics.score(body_txt, HOT)
+        allw.sort(key=lambda w: -w["hot"])          # stable: pool order kept inside each heat level
+        if HOT_ONLY[0]:
+            allw = [w for w in allw if w["hot"] > 0]
+    print(f"library: {len(allw)} code windows no run has judged yet ({len(judged)} judged before)"
+          + (f", {sum(1 for w in allw if w.get('hot'))} on hot topics" if HOT["topics"] else "")
+          + f", {len(cached)} rated 7+ earlier and still unused")
     picks, nkept = {}, 0
     for w in cached:
         picks.setdefault(w["v"], []).append((w, len(w["body"]) - 1)); nkept += 1
@@ -1162,6 +1215,7 @@ def judge_library(pool, titles, target):
             if not w["hook"]:
                 continue
             if sc >= 7 and 0 < e and w["body"][e][2] - w["start"] >= 40:
+                w["score"] = sc
                 picks.setdefault(w["v"], []).append((w, e)); nkept += 1
         for w in batch:
             judged.setdefault(w["key"], 0)   # answered without it: counts as a no
@@ -1183,7 +1237,7 @@ def judge_library(pool, titles, target):
 
 def build_plan(v, title, picks, need, seen):
     words = load_srt(v)
-    cand = []
+    cand, hot_slugs, score_of = [], set(), {}
     for w, e in picks:
         body = w["body"][:e + 1]
         quote = ""
@@ -1204,7 +1258,11 @@ def build_plan(v, title, picks, need, seen):
         ci, co = float(c.get("in") or 0), float(c.get("out") or 0)
         if any(ci < float(o.get("out") or 0) and co > float(o.get("in") or 0) for o in cand):
             continue      # two windows of one plan may not share seconds: the later one waits for another run
-        seen.add(c["slug"]); cand.append(clean(c))
+        seen.add(c["slug"]); cand.append(clean(c)); score_of[cand[-1]["slug"]] = float(w.get("score", 7))
+        if w.get("hot"):
+            hot_slugs.add(cand[-1]["slug"])
+    # BEST FIRST (26 Dec 2026, Kamay's growth rules); hot topics before anything else ("Replicate what breaks out").
+    cand.sort(key=lambda c: (c["slug"] not in hot_slugs, -score_of.get(c["slug"], 7)))
     cand = gate_words(cand, words)
     if not cand:
         return 0
@@ -1212,6 +1270,8 @@ def build_plan(v, title, picks, need, seen):
     plan = {"source": f"{v}.mp4", "brand": brand_name(title.split()[0] if title else "CUT"), "test": False,
             "note": f"{dt.date.today():%d %b %Y} - '{title}' (Rumble {v}). GitHub planner, code windows judged by {', '.join(USED) or 'AI'}.",
             "clips": cand}
+    if hot_slugs:   # read by engine/main.py: a built hot clip gets an early slot
+        plan["hot"] = sorted(hot_slugs)
     SOFT_STAKES[0] = True
     for _ in range(12):
         probs, general = check(path, plan)
@@ -1225,6 +1285,9 @@ def build_plan(v, title, picks, need, seen):
         if not plan["clips"]:
             break
     plan["clips"] = plan["clips"][:need]
+    if plan.get("hot"):
+        plan["hot"] = [c["slug"] for c in plan["clips"] if c["slug"] in hot_slugs]
+        plan["hot"] or plan.pop("hot")
     if plan["clips"]:
         check(path, plan)
         print(f"  {v} (judged): {len(plan['clips'])} clips -> factory/plans/{name}.json: " + ", ".join(c["slug"] for c in plan["clips"]))
@@ -1298,12 +1361,36 @@ def main():
                   "belly fat, fat loss, lose weight, weight loss, vitamin, supplement, cure, heal, immune, disease, cancer, "
                   "liver, kidney, blood pressure, cholesterol, diabetes, hormone, inflammation, metabolism, cramp. Choose "
                   "moments whose hook (his own words) is about food, ingredients, labels, cooking, water, sleep or habits.\n")
+    if not PROVIDERS:   # kit: no free key yet (secret GHP_KEY) -> nothing to ask; the weekly plan still runs
+        print("no picker key yet (secret GHP_KEY): nothing planned. Tell your Claude: picker key")
+        return
     money_rules()
+    global JUDGE, TARGET
+    if KT and hot_topics:
+        try:
+            HOT.update(hot_topics.build())
+            sh("git", "add", "state/hot_topics.json", cwd=ROOT)
+        except Exception as x:
+            print(f"hot topics skipped ({type(x).__name__}: {x})")
+        if HOT["topics"]:
+            print("hot topics (replicate what breaks out): " + "; ".join(
+                f"{t['hook'][:40]} ({t['x_median']}x)" for t in HOT["topics"]))
+            JUDGE += (" These topics broke out on this page, so a window that teaches one of them as a problem and "
+                      "Kevin's answer scores 9-10: " + "; ".join(t["hook"] for t in HOT["topics"]) + ".")
     for pv in PROVIDERS:   # the live list leads; GHP_MODELS is only the fallback when the list call fails (19 Dec 2026)
         if pv["name"] == "gemini":
             pv["models"] = [m for m in live_models(pv) if m not in pv["models"]] + pv["models"]; pv["listed"] = True
     gate = sh(sys.executable, os.path.join(HERE, "queue_gate.py"), cwd=ROOT).stdout.strip()
     print("gate:", gate[:200])
+    if gate.startswith("SKIP") and HOT["topics"] and not os.environ.get("GHP_FORCE"):
+        # HOT TOPICS STILL GET MADE ON A FULL QUEUE (26 Dec 2026): a breakout cannot wait a week for the queue to drain.
+        m = re.search(r"(\d+) clips waiting \+ (\d+) in plans", gate)
+        have = int(m.group(1)) + int(m.group(2)) if m else 999
+        full = int(os.environ.get("QUEUE_FULL", 42))
+        if have < full + HOT_ROOM:
+            HOT_ONLY[0] = True; TARGET = min(TARGET, HOT_EXTRA)
+            print(f"queue full ({have}), planning up to {TARGET} clips on hot topics only")
+            gate = "PLAN - hot topics only"
     if gate.startswith(("SKIP", "MOVIE ONLY")) and not os.environ.get("GHP_FORCE") and not DRY:   # a dry test always plans
         return
     start = time.time() - 5
@@ -1352,12 +1439,25 @@ def main():
     titles = {**lib, **titles}
     pool = eps + sorted((v for v in lib if v not in eps), key=lambda v: float(tried.get(v, 0)))
     pool = [v for v in pool if v not in NOT_KEVIN]
+    if HOT["topics"]:   # episodes where Kevin teaches a breakout topic most are read first (26 Dec 2026)
+        heat = {}
+        for v in pool:
+            try:
+                t = " ".join(x[0] for x in sentences(v)).split()
+            except OSError:
+                heat[v] = 0; continue
+            heat[v] = sum(1 for k in range(0, len(t), 120) if hot_topics.score(" ".join(t[k:k + 240]), HOT) > 0)
+        pool.sort(key=lambda v: -heat.get(v, 0))
+        if HOT_ONLY[0]:
+            pool = [v for v in pool if heat.get(v)]
+        print(f"hot topics: {sum(1 for v in pool if heat.get(v))} episodes teach one; first: "
+              + ", ".join(f"{v} ({heat[v]})" for v in pool[:5] if heat.get(v)))
     try:
         n = judge_library(pool, titles, TARGET - total)
     except Exception as x:   # never let the new path stop the old one
         print(f"  library judge skipped ({type(x).__name__}: {x})"); n = 0
     total += n
-    for v in eps:
+    for v in ([] if HOT_ONLY[0] else eps):
         if total >= TARGET or out_of_models():
             break
         if not os.path.exists(os.path.join(WORK, f"{v}.srt")):
@@ -1370,7 +1470,7 @@ def main():
             done.append(v); tried.pop(v, None)
         elif answers[0] > c0:
             tried[v] = int(time.time())
-    if total < 3:   # the models gave too little (quota, refusals): cut by rule, no AI
+    if total < 3 and not HOT_ONLY[0]:   # the models gave too little (quota, refusals): cut by rule, no AI
         for v in eps:
             if total >= TARGET:
                 break
@@ -1401,6 +1501,10 @@ def save_and_push(total, done, tried, tried0, tried_path):
         if f.endswith(".json") and os.path.exists(os.path.join(ROOT, f)):
             shutil.copy(os.path.join(ROOT, f), os.path.join(keep, os.path.basename(f)))
             os.remove(os.path.join(ROOT, f))    # a reset keeps untracked files; ours are re-laid from the copy
+    extra = {}   # the day's score and hot topics this run wrote are kept too (whole files, this run's version)
+    for f in ("factory/reports/money_score.md", "factory/reports/money_score.json", "state/hot_topics.json"):
+        if os.path.exists(os.path.join(ROOT, f)) and sh("git", "status", "--porcelain", f, cwd=ROOT).stdout.strip():
+            extra[f] = open(os.path.join(ROOT, f), "rb").read()
     try:
         judged = json.load(open(JUDGED))
     except (OSError, ValueError):
@@ -1432,6 +1536,9 @@ def save_and_push(total, done, tried, tried0, tried_path):
             os.makedirs(os.path.dirname(tried_path), exist_ok=True)
             json.dump(merged, open(tried_path, "w"), indent=0, sort_keys=True)
             sh("git", "add", tried_path, cwd=ROOT)
+        for f, data in extra.items():
+            open(os.path.join(ROOT, f), "wb").write(data)
+            sh("git", "add", f, cwd=ROOT)
         if sh("git", "diff", "--cached", "--quiet", cwd=ROOT).returncode == 0:
             return
         sh("git", "commit", "-q", "-m", msg, cwd=ROOT)
