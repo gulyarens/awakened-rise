@@ -3877,6 +3877,95 @@
     "your mind allows",
     "you to respond"
    ]
+  },
+  "ep_v5hfvrp_p2/YOU-HAVE-TO-USE": {
+   "plan": "ep_v5hfvrp_p2",
+   "source": "v5hfvrp.mp4",
+   "brand": "KT_THE17",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOU-HAVE-TO-USE_74s.mp4: [FAIL] 01_YOU-HAVE-TO-USE_74s.mp4                             22 captions vs the sound  median +0.52s  worst-10% 1.32s  | words captioned 95%  UNCAPTIONED SPEECH [(36.9, 41.9)]"
+   ],
+   "slug": "YOU-HAVE-TO-USE",
+   "in": 330.56,
+   "out": 412.24,
+   "start_words": "you have to use headphones",
+   "end_words": "knows, not just knows about.",
+   "hook": [
+    "you have to use"
+   ]
+  },
+  "ep_v6qh3hy_p2/THE-STOCK-IS-SELLING-FOR-50-CENTS": {
+   "plan": "ep_v6qh3hy_p2",
+   "source": "v6qh3hy.mp4",
+   "brand": "KT_THE16",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-STOCK-IS-SELLING-FOR-50-CENTS_75s.mp4: ends off the planned words: plan ends 'I'm not golfing, not golfing.', clip ends 'key for 1 year i golfing'"
+   ],
+   "slug": "THE-STOCK-IS-SELLING-FOR-50-CENTS",
+   "in": 561.84,
+   "out": 639.92,
+   "start_words": "The stock is selling for",
+   "end_words": "I'm not golfing, not golfing.",
+   "hook": [
+    "The stock is selling",
+    "for 50 cents"
+   ]
+  },
+  "ep_v73obcq_p2/IF-YOU-WANT-TO-MAKE-MORE-MONEY": {
+   "plan": "ep_v73obcq_p2",
+   "source": "v73obcq.mp4",
+   "brand": "KT_WHY6",
+   "tries": 1,
+   "why": [
+    "FAIL 01_IF-YOU-WANT-TO-MAKE-MORE-MONEY_101s.mp4: [FAIL] 01_IF-YOU-WANT-TO-MAKE-MORE-MONEY_101s.mp4             25 captions vs the sound  median -0.00s  worst-10% 0.75s  | words captioned 100%"
+   ],
+   "slug": "IF-YOU-WANT-TO-MAKE-MORE-MONEY",
+   "in": 27.44,
+   "out": 127.28,
+   "start_words": "if you want to make",
+   "end_words": "you know what I see?",
+   "hook": [
+    "if you want",
+    "to make more money"
+   ]
+  },
+  "ep_v74afc8_p2/YOU-CAN-PROGRAM-YOURSELF-FOR-SUCCESS-BY": {
+   "plan": "ep_v74afc8_p2",
+   "source": "v74afc8.mp4",
+   "brand": "KT_THE19",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOU-CAN-PROGRAM-YOURSELF-FOR-SUCCESS-BY_74s.mp4: [FAIL] 01_YOU-CAN-PROGRAM-YOURSELF-FOR-SUCCESS-BY_74s.mp4     22 captions vs the sound  median +0.00s  worst-10% 0.84s  | words captioned 99%"
+   ],
+   "slug": "YOU-CAN-PROGRAM-YOURSELF-FOR-SUCCESS-BY",
+   "in": 1305.0,
+   "out": 1379.0,
+   "start_words": "you can program yourself for",
+   "end_words": "loud does become your reality.",
+   "hook": [
+    "you can program yourself",
+    "for success by using"
+   ]
+  },
+  "ep_v7bf6rm_p2/IF-YOU-NOTICE-THE-WAY-YOU-ASK": {
+   "plan": "ep_v7bf6rm_p2",
+   "source": "v7bf6rm.mp4",
+   "brand": "KT_THE15",
+   "tries": 1,
+   "why": [
+    "FAIL 01_IF-YOU-NOTICE-THE-WAY-YOU-ASK_91s.mp4: [FAIL] 01_IF-YOU-NOTICE-THE-WAY-YOU-ASK_91s.mp4               39 captions vs the sound  median +0.00s  worst-10% 0.70s  | words captioned 98%"
+   ],
+   "slug": "IF-YOU-NOTICE-THE-WAY-YOU-ASK",
+   "in": 298.2,
+   "out": 389.2,
+   "start_words": "if you notice, the way",
+   "end_words": "you get what you want.",
+   "hook": [
+    "if you notice the way",
+    "you ask questions"
+   ]
   }
  },
  "attempts": {
@@ -3913,10 +4002,10 @@
   "ep_v6epqd7_p3": 2,
   "ep_v6sg6dz_p2": 2,
   "ep_v6yeuyc_p2": 2,
-  "ep_v5hfvrp_p2": 1,
-  "ep_v6qh3hy_p2": 1,
-  "ep_v73obcq_p2": 1,
-  "ep_v74afc8_p2": 1,
-  "ep_v7bf6rm_p2": 1
+  "ep_v5hfvrp_p2": 2,
+  "ep_v6qh3hy_p2": 2,
+  "ep_v73obcq_p2": 2,
+  "ep_v74afc8_p2": 2,
+  "ep_v7bf6rm_p2": 2
  }
 }
