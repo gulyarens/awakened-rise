@@ -34,7 +34,9 @@ import time
 import requests
 
 T = 120
-STORIES_ON = os.environ.get("KT_STORIES", "1") != "0"
+# OFF by default on this account (Yaren, 27 Dec 2026): a reel no longer goes to the story as it
+# posts. measure.py winner_stories() shares it once it passes 1,000 Instagram views.
+STORIES_ON = os.environ.get("KT_STORIES", "0") != "0"
 CHUNK = 60 * 1024 * 1024          # TikTok caps a chunk at 64MB
 
 

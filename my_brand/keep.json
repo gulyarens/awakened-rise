@@ -17,6 +17,7 @@
   "factory/pipeline/kt_payoff.py",
   "factory/pipeline/kt_sync_check.py",
   "engine/poster.py",
+  "measure.py",
   "factory/gh_planner.py",
   "factory/queue_gate.py",
   ".github/workflows/gh_planner.yml"

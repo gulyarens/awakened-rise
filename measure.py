@@ -77,8 +77,10 @@ def main():
 
 # STORIES ONLY FOR WINNERS (17 Dec 2026, Kamay: "Yes, switch it"). Every reel used to go to his
 # stories as it posted. Now a reel goes to stories once, the first time it passes STORY_MIN_VIEWS
-# Instagram views, checked after each sample. One try per clip; the result is kept on the clip.
-STORY_MIN_VIEWS = int(os.environ.get("STORY_MIN_VIEWS", "2000"))
+# Instagram views, checked after each sample. The result is kept on the clip.
+# Yaren, 27 Dec 2026: 1,000 views on this account, and a story Instagram refused is tried again
+# after the next sample instead of being given up.
+STORY_MIN_VIEWS = int(os.environ.get("STORY_MIN_VIEWS", "1000"))
 STORY_DAYS = 10                            # only reels posted in the last 10 days
 
 
@@ -100,7 +102,7 @@ def winner_stories(clips, dry=False):
     shared = {f for fs in ids.values() if len(fs) > 1 for f in fs}
     due = [c for c in clips
            if (c.get("status") or {}).get("instagram") == "posted"
-           and not str((c.get("status") or {}).get("instagram_story", "")).startswith(("story posted", "winner story"))
+           and "story posted" not in str((c.get("status") or {}).get("instagram_story", ""))
            and (c.get("posted_at") or "") >= cut
            and views.get(c["file"], 0) >= STORY_MIN_VIEWS
            and c["file"] not in shared]
