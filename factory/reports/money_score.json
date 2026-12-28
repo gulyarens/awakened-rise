@@ -1,7 +1,7 @@
 {
- "made_at": "2026-12-28T15:41Z",
+ "made_at": "2026-12-28T18:39Z",
  "days": 30,
- "clips": 92,
+ "clips": 93,
  "dms": 0,
  "dms_per_clip": 0.0,
  "clips_with_dms": 0,
@@ -53,7 +53,7 @@
    },
    {
     "group": "other",
-    "clips": 29,
+    "clips": 30,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -162,15 +162,6 @@
     "median_ig_views": 32
    },
    {
-    "group": "stop",
-    "clips": 1,
-    "dms": 0,
-    "dms_per_clip": 0.0,
-    "clips_with_dms": 0,
-    "dms_per_1k_views": 0.0,
-    "median_ig_views": 22
-   },
-   {
     "group": "all wealthy",
     "clips": 1,
     "dms": 0,
@@ -178,6 +169,15 @@
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
     "median_ig_views": 20
+   },
+   {
+    "group": "stop",
+    "clips": 2,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 11
    },
    {
     "group": "this is why",
@@ -219,12 +219,12 @@
    },
    {
     "group": "45-59 s",
-    "clips": 26,
+    "clips": 27,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 81
+    "median_ig_views": 42
    }
   ],
   "skip_b": [
@@ -257,7 +257,7 @@
    },
    {
     "group": "unknown",
-    "clips": 2,
+    "clips": 3,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
