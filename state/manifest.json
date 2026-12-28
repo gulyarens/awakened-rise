@@ -13295,7 +13295,11 @@
    "hook": "Two days later I'm staying at the Rich",
    "bytes": 16641204,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-04T08:26",
+   "cta_keyword": "MONEY",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_POSITIVE/01_IF-YOU-READ-POSITIVE-THINKING-BOOKS_87s.mp4",
@@ -13303,7 +13307,11 @@
    "hook": "If you read positive thinking books",
    "bytes": 21179146,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-04T13:57",
+   "cta_keyword": "TRAINING",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_THE11/01_THE-BEST-VALUE-AND-BECOME-A-MAGNIFICENT_86s.mp4",
@@ -13311,7 +13319,11 @@
    "hook": "the best value and become a magnificent manifestor",
    "bytes": 22316903,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-04T12:08",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_THE13/01_YOUR-INCOME-IS-PROBABLY-THE-SAME-TODAY_95s.mp4",
@@ -13319,7 +13331,11 @@
    "hook": "Your income is probably the same today",
    "bytes": 26262309,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-04T18:10",
+   "cta_keyword": "MONEY",
+   "cta_variant": 3,
+   "cta_kind": "offer"
   }
  ]
 }
