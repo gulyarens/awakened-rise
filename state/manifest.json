@@ -12756,7 +12756,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "scheduled_at": "2026-12-27T21:03",
    "cta_keyword": "SUCCESS",
@@ -12770,8 +12770,8 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau explains how he evaluates entrepreneurs by looking for people who are true winners, comparing them to legends like Michael Jordan and Tom Brady. He says you need to find someone who doesn't just work hard, but fundamentally knows how to win.\n\nWhat makes someone a winner in your business?\n\n#kevintrudeau #mindset #successhabits #wealthmindset #entrepreneur #wish",
    "posted_at": "2026-12-27T21:07",
-   "tiktok_retry": true,
-   "tiktok_held": true
+   "tiktok_buffer_at": "2026-12-28T04:28",
+   "tiktok_done": true
   },
   {
    "file": "KT_SEAL/01_THE-SECRET-TO-HAVING-A-DREAM_67s.mp4",
