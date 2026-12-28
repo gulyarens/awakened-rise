@@ -1,7 +1,7 @@
 {
- "made_at": "2026-12-28T12:46Z",
+ "made_at": "2026-12-28T15:41Z",
  "days": 30,
- "clips": 91,
+ "clips": 92,
  "dms": 0,
  "dms_per_clip": 0.0,
  "clips_with_dms": 0,
@@ -9,9 +9,9 @@
  "winning_topics": [],
  "losing_topics": [
   "goals, asking, wishes",
-  "secrets",
   "rich people habits",
   "money system (banks, credit, taxes)",
+  "secrets",
   "famous person story",
   "words and thoughts"
  ],
@@ -27,15 +27,6 @@
    {
     "group": "goals, asking, wishes",
     "clips": 28,
-    "dms": 0,
-    "dms_per_clip": 0.0,
-    "clips_with_dms": 0,
-    "dms_per_1k_views": 0.0,
-    "median_ig_views": 139
-   },
-   {
-    "group": "secrets",
-    "clips": 6,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -68,6 +59,15 @@
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
     "median_ig_views": 129
+   },
+   {
+    "group": "secrets",
+    "clips": 7,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 121
    },
    {
     "group": "famous person story",
@@ -127,12 +127,12 @@
    },
    {
     "group": "the rich",
-    "clips": 9,
+    "clips": 10,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 138
+    "median_ig_views": 137
    },
    {
     "group": "other",
@@ -209,15 +209,6 @@
     "median_ig_views": 138
    },
    {
-    "group": "45-59 s",
-    "clips": 25,
-    "dms": 0,
-    "dms_per_clip": 0.0,
-    "clips_with_dms": 0,
-    "dms_per_1k_views": 0.0,
-    "median_ig_views": 118
-   },
-   {
     "group": "90 s and up",
     "clips": 24,
     "dms": 0,
@@ -225,12 +216,21 @@
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
     "median_ig_views": 99
+   },
+   {
+    "group": "45-59 s",
+    "clips": 26,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 81
    }
   ],
   "skip_b": [
    {
     "group": "skip 40-60%",
-    "clips": 61,
+    "clips": 62,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -267,9 +267,9 @@
   ]
  },
  "platform_views": {
-  "instagram": 12662,
+  "instagram": 12717,
   "youtube": 75,
-  "facebook": 45185,
+  "facebook": 60490,
   "tiktok": 0
  },
  "last_7_days": {
