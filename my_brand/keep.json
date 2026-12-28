@@ -13,13 +13,9 @@
   "shared/MANIFEST.json",
   "factory/setup.sh",
   "factory/assets/cinema_fonts_OFL.txt",
-  "factory/pipeline/kt_batch_build.py",
-  "factory/pipeline/kt_payoff.py",
   "factory/pipeline/kt_sync_check.py",
   "engine/poster.py",
   "measure.py",
-  "factory/gh_planner.py",
-  "factory/queue_gate.py",
   ".github/workflows/gh_planner.yml"
  ],
  "auto_update": true
