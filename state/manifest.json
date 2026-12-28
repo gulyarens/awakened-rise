@@ -12751,12 +12751,27 @@
    "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau explains how he evaluates entrepreneurs by looking for people who are true winners, comparing them to legends like Michael Jordan and Tom Brady. He says you need to find someone who doesn't just work hard, but fundamentally knows how to win.\n\nWhat makes someone a winner in your business?\n\n#kevintrudeau #mindset #successhabits #wealthmindset #entrepreneur #wish",
    "hook": "Michael Jordan was a winner",
    "bytes": 15993418,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+   },
    "scheduled_at": "2026-12-27T21:03",
    "cta_keyword": "SUCCESS",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1020250964077438/",
+    "instagram": "https://www.instagram.com/reel/DheZE5fyu-d/",
+    "youtube": "https://youtube.com/shorts/8dcw0xhCSww"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau explains how he evaluates entrepreneurs by looking for people who are true winners, comparing them to legends like Michael Jordan and Tom Brady. He says you need to find someone who doesn't just work hard, but fundamentally knows how to win.\n\nWhat makes someone a winner in your business?\n\n#kevintrudeau #mindset #successhabits #wealthmindset #entrepreneur #wish",
+   "posted_at": "2026-12-27T21:07",
+   "tiktok_retry": true,
+   "tiktok_held": true
   },
   {
    "file": "KT_SEAL/01_THE-SECRET-TO-HAVING-A-DREAM_67s.mp4",
