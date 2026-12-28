@@ -13391,7 +13391,11 @@
    "hook": "One do you agree with that premise",
    "bytes": 35078233,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-05T17:22",
+   "cta_keyword": "MONEY",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_THE20/01_A-STRONG-SELFIMAGE_92s.mp4",
@@ -13399,7 +13403,11 @@
    "hook": "a strong self-image",
    "bytes": 24103644,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-05T21:05",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   }
  ]
 }
