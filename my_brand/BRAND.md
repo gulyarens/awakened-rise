@@ -72,12 +72,13 @@ Never shaming ("it's not your fault nobody taught you this"), never hype. Calm h
 - Always end with the comment ask (below) and the free audios.
 
 ## Call to action
-- **Comment keywords:** MONEY, SUCCESS, TRAINING. The factory picks the word that fits the clip
-  (money clip = MONEY, success clip = SUCCESS, "how to" or habit clip = TRAINING) and never uses the same
-  word twice in a row. Set in the `KT_CTA_KEYWORDS` secret; Meta's comment rule must list the same words.
-  RISE stays in the Meta rule so old posts keep working.
-- **Ask:** the factory's honest ask, e.g. `Comment MONEY and I'll send you Kevin's free audios.` Never promise
-  anything that doesn't arrive (no "free course" or "free coaching").
+- **Comment keywords (Yaren, 27 Dec 2026):** only TRAINING and COURSE in new captions, never MONEY or
+  SUCCESS. `YAREN_WORDS` in `engine/poster.py` picks the word. COURSE is used only once it is in both Meta's
+  comment rule and the `KT_CTA_KEYWORDS` secret; until then every ask says TRAINING. MONEY, SUCCESS and
+  RISE stay in the Meta rule so old posts keep working.
+- **Ask (Yaren's wording, 25 Dec 2026):** `Comment COURSE to get access to Kevin's 14-day audio course before
+  it's gone` / `Comment TRAINING to receive Kevin's free training course`. The factory adds it; never promise
+  anything else.
 - **Not on TikTok (13 Dec 2026):** nothing answers TikTok comments (no auto-DM there), so TikTok
   captions end on a question instead of a comment word. Switch: `TIKTOK_COMMENT_ASK` in `engine/poster.py`.
 - **Offer:** my affiliate link (the `OFFER_URL` secret): Kevin's free Your Wish Is Your Command audios.

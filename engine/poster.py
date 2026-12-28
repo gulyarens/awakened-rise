@@ -343,12 +343,25 @@ def keyword_for_clip(clip, allowed, previous=None):
 # about the clip they just watched, never about us.
 # YAREN'S COMMENT ASK (25 Dec 2026, her words): say WHAT they get, an emoji up front,
 # never "link in bio" (her bio has no link, she delivers by DM). The two lines take
-# turns per platform; MONEY is the word whenever the Meta rule answers it.
+# turns per platform. 27 Dec 2026, Yaren: never MONEY in the ask, only TRAINING and
+# COURSE. Each line has its own word (YAREN_WORDS, same order). A word is printed only
+# once it is in KT_CTA_KEYWORDS, i.e. once Meta's comment rule answers it.
+YAREN_WORDS = ["COURSE", "TRAINING"]
 YAREN_ASK = [
     "\U0001F3A7 Comment {kw} to get access to Kevin\u2019s 14-day audio course before it\u2019s gone",
     "\U0001F525 Comment {kw} to receive Kevin\u2019s free training course",
 ]
 YAREN_LINK = "\U0001F3A7 Get Kevin\u2019s 14-day audio course here: {url}"
+
+
+def yaren_word(kw, allowed, variant):
+    """TRAINING or COURSE, whichever this ask line wants and Meta answers; else kw as it was."""
+    live = [w for w in YAREN_WORDS if w in {k.upper() for k in allowed}]
+    if not kw or not live:
+        return kw
+    v = variant if isinstance(variant, int) else 0
+    want = YAREN_WORDS[(v // 2) % len(YAREN_WORDS)]
+    return want if want in live else live[0]
 
 
 def yaren_ask(kw, variant):
@@ -488,8 +501,7 @@ def caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
         kw = ""          # fenced brand, no keywords configured -> no ask
     elif kw not in {k.upper() for k in allowed}:
         kw = allowed[0].upper()
-    if kw and "MONEY" in {k.upper() for k in allowed}:
-        kw = "MONEY"     # Yaren, 25 Dec 2026: "comment MONEY"
+    kw = yaren_word(kw, allowed, variant)
 
     # NOT EVERY POST SELLS. 4 Sept 2026, from kevins_apprentice - same material,
     # same offer, 4,609 followers to our 119, and reels at 16K/42K/3.9K likes.
