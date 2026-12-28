@@ -13343,7 +13343,11 @@
    "hook": "If you are in control of your mind",
    "bytes": 25211877,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-04T19:55",
+   "cta_keyword": "MONEY",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_MANIFEST/01_YOU-CANT-FIND-THAT-IN-ANY-BOOK_85s.mp4",
@@ -13351,7 +13355,11 @@
    "hook": "You can't find that in any book",
    "bytes": 21747144,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-05T10:52",
+   "cta_keyword": "MONEY",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_MINDSET10/01_YOU-HAVE-TO-FEED-YOUR-MIND-WITH_79s.mp4",
@@ -13359,7 +13367,11 @@
    "hook": "You have to feed your mind with positivity",
    "bytes": 20966994,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-05T07:25",
+   "cta_keyword": "TRAINING",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_THE14/01_YOU-KNOW-THE-REASON-WHY-PEOPLE-DONT_65s.mp4",
@@ -13367,7 +13379,11 @@
    "hook": "you know the reason why people don't",
    "bytes": 15605656,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-05T14:52",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 3,
+   "cta_kind": "offer"
   }
  ]
 }
