@@ -3966,6 +3966,42 @@
     "if you notice the way",
     "you ask questions"
    ]
+  },
+  "ep_v76l9y0_p4/YOU-HAVE-THIS-MEMORY-OF-I-HAD": {
+   "plan": "ep_v76l9y0_p4",
+   "source": "v76l9y0.mp4",
+   "brand": "KT_THE21",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOU-HAVE-THIS-MEMORY-OF-I-HAD_63s.mp4: [FAIL] 01_YOU-HAVE-THIS-MEMORY-OF-I-HAD_63s.mp4               20 captions vs the sound  median +0.04s  worst-10% 1.35s  | words captioned 95%  UNCAPTIONED SPEECH [(26.9, 28.4)]"
+   ],
+   "slug": "YOU-HAVE-THIS-MEMORY-OF-I-HAD",
+   "in": 1409.6,
+   "out": 1477.6,
+   "start_words": "you have this memory of",
+   "end_words": "Okay. And there's",
+   "hook": [
+    "you have this memory",
+    "of I had money"
+   ]
+  },
+  "ep_v7e1nwe_p2/YOU-THINK-THAT-WHEN-THEY-STARTED-MAKING": {
+   "plan": "ep_v7e1nwe_p2",
+   "source": "v7e1nwe.mp4",
+   "brand": "KT_YOUR19",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOU-THINK-THAT-WHEN-THEY-STARTED-MAKING_92s.mp4: [FAIL] 01_YOU-THINK-THAT-WHEN-THEY-STARTED-MAKING_92s.mp4     22 captions vs the sound  median -0.00s  worst-10% 0.60s  | words captioned 99%"
+   ],
+   "slug": "YOU-THINK-THAT-WHEN-THEY-STARTED-MAKING",
+   "in": 525.68,
+   "out": 616.96,
+   "start_words": "You think that when they",
+   "end_words": "100 to 1,000 fold minimum.",
+   "hook": [
+    "You think that when they",
+    "started making money"
+   ]
   }
  },
  "attempts": {
@@ -4007,7 +4043,8 @@
   "ep_v73obcq_p2": 2,
   "ep_v74afc8_p2": 2,
   "ep_v7bf6rm_p2": 2,
-  "ep_v76l9y0_p4": 1,
-  "ep_v7e1nwe_p2": 1
+  "ep_v76l9y0_p4": 2,
+  "ep_v7e1nwe_p2": 2,
+  "ep_v718fju": 1
  }
 }
