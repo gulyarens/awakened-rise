@@ -4161,6 +4161,59 @@
     "You see success",
     "is a decision away"
    ]
+  },
+  "ep_v6qunfi_p3/YOU-KNOW-I-HAD-A-FRIEND-OVER": {
+   "plan": "ep_v6qunfi_p3",
+   "source": "v6qunfi.mp4",
+   "brand": "KT_FROM3",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_YOU-KNOW-I-HAD-A-FRIEND-OVER_100s.mp4` - ends mid-thought on \"a loser and\"; sentence starts with no stop: \"material We\"; sentence starts with no stop: \"song So\""
+   ],
+   "slug": "YOU-KNOW-I-HAD-A-FRIEND-OVER",
+   "in": 1057.0,
+   "out": 1156.0,
+   "start_words": "You know, I had a",
+   "end_words": "see, he was a loser.",
+   "hook": [
+    "You know I had",
+    "a friend over the house"
+   ]
+  },
+  "ep_v6qunfi_p3/NEVER-BEEN-IN-THE-REAL-ESTATE-BUSINESS": {
+   "plan": "ep_v6qunfi_p3",
+   "source": "v6qunfi.mp4",
+   "brand": "KT_FROM3",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `02_NEVER-BEEN-IN-THE-REAL-ESTATE-BUSINESS_91s.mp4` - ends mid-thought on \"goal\"; sentence starts with no stop: \"adversity He\"; sentence starts with no stop: \"been The\""
+   ],
+   "slug": "NEVER-BEEN-IN-THE-REAL-ESTATE-BUSINESS",
+   "in": 2289.0,
+   "out": 2380.0,
+   "start_words": "If he didn't have that",
+   "end_words": "be shooting for a goal.",
+   "hook": [
+    "never been in the real",
+    "estate business"
+   ]
+  },
+  "ep_v73yyiw_p16/YOUR-GOALS-DREAMS": {
+   "plan": "ep_v73yyiw_p16",
+   "source": "v73yyiw.mp4",
+   "brand": "KT_THE22",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOUR-GOALS-DREAMS_96s.mp4: [FAIL] 01_YOUR-GOALS-DREAMS_96s.mp4                           35 captions vs the sound  median +0.01s  worst-10% 0.63s  | words captioned 100%"
+   ],
+   "slug": "YOUR-GOALS-DREAMS",
+   "in": 722.32,
+   "out": 823.44,
+   "start_words": "Or in today's vernacular, manifest",
+   "end_words": "way, is not science fiction.",
+   "hook": [
+    "your goals dreams"
+   ]
   }
  },
  "attempts": {
@@ -4206,6 +4259,7 @@
   "ep_v7e1nwe_p2": 2,
   "ep_v718fju": 2,
   "ep_v6h8ik7_p5": 2,
-  "ep_v73yyiw_p16": 1
+  "ep_v73yyiw_p16": 2,
+  "ep_v6tccff_p4": 1
  }
 }
