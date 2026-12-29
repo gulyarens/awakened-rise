@@ -13538,7 +13538,11 @@
    "hook": "the most common one that Henry Ford",
    "bytes": 29260075,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-06T17:19",
+   "cta_keyword": "TRAINING",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_THE24/01_YOU-CANT-BE-RICH_97s.mp4",
@@ -13546,7 +13550,11 @@
    "hook": "You can't be rich",
    "bytes": 23904914,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-07T08:28",
+   "cta_keyword": "TRAINING",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_WHAT3/01_YOUR-MIND-IS-ALREADY-FILLED-WITH-SOMETHING_99s.mp4",
@@ -13554,7 +13562,11 @@
    "hook": "your mind is already filled with something",
    "bytes": 23612932,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-06T20:15",
+   "cta_keyword": "COURSE",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   }
  ]
 }
