@@ -1,17 +1,17 @@
-# Money score (awakened-rise) - 2026-12-29T01:06Z
+# Money score (awakened-rise) - 2026-12-29T04:56Z
 
-Last 30 days: 95 clips, 0 link DMs (0.0 a clip), 0 clips brought any DM. Views by platform: instagram 12,961, youtube 75, facebook 70,244, tiktok 0. Keywords: 
+Last 30 days: 96 clips, 0 link DMs (0.0 a clip), 0 clips brought any DM. Views by platform: instagram 13,115, youtube 75, facebook 78,552, tiktok 0. Keywords: 
 
 ## Winners (link DMs first)
 - none yet
 
 ## Losers (0 DMs, fewest views)
+- 7 IG views, skip 100%, 57 s, words and thoughts: "The success system that never fails"
 - 7 IG views, skip 57.1%, 65 s, other: "This is why you should remember all 1500 stocks"
-- 9 IG views, skip 37.5%, 49 s, other: "Stop being susceptible to other people"
 - 10 IG views, skip 37.5%, 66 s, goals, asking, wishes: "The rich never work two hours a week"
 - 12 IG views, skip 62.5%, 138 s, famous person story: "COMPARING YOUR LIFE? COMPARE TO YOUR BEST."
 - 14 IG views, skip 63.6%, 47 s, other: "This is why you should write things down"
-- 14 IG views, skip 50%, 118 s, words and thoughts: "TOO SHY TO SELL? YOU NEED 3 WORDS."
+- 15 IG views, skip 66.7%, 103 s, other: ""I HAVE NO EXPERIENCE" YOU NEED 2 QUESTIONS."
 
 ## Topic
 | group | clips | DMs | DMs a clip | DMs per 1,000 IG views | median IG views |
@@ -19,8 +19,8 @@ Last 30 days: 95 clips, 0 link DMs (0.0 a clip), 0 clips brought any DM. Views b
 | goals, asking, wishes | 28 | 0 | 0.0 | 0.0 | 139 |
 | rich people habits | 5 | 0 | 0.0 | 0.0 | 138 |
 | money system (banks, credit, taxes) | 5 | 0 | 0.0 | 0.0 | 134 |
-| other | 30 | 0 | 0.0 | 0.0 | 131 |
-| secrets | 7 | 0 | 0.0 | 0.0 | 121 |
+| other | 31 | 0 | 0.0 | 0.0 | 129 |
+| secrets | 7 | 0 | 0.0 | 0.0 | 122 |
 | famous person story | 6 | 0 | 0.0 | 0.0 | 85 |
 | words and thoughts | 14 | 0 | 0.0 | 0.0 | 39 |
 
@@ -32,11 +32,11 @@ Last 30 days: 95 clips, 0 link DMs (0.0 a clip), 0 clips brought any DM. Views b
 | rich people | 3 | 0 | 0.0 | 0.0 | 140 |
 | the only | 3 | 0 | 0.0 | 0.0 | 140 |
 | the rich | 10 | 0 | 0.0 | 0.0 | 137 |
-| other | 60 | 0 | 0.0 | 0.0 | 135 |
+| other | 61 | 0 | 0.0 | 0.0 | 134 |
 | do you know | 6 | 0 | 0.0 | 0.0 | 90 |
 | never | 5 | 0 | 0.0 | 0.0 | 32 |
 | all wealthy | 1 | 0 | 0.0 | 0.0 | 20 |
-| stop | 2 | 0 | 0.0 | 0.0 | 15 |
+| stop | 2 | 0 | 0.0 | 0.0 | 19 |
 | this is why | 2 | 0 | 0.0 | 0.0 | 10 |
 
 ## Length
@@ -45,15 +45,15 @@ Last 30 days: 95 clips, 0 link DMs (0.0 a clip), 0 clips brought any DM. Views b
 | under 45 s | 7 | 0 | 0.0 | 0.0 | 147 |
 | 60-89 s | 36 | 0 | 0.0 | 0.0 | 138 |
 | 90 s and up | 24 | 0 | 0.0 | 0.0 | 99 |
-| 45-59 s | 28 | 0 | 0.0 | 0.0 | 78 |
+| 45-59 s | 29 | 0 | 0.0 | 0.0 | 89 |
 
 ## Skip at start
 | group | clips | DMs | DMs a clip | DMs per 1,000 IG views | median IG views |
 |---|---|---|---|---|---|
-| skip 40-60% | 61 | 0 | 0.0 | 0.0 | 138 |
-| skip over 60% | 24 | 0 | 0.0 | 0.0 | 73 |
-| skip under 40% | 7 | 0 | 0.0 | 0.0 | 40 |
-| unknown | 3 | 0 | 0.0 | 0.0 | 0 |
+| skip 40-60% | 62 | 0 | 0.0 | 0.0 | 138 |
+| skip under 40% | 6 | 0 | 0.0 | 0.0 | 93 |
+| skip over 60% | 26 | 0 | 0.0 | 0.0 | 30 |
+| unknown | 2 | 0 | 0.0 | 0.0 | 0 |
 
 DO MORE: topics -; openers -; length -.
 DO LESS: topics ['goals, asking, wishes', 'rich people habits', 'money system (banks, credit, taxes)', 'secrets', 'famous person story', 'words and thoughts']; openers ['the rich', 'do you know', 'never'].

@@ -1,7 +1,7 @@
 {
- "made_at": "2026-12-29T01:06Z",
+ "made_at": "2026-12-29T04:56Z",
  "days": 30,
- "clips": 95,
+ "clips": 96,
  "dms": 0,
  "dms_per_clip": 0.0,
  "clips_with_dms": 0,
@@ -53,12 +53,12 @@
    },
    {
     "group": "other",
-    "clips": 30,
+    "clips": 31,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 131
+    "median_ig_views": 129
    },
    {
     "group": "secrets",
@@ -67,7 +67,7 @@
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 121
+    "median_ig_views": 122
    },
    {
     "group": "famous person story",
@@ -136,12 +136,12 @@
    },
    {
     "group": "other",
-    "clips": 60,
+    "clips": 61,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 135
+    "median_ig_views": 134
    },
    {
     "group": "do you know",
@@ -177,7 +177,7 @@
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 15
+    "median_ig_views": 19
    },
    {
     "group": "this is why",
@@ -219,18 +219,18 @@
    },
    {
     "group": "45-59 s",
-    "clips": 28,
+    "clips": 29,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 78
+    "median_ig_views": 89
    }
   ],
   "skip_b": [
    {
     "group": "skip 40-60%",
-    "clips": 61,
+    "clips": 62,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -238,26 +238,26 @@
     "median_ig_views": 138
    },
    {
-    "group": "skip over 60%",
-    "clips": 24,
+    "group": "skip under 40%",
+    "clips": 6,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 73
+    "median_ig_views": 93
    },
    {
-    "group": "skip under 40%",
-    "clips": 7,
+    "group": "skip over 60%",
+    "clips": 26,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 40
+    "median_ig_views": 30
    },
    {
     "group": "unknown",
-    "clips": 3,
+    "clips": 2,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -267,31 +267,31 @@
   ]
  },
  "platform_views": {
-  "instagram": 12961,
+  "instagram": 13115,
   "youtube": 75,
-  "facebook": 70244,
+  "facebook": 78552,
   "tiktok": 0
  },
  "last_7_days": {
-  "clips": 34,
+  "clips": 35,
   "dms": 0
  },
  "winners": [],
  "losers": [
+  {
+   "file": "KT_WEALTH23/02_THE-SUCCESS-SYSTEM-THAT-NEVER-FAILS_57s.mp4",
+   "hook": "The success system that never fails",
+   "ig_views": 7,
+   "skip": 100,
+   "len": 57,
+   "topic": "words and thoughts"
+  },
   {
    "file": "KT_MEMORY/01_WALL-STREET-GUY-REMEMBERED-1500-STOCKS_65s.mp4",
    "hook": "This is why you should remember all 1500 stocks",
    "ig_views": 7,
    "skip": 57.1,
    "len": 65,
-   "topic": "other"
-  },
-  {
-   "file": "KT_YOUR15/01_THE-MAN-WHO-WASHES-CARS_49s.mp4",
-   "hook": "Stop being susceptible to other people",
-   "ig_views": 9,
-   "skip": 37.5,
-   "len": 49,
    "topic": "other"
   },
   {
@@ -319,12 +319,12 @@
    "topic": "other"
   },
   {
-   "file": "KT_PERSUASION/02_JUST-SAY-WHY-IS-THAT_118s.mp4",
-   "hook": "TOO SHY TO SELL? YOU NEED 3 WORDS.",
-   "ig_views": 14,
-   "skip": 50,
-   "len": 118,
-   "topic": "words and thoughts"
+   "file": "KT_PERSUASION/01_TWO-QUESTIONS-GOT-HIM-HIRED_103s.mp4",
+   "hook": "\"I HAVE NO EXPERIENCE\" YOU NEED 2 QUESTIONS.",
+   "ig_views": 15,
+   "skip": 66.7,
+   "len": 103,
+   "topic": "other"
   }
  ]
 }
