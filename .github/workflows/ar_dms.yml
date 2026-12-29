@@ -1,0 +1,39 @@
+# AWAKENED RISE DM CARDS (28 Dec 2026): answers TRAINING / COURSE comments and button taps in seconds
+# (dm/ar_flow.py). Runs about 5h40m, then starts itself again; the timer restarts it if the chain breaks.
+# Off switch: "mode": "off" in my_brand/dm_flow.json, or Actions -> dm cards -> "..." -> Disable workflow.
+name: dm cards
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 */2 * * *"
+permissions:
+  actions: write
+  contents: write
+concurrency:
+  group: ar-dms
+  cancel-in-progress: false
+jobs:
+  answer:
+    if: github.repository == 'gulyarens/awakened-rise'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    env:
+      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+      FB_ACCESS_TOKEN: ${{ secrets.FB_ACCESS_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      FACTORY_KEY: ${{ secrets.FACTORY_KEY }}
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q requests
+      - run: |
+          git config user.name  "awakened-rise"
+          git config user.email "noreply@github.com"
+          python dm/ar_flow.py --loop 20400
+      - name: Hand over to the next run
+        if: ${{ !cancelled() }}
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: sleep 20; gh workflow run ar_dms.yml --repo ${{ github.repository }}
