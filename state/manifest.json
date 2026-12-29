@@ -13490,7 +13490,11 @@
    "hook": "your marketing and sales",
    "bytes": 12520328,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-06T14:30",
+   "cta_keyword": "MONEY",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_KEVIN6/01_IF-YOU-READ-ANY-BOOK-ON-SUCCESS_97s.mp4",
@@ -13498,7 +13502,11 @@
    "hook": "If you read any book on success",
    "bytes": 36814692,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-06T11:34",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_WHY9/01_IF-YOU-WANT-TO-GET-RICH_85s.mp4",
@@ -13506,7 +13514,11 @@
    "hook": "If you want to get rich",
    "bytes": 43231464,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-06T17:19",
+   "cta_keyword": "SUCCESS",
+   "cta_variant": 3,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_WHY9/02_ONE-OF-THE-THINGS_62s.mp4",
@@ -13514,7 +13526,11 @@
    "hook": "One of the things",
    "bytes": 28305341,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-06T07:25",
+   "cta_keyword": "MONEY",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   }
  ]
 }
