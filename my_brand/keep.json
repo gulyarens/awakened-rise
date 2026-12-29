@@ -23,7 +23,12 @@
   "factory/assets/kevin_voice_ref.npy",
   "dm/ar_flow.py",
   "dm/test_ar_flow.py",
-  ".github/workflows/ar_dms.yml"
+  ".github/workflows/ar_dms.yml",
+  "dm/dm_reply.py",
+  "dm/flow.py",
+  "dm/test_dm_reply.py",
+  "dm/waiting_alarm.py",
+  ".github/workflows/pulse.yml"
  ],
  "auto_update": true
 }

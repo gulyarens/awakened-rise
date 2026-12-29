@@ -11,6 +11,8 @@ on:
     - cron: "7 */6 * * *"        # restarts the heartbeat if the chain ever breaks
 permissions:
   actions: write
+  issues: write
+  contents: write                # the DM passes save state/dms.json and state/dm_flow.json
 concurrency:
   group: pulse
   cancel-in-progress: false
@@ -22,9 +24,51 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
+      # THE BUTTON DMs (29 Dec 2026, Yaren): dm/dm_reply.py + dm/flow.py run here, seconds apart. This job is the only
+      # writer of their state. Switch: repository variable DM_FLOW (not DM_AUTO, which would also start post.yml's pass).
+      DM_AUTO: ${{ vars.DM_FLOW }}
+      DM_SINCE: "2026-12-29T03:45:00"          # older comments were answered by Meta's own rule
+      DM_WAIT_MIN: ${{ vars.DM_WAIT_MIN }}      # minutes left to Meta's rule first; unset = answer at once
+      DM_TEXT: "Hey! Thanks for commenting. Here it is: {link}"
+      KT_FB_DM: "off"                           # Facebook stays with Meta's own rule
+      OFFER_URL: ${{ secrets.OFFER_URL }}
+      KT_CTA_KEYWORDS: ${{ secrets.KT_CTA_KEYWORDS }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+      FB_ACCESS_TOKEN: ${{ secrets.FB_ACCESS_TOKEN }}
     steps:
-      - name: Start post.yml every 20 minutes
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q requests
+      - name: Start post.yml every 20 minutes, answer comments and button taps in between
         run: |
+          git config user.name  "awakened-rise"
+          git config user.email "noreply@github.com"
+          save() {
+            git add state/dms.json state/dm_flow.json state/waiting_alarm.json 2>/dev/null || git add state/dms.json
+            git diff --staged --quiet && return 0
+            git commit -q -m "dms: $(date -u +%FT%TZ)"
+            for k in 1 2 3; do
+              git pull -q --rebase --autostash && git push -q && return 0
+              git rebase --abort 2>/dev/null || true; sleep 3
+            done
+            echo "::warning::DM state push failed - kept on this machine, next save retries"
+          }
+          full_pass() {
+            git pull -q --rebase --autostash || git rebase --abort 2>/dev/null || true
+            DM_RECENT_POSTS=100 timeout 240 python dm/dm_reply.py || echo "DM pass failed"
+            timeout 60 python dm/waiting_alarm.py || echo "waiting alarm failed"
+            save
+          }
+          fast_pass() {      # ~40 s of looking every 10 s; saved to GitHub only when something was really sent or read
+            DM_FAST=1 DM_LOOP=40 DM_LOOP_EVERY=10 DM_RECENT_POSTS=100 timeout 90 python dm/dm_reply.py > /tmp/dmf.log 2>&1 || echo "fast look failed"
+            if git diff -U0 -- state/dms.json state/dm_flow.json | grep -E '^[+-] ' | grep -qvE '"read_(until|ok_at)"'; then
+              tail -3 /tmp/dmf.log; save
+            fi
+          }
           for i in $(seq 1 17); do
             gh workflow run post.yml -f dry_run=false || echo "dispatch $i failed - next one in 20 min"
             # GitHub's own timer skipped every cadence run and a TikTok-stats run (17 Oct
@@ -34,7 +78,13 @@ jobs:
             if [ "$i" -eq 1 ]; then gh workflow run tiktok_stats.yml || echo "stats dispatch failed"; fi
             # 9 Nov 2026: every copy installs the newest kit version by itself, once per heartbeat.
             if [ "$i" -eq 1 ]; then gh workflow run kit_update.yml || echo "kit update dispatch failed"; fi
-            sleep 1200
+            start=$SECONDS
+            if [ "$DM_AUTO" = "on" ]; then
+              full_pass
+              while [ $((SECONDS - start)) -lt 1110 ]; do fast_pass; sleep 5; done
+            fi
+            left=$((1200 - (SECONDS - start)))
+            if [ $left -gt 0 ]; then sleep $left; fi
           done
       - name: Hand over to the next heartbeat
         if: ${{ !cancelled() }}

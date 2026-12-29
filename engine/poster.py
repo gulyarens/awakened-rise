@@ -439,6 +439,22 @@ def strip_promises(line):
     return " ".join(x for x in parts if not _PROMISE.search(x)).strip()
 
 
+def add_youtube_doors(cap):
+    """my_brand/youtube_lines.json: extra lines above the hashtags, each inside its dates (Chicago, like Kevin's page)."""
+    try:
+        from datetime import datetime as _dt
+        from zoneinfo import ZoneInfo
+        today = _dt.now(ZoneInfo("America/Chicago")).date().isoformat()
+        with open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "my_brand", "youtube_lines.json")) as f:
+            more = [l["line"] for l in json.load(f)["lines"] if today <= l.get("until", "9999") and l["line"] not in cap]
+    except (OSError, ValueError, KeyError, ImportError):
+        return cap
+    lines = cap.split("\n")
+    k = next((i for i, l in enumerate(lines) if l.startswith("#")), len(lines))
+    head = "\n".join(lines[:k]).rstrip()
+    return "\n\n".join(x for x in [head, "\n".join(more), "\n".join(lines[k:]).strip()] if x)
+
+
 def caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
     """The caption rewritten for ONE platform's link rules.
 
@@ -645,7 +661,8 @@ def caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
     cap = "\n".join(out).strip()
     # 28 Dec 2026, Yaren: no "#ad - I earn a commission" line on any post, YouTube included. Her decision, after being
     # told US ad rules ask for one beside an affiliate link. To bring it back: return with_disclosure(cap).
-    return cap
+    # 29 Dec 2026: YouTube also carries Kevin's free training until it closes and his free full shows, as on the live accounts.
+    return cap if platform != "youtube" else add_youtube_doors(cap)
 
 
 # A LITTLE CAREFUL WITH WORDS THE PLATFORMS' FILTERS FLAG (Cali, 14 Oct 2026: "be a
