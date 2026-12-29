@@ -1,6 +1,6 @@
 {
  "_why": "28 Dec 2026, Yaren: DMs as premium tap cards. Style B (exclusive) through Dec 31, style A (warm friend) from Jan 1, switched by date (Chicago, like Kevin's training page). mode: off | test | live. test = only a comment saying test_keyword gets the cards. Needs Meta's own Instagram comment rule OFF when live, or people get two DMs. Code: dm/ar_flow.py.",
- "mode": "test",
+ "mode": "live",
  "test_keyword": "ARTEST",
  "keywords": [
   "TRAINING",
@@ -153,5 +153,6 @@
   "Sent! 💌 Tap the button inside your message to open it",
   "Check your messages 📩 It's waiting for you there ✨"
  ],
- "already_reply": "It's already in your DMs 📩 Check Requests too ✨"
+ "already_reply": "It's already in your DMs 📩 Check Requests too ✨",
+ "live_since": "2026-12-29T03:49:10"
 }
