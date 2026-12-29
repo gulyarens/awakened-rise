@@ -22,7 +22,9 @@ def reset(at, mode="live", **extra):
     CLOCK[0] = at
     f.STATE = os.path.join(tempfile.mkdtemp(), "ar_flow.json")
     c = copy.deepcopy(BASE)
-    c.update(mode=mode, **extra)
+    c.pop("live_since", None)
+    c.pop("facebook_live_since", None)
+    c.update({"mode": mode, "facebook_mode": "off", **extra})
     f.cfg = lambda: c
     W.clear()
     W.update(comments=[], msgs={}, sent=[], public=[], refuse=None, n=0)
@@ -39,6 +41,22 @@ def says(user, text):
 
 
 def fake(method, path, body=None, **p):
+    if W.get("fb"):
+        if path.startswith("IG/") or p.get("platform") == "instagram":
+            raise AssertionError("Instagram is off here")
+        if path == "PAGE/published_posts":
+            cs = [{"id": c["id"], "message": c["text"], "created_time": c["timestamp"]} for c in reversed(W["comments"])]
+            return {"data": [{"id": "F1", "comments": {"data": cs[:25], "summary": {"total_count": len(cs)}}}]}
+        if path == "F1/comments":
+            return {"data": [{"id": c["id"], "message": c["text"], "created_time": c["timestamp"]} for c in W["comments"]]}
+        if p.get("fields") == "from":
+            c = next(c for c in W["comments"] if c["id"] == path)
+            if c["username"].startswith("hidden"):
+                raise RuntimeError("no name")
+            return {"id": path, "from": c["from"]}
+        if path.endswith("/comments") and method == "POST":
+            W["public"].append(p["message"])
+            return {"id": "r"}
     if path == "IG/media":
         return {"data": [{"id": "P1", "comments_count": len(W["comments"]), "timestamp": fmt(CLOCK[0])}]}
     if path == "P1/ordered_comments":
@@ -170,4 +188,33 @@ check("Meta's limit: waits, then the person still gets it, once", len(W["sent"])
 reset(D29); COUNTS.clear(); W["refuse"], W["refuse_with"] = (lambda b: True), f.requests.Timeout("slow")
 comment("training"); go(); W["refuse"] = None; go(2)
 check("no answer from Meta: never risks a double message", not W["sent"])
+
+FB = dict(facebook_mode="live")
+def fb_reset(at, **k):
+    reset(at, "off", **{**FB, **k}); COUNTS.clear(); W["fb"] = True
+
+fb_reset(D29); comment("Training"); go(3)
+check("Facebook: one DM, one public reply", len(W["sent"]) == 1 and len(W["public"]) == 1 and "essenger" in W["public"][0])
+says("ann", "Unlock both"); go(2)
+check("Facebook: cards, square pictures, then the offer", len(W["sent"]) == 3 and W["sent"][1][1]["attachment"]["payload"]["image_aspect_ratio"] == "square")
+comment("course"); go(2)
+check("Facebook: same person again gets no second DM", len(W["sent"]) == 3 and W["public"][-1] == BASE["already_reply"])
+fb_reset(D29); comment("Course", "hidden1"); comment("training", "hidden2"); go(2)
+check("Facebook: writers without a name are still answered", len(W["sent"]) == 2)
+fb_reset(D29); comment("Comment TRAINING", "me"); W["comments"][0]["from"]["id"] = "PAGE"; go(2)
+check("Facebook: the page's own comment is never answered", not W["sent"])
+fb_reset(D29)
+for i in range(60):
+    comment("course" if i == 0 else "nice", f"p{i}")
+go(2)
+check("Facebook: a busy post is read to the end", len(W["sent"]) == 1)
+fb_reset(J1); comment("training"); go()
+check("Facebook: A from January 1", kinds()[0].startswith("Hey! So glad"))
+fb_reset(D29, facebook_mode="test"); comment("training"); comment("ARTEST", "tess"); go(2)
+check("Facebook test mode: only the test word", [r for r, _ in W["sent"]] == ["u_tess"])
+fb_reset(D29, facebook_live_since="2026-12-29T17:00:00"); comment("training", age=H(3)); go(2)
+check("Facebook: comments from before the switch are left alone", not W["sent"])
+
+reset(D29, facebook_mode="live"); COUNTS.clear(); comment("training"); go(2)      # the fake has no Facebook here: it fails
+check("Facebook trouble never stops Instagram", len(W["sent"]) == 1)
 print("all passed")

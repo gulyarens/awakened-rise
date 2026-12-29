@@ -153,6 +153,14 @@
   "Sent! 💌 Tap the button inside your message to open it",
   "Check your messages 📩 It's waiting for you there ✨"
  ],
+ "facebook_public_replies": [
+  "Just sent it to your Messenger 📩 Open the message and tap the button inside ✨",
+  "It's in your Messenger 🎧 Check Message requests too, then tap the button",
+  "Sent! 💌 Look in Messenger and tap the button inside to open it",
+  "Check your Messenger 📩 It's waiting for you there ✨"
+ ],
  "already_reply": "It's already in your DMs 📩 Check Requests too ✨",
- "live_since": "2026-12-29T03:49:10"
+ "live_since": "2026-12-29T03:49:10",
+ "facebook_mode": "test",
+ "_facebook": "29 Dec 2026, Yaren: the same messages on Facebook. facebook_mode: off | test | live. Before live, Messenger must be off in Meta's comment rules."
 }

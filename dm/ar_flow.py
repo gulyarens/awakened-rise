@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""AWAKENED RISE: comment TRAINING or COURSE -> a DM with tap buttons and picture cards (Instagram).
-28 Dec 2026, Yaren: style B until the end of 2026, style A from January 1. Words, links and dates live in
+"""AWAKENED RISE: comment TRAINING or COURSE -> a DM with tap buttons and picture cards, on Instagram and
+Facebook. 28 Dec 2026, Yaren: style B until the end of 2026, style A from January 1. Words, links and dates live in
 my_brand/dm_flow.json. Based on Kamay's button flow (kt-machine dm/flow.py).
 
   comment with the word -> DM 1 with a button (+ a short public reply)
@@ -34,6 +34,13 @@ POLITE = re.compile(r"\b(want|send|please|pls|need|like|interested|get|give|wher
 
 class Limit(Exception):
     pass
+
+
+def settings(c, plat):
+    """(mode, live_since) for one platform: each is switched on by itself."""
+    if plat == "facebook":
+        return c.get("facebook_mode", "off"), c.get("facebook_live_since")
+    return c.get("mode", "off"), c.get("live_since")
 
 
 def now():
@@ -82,8 +89,10 @@ def safe(e):
 
 
 def err(d, what, e):
-    d["errors"].append({"at": now().isoformat()[:19], "what": what, "error": safe(e)})
     print(f"{what}: {safe(e)}")
+    hour = (now() - timedelta(hours=1)).isoformat()[:19]
+    if not any(x["what"] == what and x["error"] == safe(e) and x["at"] > hour for x in d["errors"]):
+        d["errors"].append({"at": now().isoformat()[:19], "what": what, "error": safe(e)})   # once an hour, not every pass
 
 
 def count(d, what):
@@ -132,8 +141,10 @@ def offer_chips(c, name):
         {"content_type": "text", "title": b["title"], "payload": "ARFLOW_" + b["goto"]} for b in s["buttons"]]}
 
 
-def cards(step):
-    return {"attachment": {"type": "template", "payload": {"template_type": "generic", "elements": [
+def cards(step, plat="instagram"):
+    # Messenger cuts pictures wide unless asked for square; Instagram shows square by itself
+    square = {"image_aspect_ratio": "square"} if plat == "facebook" else {}
+    return {"attachment": {"type": "template", "payload": {"template_type": "generic", **square, "elements": [
         {"title": k["title"], "subtitle": k["subtitle"], "image_url": k["image"],
          "buttons": [{"type": "web_url", "url": k["url"], "title": k["button"]}]} for k in live_cards(step)]}}}
 
@@ -162,7 +173,40 @@ def asks(text, words):
     return hit and (len(toks) <= 3 or (len(toks) <= 12 and bool(POLITE.search(t))))
 
 
-def comments(d, counts):
+def facebook_comments(counts):
+    """New comments on the newest 50 Facebook posts and reels: one call, more only for a busy post."""
+    page = os.environ["FB_PAGE_ID"]
+    f = "id,message,created_time"
+    posts = call("GET", f"{page}/published_posts", limit=50, fields="id,comments.limit(25).filter(stream)"
+                 ".order(reverse_chronological).summary(total_count){" + f + "}")["data"]
+    for m in posts:
+        cs = m.get("comments") or {}
+        n = (cs.get("summary") or {}).get("total_count", 0)
+        if not n or counts.get(m["id"]) == n:
+            continue
+        got = {x["id"]: x for x in cs.get("data", [])}
+        after = {}
+        for _ in range(10 if n > len(got) else 0):
+            j = call("GET", f"{m['id']}/comments", limit=100, filter="stream", order="reverse_chronological", fields=f, **after)
+            got.update({x["id"]: x for x in j.get("data", [])})
+            cur = ((j.get("paging") or {}).get("cursors") or {}).get("after")
+            if not cur or not (j.get("paging") or {}).get("next"):
+                break
+            after = {"after": cur}
+        yield m["id"], n, [{"id": x["id"], "text": x.get("message"), "timestamp": x["created_time"]} for x in got.values()]
+
+
+def author(x):
+    """Facebook names the writer only for some comments; without a name the comment is still answered."""
+    try:
+        return call("GET", x["id"], fields="from").get("from")
+    except Limit:
+        raise
+    except Exception:
+        return None
+
+
+def comments(counts):
     """New comments on the newest 100 posts. A post is read only when its comment count moved."""
     media = call("GET", f"{os.environ['IG_USER_ID']}/media", fields="id,comments_count,timestamp", limit=100)["data"]
     for m in media:
@@ -193,32 +237,37 @@ def when(t):
     return datetime.strptime(t[:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=timezone.utc)
 
 
-def public_reply(cid, text, d):
+def public_reply(cid, text, d, plat="instagram"):
     try:
-        call("POST", f"{cid}/replies", message=text)
+        call("POST", f"{cid}/{'comments' if plat == 'facebook' else 'replies'}", message=text)
     except Exception as e:
         err(d, "public reply", e)
 
 
-def comment_pass(c, d, counts):
-    words = [c["test_keyword"]] if c["mode"] == "test" else c["keywords"] + [c["test_keyword"]]
-    for mid, n, items in comments(d, counts):
+def comment_pass(c, d, counts, plat="instagram"):
+    mode, since = settings(c, plat)
+    fb = plat == "facebook"
+    words = [c["test_keyword"]] if mode == "test" else c["keywords"] + [c["test_keyword"]]
+    for mid, n, items in (facebook_comments(counts) if fb else comments(counts)):
         clean = True
         for x in items:
             k = key(x["id"])
             if k in d["comments"] or not asks(x.get("text"), words):
                 continue
-            who = (x.get("from") or {}).get("id")
-            if who == os.environ["IG_USER_ID"] or now() - when(x["timestamp"]) > WEEK or \
-                    (c.get("live_since") and c["mode"] == "live" and x["timestamp"][:19] < c["live_since"]):
+            if now() - when(x["timestamp"]) > WEEK or (since and mode == "live" and x["timestamp"][:19] < since):
                 continue                 # older than the switch: Meta's own rule already answered it
+            if fb:
+                x["from"] = author(x) or {}
+                x["username"] = x["from"].get("id")
+            if (x.get("from") or {}).get("id") in (os.environ["IG_USER_ID"], os.environ["FB_PAGE_ID"]):
+                continue
             name = key("@" + (x.get("username") or x["id"]))
             recent = [v for v in d["comments"].values() if v.get("who") == name and v.get("sent")
                       and v["at"] >= (now() - WEEK).isoformat()]
             if recent and not asks(x.get("text"), [c["test_keyword"]]):
                 d["comments"][k] = {"at": now().isoformat(), "who": name, "again": True}
                 save(d)
-                public_reply(x["id"], c["already_reply"], d)
+                public_reply(x["id"], c["already_reply"], d, plat)
                 continue
             rec = {"at": now().isoformat(), "who": name}
             d["comments"][k] = rec       # written before the send: a crash can never message twice
@@ -247,8 +296,8 @@ def comment_pass(c, d, counts):
                 d["people"][key(j["recipient_id"])] = {"at": now().isoformat(), "open": step, "style": step[0], "got": []}
             count(d, "dm 1")
             save(d)
-            lines = c["public_replies"]
-            public_reply(x["id"], lines[int(k, 16) % len(lines)], d)
+            lines = c["facebook_public_replies" if fb else "public_replies"]
+            public_reply(x["id"], lines[int(k, 16) % len(lines)], d, plat)
         if clean:
             counts[mid] = n
 
@@ -267,13 +316,13 @@ def wanted(c, text, person):
     return None
 
 
-def deliver(c, rid, name, person, d):
+def deliver(c, rid, name, person, d, plat="instagram"):
     step, to = c["steps"][name], {"id": rid}
     if step.get("intro"):
         send(to, {"text": step["intro"]})
     if live_cards(step):
         try:
-            send(to, cards(step))
+            send(to, cards(step, plat))
         except (Limit, requests.Timeout, requests.ConnectionError):
             raise
         except RuntimeError as e:
@@ -319,9 +368,9 @@ def our_words(c):
     return out | {f["text"] for fs in c["followups"].values() for f in fs}
 
 
-def inbox_pass(c, d):
+def inbox_pass(c, d, plat="instagram"):
     me = {os.environ["FB_PAGE_ID"], os.environ["IG_USER_ID"]}
-    j = call("GET", f"{os.environ['FB_PAGE_ID']}/conversations", platform="instagram", limit=25,
+    j = call("GET", f"{os.environ['FB_PAGE_ID']}/conversations", platform="messenger" if plat == "facebook" else plat, limit=25,
              fields="updated_time,messages.limit(12){id,message,from{id},created_time}")
     ours = our_words(c)
     for cv in j.get("data", []):
@@ -343,7 +392,7 @@ def inbox_pass(c, d):
                     d["answered"][key(newest["id"])] = now().isoformat()
                     save(d)
                     try:
-                        deliver(c, rid, goto, person, d)
+                        deliver(c, rid, goto, person, d, plat)
                     except (Limit, RuntimeError):
                         tr = d.setdefault("tries", {})
                         tk = key(newest["id"])
@@ -387,16 +436,26 @@ def hot(d):
     return any(v["at"] >= cut for v in d["people"].values())
 
 
+def on(c):
+    return [p for p in ("instagram", "facebook") if settings(c, p)[0] in ("test", "live")]
+
+
 def one(counts):
-    c = cfg()
-    if c.get("mode") not in ("test", "live"):
-        return load(), c
-    d = load()
-    try:
-        comment_pass(c, d, counts)
-        inbox_pass(c, d)
-    finally:
+    """One look at each platform that is on. Trouble on one never stops the other."""
+    c, d, limit = cfg(), load(), None
+    for plat in on(c):
+        for step in (lambda: comment_pass(c, d, counts, plat), lambda: inbox_pass(c, d, plat)):
+            try:
+                step()
+            except Limit as e:
+                limit = e
+                break
+            except Exception as e:
+                err(d, plat, e)
+    if on(c):
         save(d)
+    if limit:
+        raise limit
     return d, c
 
 
@@ -406,7 +465,7 @@ def loop(seconds):
         wait = 12
         try:
             d, c = one(counts)
-            wait = 60 if c.get("mode") not in ("test", "live") else 4 if hot(d) else 12
+            wait = 60 if not on(c) else 4 if hot(d) else 12
         except Limit as e:
             print("Meta asks to slow down:", safe(e))
             wait = 300
