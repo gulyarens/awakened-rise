@@ -4,6 +4,11 @@
    "at": "2026-12-29T03:38:12.243571+00:00",
    "who": "437bc2a7af90b2c4f0d7",
    "sent": true
+  },
+  "78320bbd5086be58fad4": {
+   "at": "2026-12-29T04:02:21.112134+00:00",
+   "who": "d4f125581f20a6b13ab1",
+   "sent": true
   }
  },
  "people": {
@@ -15,6 +20,12 @@
     "b_gifts",
     "b_mentor"
    ]
+  },
+  "a8dbeb40264a68bb7dbe": {
+   "at": "2026-12-29T04:02:22.758781+00:00",
+   "open": "b_gifts",
+   "style": "b",
+   "got": []
   }
  },
  "answered": {
@@ -23,7 +34,7 @@
  },
  "counts": {
   "2026-12-28": {
-   "dm 1": 1,
+   "dm 1": 2,
    "tap b_gifts": 1,
    "tap b_mentor": 1
   }
