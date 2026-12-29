@@ -4143,6 +4143,24 @@
    "hook": [
     "You see the banks"
    ]
+  },
+  "ep_v6h8ik7_p5/YOU-SEE-SUCCESS-IS-A-DECISION-AWAY": {
+   "plan": "ep_v6h8ik7_p5",
+   "source": "v6h8ik7.mp4",
+   "brand": "KT_GOING4",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOU-SEE-SUCCESS-IS-A-DECISION-AWAY_99s.mp4: [FAIL] 01_YOU-SEE-SUCCESS-IS-A-DECISION-AWAY_99s.mp4          34 captions vs the sound  median +0.00s  worst-10% 0.51s  | words captioned 100%"
+   ],
+   "slug": "YOU-SEE-SUCCESS-IS-A-DECISION-AWAY",
+   "in": 1199.62,
+   "out": 1305.9,
+   "start_words": "You see, success is a",
+   "end_words": "Earl Nightingale said that.",
+   "hook": [
+    "You see success",
+    "is a decision away"
+   ]
   }
  },
  "attempts": {
@@ -4187,6 +4205,7 @@
   "ep_v76l9y0_p4": 2,
   "ep_v7e1nwe_p2": 2,
   "ep_v718fju": 2,
-  "ep_v6h8ik7_p5": 1
+  "ep_v6h8ik7_p5": 2,
+  "ep_v73yyiw_p16": 1
  }
 }
