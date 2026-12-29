@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-29T09:44Z",
+ "made_at": "2026-12-29T12:45Z",
  "days": 30,
  "clips": 96,
  "dms": 0,
@@ -67,7 +67,7 @@
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 122
+    "median_ig_views": 123
    },
    {
     "group": "famous person story",
@@ -85,7 +85,7 @@
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 39
+    "median_ig_views": 40
    }
   ],
   "opener": [
@@ -209,6 +209,15 @@
     "median_ig_views": 138
    },
    {
+    "group": "45-59 s",
+    "clips": 29,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 122
+   },
+   {
     "group": "90 s and up",
     "clips": 24,
     "dms": 0,
@@ -216,15 +225,6 @@
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
     "median_ig_views": 99
-   },
-   {
-    "group": "45-59 s",
-    "clips": 29,
-    "dms": 0,
-    "dms_per_clip": 0.0,
-    "clips_with_dms": 0,
-    "dms_per_1k_views": 0.0,
-    "median_ig_views": 89
    }
   ],
   "skip_b": [
@@ -253,7 +253,7 @@
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 30
+    "median_ig_views": 76
    },
    {
     "group": "unknown",
@@ -267,25 +267,17 @@
   ]
  },
  "platform_views": {
-  "instagram": 13115,
+  "instagram": 13185,
   "youtube": 75,
-  "facebook": 78552,
+  "facebook": 83760,
   "tiktok": 0
  },
  "last_7_days": {
-  "clips": 34,
+  "clips": 33,
   "dms": 0
  },
  "winners": [],
  "losers": [
-  {
-   "file": "KT_WEALTH23/02_THE-SUCCESS-SYSTEM-THAT-NEVER-FAILS_57s.mp4",
-   "hook": "The success system that never fails",
-   "ig_views": 7,
-   "skip": 100,
-   "len": 57,
-   "topic": "words and thoughts"
-  },
   {
    "file": "KT_MEMORY/01_WALL-STREET-GUY-REMEMBERED-1500-STOCKS_65s.mp4",
    "hook": "This is why you should remember all 1500 stocks",
@@ -293,6 +285,14 @@
    "skip": 57.1,
    "len": 65,
    "topic": "other"
+  },
+  {
+   "file": "KT_WEALTH23/02_THE-SUCCESS-SYSTEM-THAT-NEVER-FAILS_57s.mp4",
+   "hook": "The success system that never fails",
+   "ig_views": 10,
+   "skip": 83.3,
+   "len": 57,
+   "topic": "words and thoughts"
   },
   {
    "file": "KT_MINDSET8/02_WORKING-18-HOURS-A-DAY-FOR-SUCCESS_66s.mp4",
