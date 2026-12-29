@@ -1,7 +1,7 @@
 {
- "made_at": "2026-12-29T12:45Z",
+ "made_at": "2026-12-29T15:40Z",
  "days": 30,
- "clips": 96,
+ "clips": 97,
  "dms": 0,
  "dms_per_clip": 0.0,
  "clips_with_dms": 0,
@@ -53,12 +53,12 @@
    },
    {
     "group": "other",
-    "clips": 31,
+    "clips": 32,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 129
+    "median_ig_views": 127
    },
    {
     "group": "secrets",
@@ -136,7 +136,7 @@
    },
    {
     "group": "other",
-    "clips": 61,
+    "clips": 62,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -209,15 +209,6 @@
     "median_ig_views": 138
    },
    {
-    "group": "45-59 s",
-    "clips": 29,
-    "dms": 0,
-    "dms_per_clip": 0.0,
-    "clips_with_dms": 0,
-    "dms_per_1k_views": 0.0,
-    "median_ig_views": 122
-   },
-   {
     "group": "90 s and up",
     "clips": 24,
     "dms": 0,
@@ -225,6 +216,15 @@
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
     "median_ig_views": 99
+   },
+   {
+    "group": "45-59 s",
+    "clips": 30,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 81
    }
   ],
   "skip_b": [
@@ -257,7 +257,7 @@
    },
    {
     "group": "unknown",
-    "clips": 2,
+    "clips": 3,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
