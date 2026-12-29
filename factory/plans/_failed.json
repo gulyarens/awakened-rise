@@ -4214,6 +4214,40 @@
    "hook": [
     "your goals dreams"
    ]
+  },
+  "ep_v6tccff_p4/IF-YOU-ARE-ASSOCIATING": {
+   "plan": "ep_v6tccff_p4",
+   "source": "v6tccff.mp4",
+   "brand": "KT_ONEMAN3",
+   "tries": 1,
+   "why": [
+    "FAIL 01_IF-YOU-ARE-ASSOCIATING_93s.mp4: not Kevin - his voice in only 79% of the clip"
+   ],
+   "slug": "IF-YOU-ARE-ASSOCIATING",
+   "in": 1375.0,
+   "out": 1468.0,
+   "start_words": "if you are associating with",
+   "end_words": "and work your ass off.",
+   "hook": [
+    "if you are associating"
+   ]
+  },
+  "ep_v6tccff_p4/YOU-INVEST-IN-OTHER": {
+   "plan": "ep_v6tccff_p4",
+   "source": "v6tccff.mp4",
+   "brand": "KT_ONEMAN3",
+   "tries": 1,
+   "why": [
+    "FAIL 02_YOU-INVEST-IN-OTHER_99s.mp4: not Kevin - his voice in only 68% of the clip"
+   ],
+   "slug": "YOU-INVEST-IN-OTHER",
+   "in": 1898.0,
+   "out": 2000.0,
+   "start_words": "you invest in other people's",
+   "end_words": "Number two, does anyone care?",
+   "hook": [
+    "you invest in other"
+   ]
   }
  },
  "attempts": {
@@ -4260,6 +4294,6 @@
   "ep_v718fju": 2,
   "ep_v6h8ik7_p5": 2,
   "ep_v73yyiw_p16": 2,
-  "ep_v6tccff_p4": 1
+  "ep_v6tccff_p4": 2
  }
 }
