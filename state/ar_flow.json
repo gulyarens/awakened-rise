@@ -1,7 +1,25 @@
 {
- "comments": {},
- "people": {},
+ "comments": {
+  "da374951d0be8777f592": {
+   "at": "2026-12-29T03:38:12.243571+00:00",
+   "who": "437bc2a7af90b2c4f0d7",
+   "sent": true
+  }
+ },
+ "people": {
+  "27fa68675f05e06b4315": {
+   "at": "2026-12-29T03:38:14.415136+00:00",
+   "open": "b_gifts",
+   "style": "b",
+   "got": []
+  }
+ },
  "answered": {},
- "counts": {},
- "errors": []
+ "counts": {
+  "2026-12-28": {
+   "dm 1": 1
+  }
+ },
+ "errors": [],
+ "tries": {}
 }
