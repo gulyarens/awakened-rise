@@ -19,7 +19,8 @@
    "got": [
     "b_gifts",
     "b_mentor"
-   ]
+   ],
+   "fu": 1
   },
   "a8dbeb40264a68bb7dbe": {
    "at": "2026-12-29T04:02:54.466736+00:00",
@@ -43,6 +44,9 @@
    "tap b_gifts": 2,
    "tap b_mentor": 1,
    "tap b_more": 1
+  },
+  "2026-12-29": {
+   "follow-up 1": 1
   }
  },
  "errors": [],
