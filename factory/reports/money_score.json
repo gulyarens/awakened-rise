@@ -1,7 +1,7 @@
 {
- "made_at": "2026-12-29T18:41Z",
+ "made_at": "2026-12-29T21:31Z",
  "days": 30,
- "clips": 98,
+ "clips": 99,
  "dms": 0,
  "dms_per_clip": 0.0,
  "clips_with_dms": 0,
@@ -10,9 +10,9 @@
  "losing_topics": [
   "goals, asking, wishes",
   "rich people habits",
-  "money system (banks, credit, taxes)",
   "secrets",
   "famous person story",
+  "money system (banks, credit, taxes)",
   "words and thoughts"
  ],
  "winning_openers": [],
@@ -43,15 +43,6 @@
     "median_ig_views": 138
    },
    {
-    "group": "money system (banks, credit, taxes)",
-    "clips": 5,
-    "dms": 0,
-    "dms_per_clip": 0.0,
-    "clips_with_dms": 0,
-    "dms_per_1k_views": 0.0,
-    "median_ig_views": 134
-   },
-   {
     "group": "other",
     "clips": 32,
     "dms": 0,
@@ -77,6 +68,15 @@
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
     "median_ig_views": 86
+   },
+   {
+    "group": "money system (banks, credit, taxes)",
+    "clips": 6,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 82
    },
    {
     "group": "words and thoughts",
@@ -126,15 +126,6 @@
     "median_ig_views": 140
    },
    {
-    "group": "the rich",
-    "clips": 11,
-    "dms": 0,
-    "dms_per_clip": 0.0,
-    "clips_with_dms": 0,
-    "dms_per_1k_views": 0.0,
-    "median_ig_views": 136
-   },
-   {
     "group": "other",
     "clips": 62,
     "dms": 0,
@@ -142,6 +133,15 @@
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
     "median_ig_views": 134
+   },
+   {
+    "group": "the rich",
+    "clips": 12,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 130
    },
    {
     "group": "do you know",
@@ -219,12 +219,12 @@
    },
    {
     "group": "45-59 s",
-    "clips": 30,
+    "clips": 31,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 82
+    "median_ig_views": 40
    }
   ],
   "skip_b": [
@@ -257,7 +257,7 @@
    },
    {
     "group": "unknown",
-    "clips": 2,
+    "clips": 3,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
