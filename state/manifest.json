@@ -13047,7 +13047,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "scheduled_at": "2026-12-29T17:56",
    "cta_keyword": "TRAINING",
@@ -13061,8 +13061,8 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"You can't eliminate a habit. You have to replace it with something else. So anytime you have a failure habit, you have to replace it simultaneously with a success habit. So as you're not activating this neuro pathway, you are establishing a new neuro pathway. My good friend Ed Foreman, one of the greatest trainers and motivational speakers of all time. But interestingly enough, he was worth hundreds of millions of dollars before he ever gave a motivational speech.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
    "posted_at": "2026-12-29T18:07",
-   "tiktok_retry": true,
-   "tiktok_held": true
+   "tiktok_buffer_at": "2026-12-29T23:30",
+   "tiktok_done": true
   },
   {
    "file": "KT_YOU/02_SUCCESSFUL-PEOPLE-HAVE-THE-HABIT-OF-CONSISTENT_97s.mp4",
