@@ -1,7 +1,7 @@
 {
- "made_at": "2026-12-29T15:40Z",
+ "made_at": "2026-12-29T18:41Z",
  "days": 30,
- "clips": 97,
+ "clips": 98,
  "dms": 0,
  "dms_per_clip": 0.0,
  "clips_with_dms": 0,
@@ -26,7 +26,7 @@
   "topic": [
    {
     "group": "goals, asking, wishes",
-    "clips": 28,
+    "clips": 29,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -67,7 +67,7 @@
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 123
+    "median_ig_views": 125
    },
    {
     "group": "famous person story",
@@ -76,7 +76,7 @@
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 85
+    "median_ig_views": 86
    },
    {
     "group": "words and thoughts",
@@ -127,12 +127,12 @@
    },
    {
     "group": "the rich",
-    "clips": 10,
+    "clips": 11,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 137
+    "median_ig_views": 136
    },
    {
     "group": "other",
@@ -162,8 +162,8 @@
     "median_ig_views": 32
    },
    {
-    "group": "all wealthy",
-    "clips": 1,
+    "group": "stop",
+    "clips": 2,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -171,13 +171,13 @@
     "median_ig_views": 20
    },
    {
-    "group": "stop",
-    "clips": 2,
+    "group": "all wealthy",
+    "clips": 1,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 19
+    "median_ig_views": 20
    },
    {
     "group": "this is why",
@@ -201,7 +201,7 @@
    },
    {
     "group": "60-89 s",
-    "clips": 36,
+    "clips": 37,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -224,7 +224,7 @@
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 81
+    "median_ig_views": 82
    }
   ],
   "skip_b": [
@@ -248,16 +248,16 @@
    },
    {
     "group": "skip over 60%",
-    "clips": 26,
+    "clips": 28,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 76
+    "median_ig_views": 30
    },
    {
     "group": "unknown",
-    "clips": 3,
+    "clips": 2,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -267,9 +267,9 @@
   ]
  },
  "platform_views": {
-  "instagram": 13185,
+  "instagram": 13247,
   "youtube": 75,
-  "facebook": 83760,
+  "facebook": 92741,
   "tiktok": 0
  },
  "last_7_days": {
@@ -278,6 +278,14 @@
  },
  "winners": [],
  "losers": [
+  {
+   "file": "KT_WEALTH24/01_CLIP_65s.mp4",
+   "hook": "The rich used their mind to create their wealth",
+   "ig_views": 6,
+   "skip": 66.7,
+   "len": 65,
+   "topic": "goals, asking, wishes"
+  },
   {
    "file": "KT_MEMORY/01_WALL-STREET-GUY-REMEMBERED-1500-STOCKS_65s.mp4",
    "hook": "This is why you should remember all 1500 stocks",
@@ -297,8 +305,8 @@
   {
    "file": "KT_MINDSET8/02_WORKING-18-HOURS-A-DAY-FOR-SUCCESS_66s.mp4",
    "hook": "The rich never work two hours a week",
-   "ig_views": 10,
-   "skip": 37.5,
+   "ig_views": 11,
+   "skip": 33.3,
    "len": 66,
    "topic": "goals, asking, wishes"
   },
@@ -316,14 +324,6 @@
    "ig_views": 14,
    "skip": 63.6,
    "len": 47,
-   "topic": "other"
-  },
-  {
-   "file": "KT_PERSUASION/01_TWO-QUESTIONS-GOT-HIM-HIRED_103s.mp4",
-   "hook": "\"I HAVE NO EXPERIENCE\" YOU NEED 2 QUESTIONS.",
-   "ig_views": 15,
-   "skip": 66.7,
-   "len": 103,
    "topic": "other"
   }
  ]
