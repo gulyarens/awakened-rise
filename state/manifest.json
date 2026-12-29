@@ -12930,7 +12930,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "scheduled_at": "2026-12-29T08:26",
    "cta_keyword": "SUCCESS",
@@ -12944,8 +12944,8 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau shares a testimonial from a woman who completed his relationship processes. She says she could see deep pains leaving her field during the work.\n\nKevin Trudeau explains that these results happen because the processes transmute deep density in your energetic field. When you change your energy, your physical reality must shift to match it.\n\nWhat would change in your life if you cleared your energetic blocks?\n\n#kevintrudeau #manifestation #relationshipgoals #wealthmindset #successhabits #wish",
    "posted_at": "2026-12-29T08:28",
-   "tiktok_retry": true,
-   "tiktok_held": true
+   "tiktok_buffer_at": "2026-12-29T16:08",
+   "tiktok_done": true
   },
   {
    "file": "KT_MONEY4/01_THE-RICH-LIVE-BELOW-THEIR-MEANS_49s.mp4",
@@ -12964,12 +12964,27 @@
    "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says back in the day, the buzzword was setting goals, but today people talk about manifesting desires. Titans of industry like Andrew Carnegie, J.P. Morgan, and Henry Ford all used their minds to virtually create their wealth. He emphasizes that this is not new, but a system that has been used for generations.\n\nAre you using your mind to create the life you want?\n\n#kevintrudeau #mindset #manifestation #success #wealthmindset #lawofattraction",
    "hook": "The rich used their mind to create their wealth",
    "bytes": 18041861,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+   },
    "scheduled_at": "2026-12-29T11:02",
    "cta_keyword": "MONEY",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/2349137705928657/",
+    "instagram": "https://www.instagram.com/reel/DhieQa1AYzU/",
+    "youtube": "https://youtube.com/shorts/2G14j6b37xY"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says back in the day, the buzzword was setting goals, but today people talk about manifesting desires. Titans of industry like Andrew Carnegie, J.P. Morgan, and Henry Ford all used their minds to virtually create their wealth. He emphasizes that this is not new, but a system that has been used for generations.\n\nAre you using your mind to create the life you want?\n\n#kevintrudeau #mindset #manifestation #success #wealthmindset #lawofattraction",
+   "posted_at": "2026-12-29T11:10",
+   "tiktok_retry": true,
+   "tiktok_held": true
   },
   {
    "file": "KT_KEVIN/01_YOU-SET-YOUR-GOAL_70s.mp4",
