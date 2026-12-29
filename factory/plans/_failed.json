@@ -4002,6 +4002,147 @@
     "You think that when they",
     "started making money"
    ]
+  },
+  "ep_v67ions_p3/YOU-HAVE-A-MIND": {
+   "plan": "ep_v67ions_p3",
+   "source": "v67ions.mp4",
+   "brand": "KT_WHY7",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_YOU-HAVE-A-MIND_50s.mp4` - stray full stop: \"head. listening\""
+   ],
+   "slug": "YOU-HAVE-A-MIND",
+   "in": 921.44,
+   "out": 978.24,
+   "start_words": "you have a mind.",
+   "end_words": "the self and the mind.",
+   "hook": [
+    "you have a mind"
+   ]
+  },
+  "ep_v6r8c9a_p2/IF-YOU-ARE-HOARDING-STUFF-IF-YOURE": {
+   "plan": "ep_v6r8c9a_p2",
+   "source": "v6r8c9a.mp4",
+   "brand": "KT_WHY8",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_IF-YOU-ARE-HOARDING-STUFF-IF-YOURE_73s.mp4` - stray full stop: \"will. the\""
+   ],
+   "slug": "IF-YOU-ARE-HOARDING-STUFF-IF-YOURE",
+   "in": 2670.4,
+   "out": 2747.6,
+   "start_words": "If you are hoarding stuff",
+   "end_words": "Therefore, it won't.",
+   "hook": [
+    "If you are hoarding",
+    "stuff if you're"
+   ]
+  },
+  "ep_v6wv03u_p3/YOU-CAN-HAVE-LOTS-OF-MONEY": {
+   "plan": "ep_v6wv03u_p3",
+   "source": "v6wv03u.mp4",
+   "brand": "KT_MANIFEST2",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_YOU-CAN-HAVE-LOTS-OF-MONEY_90s.mp4` - opens mid-sentence on \"means you can\""
+   ],
+   "slug": "YOU-CAN-HAVE-LOTS-OF-MONEY",
+   "in": 659.68,
+   "out": 753.28,
+   "start_words": "You can have lots of",
+   "end_words": "spirituality, enlightenment, self-realization, and love.",
+   "hook": [
+    "You can have",
+    "lots of money"
+   ]
+  },
+  "ep_v700gbc_p3/DONT-WANT-TO-SELL": {
+   "plan": "ep_v700gbc_p3",
+   "source": "v700gbc.mp4",
+   "brand": "KT_WHY9",
+   "tries": 1,
+   "why": [
+    "FAIL 02_DONT-WANT-TO-SELL_69s.mp4: ends off the planned words: plan ends 'It's never going to sell.', clip ends 'they do make a better mousetrap'"
+   ],
+   "slug": "DONT-WANT-TO-SELL",
+   "in": 2036.0,
+   "out": 2111.0,
+   "start_words": "I don't want to sell",
+   "end_words": "It's never going to sell.",
+   "hook": [
+    "don't want to sell"
+   ]
+  },
+  "ep_v700gbc_p3/YOU-KNOW-IF-YOU-LOOK-AT-20": {
+   "plan": "ep_v700gbc_p3",
+   "source": "v700gbc.mp4",
+   "brand": "KT_WHY9",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOU-KNOW-IF-YOU-LOOK-AT-20_87s.mp4: ends off the planned words: plan ends 'lot of time as well.', clip ends 'and lose a lot of tim'"
+   ],
+   "slug": "YOU-KNOW-IF-YOU-LOOK-AT-20",
+   "in": 31.0,
+   "out": 123.0,
+   "start_words": "You know, if you look",
+   "end_words": "lot of time as well.",
+   "hook": [
+    "You know",
+    "if you look at 20 30"
+   ]
+  },
+  "ep_v718fju/IF-YOU-LOOK-AT-MONEY-AS-A": {
+   "plan": "ep_v718fju",
+   "source": "v718fju.mp4",
+   "brand": "KT_HOW14",
+   "tries": 1,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "IF-YOU-LOOK-AT-MONEY-AS-A",
+   "in": 6491.26,
+   "out": 6589.98,
+   "start_words": "If you look at money",
+   "end_words": "Doesn't say some.",
+   "hook": [
+    "If you look at money",
+    "as a renewable resource"
+   ]
+  },
+  "ep_v79sijs_p4/YOU-CAN-ALSO-HAVE-A-KEY-LOCK": {
+   "plan": "ep_v79sijs_p4",
+   "source": "v79sijs.mp4",
+   "brand": "KT_CREDIT",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `02_YOU-CAN-ALSO-HAVE-A-KEY-LOCK_99s.mp4` - stray full stop: \"swallow. pay\"; stray full stop: \"that. a\""
+   ],
+   "slug": "YOU-CAN-ALSO-HAVE-A-KEY-LOCK",
+   "in": 1474.64,
+   "out": 1572.32,
+   "start_words": "You can also have a",
+   "end_words": "spending money you don't have.",
+   "hook": [
+    "You can also",
+    "have a key lock"
+   ]
+  },
+  "ep_v79sijs_p4/YOU-SEE-THE-BANKS": {
+   "plan": "ep_v79sijs_p4",
+   "source": "v79sijs.mp4",
+   "brand": "KT_CREDIT",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_YOU-SEE-THE-BANKS_99s.mp4` - ends mid-thought on \"2500\"; phrase scrambled around \"secret Oh a secret.\"; sentence starts with no stop: \"card So\""
+   ],
+   "slug": "YOU-SEE-THE-BANKS",
+   "in": 1078.16,
+   "out": 1177.44,
+   "start_words": "You see, the banks don't",
+   "end_words": "credit and you've used 2,500.",
+   "hook": [
+    "You see the banks"
+   ]
   }
  },
  "attempts": {
@@ -4045,6 +4186,7 @@
   "ep_v7bf6rm_p2": 2,
   "ep_v76l9y0_p4": 2,
   "ep_v7e1nwe_p2": 2,
-  "ep_v718fju": 1
+  "ep_v718fju": 2,
+  "ep_v6h8ik7_p5": 1
  }
 }
