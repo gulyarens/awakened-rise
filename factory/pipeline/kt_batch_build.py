@@ -218,6 +218,17 @@ def main():
                 for side in glob.glob(os.path.splitext(mp4)[0] + "*"):
                     shutil.move(side, os.path.join(FAILED, os.path.basename(side)))
                 continue
+            # WHO IS TALKING (27 Dec 2026, Yaren): the voice decides; a check that cannot run fails the clip
+            import kt_kevin
+            try:
+                kok, kwhy = kt_kevin.check(mp4)
+            except Exception as e:
+                kok, kwhy = False, f"the voice check could not run ({type(e).__name__}: {e})"
+            if not kok:
+                log(f"  FAIL {f}: {kwhy}")
+                for side in glob.glob(os.path.splitext(mp4)[0] + "*"):
+                    shutil.move(side, os.path.join(FAILED, os.path.basename(side)))
+                continue
             kv = None if p["brand"].startswith("AR_") else kevin_share(mp4)
             if kv and kv[1] >= 3 and kv[0] < KEVIN_SHARE:
                 log(f"  FAIL {f}: not Kevin - his face in only {round(kv[0] * kv[1])} of {kv[1]} frames with a face")
@@ -342,7 +353,7 @@ _REC = []
 
 
 def kevin_share(mp4, n=8):
-    """(share of sampled frames whose main face is Kevin, frames with a face) or None."""
+    """(share of sampled frames with Kevin's face in them, frames with a face) or None."""
     try:
         import cv2
         import numpy as np
@@ -376,10 +387,14 @@ def kevin_share(mp4, n=8):
         _, found = det.detect(img)
         if found is None or not len(found):
             continue
-        f = max(found, key=lambda r: r[2] * r[3])
-        v = rec.feature(rec.alignCrop(img, f)).flatten()
+        # 27 Dec 2026: any of the faces, not only the biggest - in a split screen Kevin talks beside a larger guest.
+        # Who is talking is settled by his voice (kt_kevin).
+        best = 0.0
+        for f in sorted(found, key=lambda r: -r[2] * r[3])[:4]:
+            v = rec.feature(rec.alignCrop(img, f)).flatten()
+            best = max(best, float(v @ cen / (np.linalg.norm(v) + 1e-9)))
         faces += 1
-        hits += float(v @ cen / (np.linalg.norm(v) + 1e-9)) >= KEVIN_MIN
+        hits += best >= KEVIN_MIN
     return (hits / faces, faces) if faces else None
 
 

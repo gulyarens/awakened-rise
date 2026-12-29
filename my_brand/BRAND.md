@@ -50,6 +50,8 @@ Never shaming ("it's not your fault nobody taught you this"), never hype. Calm h
 - Never open with Why / How / What. Never a concept the viewer has to decode
   (`TALK ABOUT THEM, YOU REVEAL YOURSELF.`): turn the idea into the viewer's moment.
 - No famous name on screen unless that person is in the clip.
+- **Kevin is the one talking (Yaren, 27 Dec 2026).** Never a clip where a guest or interviewer does the talking, and
+  never "Kevin Trudeau says" over somebody else's words. `factory/pipeline/kt_kevin.py` listens to every finished clip.
 - Claims are Kevin's, not facts: `KEVIN BLAMES YOUR FREQUENCY.` Never state it as science.
 - **Hook test:** write 5 per clip, keep the one that passes all 4: RECOGNISE ("that's me"),
   NEED (only this clip answers it), FEEL (being seen, relief, unease, hope), TRUE (Kevin says it).

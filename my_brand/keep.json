@@ -16,7 +16,11 @@
   "factory/pipeline/kt_sync_check.py",
   "engine/poster.py",
   "measure.py",
-  ".github/workflows/gh_planner.yml"
+  ".github/workflows/gh_planner.yml",
+  "factory/pipeline/kt_batch_build.py",
+  "factory/pipeline/kt_kevin.py",
+  "factory/assets/kevin_face_refs.npy",
+  "factory/assets/kevin_voice_ref.npy"
  ],
  "auto_update": true
 }

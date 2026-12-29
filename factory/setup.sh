@@ -27,6 +27,15 @@ ln -sf /usr/bin/ffmpeg  "$K/bin/ffmpeg"
 ln -sf /usr/bin/ffprobe "$K/bin/ffprobe"
 ln -sf "$(command -v gh)" "$K/bin/gh"
 cp factory/assets/mont_black.ttf factory/assets/yunet.onnx "$K/bin/"
+# IT MUST BE KEVIN (27 Dec 2026): his face and his voice. No fallback: without these files the check was skipped in
+# silence and a guest's own story was posted as "Kevin Trudeau says". A missing or wrong file stops the run here.
+cp factory/assets/kevin_face_refs.npy factory/assets/kevin_voice_ref.npy "$K/bin/"
+for m in "sface.onnx 0ba9fbfa01b5270c96627c4ef784da859931e02f04419c829e83484087c34e79" "kevin_spk.onnx 00eddc01af58afef93d870df1138e41711619b4b7c1c505b48106ee003daa833"; do
+  set -- $m
+  curl -sfL --retry 5 --retry-delay 5 --max-time 120 -o "$K/bin/$1" "https://github.com/${GITHUB_REPOSITORY:-gulyarens/awakened-rise}/releases/download/models/$1"
+  echo "$2  $K/bin/$1" | sha256sum -c --quiet || { echo "KEVIN CHECK: $1 did not arrive whole"; exit 1; }
+done
+pip install -q sherpa-onnx
 cp factory/assets/cinema_*.ttf "$K/bin/" 2>/dev/null || true   # the cinema look (kt_render, 1 Nov 2026)
 cp factory/assets/proven_*.ttf "$K/bin/"                      # Kamay's box headline (look archive + head box, 7 Dec 2026) - no fallback: a missing font must fail here
 # Liberation Sans is metrically identical to Arial and free to ship; Apple's
