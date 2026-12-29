@@ -643,9 +643,9 @@ def caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
     if tags:
         out += [""] + tags
     cap = "\n".join(out).strip()
-    # 28 Dec 2026, Yaren: no "#ad - I earn a commission" line under her posts. It stays only where the post itself
-    # carries the affiliate link (YouTube); Instagram, Facebook and TikTok captions hold no link.
-    return with_disclosure(cap) if "http" in cap else cap
+    # 28 Dec 2026, Yaren: no "#ad - I earn a commission" line on any post, YouTube included. Her decision, after being
+    # told US ad rules ask for one beside an affiliate link. To bring it back: return with_disclosure(cap).
+    return cap
 
 
 # A LITTLE CAREFUL WITH WORDS THE PLATFORMS' FILTERS FLAG (Cali, 14 Oct 2026: "be a
