@@ -7,6 +7,8 @@ K = os.path.expanduser("~/Kamay")
 sys.path.insert(0, K)
 sys.path.append(HERE)
 from transcribe import fetch_source  # noqa: E402
+sys.path = [x for x in sys.path if os.path.abspath(x or ".") != HERE]   # factory/queue.py hides Python's own queue, and
+sys.modules.pop("queue", None)                                           # torch (the word aligner) then refuses to load
 import kt_words, vsc_v2_time, kt_align  # noqa: E402
 vid, a, b = sys.argv[1], float(sys.argv[2]), float(sys.argv[3])
 src = fetch_source(vid)
