@@ -1,6 +1,6 @@
-# Money score (awakened-rise) - 2026-12-30T12:42Z
+# Money score (awakened-rise) - 2026-12-30T15:41Z
 
-Last 30 days: 101 clips, 0 link DMs (0.0 a clip), 0 clips brought any DM. Views by platform: instagram 13,606, youtube 78, facebook 97,444, tiktok 0. Keywords: 
+Last 30 days: 102 clips, 0 link DMs (0.0 a clip), 0 clips brought any DM. Views by platform: instagram 13,606, youtube 78, facebook 97,444, tiktok 0. Keywords: 
 
 ## Winners (link DMs first)
 - none yet
@@ -16,7 +16,7 @@ Last 30 days: 101 clips, 0 link DMs (0.0 a clip), 0 clips brought any DM. Views 
 ## Topic
 | group | clips | DMs | DMs a clip | DMs per 1,000 IG views | median IG views |
 |---|---|---|---|---|---|
-| goals, asking, wishes | 29 | 0 | 0.0 | 0.0 | 139 |
+| goals, asking, wishes | 30 | 0 | 0.0 | 0.0 | 139 |
 | rich people habits | 5 | 0 | 0.0 | 0.0 | 138 |
 | money system (banks, credit, taxes) | 7 | 0 | 0.0 | 0.0 | 134 |
 | secrets | 7 | 0 | 0.0 | 0.0 | 129 |
@@ -32,7 +32,7 @@ Last 30 days: 101 clips, 0 link DMs (0.0 a clip), 0 clips brought any DM. Views 
 | rich people | 3 | 0 | 0.0 | 0.0 | 140 |
 | the only | 3 | 0 | 0.0 | 0.0 | 140 |
 | the rich | 12 | 0 | 0.0 | 0.0 | 137 |
-| other | 64 | 0 | 0.0 | 0.0 | 132 |
+| other | 65 | 0 | 0.0 | 0.0 | 130 |
 | do you know | 6 | 0 | 0.0 | 0.0 | 90 |
 | never | 5 | 0 | 0.0 | 0.0 | 32 |
 | stop | 2 | 0 | 0.0 | 0.0 | 20 |
@@ -43,7 +43,7 @@ Last 30 days: 101 clips, 0 link DMs (0.0 a clip), 0 clips brought any DM. Views 
 | group | clips | DMs | DMs a clip | DMs per 1,000 IG views | median IG views |
 |---|---|---|---|---|---|
 | under 45 s | 7 | 0 | 0.0 | 0.0 | 147 |
-| 60-89 s | 37 | 0 | 0.0 | 0.0 | 138 |
+| 60-89 s | 38 | 0 | 0.0 | 0.0 | 136 |
 | 45-59 s | 31 | 0 | 0.0 | 0.0 | 127 |
 | 90 s and up | 26 | 0 | 0.0 | 0.0 | 95 |
 
@@ -53,7 +53,7 @@ Last 30 days: 101 clips, 0 link DMs (0.0 a clip), 0 clips brought any DM. Views 
 | skip 40-60% | 63 | 0 | 0.0 | 0.0 | 138 |
 | skip over 60% | 29 | 0 | 0.0 | 0.0 | 89 |
 | skip under 40% | 7 | 0 | 0.0 | 0.0 | 40 |
-| unknown | 2 | 0 | 0.0 | 0.0 | 0 |
+| unknown | 3 | 0 | 0.0 | 0.0 | 0 |
 
 DO MORE: topics -; openers -; length -.
 DO LESS: topics ['goals, asking, wishes', 'rich people habits', 'money system (banks, credit, taxes)', 'secrets', 'famous person story', 'words and thoughts']; openers ['the rich', 'do you know', 'never'].

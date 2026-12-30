@@ -1,7 +1,7 @@
 {
- "made_at": "2026-12-30T12:42Z",
+ "made_at": "2026-12-30T15:41Z",
  "days": 30,
- "clips": 101,
+ "clips": 102,
  "dms": 0,
  "dms_per_clip": 0.0,
  "clips_with_dms": 0,
@@ -26,7 +26,7 @@
   "topic": [
    {
     "group": "goals, asking, wishes",
-    "clips": 29,
+    "clips": 30,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -136,12 +136,12 @@
    },
    {
     "group": "other",
-    "clips": 64,
+    "clips": 65,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 132
+    "median_ig_views": 130
    },
    {
     "group": "do you know",
@@ -201,12 +201,12 @@
    },
    {
     "group": "60-89 s",
-    "clips": 37,
+    "clips": 38,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 138
+    "median_ig_views": 136
    },
    {
     "group": "45-59 s",
@@ -257,7 +257,7 @@
    },
    {
     "group": "unknown",
-    "clips": 2,
+    "clips": 3,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
