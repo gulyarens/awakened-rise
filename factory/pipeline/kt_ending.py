@@ -1,0 +1,98 @@
+#!/usr/bin/env python3
+"""HAS HE FINISHED? Every clip, both looks. (Yaren, 30 Dec 2026)
+
+A style sample ended "That's what happens to you." - and the sentence is "That's what happens to you, whatever external
+situations or conditions happen, it affects you." The transcript had put a full stop in the middle of it. The live gate
+had the same hole: an ending the planner NAMED was kept even when kt_payoff said the next line completes it, and of 200
+planned endings about 8 stopped inside a sentence ("the secrets of how to use" / "the mind, the formula").
+
+So a full stop is no longer believed on its own. An ending stands only when
+  1. a listener hears the sentence close there,
+  2. the words after it do not carry the same sentence on ("whatever...", "because...", "which..."), and
+  3. he really stops: a pause you can hear before the next word.
+If not, the clip runs on to the first ending that passes; if there is none, it is not made."""
+import re
+
+# Opening words that hang on the sentence BEFORE them. "So", "and", "but", "that's why" are left out on purpose: Kevin
+# starts new sentences with them, and 20 of the 29 endings a wider list flagged were good ones.
+CARRIES_ON = re.compile(r"^\W*(whatever|whoever|wherever|whichever|because|cause|which|unless|until|whether|meaning|no matter|"
+                        r"even (if|though)|so that|as long as|as if|as though|especially|including|such as|or else|rather than|"
+                        r"instead of|except|than)\b", re.I)
+STOP = re.compile(r"[.!?][\"'\u201d\u2019)]*$")
+PAUSE = 0.30            # the breath after a finished sentence; between two words of one sentence it is 0.05-0.25 s
+LONG = 0.80             # after this much silence the thought is over even if the next one opens on a word above
+
+
+def unfinished(last, nxt, pause):
+    """'' when he has finished, else the reason. last = the closing words, nxt = the words after them, pause in seconds."""
+    if not nxt.strip():
+        return ""
+    if pause >= LONG and STOP.search(last.strip()):
+        return ""
+    m = CARRIES_ON.match(nxt)
+    if m:
+        return f"the sentence goes on: '{' '.join(nxt.split()[:5])}'"
+    if not STOP.search(last.strip()) and pause < LONG:
+        return "no sentence end there"
+    if pause < PAUSE:
+        return f"he does not stop there ({pause:.2f} s before the next word)"
+    return ""
+
+
+def quiet_after(level, step, start, nxt, floor=22.0):
+    """Longest quiet stretch from inside the last word to just past the next one's start. level = loudness in dB."""
+    import numpy as np
+    loud = np.percentile(level, 90); run = best = 0
+    for v in level[max(0, int((start + .08) / step)):int((nxt + .15) / step)]:
+        run = run + 1 if v < loud - floor else 0
+        best = max(best, run)
+    return best * step
+
+
+def levels(x, sr, step=.02):
+    import numpy as np
+    n = int(sr * step)
+    return 20 * np.log10(np.array([np.sqrt((x[i:i + n] ** 2).mean()) for i in range(0, len(x) - n, n)]) + 1e-6)
+
+
+def judge(words, k, level, step=.02, off=0.0):
+    """Reason that word k cannot be the last one ('' = it can). words = [(start, end, text)]; level starts at `off`."""
+    if k + 1 >= len(words):
+        return "nothing heard after it, so nobody can tell - listen further"
+    p = quiet_after(level, step, words[k][0] - off, words[k + 1][0] - off)
+    return unfinished(" ".join(w[2] for w in words[max(0, k - 5):k + 1]), " ".join(w[2] for w in words[k + 1:k + 9]), p)
+
+
+def settle(src, t_out, end_words, reach=20.0):
+    """For the live factory. (t_out, end_words, note): the ending as planned if he has finished there, else the first
+    finished one within `reach` seconds; (None, None, why) when there is none. Unreadable audio changes nothing."""
+    import os
+    import subprocess
+    import numpy as np
+    import kt_payoff
+    t0 = max(0.0, t_out - 12.0)
+    ws = [w for w in kt_payoff.heard_words(src, t0, t_out + reach + 6.0) if re.search(r"\w", w[2])]
+    want = [kt_payoff.word_key(w) for w in (end_words or "").split() if kt_payoff.word_key(w)][-2:]
+    keys = [kt_payoff.word_key(w[2]) for w in ws]
+    at = [i + len(want) - 1 for i in range(len(ws) - len(want) + 1) if want and keys[i:i + len(want)] == want and abs(ws[i + len(want) - 1][1] - t_out) < 3.0]
+    if not at:
+        at = [i for i, w in enumerate(ws) if w[0] < t_out - .1][-1:]
+    if not at:
+        return t_out, end_words, ""
+    k = min(at, key=lambda i: abs(ws[i][1] - t_out))
+    ff = os.path.expanduser("~/Kamay/bin/ffmpeg")
+    b = subprocess.run([ff if os.path.exists(ff) else "ffmpeg", "-loglevel", "error", "-ss", f"{t0:.2f}", "-t", f"{t_out + reach + 6 - t0:.2f}", "-i", src,
+                        "-vn", "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True).stdout
+    x = np.frombuffer(b[:len(b) // 4 * 4], "<f4")
+    if len(x) < 16000:
+        return t_out, end_words, ""
+    lv = levels(x, 16000); why = judge(ws, k, lv, off=t0)
+    if not why:
+        return t_out, end_words, ""
+    for j in range(k + 1, len(ws) - 1):
+        if ws[j][1] > t_out + reach:
+            break
+        if STOP.search(ws[j][2]) and not judge(ws, j, lv, off=t0):
+            named = " ".join(w[2] for w in ws[max(0, j - 3):j + 1])
+            return kt_payoff._clear_fade(round(ws[j][1] + .15, 2), ws[j][1], ws[j + 1][0]), named, f"{why} - runs on to '{named}'"
+    return None, None, why

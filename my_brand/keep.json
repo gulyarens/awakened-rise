@@ -32,7 +32,12 @@
   "factory/assets/sync_heavy.ttf",
   "factory/assets/sync_serif.ttf",
   "factory/assets/sync_script.ttf",
-  "factory/assets/sync_fonts_OFL.txt"
+  "factory/assets/sync_fonts_OFL.txt",
+  "factory/pipeline/kt_ending.py",
+  "factory/PLANNING.md",
+  "factory/gh_planner_rules.md",
+  "factory/ending_report.py",
+  ".github/workflows/ending_check.yml"
  ],
  "auto_update": true
 }

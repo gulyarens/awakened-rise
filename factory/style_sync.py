@@ -174,7 +174,11 @@ def sound(path, ss, secs):
 def ending(spec):
     """Where his last word has really died away, and where the quiet after it ends (seconds of the source). A word's
     listed end comes early: cutting there chopped the word itself."""
-    w = [w for w in json.load(open(spec["words"]))["words"] if spec["t_in"] - .02 <= w[0] < spec["t_out"]][-1]
+    import sys as _s; _s.path.append(os.path.join(HERE, "pipeline")); import kt_ending
+    ws = json.load(open(spec["words"]))["words"]; k = max(i for i, w in enumerate(ws) if w[0] < spec["t_out"]); w = ws[k]
+    t0 = max(0, w[0] - 12); why = kt_ending.judge(ws, k, kt_ending.levels(sound(spec["video"], t0, 20).mean(1), 48000), off=t0)
+    if why:
+        raise SystemExit(f"NOT FINISHED at '{w[2]}': {why}")
     x = sound(spec["video"], w[1], 2.5).mean(1); s = 960                      # 20 ms steps
     lv = [20 * np.log10(np.sqrt((x[i:i + s] ** 2).mean()) + 1e-6) for i in range(0, len(x) - s, s)]
     q = next((i for i in range(len(lv) - 5) if max(lv[i:i + 5]) < -45), None)
