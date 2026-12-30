@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-30T09:43Z",
+ "made_at": "2026-12-30T12:42Z",
  "days": 30,
  "clips": 101,
  "dms": 0,
@@ -52,6 +52,15 @@
     "median_ig_views": 134
    },
    {
+    "group": "secrets",
+    "clips": 7,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 129
+   },
+   {
     "group": "other",
     "clips": 33,
     "dms": 0,
@@ -59,15 +68,6 @@
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
     "median_ig_views": 128
-   },
-   {
-    "group": "secrets",
-    "clips": 7,
-    "dms": 0,
-    "dms_per_clip": 0.0,
-    "clips_with_dms": 0,
-    "dms_per_1k_views": 0.0,
-    "median_ig_views": 127
    },
    {
     "group": "famous person story",
@@ -215,7 +215,7 @@
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 126
+    "median_ig_views": 127
    },
    {
     "group": "90 s and up",
@@ -224,7 +224,7 @@
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 74
+    "median_ig_views": 95
    }
   ],
   "skip_b": [
@@ -244,7 +244,7 @@
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 79
+    "median_ig_views": 89
    },
    {
     "group": "skip under 40%",
@@ -267,31 +267,31 @@
   ]
  },
  "platform_views": {
-  "instagram": 13544,
+  "instagram": 13606,
   "youtube": 78,
-  "facebook": 96943,
+  "facebook": 97444,
   "tiktok": 0
  },
  "last_7_days": {
-  "clips": 34,
+  "clips": 33,
   "dms": 0
  },
  "winners": [],
  "losers": [
-  {
-   "file": "KT_YOU/02_SUCCESSFUL-PEOPLE-HAVE-THE-HABIT-OF-CONSISTENT_97s.mp4",
-   "hook": "Successful people have the habit of consistent",
-   "ig_views": 5,
-   "skip": 25,
-   "len": 97,
-   "topic": "other"
-  },
   {
    "file": "KT_MEMORY/01_WALL-STREET-GUY-REMEMBERED-1500-STOCKS_65s.mp4",
    "hook": "This is why you should remember all 1500 stocks",
    "ig_views": 7,
    "skip": 57.1,
    "len": 65,
+   "topic": "other"
+  },
+  {
+   "file": "KT_YOU/02_SUCCESSFUL-PEOPLE-HAVE-THE-HABIT-OF-CONSISTENT_97s.mp4",
+   "hook": "Successful people have the habit of consistent",
+   "ig_views": 7,
+   "skip": 33.3,
+   "len": 97,
    "topic": "other"
   },
   {
