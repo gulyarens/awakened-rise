@@ -16,7 +16,7 @@ step = lambda s: print(f"{time.time() - T0:.0f}s {s}", flush=True)
 src = fetch_source(vid); step("episode here")
 os.makedirs("/tmp/cut", exist_ok=True)
 enc = subprocess.Popen([os.path.join(K, "bin/ffmpeg"), "-nostdin", "-y", "-loglevel", "error", "-ss", str(a), "-t", str(b - a), "-i", src,
-                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "256k",
+                        "-vf", "scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080", "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "256k",
                         f"/tmp/cut/{vid}_{int(a)}.mp4"])
 words = kt_words.words_for(src, a, b, f"STYLE/{vid}_{int(a)}"); step("words heard")
 words = kt_align.align(src, a, b, vsc_v2_time.anchor_words(src, a, b, words)); step("words timed")

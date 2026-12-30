@@ -9,7 +9,7 @@ spec: {"video","words","t_in","t_out","headline":[..],"broll":dir,"phrases":[..]
 "[shot] b:You're b:in b:a / s:boat,"   '/' = new line, style:word =  q small  b bold  s script  S tall serif  H heavy
 colour or strike after the style: Hg gold, Hr red, s- struck through.  [shot] = K1 Kevin, words on the left | K2 words on
 the right | KC closer | <pexels id>@<second>.  A shot starts on the word that follows it. The words must be exactly what
-he says, in order ('<left> ' or '<right> ' first = words on that side, clear of a face in the shot): a mismatch stops the render, so nothing can be put in his mouth.
+he says, in order ('<left> ' or '<right> ' first = words on that side, clear of a face in the shot; '<top> ' or '<low> ' = high or low): a mismatch stops the render, so nothing can be put in his mouth.
 Footage: Pexels only (free for commercial use, no credit needed, pexels.com/license); each shot is logged beside the clip."""
 import json, os, re, subprocess, sys
 sys.path = [x for x in sys.path if os.path.abspath(x or ".") != os.path.dirname(os.path.abspath(__file__))]   # factory/queue.py hides Python's own queue
@@ -96,7 +96,7 @@ def layout(p):
         if wide <= maxw and tall <= PH - 110:
             break
         k *= 0.95
-    y = {"KC": PH - 60 - tall}.get(p["shot"], PH * (0.56 if kev else 0.5) - tall / 2)
+    y = {"KC": PH - 60 - tall}.get(p["shot"], PH * {"<top>": 0.25, "<low>": 0.74}.get(p["side"], 0.56 if kev else 0.5) - tall / 2)
     out = []
     for (items, w, asc, desc, _s), g in zip(rows, gapy):
         y += g + asc
