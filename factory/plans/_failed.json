@@ -4425,6 +4425,78 @@
     "you happen to want",
     "to grow your wealth"
    ]
+  },
+  "ep_v6t23wt_p8/YOU-ARE-PROBABLY-JUST-SPENDING-TOO-MUCH": {
+   "plan": "ep_v6t23wt_p8",
+   "source": "v6t23wt.mp4",
+   "brand": "KT_THE27",
+   "tries": 1,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "YOU-ARE-PROBABLY-JUST-SPENDING-TOO-MUCH",
+   "in": 1422.48,
+   "out": 1525.88,
+   "start_words": "you are probably just spending",
+   "end_words": "places you wouldn't live in.",
+   "hook": [
+    "you are probably just",
+    "spending too much money"
+   ]
+  },
+  "ep_v6t23wt_p8/YOU-CANT-DO-SOMETHING-YOU-LOVE": {
+   "plan": "ep_v6t23wt_p8",
+   "source": "v6t23wt.mp4",
+   "brand": "KT_THE27",
+   "tries": 1,
+   "why": [
+    "render refused:   FIX  KT_THE27/YOU-CANT-DO-SOMETHING-YOU-LOVE     out   1735.7  advert   1730.6  +5.1s into it"
+   ],
+   "slug": "YOU-CANT-DO-SOMETHING-YOU-LOVE",
+   "in": 1642.08,
+   "out": 1736.1,
+   "start_words": "You can't do something you",
+   "end_words": "that audio program and book.",
+   "hook": [
+    "You can't do",
+    "something you love"
+   ]
+  },
+  "ep_v6y4es4_p3/IF-YOU-WANT-TO-BECOME-A-BILLIONAIRE": {
+   "plan": "ep_v6y4es4_p3",
+   "source": "v6y4es4.mp4",
+   "brand": "KT_KEVIN10",
+   "tries": 1,
+   "why": [
+    "FAIL 01_IF-YOU-WANT-TO-BECOME-A-BILLIONAIRE_100s.mp4: not Kevin - his voice in only 75% of the clip"
+   ],
+   "slug": "IF-YOU-WANT-TO-BECOME-A-BILLIONAIRE",
+   "in": 436.56,
+   "out": 539.04,
+   "start_words": "If you want to become",
+   "end_words": "majority of people out there.",
+   "hook": [
+    "If you want to become",
+    "a billionaire read"
+   ]
+  },
+  "ep_v6y4es4_p3/DONT-INVEST-IN-THINGS-THAT-DONT-MAKE": {
+   "plan": "ep_v6y4es4_p3",
+   "source": "v6y4es4.mp4",
+   "brand": "KT_KEVIN10",
+   "tries": 1,
+   "why": [
+    "FAIL 01_DONT-INVEST-IN-THINGS-THAT-DONT-MAKE_67s.mp4: not Kevin - somebody else opens the clip"
+   ],
+   "slug": "DONT-INVEST-IN-THINGS-THAT-DONT-MAKE",
+   "in": 3244.8,
+   "out": 3310.64,
+   "start_words": "I don't invest in things",
+   "end_words": "relax. I think",
+   "hook": [
+    "don't invest in things",
+    "that don't make sense"
+   ]
   }
  },
  "attempts": {
@@ -4474,6 +4546,11 @@
   "ep_v6tccff_p4": 2,
   "ep_v76l9y0_p5": 2,
   "ep_v6mpcxl_p2": 2,
-  "ep_v77l7um_p4": 2
+  "ep_v77l7um_p4": 2,
+  "ep_v6qi7zy_p2": 1,
+  "ep_v72tj4g_p3": 1,
+  "ep_v75wjxi_p3": 1,
+  "ep_v7ens12_p19": 1,
+  "ep_v7gisy0_p3": 1
  }
 }
