@@ -1,8 +1,8 @@
 {
- "video": "cut/v6jxezj_1136.mp4",
- "words": "cut/al.json",
+ "video": "cutb/v6jxezj_1136.mp4",
+ "words": "cutb/w1.json",
  "t_in": 1.2,
- "t_out": 52.95,
+ "t_out": 57.5,
  "headline": [
   "LIFE PUSHING YOU AROUND?",
   "CHECK YOUR RUDDER."
@@ -40,6 +40,9 @@
   "[34490216@3.5] b:and b:the / S:water",
   "[37259189@15] b:and b:the / S:tides / b:do b:to b:the b:boat,",
   "[10161714@16] b:it / S:moves / b:the b:boat.",
-  "[KC] b:That's b:what b:happens / Hg:to Hg:you."
+  "[K1] b:That's b:what / b:happens / Hg:to Hg:you,",
+  "[37259189@38] b:Whatever b:external / S:situations",
+  "[K1] b:or / S:conditions / s:happen,",
+  "b:it s:affects / Hg:you."
  ]
 }

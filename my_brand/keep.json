@@ -37,7 +37,8 @@
   "factory/PLANNING.md",
   "factory/gh_planner_rules.md",
   "factory/ending_report.py",
-  ".github/workflows/ending_check.yml"
+  ".github/workflows/ending_check.yml",
+  "factory/run_plans.py"
  ],
  "auto_update": true
 }
