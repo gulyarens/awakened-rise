@@ -26,7 +26,13 @@
   ".github/workflows/ar_dms.yml",
   ".github/workflows/factory.yml",
   ".github/workflows/style_cut.yml",
-  "factory/style_cut.py"
+  "factory/style_cut.py",
+  "factory/style_sync.py",
+  "factory/assets/sync_sans.ttf",
+  "factory/assets/sync_heavy.ttf",
+  "factory/assets/sync_serif.ttf",
+  "factory/assets/sync_script.ttf",
+  "factory/assets/sync_fonts_OFL.txt"
  ],
  "auto_update": true
 }
