@@ -159,6 +159,8 @@
   "Sent! 💌 Look in Messenger and tap the button inside to open it",
   "Check your Messenger 📩 It's waiting for you there ✨"
  ],
+ "facebook_already_reply": "It's already in your Messenger 📩",
+ "facebook_find_it": "Didn't see my message? Sometimes Facebook sends it to a different folder. Here's how to find it:\n\n1️⃣ Open your Messenger app\n2️⃣ Tap ☰ Menu\n3️⃣ Tap Message requests (if you don't see it, go to Settings ⚙️ first)\n4️⃣ Check both \"You may know\" and \"Spam\"\n5️⃣ Still can't find it? Send me the same word in Messenger and I'll send it again ✨",
  "already_reply": "It's already in your DMs 📩 Check Requests too ✨",
  "live_since": "2026-12-29T03:49:10",
  "facebook_mode": "live",

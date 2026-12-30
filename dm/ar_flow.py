@@ -244,6 +244,11 @@ def public_reply(cid, text, d, plat="instagram"):
         err(d, "public reply", e)
 
 
+def fb_help(c, line):
+    """30 Dec 2026, Yaren: people miss the Messenger message, so the Facebook reply also says where to find it."""
+    return "\n\n".join(x for x in (line, c.get("facebook_find_it")) if x)
+
+
 def comment_pass(c, d, counts, plat="instagram"):
     mode, since = settings(c, plat)
     fb = plat == "facebook"
@@ -267,7 +272,7 @@ def comment_pass(c, d, counts, plat="instagram"):
             if recent and not asks(x.get("text"), [c["test_keyword"]]):
                 d["comments"][k] = {"at": now().isoformat(), "who": name, "again": True}
                 save(d)
-                public_reply(x["id"], c["already_reply"], d, plat)
+                public_reply(x["id"], fb_help(c, c["facebook_already_reply"]) if fb else c["already_reply"], d, plat)
                 continue
             rec = {"at": now().isoformat(), "who": name}
             d["comments"][k] = rec       # written before the send: a crash can never message twice
@@ -297,7 +302,8 @@ def comment_pass(c, d, counts, plat="instagram"):
             count(d, "dm 1")
             save(d)
             lines = c["facebook_public_replies" if fb else "public_replies"]
-            public_reply(x["id"], lines[int(k, 16) % len(lines)], d, plat)
+            line = lines[int(k, 16) % len(lines)]
+            public_reply(x["id"], fb_help(c, line) if fb else line, d, plat)
         if clean:
             counts[mid] = n
 
@@ -313,6 +319,8 @@ def wanted(c, text, person):
                 return b["goto"]
     if person.get("open") and len(re.findall(r"\w+", t)) <= 5 and (YES.match(t) or t in ("👍", "🙏", "❤️", "🤍", "✅")):
         return c["steps"][person["open"]]["buttons"][0]["goto"]
+    if asks(t, c["keywords"] + [c["test_keyword"]]):
+        return start_step(c)         # "can't find it? send me the same word": the gifts again (only people we already wrote to)
     return None
 
 
