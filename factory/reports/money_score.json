@@ -1,7 +1,7 @@
 {
- "made_at": "2026-12-29T21:31Z",
+ "made_at": "2026-12-30T00:39Z",
  "days": 30,
- "clips": 99,
+ "clips": 100,
  "dms": 0,
  "dms_per_clip": 0.0,
  "clips_with_dms": 0,
@@ -10,9 +10,9 @@
  "losing_topics": [
   "goals, asking, wishes",
   "rich people habits",
+  "money system (banks, credit, taxes)",
   "secrets",
   "famous person story",
-  "money system (banks, credit, taxes)",
   "words and thoughts"
  ],
  "winning_openers": [],
@@ -43,13 +43,22 @@
     "median_ig_views": 138
    },
    {
+    "group": "money system (banks, credit, taxes)",
+    "clips": 7,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 134
+   },
+   {
     "group": "other",
     "clips": 32,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 127
+    "median_ig_views": 129
    },
    {
     "group": "secrets",
@@ -58,7 +67,7 @@
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 125
+    "median_ig_views": 127
    },
    {
     "group": "famous person story",
@@ -68,15 +77,6 @@
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
     "median_ig_views": 86
-   },
-   {
-    "group": "money system (banks, credit, taxes)",
-    "clips": 6,
-    "dms": 0,
-    "dms_per_clip": 0.0,
-    "clips_with_dms": 0,
-    "dms_per_1k_views": 0.0,
-    "median_ig_views": 82
    },
    {
     "group": "words and thoughts",
@@ -126,22 +126,22 @@
     "median_ig_views": 140
    },
    {
-    "group": "other",
-    "clips": 62,
-    "dms": 0,
-    "dms_per_clip": 0.0,
-    "clips_with_dms": 0,
-    "dms_per_1k_views": 0.0,
-    "median_ig_views": 134
-   },
-   {
     "group": "the rich",
     "clips": 12,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 130
+    "median_ig_views": 137
+   },
+   {
+    "group": "other",
+    "clips": 63,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 134
    },
    {
     "group": "do you know",
@@ -209,42 +209,33 @@
     "median_ig_views": 138
    },
    {
-    "group": "90 s and up",
-    "clips": 24,
-    "dms": 0,
-    "dms_per_clip": 0.0,
-    "clips_with_dms": 0,
-    "dms_per_1k_views": 0.0,
-    "median_ig_views": 99
-   },
-   {
     "group": "45-59 s",
     "clips": 31,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 40
+    "median_ig_views": 126
+   },
+   {
+    "group": "90 s and up",
+    "clips": 25,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 70
    }
   ],
   "skip_b": [
    {
     "group": "skip 40-60%",
-    "clips": 62,
+    "clips": 63,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
     "median_ig_views": 138
-   },
-   {
-    "group": "skip under 40%",
-    "clips": 6,
-    "dms": 0,
-    "dms_per_clip": 0.0,
-    "clips_with_dms": 0,
-    "dms_per_1k_views": 0.0,
-    "median_ig_views": 93
    },
    {
     "group": "skip over 60%",
@@ -253,11 +244,20 @@
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 30
+    "median_ig_views": 46
+   },
+   {
+    "group": "skip under 40%",
+    "clips": 7,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 40
    },
    {
     "group": "unknown",
-    "clips": 3,
+    "clips": 2,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -267,24 +267,24 @@
   ]
  },
  "platform_views": {
-  "instagram": 13247,
-  "youtube": 75,
-  "facebook": 92741,
+  "instagram": 13439,
+  "youtube": 78,
+  "facebook": 95719,
   "tiktok": 0
  },
  "last_7_days": {
-  "clips": 33,
+  "clips": 34,
   "dms": 0
  },
  "winners": [],
  "losers": [
   {
-   "file": "KT_WEALTH24/01_CLIP_65s.mp4",
-   "hook": "The rich used their mind to create their wealth",
-   "ig_views": 6,
-   "skip": 66.7,
-   "len": 65,
-   "topic": "goals, asking, wishes"
+   "file": "KT_YOU/01_YOU-CANT-ELIMINATE_92s.mp4",
+   "hook": "You can't eliminate",
+   "ig_views": 0,
+   "skip": 0,
+   "len": 92,
+   "topic": "money system (banks, credit, taxes)"
   },
   {
    "file": "KT_MEMORY/01_WALL-STREET-GUY-REMEMBERED-1500-STOCKS_65s.mp4",
@@ -319,12 +319,12 @@
    "topic": "famous person story"
   },
   {
-   "file": "KT_MINDSET8/01_KNOWLEDGE-IS-ONLY-POWER-IF-REMEMBERED_47s.mp4",
-   "hook": "This is why you should write things down",
-   "ig_views": 14,
-   "skip": 63.6,
-   "len": 47,
-   "topic": "other"
+   "file": "KT_WEALTH24/01_CLIP_65s.mp4",
+   "hook": "The rich used their mind to create their wealth",
+   "ig_views": 13,
+   "skip": 90,
+   "len": 65,
+   "topic": "goals, asking, wishes"
   }
  ]
 }
