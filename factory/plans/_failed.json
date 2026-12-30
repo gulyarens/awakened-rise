@@ -4335,6 +4335,96 @@
    "hook": [
     "You can't get more"
    ]
+  },
+  "ep_v6mpcxl_p2/THE-WINNER-DIDNT-WIN-BY-50-TIMES": {
+   "plan": "ep_v6mpcxl_p2",
+   "source": "v6mpcxl.mp4",
+   "brand": "KT_THE26",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-WINNER-DIDNT-WIN-BY-50-TIMES_87s.mp4: [FAIL] 01_THE-WINNER-DIDNT-WIN-BY-50-TIMES_87s.mp4            27 captions vs the sound  median +0.00s  worst-10% 0.88s  | words captioned 100%"
+   ],
+   "slug": "THE-WINNER-DIDNT-WIN-BY-50-TIMES",
+   "in": 1376.88,
+   "out": 1464.16,
+   "start_words": "The winner didn't win by",
+   "end_words": "field and you become lucky.",
+   "hook": [
+    "The winner didn't",
+    "win by 50 times more"
+   ]
+  },
+  "ep_v77l7um_p4/THE-NEXT-DAY-I-WALKED-IN-AND": {
+   "plan": "ep_v77l7um_p4",
+   "source": "v77l7um.mp4",
+   "brand": "KT_I3",
+   "tries": 1,
+   "why": [
+    "FAIL 02_THE-NEXT-DAY-I-WALKED-IN-AND_78s.mp4: ends off the planned words: plan ends 'Correct. This woman', clip ends 'because they do a win goal'"
+   ],
+   "slug": "THE-NEXT-DAY-I-WALKED-IN-AND",
+   "in": 3735.52,
+   "out": 3815.92,
+   "start_words": "the next day I walked",
+   "end_words": "Correct. This woman",
+   "hook": [
+    "the next day I walked",
+    "in and make money"
+   ]
+  },
+  "ep_v77l7um_p4/YOU-KNOW-THERES-ALL-THESE-VERY-WEALTHY": {
+   "plan": "ep_v77l7um_p4",
+   "source": "v77l7um.mp4",
+   "brand": "KT_I3",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOU-KNOW-THERES-ALL-THESE-VERY-WEALTHY_92s.mp4: [FAIL] 01_YOU-KNOW-THERES-ALL-THESE-VERY-WEALTHY_92s.mp4      13 captions vs the sound  median +0.04s  worst-10% 0.77s  | words captioned 95%  UNCAPTIONED SPEECH [(61.7, 64.7), (80.6, 81.9)]"
+   ],
+   "slug": "YOU-KNOW-THERES-ALL-THESE-VERY-WEALTHY",
+   "in": 1342.24,
+   "out": 1438.48,
+   "start_words": "You know, there's all these",
+   "end_words": "Yeah. No, this",
+   "hook": [
+    "You know there's all",
+    "these very wealthy"
+   ]
+  },
+  "ep_v77l7um_p4/FIVE-YEARS-AGO-THERE-WERE-A-LOT": {
+   "plan": "ep_v77l7um_p4",
+   "source": "v77l7um.mp4",
+   "brand": "KT_I3",
+   "tries": 1,
+   "why": [
+    "FAIL 01_FIVE-YEARS-AGO-THERE-WERE-A-LOT_101s.mp4: not Kevin - his voice in only 85% of the clip"
+   ],
+   "slug": "FIVE-YEARS-AGO-THERE-WERE-A-LOT",
+   "in": 0.0,
+   "out": 108.08,
+   "start_words": "Five years ago, there were",
+   "end_words": "listen with an open mind.",
+   "hook": [
+    "Five years ago there",
+    "were a lot of people"
+   ]
+  },
+  "ep_v77l7um_p4/YOU-HAPPEN-TO-WANT-TO-GROW-YOUR": {
+   "plan": "ep_v77l7um_p4",
+   "source": "v77l7um.mp4",
+   "brand": "KT_I3",
+   "tries": 1,
+   "why": [
+    "FAIL 02_YOU-HAPPEN-TO-WANT-TO-GROW-YOUR_100s.mp4: [FAIL] 02_YOU-HAPPEN-TO-WANT-TO-GROW-YOUR_100s.mp4            8 captions vs the sound  median +0.00s  worst-10% 0.85s  | words captioned 100%"
+   ],
+   "slug": "YOU-HAPPEN-TO-WANT-TO-GROW-YOUR",
+   "in": 2790.0,
+   "out": 2894.88,
+   "start_words": "you happen to want to",
+   "end_words": "does this person handle adversity?",
+   "hook": [
+    "you happen to want",
+    "to grow your wealth"
+   ]
   }
  },
  "attempts": {
@@ -4383,7 +4473,7 @@
   "ep_v73yyiw_p16": 2,
   "ep_v6tccff_p4": 2,
   "ep_v76l9y0_p5": 2,
-  "ep_v6mpcxl_p2": 1,
-  "ep_v77l7um_p4": 1
+  "ep_v6mpcxl_p2": 2,
+  "ep_v77l7um_p4": 2
  }
 }
