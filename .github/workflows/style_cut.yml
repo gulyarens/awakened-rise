@@ -1,0 +1,26 @@
+# One moment of an episode + its word timings, to build a style sample. Manual only; never queued, never posted.
+name: style cut
+on:
+  workflow_dispatch:
+    inputs:
+      vid: {required: true}
+      t_in: {required: true}
+      t_out: {required: true}
+env:
+  FACTORY_KEY: ${{ secrets.FACTORY_KEY }}
+  TRANSCRIPT_KEY: ${{ secrets.TRANSCRIPT_KEY }}
+  GH_TOKEN: ${{ github.token }}
+jobs:
+  cut:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - uses: actions/cache@v4
+        with: { path: ~/wcache, key: whisper-2ca53bb-small-en-v2-portable }
+      - run: bash factory/setup.sh
+      - run: python factory/style_cut.py "${{ inputs.vid }}" "${{ inputs.t_in }}" "${{ inputs.t_out }}"
+      - uses: actions/upload-artifact@v4
+        with: { name: cut, path: /tmp/cut, retention-days: 3 }

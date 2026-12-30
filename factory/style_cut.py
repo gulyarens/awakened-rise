@@ -1,0 +1,20 @@
+#!/usr/bin/env python3
+"""One moment of an episode plus the exact time of every word he says, for building a style sample.
+Yaren, 30 Dec 2026. Never queued, never posted.   python factory/style_cut.py <vid> <in> <out>"""
+import json, os, subprocess, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+K = os.path.expanduser("~/Kamay")
+sys.path.insert(0, K)
+sys.path.append(HERE)
+from transcribe import fetch_source  # noqa: E402
+import kt_words, vsc_v2_time, kt_align  # noqa: E402
+vid, a, b = sys.argv[1], float(sys.argv[2]), float(sys.argv[3])
+src = fetch_source(vid)
+os.makedirs("/tmp/cut", exist_ok=True)
+words = kt_words.words_for(src, a, b, f"STYLE/{vid}_{int(a)}")
+words = kt_align.align(src, a, b, vsc_v2_time.anchor_words(src, a, b, words))
+json.dump({"vid": vid, "in": a, "out": b, "words": [list(w) for w in words]}, open(f"/tmp/cut/{vid}_{int(a)}.json", "w"))
+subprocess.run([os.path.join(K, "bin/ffmpeg"), "-y", "-loglevel", "error", "-ss", str(a), "-t", str(b - a), "-i", src,
+                "-c:v", "libx264", "-preset", "medium", "-crf", "14", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "256k",
+                f"/tmp/cut/{vid}_{int(a)}.mp4"], check=True)
+print(len(words), "words")
