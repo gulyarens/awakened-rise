@@ -13730,7 +13730,11 @@
    "hook": "If you had $100 million cash in the bank",
    "bytes": 14519492,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-07T20:40",
+   "cta_keyword": "TRAINING",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_THE27/01_IF-YOU-HAVE-ANY-TYPE-OF-HOME_97s.mp4",
@@ -13738,7 +13742,11 @@
    "hook": "If you have any type of home based business",
    "bytes": 35303828,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-08T11:27",
+   "cta_keyword": "TRAINING",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_THE28/01_DONT-HAVE-ANY-MONEY_85s.mp4",
@@ -13746,7 +13754,11 @@
    "hook": "don't have any money",
    "bytes": 25420236,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-08T08:20",
+   "cta_keyword": "COURSE",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   }
  ]
 }
