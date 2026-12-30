@@ -1,7 +1,7 @@
 {
- "made_at": "2026-12-30T18:39Z",
+ "made_at": "2026-12-30T21:31Z",
  "days": 30,
- "clips": 103,
+ "clips": 104,
  "dms": 0,
  "dms_per_clip": 0.0,
  "clips_with_dms": 0,
@@ -62,12 +62,12 @@
    },
    {
     "group": "other",
-    "clips": 34,
+    "clips": 35,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 119
+    "median_ig_views": 108
    },
    {
     "group": "famous person story",
@@ -136,7 +136,7 @@
    },
    {
     "group": "other",
-    "clips": 66,
+    "clips": 67,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -219,12 +219,12 @@
    },
    {
     "group": "90 s and up",
-    "clips": 26,
+    "clips": 27,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 97
+    "median_ig_views": 72
    }
   ],
   "skip_b": [
@@ -257,7 +257,7 @@
    },
    {
     "group": "unknown",
-    "clips": 2,
+    "clips": 3,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
