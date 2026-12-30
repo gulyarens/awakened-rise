@@ -4248,6 +4248,93 @@
    "hook": [
     "you invest in other"
    ]
+  },
+  "ep_v6zdmb0_p3/YOU-KNOW-MY-BOOKS-HAVE-SOLD-A": {
+   "plan": "ep_v6zdmb0_p3",
+   "source": "v6zdmb0.mp4",
+   "brand": "KT_HOW16",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOU-KNOW-MY-BOOKS-HAVE-SOLD-A_80s.mp4: [FAIL] 01_YOU-KNOW-MY-BOOKS-HAVE-SOLD-A_80s.mp4               26 captions vs the sound  median +0.00s  worst-10% 0.62s  | words captioned 98%"
+   ],
+   "slug": "YOU-KNOW-MY-BOOKS-HAVE-SOLD-A",
+   "in": 1814.08,
+   "out": 1897.28,
+   "start_words": "You know, my books have",
+   "end_words": "It's not life or death.",
+   "hook": [
+    "You know my books",
+    "have sold a hundred"
+   ]
+  },
+  "ep_v6zdmb0_p3/THE-RETURN-ON-INVESTMENT": {
+   "plan": "ep_v6zdmb0_p3",
+   "source": "v6zdmb0.mp4",
+   "brand": "KT_HOW16",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-RETURN-ON-INVESTMENT_99s.mp4: [FAIL] 01_THE-RETURN-ON-INVESTMENT_99s.mp4                    39 captions vs the sound  median +0.01s  worst-10% 0.57s  | words captioned 95%"
+   ],
+   "slug": "THE-RETURN-ON-INVESTMENT",
+   "in": 1009.36,
+   "out": 1113.76,
+   "start_words": "The return on investment, or",
+   "end_words": "It's not a rookie.",
+   "hook": [
+    "The return on investment"
+   ]
+  },
+  "ep_v6zos3k_p4/THE-SECRET-OF-SUCCESS": {
+   "plan": "ep_v6zos3k_p4",
+   "source": "v6zos3k.mp4",
+   "brand": "KT_KEVIN7",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_THE-SECRET-OF-SUCCESS_98s.mp4` - ends mid-thought on \"account\"; sentence starts with no stop: \"crypto They\"; sentence starts with no stop: \"me You\""
+   ],
+   "slug": "THE-SECRET-OF-SUCCESS",
+   "in": 2893.76,
+   "out": 2995.92,
+   "start_words": "it tells you the secret",
+   "end_words": "money is in your account.",
+   "hook": [
+    "the secret of success"
+   ]
+  },
+  "ep_v72tj4g_p2/THE-QUESTION-IS-HOW-DO-YOU-GET": {
+   "plan": "ep_v72tj4g_p2",
+   "source": "v72tj4g.mp4",
+   "brand": "KT_KEVIN8",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_THE-QUESTION-IS-HOW-DO-YOU-GET_94s.mp4` - stray full stop: \"investor. the\"; stray full stop: \"so. not\""
+   ],
+   "slug": "THE-QUESTION-IS-HOW-DO-YOU-GET",
+   "in": 2930.24,
+   "out": 3023.44,
+   "start_words": "The question is, how do",
+   "end_words": "that you're going to succeed.",
+   "hook": [
+    "The question is how",
+    "do you get rid"
+   ]
+  },
+  "ep_v76l9y0_p5/YOU-CANT-GET-MORE": {
+   "plan": "ep_v76l9y0_p5",
+   "source": "v76l9y0.mp4",
+   "brand": "KT_THE25",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOU-CANT-GET-MORE_97s.mp4: ends off the planned words: plan ends 'Because, okay, develop the attitude.', clip ends 'see it when you believe it'"
+   ],
+   "slug": "YOU-CANT-GET-MORE",
+   "in": 758.6,
+   "out": 863.6,
+   "start_words": "You can't get more successful",
+   "end_words": "Because, okay, develop the attitude.",
+   "hook": [
+    "You can't get more"
+   ]
   }
  },
  "attempts": {
@@ -4295,6 +4382,8 @@
   "ep_v6h8ik7_p5": 2,
   "ep_v73yyiw_p16": 2,
   "ep_v6tccff_p4": 2,
-  "ep_v76l9y0_p5": 1
+  "ep_v76l9y0_p5": 2,
+  "ep_v6mpcxl_p2": 1,
+  "ep_v77l7um_p4": 1
  }
 }
