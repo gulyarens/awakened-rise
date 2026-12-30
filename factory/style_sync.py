@@ -75,7 +75,7 @@ def show(o):
 def layout(p):
     """Every word as its own picture with its place on the window, sized to fit beside Kevin or across the shot."""
     kev = p["shot"][0] == "K"
-    cx, maxw = {"K1": (322, 415), "K2": (762, 415), "KC": (540, 800)}.get(p["shot"], (540, 860))
+    cx, maxw = {"K1": (322, 415), "K2": (762, 415), "KC": (540, 800)}.get(p["shot"][:2], (540, 860))
     cx, maxw = {"<left>": (300, 400), "<right>": (780, 400)}.get(p["side"], (cx, maxw))
     k = 1.0
     while True:
@@ -96,7 +96,7 @@ def layout(p):
         if wide <= maxw and tall <= PH - 110:
             break
         k *= 0.95
-    y = {"KC": PH - 60 - tall}.get(p["shot"], PH * {"<top>": 0.25, "<low>": 0.74}.get(p["side"], 0.56 if kev else 0.5) - tall / 2)
+    y = {"KC": PH - 60 - tall}.get(p["shot"][:2], PH * {"<top>": 0.25, "<low>": 0.74}.get(p["side"], 0.56 if kev else 0.5) - tall / 2)
     out = []
     for (items, w, asc, desc, _s), g in zip(rows, gapy):
         y += g + asc
@@ -214,7 +214,7 @@ def part(job):
     spec, phrases, shots, f0, f1, out = job
     base, veil = headline(spec["headline"]), shade()
     for i, (t0, s) in enumerate(shots):                     # a short or broken download would freeze or go black
-        if s not in KEV and f0 == 0:
+        if s[0] != "K" and f0 == 0:
             e = shots[i + 1][0] if i + 1 < len(shots) else spec["said"] + TAIL
             f = os.path.join(spec["broll"], f"{s.replace('@', '_')}_{e - t0:.1f}.w.mp4")
             m = re.search(r"Duration: (\d+):(\d+):([\d.]+)", subprocess.run([FF, "-i", f], capture_output=True, text=True).stderr)
@@ -237,9 +237,9 @@ def part(job):
             G = (len(rest) - 1) / FPS; u = G * (1 - np.exp(-(t - said) / G)) * FPS if G else 0; j = int(u)
             kf = Image.blend(rest[j], rest[min(j + 1, len(rest) - 1)], u - j)
         q = (t - shots[i][0]) / max(.1, end - shots[i][0])
-        if name in KEV:
-            x, y, w = KEV[name]; h = w * PH / PW; z = 1 - 0.035 * q; cx, cy = x + w / 2, y + h * .42
-            im = kf.resize((PW, PH), Image.LANCZOS, box=(cx - w * z / 2, max(0, cy - h * z * .42), cx + w * z / 2, max(0, cy - h * z * .42) + h * z))
+        if name[0] == "K":
+            x, y, w = spec.get("kev", {}).get(name) or KEV[name]; h = w * PH / PW; z = 1 - 0.035 * q; cx, cy = x + w / 2, y + h * .42
+            im = kf.resize((PW, PH), Image.LANCZOS, box=(cx - w * z / 2, max(0, cy - h * z * .42), cx + w * z / 2, min(1080, max(0, cy - h * z * .42) + h * z)))
         else:
             if cur != i:
                 if src is not None:
@@ -285,7 +285,7 @@ def main(spec_p, out, workers=3):
     ends = [s[0] for s in shots[1:]] + [dur]; B = spec["broll"]
     with Pool(2) as p:
         p.map(shrink, [(os.path.join(B, s.split("@")[0] + ".mp4"), s.split("@")[1], e - t + .3, os.path.join(B, f"{s.replace('@', '_')}_{e - t:.1f}.w.mp4"))
-                       for (t, s), e in zip(shots, ends) if s not in KEV])
+                       for (t, s), e in zip(shots, ends) if s[0] != "K"])
     with Pool(workers) as p:
         parts = p.map(part, [(spec, phrases, shots, cuts[i], cuts[i + 1], f"{out}.{i}.mp4") for i in range(workers)])
     soundtrack(spec, out + ".wav")
@@ -294,8 +294,9 @@ def main(spec_p, out, workers=3):
                     "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out], check=True)
     for x in parts + [out + ".txt", out + ".wav"]:
         os.remove(x)
-    json.dump({"licence": "Pexels License: free for commercial use, no credit needed (pexels.com/license)",
-               "shots": [{"t": round(t, 2), "page": f"https://www.pexels.com/video/{s.split('@')[0]}/"} for t, s in shots if s not in KEV]}, open(os.path.splitext(out)[0] + "__broll.json", "w"), indent=1)
+    page = lambda i: spec.get("sources", {}).get(i) or f"https://www.pexels.com/video/{i}/"
+    json.dump({"licence": spec.get("licence") or "Pexels License: free for commercial use, no credit needed (pexels.com/license)",
+               "shots": [{"t": round(t, 2), "page": page(s.split("@")[0])} for t, s in shots if s[0] != "K"]}, open(os.path.splitext(out)[0] + "__broll.json", "w"), indent=1)
     print("ok", out, f"{dur:.1f}s", len(shots), "shots")
 
 

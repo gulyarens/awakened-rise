@@ -1,0 +1,514 @@
+#!/usr/bin/env python3
+"""THE SYNC LOOK, BY ITSELF (Yaren, 30 Dec 2026: "Yes, use it"). A clip that passed every gate in the old look is made
+again in the sync look (style_sync.py), checked again, and only then takes the old one's place. Anything that goes wrong
+keeps the old, already checked clip: a style never costs a post.
+
+Who does what: the AI (the planner's free Gemini key) only gives WORD NUMBERS, which words are large and what each shot
+should show. The words on screen are written by code from what he really says. Shots come from Pixabay (free for
+commercial use, no credit: pixabay.com/service/license-summary). The AI looks at every shot twice, first the search
+results, then the exact seconds used; brands, logos, writing, cartoons and anything not literally what he says are
+refused and Kevin stays on screen instead.
+
+On/off: my_brand/sync_look.json {"live": true}. A plan with "test": true always gets it.
+
+    python factory/style_auto.py <episode.mp4> <in> <out> <out.mp4> "HOOK LINE 1|LINE 2"      # by hand
+"""
+import base64, glob, json, os, re, shutil, subprocess, sys, time, urllib.parse, urllib.request
+HERE = os.path.dirname(os.path.abspath(__file__)); K = os.path.expanduser("~/Kamay")
+sys.path = [x for x in sys.path if os.path.abspath(x or ".") != HERE]      # factory/queue.py hides Python's own queue
+_q = sys.modules.get("queue")
+if _q is not None and os.path.dirname(os.path.abspath(getattr(_q, "__file__", "") or "")) == HERE:
+    del sys.modules["queue"]
+import queue  # noqa: E402,F401  the real one, kept
+sys.path.insert(0, K)
+FF = os.path.join(K, "bin", "ffmpeg")
+UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) kt-editor/1.0"
+MAX_WORDS, MIN_SHOT, MAX_SHOT, MIN_SHOTS = 9, 1.0, 6.5, 3
+STYLE = {"script": "s", "serif": "S", "heavy": "H"}
+
+
+class Keep(Exception):
+    """The old look stays, and why."""
+
+
+def live():
+    try:
+        return bool(json.load(open(os.path.join(HERE, "..", "my_brand", "sync_look.json"))).get("live"))
+    except (OSError, ValueError):
+        return False
+
+
+# ---- the AI: the planner's own caller, so its free-model order and limits are the same ----
+_GP = []
+
+
+def ask(text, images=()):
+    if not _GP:
+        os.environ.setdefault("GHP_MINUTES", "100"); os.environ.setdefault("GHP_MAX_CALLS", "40")
+        sys.path.append(HERE)
+        try:
+            import gh_planner
+        finally:
+            sys.path[:] = [x for x in sys.path if os.path.abspath(x or ".") != HERE]
+        gh_planner.PROVIDERS[:] = [p for p in gh_planner.PROVIDERS if p["name"] == "gemini"]
+        _GP.append(gh_planner)
+    if not _GP[0].PROVIDERS:
+        raise Keep("no AI key on this server")
+    body = [{"type": "text", "text": text}] + [{"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + base64.b64encode(b).decode()}} for b in images]
+    r = _GP[0].ask([{"role": "user", "content": body if images else text}])
+    if not r:
+        raise Keep("the AI gave no usable answer (busy or out for today)")
+    return r
+
+
+# ---- his words and his face ----
+def heard(src, a, b, key, fix):
+    import kt_words, vsc_v2_time, kt_align
+    ws = kt_words.words_for(src, a, b, "SYNC/" + key)
+    ws = kt_align.align(src, a, b, vsc_v2_time.anchor_words(src, a, b, ws))
+    low = {k.lower(): v for k, v in (fix or {}).items()}
+    ws = [(float(x), float(y), low.get(w.lower().strip(), w).strip()) for x, y, w in ws]
+    return [w for w in ws if re.search(r"[A-Za-z0-9]", w[2])]
+
+
+def faces(cut, secs):
+    """[(t, [(cx, cy, width, is Kevin)])] twice a second; all as fractions of the picture."""
+    import cv2, numpy as np
+    det = cv2.FaceDetectorYN_create(os.path.join(K, "bin", "yunet.onnx"), "", (960, 540), 0.6, 0.3, 5000)
+    rec = cv2.FaceRecognizerSF_create(os.path.join(K, "bin", "sface.onnx"), "")
+    r = np.load(os.path.join(K, "bin", "kevin_face_refs.npy")); r = r / np.linalg.norm(r, axis=1, keepdims=True); c = r.mean(0); c /= np.linalg.norm(c)
+    p = subprocess.run([FF, "-nostdin", "-loglevel", "error", "-t", f"{secs:.2f}", "-i", cut, "-an", "-vf", "fps=2,scale=960:540", "-f", "rawvideo", "-pix_fmt", "bgr24", "-"], capture_output=True).stdout
+    out, n = [], 960 * 540 * 3
+    for i in range(len(p) // n):
+        im = np.frombuffer(p[i * n:(i + 1) * n], np.uint8).reshape(540, 960, 3)
+        _, found = det.detect(im); fs = []
+        for f in (found if found is not None else []):
+            if f[2] / 960 < 0.035:
+                continue
+            e = rec.feature(rec.alignCrop(im, f)).flatten(); e = e / (np.linalg.norm(e) + 1e-9)
+            fs.append(((f[0] + f[2] / 2) / 960, (f[1] + f[3] / 2) / 540, f[2] / 960, float(e @ c)))
+        out.append((i / 2 + .25, fs))
+    return out
+
+
+def him(seen, t0, t1):
+    """Kevin's place in these seconds (cx, cy, width) if he is there all the time and stays put, else None."""
+    ss = [fs for t, fs in seen if t0 - .3 <= t <= t1 + .3]
+    ks = [max(fs, key=lambda f: f[3] + f[2]) for fs in ss if fs]
+    if not ks or len(ks) < .75 * len(ss):
+        return None
+    if sum(k[3] for k in ks) / len(ks) < .22:                       # a face, but not his
+        return None
+    xs = sorted(k[0] for k in ks)
+    if xs[-1] - xs[0] > .13 or max(k[2] for k in ks) > 1.6 * min(k[2] for k in ks):      # the episode cuts inside
+        return None
+    m = len(ks) // 2
+    return xs[m], sorted(k[1] for k in ks)[m], sorted(k[2] for k in ks)[m]
+
+
+def crop(face, side):
+    """The window on the 1920x1080 picture with room for words on that side of his face, or None."""
+    cx, cy, fw = face[0] * 1920, face[1] * 1080, face[2] * 1920
+    if side == "KC":
+        w = 1500 if fw < 330 else 1900; h = w * 608 / 1080
+        x = min(max(0, cx - w / 2), 1920 - w); y = min(max(0, cy - h * .32), 1080 - h)
+        return [round(x), round(y), w] if (cy + fw * .75 - y) / h < .70 else None
+    for w in (1600, 1450, 1300, 1160, 1080):
+        x = min(max(0, cx - w * (.72 if side == "K1" else .28)), 1920 - w); f, r = (cx - x) / w, .62 * fw / w
+        if (f - r > .50) if side == "K1" else (f + r < .50):
+            h = w * 608 / 1080
+            return [round(x), round(min(max(0, cy - h * .42), 1080 - h)), w]
+    return None
+
+
+# ---- what is on screen when ----
+RULES = """You are the editor of a short vertical video. Kevin Trudeau speaks; there is no music. Every word appears on
+screen the moment he says it, and the picture cuts to the very thing he names.
+
+His words, numbered:
+%s
+
+The headline above the picture is already: %s
+
+Return JSON: {"phrases":[{"a":first word number,"b":last word number,"big":[word numbers],"style":"script|serif|heavy",
+"color":"none|gold|red","strike":false,"shot":"kevin" or a shot name}],
+"shots":{"s1":{"show":"what must be seen, one plain sentence","q":["search words","other search words"]}}}
+
+PHRASES cover every word once, in order. 2 to 7 words each, one breath, never across the end of a sentence.
+"big": 1 or 2 neighbouring words that carry the phrase (a noun, a verb, a number), never "the", "and", "of", "is". Some
+phrases may have none. script = feeling or a person, serif = things and places, heavy = numbers, brands, hard facts. Mix them.
+gold = money, wealth, winning. red = loss, fear, a mistake. Most are "none". strike = only for something he rejects.
+SHOTS: LITERAL. If he says he was playing golf, a man hits a golf ball. If he says a restaurant, a restaurant. Show the
+thing, person, place or action he is naming in those very words, something a camera can film. Never a symbol, a mood or a
+guess: when he explains an idea nobody could film, use "kevin". A shot starts exactly at the phrase that names the thing
+and may stay for the next phrase if it still fits. The first phrase and the last phrase are "kevin". Aim for 40 to 55 percent of the
+phrases on shots, spread evenly, a new shot for each new thing. "q": two searches of 1 to 3 plain words for a stock video
+site ("golf swing", "man restaurant"). No brand names, no famous people, no writing on screen, nothing medical or violent."""
+
+
+def bigs(p, words, t):
+    a, b = p["a"], p["b"]; g = sorted({int(x) for x in p.get("big") or [] if str(x).isdigit() and a <= int(x) <= b})
+    g = [i for i in g if len(re.sub(r"\W", "", t[i])) > 2 or re.search(r"\d", t[i])]
+    if len(g) > 1 and g[1] != g[0] + 1:
+        g = g[:1]
+    g = g[:2]
+    if len(g) == 2 and len(t[g[0]] + t[g[1]]) > 15:
+        g = [max(g, key=lambda i: len(t[i]))]
+    return g
+
+
+def tidy(r, words):
+    """The AI's phrases made whole: every word once, no phrase over a sentence end, none too long."""
+    n = len(words); t = [w[2] for w in words]; ends = lambda i: bool(re.search(r"[.!?][\"')]*$", t[i]))
+    raw = []
+    for p in r.get("phrases") or []:
+        try:
+            raw.append(dict(p, a=int(p["a"]), b=int(p["b"])))
+        except (KeyError, TypeError, ValueError):
+            pass
+    raw.sort(key=lambda p: p["a"]); at = 0; ps = []
+    for i, p in enumerate(raw):
+        nxt = raw[i + 1]["a"] if i + 1 < len(raw) else n
+        a, b = at, min(n, max(at, nxt)) - 1
+        if b >= a:
+            ps.append(dict(p, a=a, b=b)); at = b + 1
+    if not ps or at < n or len(ps) < n / 12:
+        raise Keep("the AI's phrases do not cover his words")
+    out = []
+    for p in ps:
+        a = p["a"]
+        for i in range(a, p["b"] + 1):
+            last = i == p["b"]
+            gap = not last and words[i + 1][0] - words[i][1] > .9
+            if last or ends(i) or gap or i - a + 1 >= MAX_WORDS:
+                out.append(dict(p, a=a, b=i)); a = i + 1
+    # a lone small word joins its neighbour inside the same sentence
+    i = 1
+    while i < len(out):
+        p, q = out[i - 1], out[i]
+        if q["a"] == q["b"] and not ends(p["b"]) and p["b"] - p["a"] + 2 <= MAX_WORDS and len(t[q["a"]]) < 6:
+            p["b"] = q["b"]; out.pop(i)
+        else:
+            i += 1
+    for p in out:
+        p["big"] = bigs(p, words, t); p["t0"] = max(0, words[p["a"]][0] - .05)
+        p["shot"] = str(p.get("shot") or "kevin")
+    for p, q in zip(out, out[1:] + [None]):
+        p["t1"] = q["t0"] if q else words[-1][1] + 2.2
+    return out
+
+
+def tokens(p, t):
+    """One phrase in style_sync's own spelling; large words get a line of their own."""
+    st = STYLE.get(str(p.get("style")).lower(), "S"); c = {"gold": "g", "red": "r"}.get(str(p.get("color")).lower(), "")
+    x = "-" if p.get("strike") is True else ""; lines, cur = [], []
+    if st == "s" and any(re.search(r"\d", t[i]) for i in p["big"]):
+        st = "H"
+    small = lambda ws: [" ".join("b:" + w for w in ws[k:k + 4]) for k in range(0, len(ws), 4)] if len(ws) != 5 else [" ".join("b:" + w for w in ws[:3]), " ".join("b:" + w for w in ws[3:])]
+    for i in range(p["a"], p["b"] + 1):
+        if i in p["big"]:
+            if cur:
+                lines += small(cur); cur = []
+            tok = f"{st}{c}{x}:{t[i]}"
+            if i - 1 in p["big"]:
+                lines[-1] += " " + tok
+            else:
+                lines.append(tok)
+        else:
+            cur.append(t[i])
+    return " / ".join(lines + (small(cur) if cur else []))
+
+
+# ---- the footage ----
+def pixabay(q, need):
+    """Real filmed, wide, sharp and long enough; the search itself is safe-search."""
+    u = "https://pixabay.com/api/videos/?" + urllib.parse.urlencode({"key": os.environ["PIXABAY_KEY"], "q": q[:90], "per_page": 30, "safesearch": "true", "video_type": "film"})
+    try:
+        hits = json.load(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA}), timeout=30)).get("hits", [])
+    except Exception as e:                                           # never print the address: the key is in it
+        print(f"    search '{q}' failed ({type(e).__name__})"); return []
+    out = []
+    for h in hits:
+        vs = [v for v in h["videos"].values() if v.get("url") and v["width"] >= 1600 and v["width"] > v["height"]]
+        if vs and (h.get("duration") or 0) >= need + .8 and not h.get("isAiGenerated") and not re.search(r"\bai\b|ai.generated|animation|3d|render|cartoon", h.get("tags", ""), re.I):
+            v = min(vs, key=lambda v: v["width"]); th = (h["videos"].get("medium") or v).get("thumbnail") or v.get("thumbnail")
+            if th:
+                out.append({"id": h["id"], "url": v["url"], "thumb": th, "secs": h["duration"], "page": h.get("pageURL"), "tags": h.get("tags", "")})
+    return out
+
+
+def get(url, dst=None):
+    b = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=180).read()
+    if dst:
+        open(dst + ".part", "wb").write(b); os.replace(dst + ".part", dst)
+    return b
+
+
+def sheet(ims, labels):
+    from io import BytesIO
+    from PIL import Image, ImageDraw, ImageFont
+    f = ImageFont.truetype(os.path.join(HERE, "assets", "sync_heavy.ttf"), 26); w, h = 400, 226
+    S = Image.new("RGB", (w * len(ims), h + 34), "white"); d = ImageDraw.Draw(S)
+    for i, (im, l) in enumerate(zip(ims, labels)):
+        S.paste(im.convert("RGB").resize((w, h)), (i * w, 34)); d.text((i * w + 8, 2), l, font=f, fill="black")
+    b = BytesIO(); S.save(b, "JPEG", quality=84); return b.getvalue()
+
+
+STRICT = ("Refuse: readable brand names, logos, watermarks or writing; a famous person; cartoons, 3D or computer-made pictures; "
+          "nudity, violence, needles, pills; a child as the main subject; anything that shows something else, or only hints at it.")
+
+
+def footage(shots, B):
+    """{shot name: {"id","at","side"}} for the shots that truly show it."""
+    from io import BytesIO
+    from PIL import Image
+    cand, used = {}, set()
+    for s, d in shots.items():
+        pool = []
+        for q in d["q"]:
+            pool += [h for h in pixabay(q, d["need"]) if h["id"] not in {x["id"] for x in pool}][:6]
+            time.sleep(.7)
+        pool = [h for h in pool if h["id"] not in used][:8]; used |= {h["id"] for h in pool[:3]}
+        for h in pool:
+            try:
+                h["im"] = Image.open(BytesIO(get(h["thumb"]))); h["im"].load()
+            except Exception:
+                h["im"] = None
+        cand[s] = [h for h in pool if h["im"]]
+        print(f"    {s}: {d['show'][:60]} -> {len(cand[s])} found")
+    names = [s for s in shots if cand[s]]
+    if len(names) < MIN_SHOTS:
+        raise Keep(f"footage found for only {len(names)} shots")
+    r = ask("Pick stock shots for a video. One picture per shot, each with numbered options. The shots:\n"
+            + "\n".join(f"{s}: {shots[s]['show']} (he says: \"{shots[s]['says']}\")" for s in names)
+            + "\nThe pictures come in that order. " + STRICT + ' Return JSON {"picks":{"s1":[best number, second best], "s2":[]}}: at most 3 numbers for each shot, '
+            "best first, only options that LITERALLY show the sentence; an empty list when none does.",
+            [sheet([h["im"] for h in cand[s]], [f"{s}   {i + 1}" for i in range(len(cand[s]))]) for s in names])
+    picks = r.get("picks") or {}; ok = {}; taken = set()
+    for turn in range(2):
+        look = []
+        for s in names:
+            if s in ok:
+                continue
+            for x in picks.get(s) or []:
+                h = cand[s][int(x) - 1] if str(x).isdigit() and 0 < int(x) <= len(cand[s]) else None
+                if h and h["id"] not in taken and not h.get("tried"):
+                    h["tried"] = True; f = os.path.join(B, f"P{h['id']}.mp4")
+                    try:
+                        if not os.path.exists(f):
+                            get(h["url"], f)
+                    except Exception as e:
+                        print(f"    {s}: download failed ({type(e).__name__})"); continue
+                    at = round(max(.2, min(1.5, (h["secs"] - shots[s]["need"]) / 2)), 1); ims = []
+                    for k in (.08, .5, .92):
+                        b = subprocess.run([FF, "-nostdin", "-loglevel", "error", "-ss", f"{at + shots[s]['need'] * k:.2f}", "-i", f, "-frames:v", "1", "-vf", "scale=640:360:force_original_aspect_ratio=increase,crop=640:360", "-f", "image2", "-c:v", "mjpeg", "-"], capture_output=True).stdout
+                        if b:
+                            ims.append(Image.open(BytesIO(b)))
+                    if len(ims) == 3:
+                        look.append((s, h, at, ims)); taken.add(h["id"]); break
+        if not look:
+            break
+        r = ask("Check these stock shots before they go into a video. One picture per shot: its first, middle and last moment.\n"
+                + "\n".join(f"{s}: must show: {shots[s]['show']}" for s, *_ in look) + "\nThe pictures come in that order. " + STRICT
+                + ' Return JSON {"check":{"s1":{"ok":true,"why":"few words","words":"middle|left|right|top|low"}}}. "ok" only when all three moments '
+                'LITERALLY show it and nothing refused is in them. "words" = where large words would cover no face and not the main thing.',
+                [sheet(ims, [s, "", ""]) for s, _h, _a, ims in look])
+        ch = r.get("check") or {}
+        for s, h, at, _ in look:
+            v = ch.get(s) or {}
+            print(f"    {s}: {'yes' if v.get('ok') is True else 'no'} P{h['id']} {str(v.get('why'))[:70]}")
+            if v.get("ok") is True:
+                ok[s] = {"id": f"P{h['id']}", "at": at, "page": h["page"],
+                         "side": {"left": "<left> ", "right": "<right> ", "top": "<top> ", "low": "<low> "}.get(v.get("words"), "")}
+    return ok
+
+
+# ---- one clip ----
+def plan(cut, words, end, hook, B):
+    """style_sync's spec for this clip."""
+    t = [w[2] for w in words]; r = None
+    for go in range(2):
+        r = ask(RULES % (" ".join(f"{i}:{w}" for i, w in enumerate(t)), " / ".join(hook)))
+        try:
+            ps = tidy(r, words); break
+        except Keep:
+            if go:
+                raise
+    seen = faces(cut, end + 1.5); sh = r.get("shots") or {}
+    for p in ps:
+        p["him"] = him(seen, p["t0"], min(p["t1"], end + 1.2))
+        if p["shot"] not in sh:
+            p["shot"] = "kevin"
+    if not ps[0]["him"]:
+        raise Keep("Kevin is not clearly on screen when the clip opens")
+    if not ps[-1]["him"]:
+        raise Keep("Kevin is not clearly on screen when the clip ends")
+    ps[0]["shot"] = ps[-1]["shot"] = "kevin"
+    # runs of one shot: too short to read, or so long it goes stale -> Kevin
+    runs, i = [], 0
+    while i < len(ps):
+        j = i
+        while j + 1 < len(ps) and ps[j + 1]["shot"] == ps[i]["shot"]:
+            j += 1
+        if ps[i]["shot"] != "kevin":
+            while j > i and ps[j]["t1"] - ps[i]["t0"] > MAX_SHOT:
+                ps[j]["shot"] = "kevin"; j -= 1
+            if ps[j]["t1"] - ps[i]["t0"] < MIN_SHOT:
+                for q in ps[i:j + 1]:
+                    q["shot"] = "kevin"
+            else:
+                runs.append((i, j))
+        i = j + 1
+    want = {}
+    for n, (i, j) in enumerate(runs, 1):
+        d = sh[ps[i]["shot"]]; q = d.get("q") or []; q = [q] if isinstance(q, str) else [str(x) for x in q][:2]
+        if not isinstance(d, dict) or not d.get("show") or not q:
+            continue
+        want[f"s{n}"] = {"show": str(d["show"]), "q": q, "need": ps[j]["t1"] - ps[i]["t0"] + .4, "says": " ".join(t[ps[i]["a"]:ps[j]["b"] + 1]), "run": (i, j)}
+    got = footage(want, B)
+    for p in ps:
+        p["pic"] = None
+    for s, g in got.items():
+        i, j = want[s]["run"]
+        for p in ps[i:j + 1]:
+            p["pic"] = g
+    kev, spec, last, flip, src = {}, [], None, 0, {}
+    for n, p in enumerate(ps):
+        if p["pic"]:
+            name = f"{p['pic']['id']}@{p['pic']['at']}"; src[p["pic"]["id"]] = p["pic"]["page"]; side = p["pic"]["side"]
+        else:
+            if not p["him"]:
+                raise Keep(f"no shot for '{' '.join(t[p['a']:p['b'] + 1])}', where the episode does not show Kevin")
+            side = ""; c = None
+            if last and last[0][0] == "K" and abs(last[1][0] - p["him"][0]) < .05 and abs(last[1][2] / p["him"][2] - 1) < .25 and p["t0"] - last[2] < 7:
+                name, face, t0 = last
+            else:
+                order = (["K1", "K2"] if flip % 2 == 0 else ["K2", "K1"]) + ["KC"]; flip += 1
+                kind, c = next(((k, crop(p["him"], k)) for k in order if crop(p["him"], k)), (None, None))
+                if not c:
+                    raise Keep("Kevin fills the picture: no room for words beside him")
+                name = f"{kind}{len(kev)}"; kev[name] = c; face, t0 = p["him"], p["t0"]
+            last = (name, face, t0)
+        if p["pic"]:
+            last = (name, None, p["t0"])
+        head = "" if spec and spec[-1][1] == name else f"[{name}] "
+        spec.append((side + head + tokens(p, t), name))
+    share = sum(p["t1"] - p["t0"] for p in ps if p["pic"]) / (ps[-1]["t1"] - ps[0]["t0"])
+    print(f"    {len(got)} of {len(want)} shots approved, {share:.0%} of the clip")
+    if len(got) < MIN_SHOTS or share < .12:
+        raise Keep(f"only {len(got)} shots truly show what he says")
+    return {"headline": hook, "broll": B, "kev": kev, "phrases": [x[0] for x in spec], "sources": src,
+            "licence": "Pixabay Content License: free for commercial use, no credit needed (pixabay.com/service/license-summary)"}, ps
+
+
+def caps(ps, words, off=0.0):
+    out = []
+    for p, q in zip(ps, ps[1:] + [None]):
+        out.append([round(p["t0"] - off, 3), round((q["t0"] if q else words[p["b"]][1] + .3) - off, 3), " ".join(w[2] for w in words[p["a"]:p["b"] + 1])])
+    return out
+
+
+def black_or_stuck(mp4, secs):
+    """The picture window only: seconds that are black or do not move, before the fade."""
+    r = subprocess.run([FF, "-nostdin", "-hide_banner", "-t", f"{secs:.2f}", "-i", mp4, "-an", "-vf", "crop=1080:608:0:656,blackdetect=d=0.15:pix_th=0.08,freezedetect=n=0.0005:d=1.2", "-f", "null", "-"], capture_output=True, text=True).stderr
+    return re.findall(r"black_start:[\d.]+|freeze_start: [\d.]+", r)
+
+
+def make(src, t_in, t_out, hook, out, key="clip", fix=None, work=None):
+    """The sync-look clip at `out`. Raises Keep when the old look must stay."""
+    if not os.environ.get("PIXABAY_KEY"):
+        raise Keep("no PIXABAY_KEY on this server")
+    work = work or os.path.join("/tmp/sync", re.sub(r"\W", "_", key)); B = os.path.join(work, "px"); os.makedirs(B, exist_ok=True)
+    cut, T = os.path.join(work, "cut.mp4"), t_out - t_in
+    subprocess.run([FF, "-nostdin", "-y", "-loglevel", "error", "-ss", f"{t_in:.3f}", "-t", f"{T + 5:.3f}", "-i", src, "-vf",
+                    "scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080,fps=30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "14",
+                    "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "256k", cut], check=True)
+    allw = heard(src, t_in, t_out + 5, key, fix)
+    import kt_render as R
+    said = R.drop_stutters([w for w in allw if w[0] < T - .02]); after = [w for w in allw if w[0] >= T - .02]
+    if len(said) < 15:
+        raise Keep("too few words heard")
+    wp = os.path.join(work, "words.json"); json.dump({"words": [list(w) for w in said + after]}, open(wp, "w"))
+    spec, ps = plan(cut, said, said[-1][1], hook, B)
+    spec.update(video=cut, words=wp, t_in=0.0, t_out=round(T - .02, 3))
+    json.dump(spec, open(os.path.join(work, "spec.json"), "w"), indent=1)
+    render(spec, out); json.dump(caps(ps, said), open(os.path.splitext(out)[0] + "__caps.json", "w"))
+    bad = black_or_stuck(out, said[-1][1] - .1)
+    if bad:
+        raise Keep("picture fault: " + ", ".join(bad[:3]))
+    return spec, ps, said
+
+
+def render(spec, out):
+    p = os.path.splitext(out)[0] + ".spec.json"; json.dump(spec, open(p, "w"))
+    r = subprocess.run([sys.executable, os.path.join(HERE, "style_sync.py"), p, out], capture_output=True, text=True, env=dict(os.environ, WF_FFMPEG=FF))
+    os.remove(p)
+    if r.returncode or not os.path.exists(out):
+        raise Keep("render: " + (r.stderr.strip().splitlines() or ["?"])[-1][:160])
+
+
+def short_cut(spec, ps, said, ys, ye, out):
+    """The under-60-second YouTube cut in the same look, from the same shots (ys, ye: seconds of the clip)."""
+    q = [i for i, p in enumerate(ps) if p["t0"] >= ys - .12 and said[p["b"]][1] <= ye + .12]
+    if not q or q != list(range(q[0], q[-1] + 1)) or ps[q[0]]["pic"] or ps[q[-1]]["pic"]:
+        return False
+    ph = spec["phrases"][q[0]:q[-1] + 1]
+    if "[" not in ph[0]:
+        ph[0] = next(re.search(r"\[[^\]]+\] ", x).group(0) for x in reversed(spec["phrases"][:q[0]]) if "[" in x) + ph[0]
+    a, b = max(0, ps[q[0]]["t0"] - .1), said[ps[q[-1]]["b"]][1] - .01
+    render(dict(spec, phrases=ph, t_in=a, t_out=b), out)
+    json.dump(caps(ps[q[0]:q[-1] + 1], said, a), open(os.path.splitext(out)[0] + "__caps.json", "w"))
+    return True
+
+
+def upgrade(mp4, src, c, key):
+    """Called by build_shard.py for a clip that passed every gate. True = `mp4` is now the sync look."""
+    stem = os.path.splitext(mp4)[0]; t0 = time.time(); keep = f"/tmp/sync/old_{os.path.basename(stem)}"
+    try:
+        import kt_render as R, kt_snap, kt_kevin
+        import kt_batch_build as BB
+        a, b = float(c["in"]), float(c["out"]); hook = [h.upper() for h in c["hook"] if h.strip()][:3]
+        new = f"/tmp/sync/{os.path.basename(mp4)}"; os.makedirs("/tmp/sync", exist_ok=True)
+        spec, ps, said = make(src, a, b, hook, new, key, c.get("fix"))
+        # THE SAME GATES AS EVERY CLIP, on the new file
+        s = subprocess.run([sys.executable, os.path.join(K, "kt_sync_check.py"), new], capture_output=True, text=True, cwd=K)
+        if s.returncode:
+            raise Keep("caption timing: " + s.stdout.strip()[-160:])
+        ok, why = kt_kevin.check(new)
+        if not ok:
+            raise Keep(why)
+        v = subprocess.run([sys.executable, os.path.join(K, "kt_verify_render.py"), new], capture_output=True, text=True, cwd=K).stdout
+        why = BB.opens_wrong(src, a, v, c.get("start_words")) or BB.closes_wrong(v, c.get("end_words"))
+        if why:
+            raise Keep(why)
+        yt = None
+        if R.duration_of(new) > R.YT_MAX:
+            win = R.yt_window(kt_snap.silences(src), a, b); yt = os.path.splitext(new)[0] + "__yt59.mp4"
+            if not (win and short_cut(spec, ps, said, win[0] - a, win[1] - a, yt) and R.duration_of(yt) < 60):
+                raise Keep("no clean under-60-second cut for YouTube in the new look")
+        # everything stands: the new files take the old ones' names
+        for f in glob.glob(glob.escape(stem) + "*"):
+            os.makedirs(keep, exist_ok=True); shutil.move(f, keep)
+        for f in glob.glob(glob.escape(os.path.splitext(new)[0]) + "*"):
+            shutil.move(f, os.path.dirname(mp4))
+        R.thumb(mp4)
+        if yt:
+            R.thumb(stem + "__yt59.mp4")
+        R.make_story(mp4)
+        print(f"SYNC LOOK: {os.path.basename(mp4)} made in {time.time() - t0:.0f}s", flush=True)
+        return True
+    except BaseException as e:                                       # a style never costs a clip
+        if isinstance(e, KeyboardInterrupt):
+            raise
+        if os.path.isdir(keep):
+            for f in glob.glob(glob.escape(stem) + "*"):
+                os.remove(f)
+            for f in os.listdir(keep):
+                shutil.move(os.path.join(keep, f), os.path.dirname(mp4))
+        print(f"SYNC LOOK KEPT OFF {os.path.basename(mp4)}: {e if isinstance(e, (Keep, SystemExit)) else type(e).__name__ + ': ' + str(e)[:200]}", flush=True)
+        return False
+
+
+if __name__ == "__main__":
+    s_, a_, b_, o_, h_ = sys.argv[1:6]
+    make(s_, float(a_), float(b_), h_.split("|"), o_, os.path.basename(o_)[:-4])

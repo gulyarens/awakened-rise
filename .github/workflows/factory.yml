@@ -127,6 +127,9 @@ jobs:
             && python -c "import torchaudio; torchaudio.pipelines.WAV2VEC2_ASR_BASE_960H.get_model()" \
             && echo "setup: caption aligner ready" || echo "setup: caption aligner NOT installed - anchored times"
       - name: Render and check this shard
+        env:                                            # the sync look (factory/style_auto.py): footage + the planner's AI
+          GHP_URL: ${{ secrets.GHP_URL }}
+          GHP_KEY: ${{ secrets.GHP_KEY }}
         run: python factory/build_shard.py "${{ matrix.plan }}" "${{ matrix.shard }}"
       - uses: actions/upload-artifact@v4
         with:

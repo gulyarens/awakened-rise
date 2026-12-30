@@ -1,0 +1,4 @@
+{
+ "_help": "The sync look for new clips (factory/style_auto.py). live true = on, false = off (the archive look).",
+ "live": false
+}

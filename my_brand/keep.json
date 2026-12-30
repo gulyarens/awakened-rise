@@ -38,7 +38,10 @@
   "factory/gh_planner_rules.md",
   "factory/ending_report.py",
   ".github/workflows/ending_check.yml",
-  "factory/run_plans.py"
+  "factory/run_plans.py",
+  "factory/style_auto.py",
+  "factory/build_shard.py",
+  "my_brand/sync_look.json"
  ],
  "auto_update": true
 }

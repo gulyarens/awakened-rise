@@ -62,6 +62,10 @@ else:
         hits = [f for f in glob.glob(os.path.join(bdir, f"*_{c['slug']}_*s.mp4")) if "__" not in os.path.basename(f)]
         if not hits:
             continue                                # failed a gate (moved to _failed) or dropped
+        # THE SYNC LOOK (30 Dec 2026, Yaren): the checked clip made again in the new style, checked again; any doubt keeps it as it is
+        import style_auto
+        if style_auto.live() or p.get("test"):
+            style_auto.upgrade(hits[0], mp4, c, f"{key}_{c['slug']}")
         result["clips"].append(c)
         for f in glob.glob(os.path.join(bdir, os.path.basename(hits[0])[:-4] + "*")):
             shutil.copy(f, out)
