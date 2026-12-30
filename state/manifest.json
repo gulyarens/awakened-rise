@@ -13649,7 +13649,11 @@
    "hook": "the one thing that rich people do",
    "bytes": 19050457,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-07T11:51",
+   "cta_keyword": "TRAINING",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_HOW16/02_YOU-CAN-MEET-CELEBRITIES_88s.mp4",
@@ -13657,7 +13661,11 @@
    "hook": "you can meet celebrities",
    "bytes": 26571082,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-07T17:08",
+   "cta_keyword": "TRAINING",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_WHY10/01_YOUR-LIFE-ON-YOUR-ROAD-TO-SUCCESS_96s.mp4",
@@ -13665,7 +13673,11 @@
    "hook": "your life on your road to success",
    "bytes": 25417948,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-07T14:38",
+   "cta_keyword": "COURSE",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   }
  ]
 }
