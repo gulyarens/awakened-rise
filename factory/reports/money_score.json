@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-30T03:45Z",
+ "made_at": "2026-12-30T06:52Z",
  "days": 30,
  "clips": 101,
  "dms": 0,
@@ -224,7 +224,7 @@
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 63
+    "median_ig_views": 74
    }
   ],
   "skip_b": [
@@ -239,12 +239,12 @@
    },
    {
     "group": "skip over 60%",
-    "clips": 28,
+    "clips": 29,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 46
+    "median_ig_views": 79
    },
    {
     "group": "skip under 40%",
@@ -257,7 +257,7 @@
    },
    {
     "group": "unknown",
-    "clips": 3,
+    "clips": 2,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -267,9 +267,9 @@
   ]
  },
  "platform_views": {
-  "instagram": 13439,
+  "instagram": 13544,
   "youtube": 78,
-  "facebook": 95719,
+  "facebook": 96943,
   "tiktok": 0
  },
  "last_7_days": {
@@ -279,12 +279,12 @@
  "winners": [],
  "losers": [
   {
-   "file": "KT_YOU/01_YOU-CANT-ELIMINATE_92s.mp4",
-   "hook": "You can't eliminate",
-   "ig_views": 0,
-   "skip": 0,
-   "len": 92,
-   "topic": "money system (banks, credit, taxes)"
+   "file": "KT_YOU/02_SUCCESSFUL-PEOPLE-HAVE-THE-HABIT-OF-CONSISTENT_97s.mp4",
+   "hook": "Successful people have the habit of consistent",
+   "ig_views": 5,
+   "skip": 25,
+   "len": 97,
+   "topic": "other"
   },
   {
    "file": "KT_MEMORY/01_WALL-STREET-GUY-REMEMBERED-1500-STOCKS_65s.mp4",
@@ -319,12 +319,12 @@
    "topic": "famous person story"
   },
   {
-   "file": "KT_WEALTH24/01_CLIP_65s.mp4",
-   "hook": "The rich used their mind to create their wealth",
-   "ig_views": 13,
-   "skip": 90,
-   "len": 65,
-   "topic": "goals, asking, wishes"
+   "file": "KT_MINDSET8/01_KNOWLEDGE-IS-ONLY-POWER-IF-REMEMBERED_47s.mp4",
+   "hook": "This is why you should write things down",
+   "ig_views": 14,
+   "skip": 63.6,
+   "len": 47,
+   "topic": "other"
   }
  ]
 }
