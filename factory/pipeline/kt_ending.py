@@ -19,7 +19,7 @@ CARRIES_ON = re.compile(r"^\W*(whatever|whoever|wherever|whichever|because|cause
                         r"even (if|though)|so that|as long as|as if|as though|especially|including|such as|or else|rather than|"
                         r"instead of|except|than)\b", re.I)
 STOP = re.compile(r"[.!?][\"'\u201d\u2019)]*$")
-PAUSE = 0.30            # the breath after a finished sentence; between two words of one sentence it is 0.05-0.25 s
+PAUSE = 0.25            # the breath after a finished sentence; between two words of one sentence it is 0.00-0.20 s
 LONG = 0.80             # after this much silence the thought is over even if the next one opens on a word above
 
 
@@ -55,17 +55,18 @@ def levels(x, sr, step=.02):
     return 20 * np.log10(np.array([np.sqrt((x[i:i + n] ** 2).mean()) for i in range(0, len(x) - n, n)]) + 1e-6)
 
 
-def judge(words, k, level, step=.02, off=0.0):
-    """Reason that word k cannot be the last one ('' = it can). words = [(start, end, text)]; level starts at `off`."""
+def judge(words, k, level, step=.02, off=0.0, closed=False):
+    """Reason that word k cannot be the last one ('' = it can). words = [(start, end, text)]; level starts at `off`;
+    closed = a second listener hears the sentence end here (one listener alone misses full stops)."""
     if k + 1 >= len(words):
         return "nothing heard after it, so nobody can tell - listen further"
     p = quiet_after(level, step, words[k][0] - off, words[k + 1][0] - off)
-    return unfinished(" ".join(w[2] for w in words[max(0, k - 5):k + 1]), " ".join(w[2] for w in words[k + 1:k + 9]), p)
+    return unfinished(" ".join(w[2] for w in words[max(0, k - 5):k + 1]) + ("." if closed else ""), " ".join(w[2] for w in words[k + 1:k + 9]), p)
 
 
 def settle(src, t_out, end_words, reach=20.0):
     """For the live factory. (t_out, end_words, note): the ending as planned if he has finished there, else the first
-    finished one within `reach` seconds; (None, None, why) when there is none. Unreadable audio changes nothing."""
+    finished one within `reach` seconds, then the nearest one before; (None, None, why) when there is none. Unreadable audio changes nothing."""
     import os
     import subprocess
     import numpy as np
@@ -86,13 +87,23 @@ def settle(src, t_out, end_words, reach=20.0):
     x = np.frombuffer(b[:len(b) // 4 * 4], "<f4")
     if len(x) < 16000:
         return t_out, end_words, ""
-    lv = levels(x, 16000); why = judge(ws, k, lv, off=t0)
+    lv = levels(x, 16000); sents = kt_payoff.sentences(src, max(0.0, t_out - 25), t_out + reach + 6)
+    # the two listeners' clocks differ by up to half a second, so the closing WORD must match too
+    ends = [(e, kt_payoff.word_key(t.split()[-1])) for _a, e, t in sents if STOP.search(t)]
+    shut = lambda i: any(abs(e - ws[i][1]) < .8 and w == kt_payoff.word_key(ws[i][2]) for e, w in ends)
+    why = judge(ws, k, lv, off=t0, closed=shut(k))
     if not why:
         return t_out, end_words, ""
-    for j in range(k + 1, len(ws) - 1):
-        if ws[j][1] > t_out + reach:
-            break
-        if STOP.search(ws[j][2]) and not judge(ws, j, lv, off=t0):
+    def stands(j):
+        if not (STOP.search(ws[j][2]) or shut(j)) or judge(ws, j, lv, off=t0, closed=shut(j)):
+            return False
+        i = j
+        while i > 0 and not STOP.search(ws[i - 1][2]) and j - i < 40:
+            i -= 1
+        line = " ".join(w[2] for w in ws[i:j + 1])
+        return not kt_payoff.depends(line if STOP.search(line) else line + ".", " ".join(w[2] for w in ws[j + 1:j + 12]))
+    for j in [j for j in range(k + 1, len(ws) - 1) if ws[j][1] <= t_out + reach] + list(range(k - 1, 8, -1)):
+        if stands(j):
             named = " ".join(w[2] for w in ws[max(0, j - 3):j + 1])
-            return kt_payoff._clear_fade(round(ws[j][1] + .15, 2), ws[j][1], ws[j + 1][0]), named, f"{why} - runs on to '{named}'"
+            return kt_payoff._clear_fade(round(ws[j][1] + .15, 2), ws[j][1], ws[j + 1][0]), named, f"{why} - {'runs on' if j > k else 'ends earlier, on'} '{named}'"
     return None, None, why
