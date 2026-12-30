@@ -23,7 +23,7 @@ A = os.path.join(HERE, "assets")
 FF = os.environ.get("WF_FFMPEG") or os.path.expanduser("~/Kamay/bin/ffmpeg")
 FPS, W, H, PW, PH = 30, 1080, 1920, 1080, 608
 PY = (H - PH) // 2
-TAIL = 1.2                                       # his last word stays up on a still picture while it fades: never fade his voice
+TAIL = 2.0                                       # after his voice has really ended: picture and sound fade out together (Yaren, 30 Dec: no hard cut)
 LEAD = 0.05                                      # a word is up a blink before its sound, never after
 COL = {"": (255, 255, 255), "g": (255, 205, 74), "r": (255, 92, 82)}
 FONT = {"q": ("sync_sans.ttf", 34, 40), "b": ("sync_sans.ttf", 47, 56), "H": ("sync_heavy.ttf", 104, 168),
@@ -166,6 +166,41 @@ def frames(path, ss, vf, w, h):
             p.kill(); p.stdout.close(); p.wait(); raise
 
 
+def sound(path, ss, secs):
+    b = subprocess.run([FF, "-nostdin", "-loglevel", "error", "-ss", f"{ss:.3f}", "-t", f"{secs:.3f}", "-i", path, "-vn", "-ac", "2", "-ar", "48000", "-f", "f32le", "-"], capture_output=True, check=True).stdout
+    return np.frombuffer(b, "<f4").reshape(-1, 2)
+
+
+def ending(spec):
+    """Where his last word has really died away, and where the quiet after it ends (seconds of the source). A word's
+    listed end comes early: cutting there chopped the word itself."""
+    w = [w for w in json.load(open(spec["words"]))["words"] if spec["t_in"] - .02 <= w[0] < spec["t_out"]][-1]
+    x = sound(spec["video"], w[1], 2.5).mean(1); s = 960                      # 20 ms steps
+    lv = [20 * np.log10(np.sqrt((x[i:i + s] ** 2).mean()) + 1e-6) for i in range(0, len(x) - s, s)]
+    q = next((i for i in range(len(lv) - 5) if max(lv[i:i + 5]) < -45), None)
+    if q is None:
+        raise SystemExit("ENDING: he never pauses after the last word - end on another sentence")
+    e = next((i for i in range(q, len(lv)) if lv[i] >= -45), len(lv))
+    return w[1] + q * .02, w[1] + e * .02 - .03
+
+
+def soundtrack(spec, out):
+    """His voice untouched to its end, then the room: a soft echo of his last word dying away, never a hard stop."""
+    import wave
+    v, g = ending(spec); a = spec["t_in"]; n = int((v - a) * 48000); total = n + int(TAIL * 48000)
+    x = sound(spec["video"], a, g - a); y = np.zeros((total, 2), "f4"); m = min(len(x), total); y[:m] = x[:m]
+    y[n:m] *= np.linspace(1, 0, m - n)[:, None] ** 2
+    k = int(1.3 * 48000); rng = np.random.default_rng(7); d = np.exp(-np.arange(k) / 48000 / .26)
+    lo = max(0, n - int(.9 * 48000)); dry = y[lo:n] * np.linspace(0, 1, n - lo)[:, None]
+    for c in (0, 1):
+        ir = np.convolve(rng.standard_normal(k), np.hanning(25) / 12, "same") * d; ir /= np.sqrt((ir ** 2).sum())
+        L = len(dry) + k; wet = np.fft.irfft(np.fft.rfft(dry[:, c], 2 * L) * np.fft.rfft(ir, 2 * L), 2 * L)[:min(L, total - lo)]
+        y[lo:lo + len(wet), c] += .16 * wet
+    f = int(.5 * 48000); y[-f:] *= np.linspace(1, 0, f)[:, None]
+    with wave.open(out, "wb") as h:
+        h.setnchannels(2); h.setsampwidth(2); h.setframerate(48000); h.writeframes((np.clip(y, -1, 1) * 32767).astype("<i2").tobytes())
+
+
 def shade():
     y, x = np.mgrid[0:PH, 0:PW]; r = np.hypot((x - PW / 2) / (PW * .62), (y - PH / 2) / (PH * .62))
     return Image.fromarray(np.uint8(np.clip(46 + 70 * np.clip(r - .55, 0, 1), 0, 150)))
@@ -176,21 +211,28 @@ def part(job):
     base, veil = headline(spec["headline"]), shade()
     for i, (t0, s) in enumerate(shots):                     # a short or broken download would freeze or go black
         if s not in KEV and f0 == 0:
-            e = shots[i + 1][0] if i + 1 < len(shots) else spec["t_out"] - spec["t_in"] + TAIL
+            e = shots[i + 1][0] if i + 1 < len(shots) else spec["said"] + TAIL
             f = os.path.join(spec["broll"], f"{s.replace('@', '_')}_{e - t0:.1f}.w.mp4")
             m = re.search(r"Duration: (\d+):(\d+):([\d.]+)", subprocess.run([FF, "-i", f], capture_output=True, text=True).stderr)
             if not m or int(m[2]) * 60 + float(m[3]) < e - t0 - .1:
                 raise SystemExit(f"shot {s} runs out before {e - t0:.1f}s")
     enc = subprocess.Popen([FF, "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-threads", "2", "-c:v", "libx264",
                             "-preset", "medium", "-crf", "16", "-maxrate", "12000k", "-bufsize", "24000k", "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
-    kev = src = None; cur = -1; lay = {}; said = spec["t_out"] - spec["t_in"]; dur = said + TAIL; kf = None
+    kev = src = None; cur = -1; lay = {}; said = spec["said"]; dur = said + TAIL; kf = None; rest = None
     for n in range(f0, f1):
         t = n / FPS
         i = max(j for j, s in enumerate(shots) if s[0] <= t + 1e-6); name = shots[i][1]
         end = shots[i + 1][0] if i + 1 < len(shots) else dur
         if kev is None:
             kev = frames(spec["video"], spec["t_in"] + min(t, said - .1), "null", 1920, 1080)
-        kf = next(kev) if t < said - 1 / FPS or kf is None else kf; q = (t - shots[i][0]) / max(.1, end - shots[i][0])
+        if t < said or kf is None:
+            kf = next(kev)
+        else:                                               # the quiet after his last word, slowing to a stop: no freeze
+            if rest is None:
+                rest = [kf] + [next(kev) for _ in range(max(0, int(spec["quiet"] * FPS) - 1))]
+            G = (len(rest) - 1) / FPS; u = G * (1 - np.exp(-(t - said) / G)) * FPS if G else 0; j = int(u)
+            kf = Image.blend(rest[j], rest[min(j + 1, len(rest) - 1)], u - j)
+        q = (t - shots[i][0]) / max(.1, end - shots[i][0])
         if name in KEV:
             x, y, w = KEV[name]; h = w * PH / PW; z = 1 - 0.035 * q; cx, cy = x + w / 2, y + h * .42
             im = kf.resize((PW, PH), Image.LANCZOS, box=(cx - w * z / 2, max(0, cy - h * z * .42), cx + w * z / 2, max(0, cy - h * z * .42) + h * z))
@@ -211,8 +253,8 @@ def part(job):
                     lay = {j: layout(p)}
                 draw_words(im, lay[j], t, p["t1"])
         fr = base.copy(); fr.paste(im, (0, PY))
-        if t > dur - .7:
-            fr = Image.eval(fr, lambda v, k=max(0, (dur - t) / .7): int(v * k))
+        if t > said + .1:
+            z = min(1, (t - said - .1) / (TAIL - .3)); fr = Image.eval(fr, lambda v, k=1 - z * z * (3 - 2 * z): int(v * k))
         enc.stdin.write(fr.tobytes())
     enc.stdin.close(); enc.wait()
     for g in (kev, src):
@@ -234,22 +276,23 @@ def shrink(job):
 def main(spec_p, out, workers=3):
     spec = json.load(open(spec_p)); a, b = spec["t_in"], spec["t_out"]
     words = [(w[0] - a, w[1] - a, w[2]) for w in json.load(open(spec["words"]))["words"] if a - .02 <= w[0] < b]
-    phrases, shots = parse(spec, words); N = int((b - a + TAIL) * FPS)
+    phrases, shots = parse(spec, words); v, g = ending(spec); spec["said"], spec["quiet"] = v - a, g - v; dur = v - a + TAIL; N = int(dur * FPS)
     cuts = [round(N * i / workers) for i in range(workers + 1)]
-    ends = [s[0] for s in shots[1:]] + [b - a + TAIL]; B = spec["broll"]
+    ends = [s[0] for s in shots[1:]] + [dur]; B = spec["broll"]
     with Pool(2) as p:
         p.map(shrink, [(os.path.join(B, s.split("@")[0] + ".mp4"), s.split("@")[1], e - t + .3, os.path.join(B, f"{s.replace('@', '_')}_{e - t:.1f}.w.mp4"))
                        for (t, s), e in zip(shots, ends) if s not in KEV])
     with Pool(workers) as p:
         parts = p.map(part, [(spec, phrases, shots, cuts[i], cuts[i + 1], f"{out}.{i}.mp4") for i in range(workers)])
+    soundtrack(spec, out + ".wav")
     open(out + ".txt", "w").write("".join(f"file '{os.path.abspath(x)}'\n" for x in parts))
-    subprocess.run([FF, "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", out + ".txt", "-ss", str(a), "-t", str(b - a), "-i", spec["video"], "-map", "0:v", "-map", "1:a",
-                    "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-af", f"afade=t=out:st={b - a - .04}:d=0.04,apad=pad_dur={TAIL}", "-movflags", "+faststart", out], check=True)
-    for x in parts + [out + ".txt"]:
+    subprocess.run([FF, "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", out + ".txt", "-i", out + ".wav", "-map", "0:v", "-map", "1:a",
+                    "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out], check=True)
+    for x in parts + [out + ".txt", out + ".wav"]:
         os.remove(x)
     json.dump({"licence": "Pexels License: free for commercial use, no credit needed (pexels.com/license)",
                "shots": [{"t": round(t, 2), "page": f"https://www.pexels.com/video/{s.split('@')[0]}/"} for t, s in shots if s not in KEV]}, open(os.path.splitext(out)[0] + "__broll.json", "w"), indent=1)
-    print("ok", out, f"{b - a + TAIL:.1f}s", len(shots), "shots")
+    print("ok", out, f"{dur:.1f}s", len(shots), "shots")
 
 
 if __name__ == "__main__":
