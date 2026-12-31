@@ -132,7 +132,7 @@ The headline above the picture is already: %s
 
 Return JSON: {"phrases":[{"a":first word number,"b":last word number,"big":[word numbers],"style":"script|serif|heavy",
 "color":"none|gold|red","strike":false,"shot":"kevin" or a shot name}],
-"shots":{"s1":{"show":"what must be seen, one plain sentence","q":["search words","other search words"]}}}
+"shots":{"s1":{"show":"the thing or action alone, 2 to 6 plain words","q":["search words","other search words"]}}}
 
 PHRASES cover every word once, in order. 2 to 7 words each, one breath, never across the end of a sentence.
 "big": 1 or 2 neighbouring words that carry the phrase (a noun, a verb, a number), never "the", "and", "of", "is". Some
@@ -142,8 +142,9 @@ SHOTS: LITERAL. If he says he was playing golf, a man hits a golf ball. If he sa
 thing, person, place or action he is naming in those very words, something a camera can film. Never a symbol, a mood or a
 guess: when he explains an idea nobody could film, use "kevin". A shot starts exactly at the phrase that names the thing
 and may stay for the next phrase if it still fits. The first phrase and the last phrase are "kevin". Aim for 40 to 55 percent of the
-phrases on shots, spread evenly, a new shot for each new thing. "q": two searches of 1 to 3 plain words for a stock video
-site ("golf swing", "man restaurant"). No brand names, no famous people, no writing on screen, nothing medical or violent."""
+phrases on shots, spread evenly, a new shot for each new thing. "show" names only what he names ("a man hits a golf ball", "a television in a living
+room"), with no extra colours, materials, light or mood: every extra detail makes it impossible to find. "q": three different
+searches of 1 to 3 plain words for a stock video site ("golf swing", "golfer", "golf course"). No brand names, no famous people, no writing on screen, nothing medical or violent."""
 
 
 def bigs(p, words, t):
@@ -259,67 +260,80 @@ STRICT = ("Refuse: readable brand names, logos, watermarks or writing; a famous 
 
 
 def footage(shots, B):
-    """{shot name: {"id","at","side"}} for the shots that truly show it."""
+    """{shot name: {"id","at","side"}} for the shots that truly show it. Three rounds: what fails is searched again in other words."""
     from io import BytesIO
     from PIL import Image
-    cand, used = {}, set()
-    for s, d in shots.items():
+    ok, seen, taken, qs = {}, {s: set() for s in shots}, set(), {s: d["q"] for s, d in shots.items()}
+
+    def options(s):
         pool = []
-        for q in d["q"]:
-            pool += [h for h in pixabay(q, d["need"]) if h["id"] not in {x["id"] for x in pool}][:6]
+        for q in qs.get(s) or []:
+            pool += [h for h in pixabay(q, shots[s]["need"]) if h["id"] not in seen[s] | taken | {x["id"] for x in pool}][:5]
             time.sleep(.7)
-        pool = [h for h in pool if h["id"] not in used][:8]; used |= {h["id"] for h in pool[:3]}
-        for h in pool:
+        out = []
+        for h in pool[:10]:
+            seen[s].add(h["id"])
             try:
-                h["im"] = Image.open(BytesIO(get(h["thumb"]))); h["im"].load()
+                h["im"] = Image.open(BytesIO(get(h["thumb"]))); h["im"].load(); out.append(h)
             except Exception:
-                h["im"] = None
-        cand[s] = [h for h in pool if h["im"]]
-        print(f"    {s}: {d['show'][:60]} -> {len(cand[s])} found")
-    names = [s for s in shots if cand[s]]
-    if len(names) < MIN_SHOTS:
-        raise Keep(f"footage found for only {len(names)} shots")
-    r = ask("Pick stock shots for a video. One picture per shot, each with numbered options. The shots:\n"
-            + "\n".join(f"{s}: {shots[s]['show']} (he says: \"{shots[s]['says']}\")" for s in names)
-            + "\nThe pictures come in that order. " + STRICT + ' Return JSON {"picks":{"s1":[best number, second best], "s2":[]}}: at most 3 numbers for each shot, '
-            "best first, only options that LITERALLY show the sentence; an empty list when none does.",
-            [sheet([h["im"] for h in cand[s]], [f"{s}   {i + 1}" for i in range(len(cand[s]))]) for s in names])
-    picks = r.get("picks") or {}; ok = {}; taken = set()
-    for turn in range(2):
-        look = []
-        for s in names:
-            if s in ok:
-                continue
-            for x in picks.get(s) or []:
-                h = cand[s][int(x) - 1] if str(x).isdigit() and 0 < int(x) <= len(cand[s]) else None
-                if h and h["id"] not in taken and not h.get("tried"):
-                    h["tried"] = True; f = os.path.join(B, f"P{h['id']}.mp4")
-                    try:
-                        if not os.path.exists(f):
-                            get(h["url"], f)
-                    except Exception as e:
-                        print(f"    {s}: download failed ({type(e).__name__})"); continue
-                    at = round(max(.2, min(1.5, (h["secs"] - shots[s]["need"]) / 2)), 1); ims = []
-                    for k in (.08, .5, .92):
-                        b = subprocess.run([FF, "-nostdin", "-loglevel", "error", "-ss", f"{at + shots[s]['need'] * k:.2f}", "-i", f, "-frames:v", "1", "-vf", "scale=640:360:force_original_aspect_ratio=increase,crop=640:360", "-f", "image2", "-c:v", "mjpeg", "-"], capture_output=True).stdout
-                        if b:
-                            ims.append(Image.open(BytesIO(b)))
-                    if len(ims) == 3:
-                        look.append((s, h, at, ims)); taken.add(h["id"]); break
-        if not look:
+                pass
+        print(f"    {s}: {shots[s]['show'][:60]} {qs.get(s)} -> {len(out)} found", flush=True)
+        return out
+
+    def moments(s, h):
+        f = os.path.join(B, f"P{h['id']}.mp4"); need = shots[s]["need"]
+        try:
+            if not os.path.exists(f):
+                get(h["url"], f)
+        except Exception as e:
+            print(f"    {s}: download failed ({type(e).__name__})"); return None
+        at = round(max(.2, min(1.5, (h["secs"] - need) / 2)), 1); ims = []
+        for k in (.08, .5, .92):
+            b = subprocess.run([FF, "-nostdin", "-loglevel", "error", "-ss", f"{at + need * k:.2f}", "-i", f, "-frames:v", "1", "-vf", "scale=640:360:force_original_aspect_ratio=increase,crop=640:360", "-f", "image2", "-c:v", "mjpeg", "-"], capture_output=True).stdout
+            if b:
+                ims.append(Image.open(BytesIO(b)))
+        return (at, ims) if len(ims) == 3 else None
+
+    for turn in range(3):
+        left = [s for s in shots if s not in ok and qs.get(s)]
+        cand = {s: options(s) for s in left}; names = [s for s in left if cand[s]]
+        if names:
+            r = ask("Pick stock shots for a video. One picture per shot, each with numbered options. The shots:\n"
+                    + "\n".join(f"{s}: {shots[s]['show']} (he says: \"{shots[s]['says']}\")" for s in names)
+                    + "\nThe pictures come in that order. " + STRICT + ' Return JSON {"picks":{"s1":[best number, second best], "s2":[]}}: at most 3 numbers for each shot, '
+                    "best first. A viewer hearing his words must see that thing; it need not match every detail. An empty list when none shows it.",
+                    [sheet([h["im"] for h in cand[s]], [f"{s}   {i + 1}" for i in range(len(cand[s]))]) for s in names])
+            picks = r.get("picks") or {}; look = []
+            for s in names:
+                p = picks.get(s); n = 0
+                for x in p if isinstance(p, list) else [p]:
+                    h = cand[s][int(x) - 1] if str(x).isdigit() and 0 < int(x) <= len(cand[s]) else None
+                    m = moments(s, h) if h and h["id"] not in taken and n < 2 else None
+                    if m:
+                        n += 1; taken.add(h["id"]); look.append((s, h) + m)
+            print(f"    picks {picks}", flush=True)
+            if look:
+                r = ask("Check these stock shots before they go into a video. One picture each: its first, middle and last moment.\n"
+                        + "\n".join(f"{i}: must show: {shots[x[0]]['show']}" for i, x in enumerate(look, 1)) + "\nThe pictures come in that order. " + STRICT
+                        + ' Return JSON {"check":{"1":{"ok":true,"why":"few words","words":"middle|left|right|top|low"}}}. "ok" when the thing itself is clearly '
+                        'seen in all three moments (small details may differ) and nothing refused is in them. "words" = where large words would cover no face and not the main thing.',
+                        [sheet(ims, [str(i), "", ""]) for i, (_s, _h, _a, ims) in enumerate(look, 1)])
+                ch = r.get("check") or {}
+                for i, (s, h, at, _) in enumerate(look, 1):
+                    v = ch.get(str(i)); v = v if isinstance(v, dict) else {}
+                    print(f"    {s}: {'yes' if v.get('ok') is True else 'no'} P{h['id']} {str(v.get('why'))[:90]}", flush=True)
+                    if v.get("ok") is True and s not in ok:
+                        ok[s] = {"id": f"P{h['id']}", "at": at, "page": h["page"],
+                                 "side": {"left": "<left> ", "right": "<right> ", "top": "<top> ", "low": "<low> "}.get(v.get("words"), "")}
+        left = [s for s in shots if s not in ok]
+        if not left or turn == 2 or len(ok) >= .8 * len(shots):
             break
-        r = ask("Check these stock shots before they go into a video. One picture per shot: its first, middle and last moment.\n"
-                + "\n".join(f"{s}: must show: {shots[s]['show']}" for s, *_ in look) + "\nThe pictures come in that order. " + STRICT
-                + ' Return JSON {"check":{"s1":{"ok":true,"why":"few words","words":"middle|left|right|top|low"}}}. "ok" only when all three moments '
-                'LITERALLY show it and nothing refused is in them. "words" = where large words would cover no face and not the main thing.',
-                [sheet(ims, [s, "", ""]) for s, _h, _a, ims in look])
-        ch = r.get("check") or {}
-        for s, h, at, _ in look:
-            v = ch.get(s) or {}
-            print(f"    {s}: {'yes' if v.get('ok') is True else 'no'} P{h['id']} {str(v.get('why'))[:70]}")
-            if v.get("ok") is True:
-                ok[s] = {"id": f"P{h['id']}", "at": at, "page": h["page"],
-                         "side": {"left": "<left> ", "right": "<right> ", "top": "<top> ", "low": "<low> "}.get(v.get("words"), "")}
+        r = ask("A stock video site had nothing good for these shots. Give three NEW searches of 1 to 3 plain words for each: the same thing under other names, "
+                "simpler, or the most common way it is filmed. Never a different thing or a symbol.\n"
+                + "\n".join(f"{s}: {shots[s]['show']} (he says: \"{shots[s]['says']}\"; already tried: {', '.join(qs.get(s) or [])})" for s in left)
+                + '\nReturn JSON {"q":{"s1":["...","...","..."]}}.')
+        new = r.get("q") or {}
+        qs = {s: [str(x) for x in new.get(s) or []][:3] if isinstance(new.get(s), list) else [] for s in left}
     return ok
 
 
@@ -361,7 +375,7 @@ def plan(cut, words, end, hook, B):
         i = j + 1
     want = {}
     for n, (i, j) in enumerate(runs, 1):
-        d = sh[ps[i]["shot"]]; q = d.get("q") or []; q = [q] if isinstance(q, str) else [str(x) for x in q][:2]
+        d = sh[ps[i]["shot"]]; q = d.get("q") or []; q = [q] if isinstance(q, str) else [str(x) for x in q][:3]
         if not isinstance(d, dict) or not d.get("show") or not q:
             continue
         want[f"s{n}"] = {"show": str(d["show"]), "q": q, "need": ps[j]["t1"] - ps[i]["t0"] + .4, "says": " ".join(t[ps[i]["a"]:ps[j]["b"] + 1]), "run": (i, j)}
@@ -395,7 +409,7 @@ def plan(cut, words, end, hook, B):
         spec.append((side + head + tokens(p, t), name))
     share = sum(p["t1"] - p["t0"] for p in ps if p["pic"]) / (ps[-1]["t1"] - ps[0]["t0"])
     print(f"    {len(got)} of {len(want)} shots approved, {share:.0%} of the clip")
-    if len(got) < MIN_SHOTS or share < .12:
+    if len(got) < MIN_SHOTS or share < .18:
         raise Keep(f"only {len(got)} shots truly show what he says")
     return {"headline": hook, "broll": B, "kev": kev, "phrases": [x[0] for x in spec], "sources": src,
             "licence": "Pixabay Content License: free for commercial use, no credit needed (pixabay.com/service/license-summary)"}, ps
