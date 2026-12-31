@@ -4586,6 +4586,59 @@
     "If you go back",
     "to success books"
    ]
+  },
+  "ep_v79sijs_p5/IF-YOU-HAVE-A-5000-CREDIT-LIMIT": {
+   "plan": "ep_v79sijs_p5",
+   "source": "v79sijs.mp4",
+   "brand": "KT_CREDIT2",
+   "tries": 1,
+   "why": [
+    "FAIL 02_IF-YOU-HAVE-A-5000-CREDIT-LIMIT_93s.mp4: [FAIL] 02_IF-YOU-HAVE-A-5000-CREDIT-LIMIT_93s.mp4             36 captions vs the sound  median +0.01s  worst-10% 0.57s  | words captioned 100%"
+   ],
+   "slug": "IF-YOU-HAVE-A-5000-CREDIT-LIMIT",
+   "in": 1192.0,
+   "out": 1284.08,
+   "start_words": "if you have a $5,000",
+   "end_words": "That's the magic secret.",
+   "hook": [
+    "if you have a $5,000",
+    "credit limit"
+   ]
+  },
+  "ep_v79sijs_p5/THE-BANKS-DONT-WANT": {
+   "plan": "ep_v79sijs_p5",
+   "source": "v79sijs.mp4",
+   "brand": "KT_CREDIT2",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_THE-BANKS-DONT-WANT_59s.mp4` - opens mid-sentence on \"want you to\""
+   ],
+   "slug": "THE-BANKS-DONT-WANT",
+   "in": 11.52,
+   "out": 69.84,
+   "start_words": "The banks don't want you",
+   "end_words": "but specifically credit card debt.",
+   "hook": [
+    "The banks don't want"
+   ]
+  },
+  "ep_v79sijs_p5/YOU-ACTUALLY-HAD-TO-PROVE-TO-THE": {
+   "plan": "ep_v79sijs_p5",
+   "source": "v79sijs.mp4",
+   "brand": "KT_CREDIT2",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_YOU-ACTUALLY-HAD-TO-PROVE-TO-THE_98s.mp4` - stray full stop: \"it. a\"; stray full stop: \"it. on\""
+   ],
+   "slug": "YOU-ACTUALLY-HAD-TO-PROVE-TO-THE",
+   "in": 242.4,
+   "out": 335.92,
+   "start_words": "You actually had to prove",
+   "end_words": "it on their credit card.",
+   "hook": [
+    "You actually had",
+    "to prove to the charge"
+   ]
   }
  },
  "attempts": {
@@ -4640,6 +4693,10 @@
   "ep_v72tj4g_p3": 2,
   "ep_v75wjxi_p3": 2,
   "ep_v7ens12_p19": 2,
-  "ep_v7gisy0_p3": 2
+  "ep_v7gisy0_p3": 2,
+  "ep_v6q8y3o_p2": 1,
+  "ep_v759ffq_p2": 1,
+  "ep_v7bf6rm_p3": 1,
+  "ep_v7fvnxm_p3": 1
  }
 }
