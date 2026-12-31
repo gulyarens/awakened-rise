@@ -1,7 +1,7 @@
 {
- "made_at": "2026-12-31T12:43Z",
+ "made_at": "2026-12-31T15:40Z",
  "days": 30,
- "clips": 106,
+ "clips": 107,
  "dms": 0,
  "dms_per_clip": 0.0,
  "clips_with_dms": 0,
@@ -26,7 +26,7 @@
   "topic": [
    {
     "group": "goals, asking, wishes",
-    "clips": 30,
+    "clips": 31,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -136,12 +136,12 @@
    },
    {
     "group": "other",
-    "clips": 69,
+    "clips": 70,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 131
+    "median_ig_views": 130
    },
    {
     "group": "do you know",
@@ -201,7 +201,7 @@
    },
    {
     "group": "60-89 s",
-    "clips": 40,
+    "clips": 41,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -224,7 +224,7 @@
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 71
+    "median_ig_views": 97
    }
   ],
   "skip_b": [
@@ -239,7 +239,7 @@
    },
    {
     "group": "skip 40-60%",
-    "clips": 66,
+    "clips": 65,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -248,16 +248,16 @@
    },
    {
     "group": "skip over 60%",
-    "clips": 34,
+    "clips": 35,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 58
+    "median_ig_views": 33
    },
    {
     "group": "unknown",
-    "clips": 2,
+    "clips": 3,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -267,9 +267,9 @@
   ]
  },
  "platform_views": {
-  "instagram": 14080,
-  "youtube": 79,
-  "facebook": 100337,
+  "instagram": 14170,
+  "youtube": 80,
+  "facebook": 100833,
   "tiktok": 0
  },
  "last_7_days": {
