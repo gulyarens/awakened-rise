@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-31T03:44Z",
+ "made_at": "2026-12-31T06:54Z",
  "days": 30,
  "clips": 106,
  "dms": 0,
@@ -85,7 +85,7 @@
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 41
+    "median_ig_views": 42
    }
   ],
   "opener": [
@@ -177,7 +177,7 @@
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 21
+    "median_ig_views": 22
    },
    {
     "group": "this is why",
@@ -197,7 +197,7 @@
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 151
+    "median_ig_views": 152
    },
    {
     "group": "60-89 s",
@@ -224,18 +224,18 @@
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 64
+    "median_ig_views": 71
    }
   ],
   "skip_b": [
    {
     "group": "skip under 40%",
-    "clips": 5,
+    "clips": 4,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 148
+    "median_ig_views": 150
    },
    {
     "group": "skip 40-60%",
@@ -248,16 +248,16 @@
    },
    {
     "group": "skip over 60%",
-    "clips": 32,
+    "clips": 34,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 63
+    "median_ig_views": 58
    },
    {
     "group": "unknown",
-    "clips": 3,
+    "clips": 2,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -267,9 +267,9 @@
   ]
  },
  "platform_views": {
-  "instagram": 13932,
-  "youtube": 77,
-  "facebook": 99573,
+  "instagram": 14080,
+  "youtube": 79,
+  "facebook": 100337,
   "tiktok": 0
  },
  "last_7_days": {
@@ -279,14 +279,6 @@
  "winners": [],
  "losers": [
   {
-   "file": "KT_I/02_ONE-IS-AN-INVESTOR_100s.mp4",
-   "hook": "One is an investor",
-   "ig_views": 7,
-   "skip": 50,
-   "len": 100,
-   "topic": "other"
-  },
-  {
    "file": "KT_MEMORY/01_WALL-STREET-GUY-REMEMBERED-1500-STOCKS_65s.mp4",
    "hook": "This is why you should remember all 1500 stocks",
    "ig_views": 8,
@@ -295,10 +287,18 @@
    "topic": "other"
   },
   {
+   "file": "KT_I/02_ONE-IS-AN-INVESTOR_100s.mp4",
+   "hook": "One is an investor",
+   "ig_views": 9,
+   "skip": 50,
+   "len": 100,
+   "topic": "other"
+  },
+  {
    "file": "KT_WEALTH23/02_THE-SUCCESS-SYSTEM-THAT-NEVER-FAILS_57s.mp4",
    "hook": "The success system that never fails",
-   "ig_views": 11,
-   "skip": 85.7,
+   "ig_views": 12,
+   "skip": 75,
    "len": 57,
    "topic": "words and thoughts"
   },
