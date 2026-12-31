@@ -106,6 +106,16 @@ def him(seen, t0, t1):
     return xs[m], sorted(k[1] for k in ks)[m], sorted(k[2] for k in ks)[m]
 
 
+def wide(seen, t0, t1):
+    """The whole picture, words low, for seconds where he is there all the time but he or the camera moves."""
+    ss = [fs for t, fs in seen if t0 - .3 <= t <= t1 + .3]
+    ks = [max(fs, key=lambda f: f[3] + f[2]) for fs in ss if fs]
+    if not ks or len(ks) < len(ss) or min(k[3] for k in ks) < .15 or sum(k[3] for k in ks) / len(ks) < .25:
+        return None
+    cs = [crop(k[:3], "KC") for k in ks]
+    return [10, 0, 1900] if all(cs) and max(k[1] + k[2] * 1.33 for k in ks) < .72 else None
+
+
 def crop(face, side):
     """The window on the 1920x1080 picture with room for words on that side of his face, or None."""
     cx, cy, fw = face[0] * 1920, face[1] * 1080, face[2] * 1920
@@ -144,7 +154,7 @@ guess: when he explains an idea nobody could film, use "kevin". A shot starts ex
 and may stay for the next phrase if it still fits. The first phrase and the last phrase are "kevin". Aim for 40 to 55 percent of the
 phrases on shots, spread evenly, a new shot for each new thing. "show" names only what he names ("a man hits a golf ball", "a television in a living
 room"), with no extra colours, materials, light or mood: every extra detail makes it impossible to find. "q": three different
-searches of 1 to 3 plain words for a stock video site ("golf swing", "golfer", "golf course"). No brand names, no famous people, no writing on screen, nothing medical or violent."""
+searches of 1 to 3 plain words for a stock video site ("golf swing", "golfer", "golf course"). No brand names, no famous people, no writing on screen, nothing medical or violent.%s"""
 
 
 def bigs(p, words, t):
@@ -323,7 +333,7 @@ def footage(shots, B):
                     v = ch.get(str(i)); v = v if isinstance(v, dict) else {}
                     print(f"    {s}: {'yes' if v.get('ok') is True else 'no'} P{h['id']} {str(v.get('why'))[:90]}", flush=True)
                     if v.get("ok") is True and s not in ok:
-                        ok[s] = {"id": f"P{h['id']}", "at": at, "page": h["page"],
+                        ok[s] = {"id": f"P{h['id']}", "at": at, "page": h["page"], "secs": h["secs"],
                                  "side": {"left": "<left> ", "right": "<right> ", "top": "<top> ", "low": "<low> "}.get(v.get("words"), "")}
         left = [s for s in shots if s not in ok]
         if not left or turn == 2 or len(ok) >= .8 * len(shots):
@@ -340,22 +350,35 @@ def footage(shots, B):
 # ---- one clip ----
 def plan(cut, words, end, hook, B):
     """style_sync's spec for this clip."""
-    t = [w[2] for w in words]; r = None
+    t = [w[2] for w in words]; r = None; seen = faces(cut, end + 1.5); gone = []
+    for i, w in enumerate(words):
+        if not him(seen, w[0], w[1]) and not wide(seen, w[0], w[1]):
+            gone += [i]
+    spans = []
+    for i in gone:
+        if spans and i <= spans[-1][1] + 2:
+            spans[-1][1] = i
+        else:
+            spans.append([i, i])
+    print(f"    Kevin not on screen at words {spans}", flush=True)
+    note = ("\nKEVIN IS NOT ON SCREEN during words " + ", ".join(f"{a}-{b}" for a, b in spans) + ": every phrase that touches them MUST have a shot (never \"kevin\"), "
+            "of the nearest thing he names there; begin and end phrases at these numbers where you can.") if spans else ""
     for go in range(2):
-        r = ask(RULES % (" ".join(f"{i}:{w}" for i, w in enumerate(t)), " / ".join(hook)))
+        r = ask(RULES % (" ".join(f"{i}:{w}" for i, w in enumerate(t)), " / ".join(hook), note))
         try:
             ps = tidy(r, words); break
         except Keep:
             if go:
                 raise
-    seen = faces(cut, end + 1.5); sh = r.get("shots") or {}
+    sh = r.get("shots") or {}
     for p in ps:
         p["him"] = him(seen, p["t0"], min(p["t1"], end + 1.2))
+        p["wide"] = None if p["him"] else wide(seen, p["t0"], min(p["t1"], end + 1.2))
         if p["shot"] not in sh:
             p["shot"] = "kevin"
     if not ps[0]["him"]:
         raise Keep("Kevin is not clearly on screen when the clip opens")
-    if not ps[-1]["him"]:
+    if not (ps[-1]["him"] or ps[-1]["wide"]):
         raise Keep("Kevin is not clearly on screen when the clip ends")
     ps[0]["shot"] = ps[-1]["shot"] = "kevin"
     # runs of one shot: too short to read, or so long it goes stale -> Kevin
@@ -386,15 +409,26 @@ def plan(cut, words, end, hook, B):
         i, j = want[s]["run"]
         for p in ps[i:j + 1]:
             p["pic"] = g
+    # seconds without Kevin and without a shot of their own: the shot beside them runs on, if it is long enough
+    for order in (range(1, len(ps)), range(len(ps) - 2, 0, -1)):
+        for n in order:
+            p, o = ps[n], ps[n - 1 if order.step > 0 else n + 1]
+            if p["pic"] or p["him"] or p["wide"] or not o["pic"]:
+                continue
+            run = [q for q in ps if q["pic"] is o["pic"]] + [p]; long = max(q["t1"] for q in run) - min(q["t0"] for q in run)
+            if long <= 9 and o["pic"]["at"] + long + .8 <= o["pic"]["secs"]:
+                p["pic"] = o["pic"]
     kev, spec, last, flip, src = {}, [], None, 0, {}
     for n, p in enumerate(ps):
         if p["pic"]:
             name = f"{p['pic']['id']}@{p['pic']['at']}"; src[p["pic"]["id"]] = p["pic"]["page"]; side = p["pic"]["side"]
         else:
-            if not p["him"]:
+            if not p["him"] and not p["wide"]:
                 raise Keep(f"no shot for '{' '.join(t[p['a']:p['b'] + 1])}', where the episode does not show Kevin")
             side = ""; c = None
-            if last and last[0][0] == "K" and abs(last[1][0] - p["him"][0]) < .05 and abs(last[1][2] / p["him"][2] - 1) < .25 and p["t0"] - last[2] < 7:
+            if not p["him"]:
+                name, face, t0 = f"KC{len(kev)}", (9, 9, 9), p["t0"]; kev[name] = p["wide"]
+            elif last and last[0][0] == "K" and abs(last[1][0] - p["him"][0]) < .05 and abs(last[1][2] / p["him"][2] - 1) < .25 and p["t0"] - last[2] < 7:
                 name, face, t0 = last
             else:
                 order = (["K1", "K2"] if flip % 2 == 0 else ["K2", "K1"]) + ["KC"]; flip += 1
