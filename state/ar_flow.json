@@ -138,6 +138,11 @@
    "at": "2026-12-31T12:20:22",
    "what": "instagram",
    "error": "Please reduce the amount of data you're asking for, then retry your request"
+  },
+  {
+   "at": "2026-12-31T17:45:54",
+   "what": "instagram",
+   "error": "HTTPSConnectionPool(host='graph.facebook.com', port=443): Read timed out. (read timeout=25)"
   }
  ],
  "tries": {}
