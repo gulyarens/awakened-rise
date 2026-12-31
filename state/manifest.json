@@ -13826,7 +13826,11 @@
    "hook": "If you have credit card debt",
    "bytes": 22316188,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-08T20:43",
+   "cta_keyword": "TRAINING",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_HOW18/01_IF-YOU-WANT-TO-MAKE-HUGE-AMOUNTS_92s.mp4",
@@ -13834,7 +13838,11 @@
    "hook": "If you want to make huge amounts of money",
    "bytes": 22869790,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-08T17:47",
+   "cta_keyword": "COURSE",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_YOUR21/01_YOU-WANT-TO-BE-IN-THE-SAME_107s.mp4",
@@ -13842,7 +13850,11 @@
    "hook": "You want to be in the same room",
    "bytes": 28611943,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-09T07:35",
+   "cta_keyword": "COURSE",
+   "cta_variant": 3,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_YOUR21/02_IF-YOU-HANG-AROUND-FIVE-PEOPLE_97s.mp4",
@@ -13850,7 +13862,11 @@
    "hook": "If you hang around five people",
    "bytes": 27391459,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-08T13:55",
+   "cta_keyword": "TRAINING",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   }
  ]
 }
