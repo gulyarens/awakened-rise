@@ -20,6 +20,7 @@ CARRIES_ON = re.compile(r"^\W*(whatever|whoever|wherever|whichever|because|cause
                         r"instead of|except|than)\b", re.I)
 STOP = re.compile(r"[.!?][\"'\u201d\u2019)]*$")
 PAUSE = 0.25            # the breath after a finished sentence; between two words of one sentence it is 0.00-0.20 s
+FILLER = re.compile(r"m+h+m+|m+|u+h+|u+m+|uhhuh|h+m+|yeah|yep|okay|ok|right|sure|wow")
 ROOM = 0.70             # quiet the fade-out needs so it never covers his last word
 LONG = 0.80             # after this much silence the thought is over even if the next one opens on a word above
 
@@ -96,6 +97,8 @@ def settle(src, t_out, end_words, reach=20.0):
     if not why:
         return t_out, end_words, ""
     def stands(j):
+        if FILLER.fullmatch(re.sub(r"[^a-z]", "", ws[j][2].lower())):     # "Mm-hmm." / "Yeah." is someone nodding along, never an ending
+            return False
         if not (STOP.search(ws[j][2]) or shut(j)) or judge(ws, j, lv, off=t0, closed=shut(j)):
             return False
         i = j

@@ -75,7 +75,7 @@ def ask(text, images=(), light=False):
             _AI["calls"] += 1; t0 = time.time()
             try:
                 q = urllib.request.Request(os.environ["GHP_URL"], json.dumps(pay).encode(), {"Authorization": "Bearer " + os.environ["GHP_KEY"], "Content-Type": "application/json", "User-Agent": UA})
-                x = json.load(urllib.request.urlopen(q, timeout=150))["choices"][0]["message"].get("content") or ""
+                x = json.load(urllib.request.urlopen(q, timeout=80))["choices"][0]["message"].get("content") or ""
                 x = re.sub(r"(?s)<thought>.*?</thought>", "", x); j = json.loads(x[x.index("{"):x.rindex("}") + 1])
                 if isinstance(j, dict) and j:
                     print(f"    AI {m} answered in {time.time() - t0:.0f}s", flush=True); return j
@@ -189,7 +189,7 @@ The headline above the picture is already: %s
 
 Return JSON: {"phrases":[{"a":first word number,"b":last word number,"big":[word numbers],"style":"script|serif|heavy",
 "color":"none|gold|red","strike":false,"shot":"kevin" or a shot name}],
-"shots":{"s1":{"show":"the thing or action alone, 2 to 6 plain words","q":["search words","other search words"]}},
+"shots":{"s1":{"show":"the thing or action alone, 1 to 5 plain words","else":"another thing he names in the same words, or empty","q":["search words","other search words"]}},
 "misheard":[{"i":word number,"word":"what he must have said"}]}
 "misheard": his words come from speech to text. List a word only when it makes no sense there and one that sounds nearly the same does.
 
@@ -202,9 +202,17 @@ thing, person, place or action he is naming in those very words, something a cam
 guess, never just "a person" or "a man": when he explains an idea nobody could film, use "kevin". A shot starts exactly at the phrase that names the thing
 and may stay for the next phrase if it still fits. The first phrase and the last phrase are "kevin". EVERY thing, place or action he
 names that can be filmed gets its own shot, also in a quick list ("a car", "a boat", "a piece of art"): miss none. At most 14 shots,
-spread over the clip; usually 40 to 55 percent of the phrases. The same thing named twice uses the same "show" and "q". "show" names only what he names ("a man hits a golf ball", "a television in a living
-room"), with no extra colours, materials, light or mood: every extra detail makes it impossible to find. "q": three different
+spread over the clip; usually 40 to 55 percent of the phrases. The same thing named twice uses the same "show" and "q". "show" names only what he names ("a man hits a golf ball", "a television", "a sofa",
+"a watch"), with no place, colour, material, light or mood: every extra detail makes it impossible to find. "else": the simpler thing in the same words,
+easy to find ("knocks on the front door": show "a hand knocks on a door", else "a front door"; "a bag full of rats": else "a rat"). "q": three different
 searches of 1 to 3 plain words for a stock video site ("golf swing", "golfer", "golf course"). No brand names, no famous people, no writing on screen, nothing medical or violent.%s"""
+
+
+def bare(show):
+    """"a television in a living room" -> "a television": the place was never said, and good footage was refused for it. Actions keep theirs."""
+    if re.search(r"\b(inside|interior)\b", show) or re.search(r"\w(ing|s)\b.* (a|an|the) .*\b(in|on|at|with)\b", show) or re.search(r"\b\w{3,}ing\b", show):
+        return show.strip()
+    return re.sub(r"\s+(in|on|at|inside|with|against)\s+(a|an|the|his|her|someone's)\b.*$", "", show.strip()) or show.strip()
 
 
 def bigs(p, words, t):
@@ -316,7 +324,7 @@ def sheet(ims, labels, w=400):
 
 
 STRICT = ("Refuse: any readable brand name, logo, watermark or writing, also small on a watch, car, shirt, screen or sign; a famous person; cartoons, 3D or computer-made pictures; "
-          "nudity, violence, needles, pills; a child as the main subject; anything that shows something else, or only hints at it.")
+          "nudity, violence, needles, pills; a child as the main subject; a green or blue screen; anything that shows something else, or only hints at it.")
 
 
 def footage(shots, B):
@@ -326,6 +334,9 @@ def footage(shots, B):
     ok, seen, taken, qs = {}, {s: set() for s in shots}, set(), {s: d["q"] for s, d in shots.items()}
 
     found = {}
+
+    def thing(s):
+        return shots[s]["show"] + (f", or simply {shots[s]['else']}" if shots[s].get("else") else "")
 
     def options(s):
         pool = []
@@ -363,7 +374,7 @@ def footage(shots, B):
         cand = {s: options(s) for s in left}; names = [s for s in left if cand[s]]
         if names:
             r = ask("Pick stock shots for a video. One picture per shot, each with numbered options. The shots:\n"
-                    + "\n".join(f"{s}: {shots[s]['show']} (he says: \"{shots[s]['says']}\")" for s in names)
+                    + "\n".join(f"{s}: {thing(s)} (he says: \"{shots[s]['says']}\")" for s in names)
                     + "\nThe pictures come in that order. " + STRICT + ' Return JSON {"picks":{"s1":[best number, second best], "s2":[]}}: at most 3 numbers for each shot, '
                     "best first. A viewer hearing his words must see that thing; it need not match every detail. An empty list when none shows it.",
                     [sheet([h["im"] for h in cand[s]], [f"{s}   {i + 1}" for i in range(len(cand[s]))]) for s in names], light=True)
@@ -378,9 +389,9 @@ def footage(shots, B):
             print(f"    picks {picks}", flush=True)
             if look:
                 r = ask("Check these stock shots before they go into a video. One picture each: its first, middle and last moment.\n"
-                        + "\n".join(f"{i}: must show: {shots[x[0]]['show']}" for i, x in enumerate(look, 1)) + "\nThe pictures come in that order. " + STRICT
+                        + "\n".join(f"{i}: must show: {thing(x[0])}" for i, x in enumerate(look, 1)) + "\nThe pictures come in that order. " + STRICT
                         + ' Return JSON {"check":{"1":{"ok":true,"why":"few words","words":"middle|left|right|top|low"}}}. "ok" when the thing itself is clearly '
-                        'seen in all three moments (small details may differ) and nothing refused is in them. "words" = where large words would cover no face and not the main thing.',
+                        'seen in all three moments and nothing refused is in them. Judge the thing only: the room, place, age, style, colour or size never matter. "words" = where large words would cover no face and not the main thing.',
                         [sheet(ims, [str(i), "", ""], 720) for i, (_s, _h, _a, ims) in enumerate(look, 1)])
                 ch = r.get("check") or {}
                 for i, (s, h, at, _) in enumerate(look, 1):
@@ -486,7 +497,7 @@ def plan(cut, words, end, hook, B):
         d = sh[ps[i]["shot"]]; q = d.get("q") or []; q = [q] if isinstance(q, str) else [str(x) for x in q][:3]
         if not isinstance(d, dict) or not d.get("show") or not q:
             continue
-        want[f"s{n}"] = {"show": str(d["show"]), "q": q, "need": ps[j]["t1"] - ps[i]["t0"] + .4, "says": " ".join(t[ps[i]["a"]:ps[j]["b"] + 1]), "run": (i, j)}
+        want[f"s{n}"] = {"show": bare(str(d["show"])), "else": bare(str(d.get("else") or "")), "q": q, "need": ps[j]["t1"] - ps[i]["t0"] + .4, "says": " ".join(t[ps[i]["a"]:ps[j]["b"] + 1]), "run": (i, j)}
     got = footage(want, B)
     for p in ps:
         p["pic"] = None
@@ -494,6 +505,14 @@ def plan(cut, words, end, hook, B):
         i, j = want[s]["run"]
         for p in ps[i:j + 1]:
             p["pic"] = g
+    # a shot stays while he finishes the thought, instead of flashing by
+    for s, g in got.items():
+        i, j = want[s]["run"]
+        while j + 1 < len(ps) - 1 and not ps[j + 1]["pic"] and not re.search(r"[.!?][\"')]*$", t[ps[j]["b"]]):
+            long = ps[j + 1]["t1"] - ps[i]["t0"]
+            if long > 4.5 or g["at"] + long + .8 > g["secs"]:
+                break
+            j += 1; ps[j]["pic"] = g
     # seconds without Kevin and without a shot of their own: the shot beside them runs on, if it is long enough
     for order in (range(1, len(ps)), range(len(ps) - 2, 0, -1)):
         for n in order:
@@ -536,8 +555,8 @@ def plan(cut, words, end, hook, B):
         raise Keep(f"{card:.0f} s would be words on a plain background: too much without Kevin or footage")
     share = sum(p["t1"] - p["t0"] for p in ps if p["pic"]) / (ps[-1]["t1"] - ps[0]["t0"])
     print(f"    {len(got)} of {len(want)} shots approved, {share:.0%} of the clip, {card:.0f} s on a text card")
-    if len(got) < MIN_SHOTS or share < .18:
-        raise Keep(f"only {len(got)} shots truly show what he says")
+    if len(got) < MIN_SHOTS or share < .14:
+        raise Keep(f"only {len(got)} shots ({share:.0%} of the clip) truly show what he says")
     return {"headline": hook, "broll": B, "kev": kev, "phrases": [x[0] for x in spec], "sources": src,
             "licence": "Pixabay Content License: free for commercial use, no credit needed (pixabay.com/service/license-summary)"}, ps
 
