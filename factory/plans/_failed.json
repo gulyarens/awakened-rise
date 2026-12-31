@@ -4497,6 +4497,95 @@
     "don't invest in things",
     "that don't make sense"
    ]
+  },
+  "ep_v6qi7zy_p2/IF-YOU-HOLD-ON-TO-THINGS-DOES": {
+   "plan": "ep_v6qi7zy_p2",
+   "source": "v6qi7zy.mp4",
+   "brand": "KT_HOW17",
+   "tries": 1,
+   "why": [
+    "FAIL 01_IF-YOU-HOLD-ON-TO-THINGS-DOES_99s.mp4: [FAIL] 01_IF-YOU-HOLD-ON-TO-THINGS-DOES_99s.mp4               35 captions vs the sound  median +0.00s  worst-10% 0.59s  | words captioned 101%"
+   ],
+   "slug": "IF-YOU-HOLD-ON-TO-THINGS-DOES",
+   "in": 47.68,
+   "out": 154.48,
+   "start_words": "If you hold on to",
+   "end_words": "that we hold on to?",
+   "hook": [
+    "If you hold on to things",
+    "does it serve"
+   ]
+  },
+  "ep_v72tj4g_p3/THE-ATTITUDE-WILL-GIVE-YOU-THE-MONEY": {
+   "plan": "ep_v72tj4g_p3",
+   "source": "v72tj4g.mp4",
+   "brand": "KT_KEVIN9",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-ATTITUDE-WILL-GIVE-YOU-THE-MONEY_105s.mp4: not Kevin - his voice in only 35% of the clip"
+   ],
+   "slug": "THE-ATTITUDE-WILL-GIVE-YOU-THE-MONEY",
+   "in": 3756.16,
+   "out": 3853.44,
+   "start_words": "The attitude will give you",
+   "end_words": "Yeah. So the",
+   "hook": [
+    "The attitude will give",
+    "you the money"
+   ]
+  },
+  "ep_v75wjxi_p3/YOU-STILL-HAVE-TO-OKAY-ALL-THE": {
+   "plan": "ep_v75wjxi_p3",
+   "source": "v75wjxi.mp4",
+   "brand": "KT_SUCCESS2",
+   "tries": 1,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "YOU-STILL-HAVE-TO-OKAY-ALL-THE",
+   "in": 734.84,
+   "out": 841.36,
+   "start_words": "You still have to, okay",
+   "end_words": "thousands and thousands of dollars.",
+   "hook": [
+    "You still have",
+    "to okay all the money"
+   ]
+  },
+  "ep_v7ens12_p19/YOUR-GOALS-AND-DREAMS": {
+   "plan": "ep_v7ens12_p19",
+   "source": "v7ens12.mp4",
+   "brand": "KT_YOUR20",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOUR-GOALS-AND-DREAMS_102s.mp4: ends off the planned words: plan ends 'in the Amway business.', clip ends 'all his money in the amway'"
+   ],
+   "slug": "YOUR-GOALS-AND-DREAMS",
+   "in": 757.2,
+   "out": 860.08,
+   "start_words": "that's going to keep you",
+   "end_words": "this guy was super wealthy.",
+   "hook": [
+    "your goals and dreams"
+   ]
+  },
+  "ep_v7gisy0_p3/IF-YOU-GO-BACK-TO-SUCCESS-BOOKS": {
+   "plan": "ep_v7gisy0_p3",
+   "source": "v7gisy0.mp4",
+   "brand": "KT_YOURE2",
+   "tries": 1,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "IF-YOU-GO-BACK-TO-SUCCESS-BOOKS",
+   "in": 608.36,
+   "out": 706.12,
+   "start_words": "If you go back to",
+   "end_words": "it into the physical universe.",
+   "hook": [
+    "If you go back",
+    "to success books"
+   ]
   }
  },
  "attempts": {
@@ -4547,10 +4636,10 @@
   "ep_v76l9y0_p5": 2,
   "ep_v6mpcxl_p2": 2,
   "ep_v77l7um_p4": 2,
-  "ep_v6qi7zy_p2": 1,
-  "ep_v72tj4g_p3": 1,
-  "ep_v75wjxi_p3": 1,
-  "ep_v7ens12_p19": 1,
-  "ep_v7gisy0_p3": 1
+  "ep_v6qi7zy_p2": 2,
+  "ep_v72tj4g_p3": 2,
+  "ep_v75wjxi_p3": 2,
+  "ep_v7ens12_p19": 2,
+  "ep_v7gisy0_p3": 2
  }
 }
