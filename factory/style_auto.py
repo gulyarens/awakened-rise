@@ -210,7 +210,8 @@ searches of 1 to 3 plain words for a stock video site ("golf swing", "golfer", "
 
 def bare(show):
     """"a television in a living room" -> "a television": the place was never said, and good footage was refused for it. Actions keep theirs."""
-    if re.search(r"\b(inside|interior)\b", show) or re.search(r"\w(ing|s)\b.* (a|an|the) .*\b(in|on|at|with)\b", show) or re.search(r"\b\w{3,}ing\b", show):
+    act = re.search(r"\b(?!painting|living|building|ring|king|earring|string|wedding|ceiling|clothing|dining|drawing|morning|evening|thing)\w+ing\b", show)
+    if act or re.search(r"\b(inside|interior)\b", show) or re.match(r"(an? |the )?(\w+ )?(hand|man|woman|person|people|crowd|couple|celebrit)\w* ", show):
         return show.strip()
     return re.sub(r"\s+(in|on|at|inside|with|against)\s+(a|an|the|his|her|someone's)\b.*$", "", show.strip()) or show.strip()
 
