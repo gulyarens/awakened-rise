@@ -58,7 +58,7 @@ def parse(spec, words):
         lines.append(cur)
         phrases.append({"lines": [l for l in lines if l], "shot": shots[-1][1], "side": side})
     for p in phrases:
-        p["t0"] = p["lines"][0][0]["t"]
+        p["t0"] = p["lines"][0][0]["t"]; p["room"] = (list(spec.get("kev", {}).get(p["shot"], [])) + [0] * 4)[3]      # px free under his chin
     for a, b in zip(phrases, phrases[1:] + [None]):
         a["t1"] = b["t0"] if b else 1e9
     if n != len(words):
@@ -74,8 +74,8 @@ def show(o):
 
 def layout(p):
     """Every word as its own picture with its place on the window, sized to fit beside Kevin or across the shot."""
-    kev = p["shot"][0] == "K"
-    cx, maxw = {"K1": (322, 415), "K2": (762, 415), "KC": (540, 800)}.get(p["shot"][:2], (540, 860))
+    kev = p["shot"][0] == "K" and p["shot"][:2] != "KB"; room = p.get("room") or 0
+    cx, maxw = {"K1": (322, 415), "K2": (762, 415), "KC": (540, 960 if room else 800)}.get(p["shot"][:2], (540, 860))
     cx, maxw = {"<left>": (300, 400), "<right>": (780, 400)}.get(p["side"], (cx, maxw))
     k = 1.0
     while True:
@@ -93,10 +93,10 @@ def layout(p):
         wide = max(r[1] for r in rows)
         gapy = [0] + [int((2 if (a[4] or b[4]) else 17) * k) for a, b in zip(rows, rows[1:])]
         tall = sum(r[2] + r[3] * 0.55 for r in rows) + sum(gapy)
-        if wide <= maxw and tall <= PH - 110:
+        if wide <= maxw and tall <= (room or PH - 110):
             break
         k *= 0.95
-    y = {"KC": PH - 60 - tall}.get(p["shot"][:2], PH * {"<top>": 0.25, "<low>": 0.74}.get(p["side"], 0.56 if kev else 0.5) - tall / 2)
+    y = {"KC": PH - (26 if room else 60) - tall}.get(p["shot"][:2], PH * {"<top>": 0.25, "<low>": 0.74}.get(p["side"], 0.56 if kev else 0.5) - tall / 2)
     out = []
     for (items, w, asc, desc, _s), g in zip(rows, gapy):
         y += g + asc
@@ -222,7 +222,7 @@ def part(job):
                 raise SystemExit(f"shot {s} runs out before {e - t0:.1f}s")
     enc = subprocess.Popen([FF, "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-threads", "2", "-c:v", "libx264",
                             "-preset", "medium", "-crf", "16", "-maxrate", "12000k", "-bufsize", "24000k", "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
-    kev = src = None; cur = -1; lay = {}; said = spec["said"]; dur = said + TAIL; kf = None; rest = None
+    kev = src = None; cards = {}; cur = -1; lay = {}; said = spec["said"]; dur = said + TAIL; kf = None; rest = None
     for n in range(f0, f1):
         t = n / FPS
         i = max(j for j, s in enumerate(shots) if s[0] <= t + 1e-6); name = shots[i][1]
@@ -237,8 +237,15 @@ def part(job):
             G = (len(rest) - 1) / FPS; u = G * (1 - np.exp(-(t - said) / G)) * FPS if G else 0; j = int(u)
             kf = Image.blend(rest[j], rest[min(j + 1, len(rest) - 1)], u - j)
         q = (t - shots[i][0]) / max(.1, end - shots[i][0])
-        if name[0] == "K":
-            x, y, w = spec.get("kev", {}).get(name) or KEV[name]; h = w * PH / PW; z = 1 - 0.035 * q; cx, cy = x + w / 2, y + h * .42
+        if name[:2] == "KB":                                    # a text card: the room behind him, far out of focus, drifting
+            if name not in cards:
+                g = frames(spec["video"], spec["t_in"] + spec["kev"][name][0], "null", 1920, 1080); c = next(g); g.close()
+                c = c.resize((320, 180)).filter(ImageFilter.GaussianBlur(16)).resize((1620, 912), Image.BICUBIC).filter(ImageFilter.GaussianBlur(12))
+                cards[name] = Image.eval(c, lambda v: int(v * .5))
+            z = 1 - .16 * q; w, h = 1620 * z, 912 * z; dx = (1620 - w) * q
+            im = cards[name].resize((PW, PH), Image.LANCZOS, box=(dx, (912 - h) / 2, dx + w, (912 + h) / 2))
+        elif name[0] == "K":
+            x, y, w = (spec.get("kev", {}).get(name) or KEV[name])[:3]; h = w * PH / PW; z = 1 - 0.035 * q; cx, cy = x + w / 2, y + h * .42
             im = kf.resize((PW, PH), Image.LANCZOS, box=(cx - w * z / 2, max(0, cy - h * z * .42), cx + w * z / 2, min(1080, max(0, cy - h * z * .42) + h * z)))
         else:
             if cur != i:

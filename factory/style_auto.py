@@ -154,13 +154,18 @@ def wide(seen, t0, t1):
     ks = [max(fs, key=lambda f: f[3] + f[2]) for fs in ss if fs]
     if not ks or len(ks) < len(ss) or min(k[3] for k in ks) < .15 or sum(k[3] for k in ks) / len(ks) < .25:
         return None
-    cs = [crop(k[:3], "KC") for k in ks]
-    return [10, 0, 1900] if all(cs) and max(k[1] + k[2] * 1.33 for k in ks) < .72 else None
+    if max(k[1] + k[2] * 1.33 for k in ks) < .72:
+        return [10, 0, 1900]
+    cs = [crop(k[:3], "KU") for k in ks]
+    return min(cs, key=lambda c: c[3]) if all(cs) else None
 
 
 def crop(face, side):
     """The window on the 1920x1080 picture with room for words on that side of his face, or None."""
     cx, cy, fw = face[0] * 1920, face[1] * 1080, face[2] * 1920
+    if side == "KU":                                            # a close-up: the whole picture, the words in the band under his chin
+        room = round((1 - (cy + fw * .70) / 1080) * 608) - 28
+        return [10, 0, 1900, room] if room >= 56 else None
     if side == "KC":
         w = 1500 if fw < 330 else 1900; h = w * 608 / 1080
         x = min(max(0, cx - w / 2), 1920 - w); y = min(max(0, cy - h * .32), 1080 - h)
@@ -194,7 +199,7 @@ phrases may have none. script = feeling or a person, serif = things and places, 
 gold = money, wealth, winning. red = loss, fear, a mistake. Most are "none". strike = only for something he rejects.
 SHOTS: LITERAL. If he says he was playing golf, a man hits a golf ball. If he says a restaurant, a restaurant. Show the
 thing, person, place or action he is naming in those very words, something a camera can film. Never a symbol, a mood or a
-guess: when he explains an idea nobody could film, use "kevin". A shot starts exactly at the phrase that names the thing
+guess, never just "a person" or "a man": when he explains an idea nobody could film, use "kevin". A shot starts exactly at the phrase that names the thing
 and may stay for the next phrase if it still fits. The first phrase and the last phrase are "kevin". EVERY thing, place or action he
 names that can be filmed gets its own shot, also in a quick list ("a car", "a boat", "a piece of art"): miss none. At most 14 shots,
 spread over the clip; usually 40 to 55 percent of the phrases. The same thing named twice uses the same "show" and "q". "show" names only what he names ("a man hits a golf ball", "a television in a living
@@ -404,6 +409,9 @@ def footage(shots, B):
     return ok
 
 
+ANYONE = re.compile(r"(?i)^\W*(an? |the |some |two |three |several )?(other |random |single )?(person|man|woman|people|men|women|adult|human|figure|someone)( (standing|talking|speaking|walking|sitting|alone))?\W*$|assets?$|\bconcept")
+
+
 # ---- one clip ----
 def hear_again(cut, words, said):
     """A word the AI finds impossible is changed only when a second, short listen hears the better one itself."""
@@ -473,6 +481,8 @@ def plan(cut, words, end, hook, B):
         i = j + 1
     want = {}
     for n, (i, j) in enumerate(runs, 1):
+        if not isinstance(sh[ps[i]["shot"]], dict) or ANYONE.match(str(sh[ps[i]["shot"]].get("show", ""))):
+            continue
         d = sh[ps[i]["shot"]]; q = d.get("q") or []; q = [q] if isinstance(q, str) else [str(x) for x in q][:3]
         if not isinstance(d, dict) or not d.get("show") or not q:
             continue
@@ -493,31 +503,39 @@ def plan(cut, words, end, hook, B):
             run = [q for q in ps if q["pic"] is o["pic"]] + [p]; long = max(q["t1"] for q in run) - min(q["t0"] for q in run)
             if long <= 9 and o["pic"]["at"] + long + .8 <= o["pic"]["secs"]:
                 p["pic"] = o["pic"]
-    kev, spec, last, flip, src = {}, [], None, 0, {}
+    kev, spec, last, flip, src, card = {}, [], None, 0, {}, 0
     for n, p in enumerate(ps):
         if p["pic"]:
             name = f"{p['pic']['id']}@{p['pic']['at']}"; src[p["pic"]["id"]] = p["pic"]["page"]; side = p["pic"]["side"]
         else:
-            if not p["him"] and not p["wide"]:
-                raise Keep(f"no shot for '{' '.join(t[p['a']:p['b'] + 1])}', where the episode does not show Kevin")
             side = ""; c = None
+            if not p["him"] and not p["wide"] or not (p["wide"] or any(crop(p["him"], k) for k in ("K1", "K2", "KC", "KU"))):
+                if not (spec and last and last[0][:2] == "KB"):
+                    last = (f"KB{len(kev)}", (9, 9, 9), p["t0"]); kev[last[0]] = [round(min((q for q in ps if q["him"]), key=lambda q: abs(q["t0"] - p["t0"]))["t0"] + .2, 2)]
+                card += p["t1"] - p["t0"]; name = last[0]
+                spec.append(((f"[{name}] " if spec[-1][1] != name else "") + tokens(p, t), name)) if spec else None
+                if not spec:
+                    raise Keep("Kevin fills the picture when the clip opens")
+                continue
             if not p["him"]:
                 name, face, t0 = f"KC{len(kev)}", (9, 9, 9), p["t0"]; kev[name] = p["wide"]
             elif last and last[0][0] == "K" and abs(last[1][0] - p["him"][0]) < .05 and abs(last[1][2] / p["him"][2] - 1) < .25 and p["t0"] - last[2] < 7:
                 name, face, t0 = last
             else:
-                order = (["K1", "K2"] if flip % 2 == 0 else ["K2", "K1"]) + ["KC"]; flip += 1
+                order = (["K1", "K2"] if flip % 2 == 0 else ["K2", "K1"]) + ["KC", "KU"]; flip += 1
                 kind, c = next(((k, crop(p["him"], k)) for k in order if crop(p["him"], k)), (None, None))
                 if not c:
                     raise Keep("Kevin fills the picture: no room for words beside him")
-                name = f"{kind}{len(kev)}"; kev[name] = c; face, t0 = p["him"], p["t0"]
+                name = f"{'KC' if kind == 'KU' else kind}{len(kev)}"; kev[name] = c; face, t0 = p["him"], p["t0"]
             last = (name, face, t0)
         if p["pic"]:
             last = (name, None, p["t0"])
         head = "" if spec and spec[-1][1] == name else f"[{name}] "
         spec.append((side + head + tokens(p, t), name))
+    if card > .15 * (ps[-1]["t1"] - ps[0]["t0"]):
+        raise Keep(f"{card:.0f} s would be words on a plain background: too much without Kevin or footage")
     share = sum(p["t1"] - p["t0"] for p in ps if p["pic"]) / (ps[-1]["t1"] - ps[0]["t0"])
-    print(f"    {len(got)} of {len(want)} shots approved, {share:.0%} of the clip")
+    print(f"    {len(got)} of {len(want)} shots approved, {share:.0%} of the clip, {card:.0f} s on a text card")
     if len(got) < MIN_SHOTS or share < .18:
         raise Keep(f"only {len(got)} shots truly show what he says")
     return {"headline": hook, "broll": B, "kev": kev, "phrases": [x[0] for x in spec], "sources": src,
@@ -537,7 +555,7 @@ def black_or_stuck(mp4, secs):
     return re.findall(r"black_start:[\d.]+|freeze_start: [\d.]+", r)
 
 
-def make(src, t_in, t_out, hook, out, key="clip", fix=None, work=None):
+def make(src, t_in, t_out, hook, out, key="clip", fix=None, work=None, end_words=None):
     """The sync-look clip at `out`. Raises Keep when the old look must stay."""
     if not os.environ.get("PIXABAY_KEY"):
         raise Keep("no PIXABAY_KEY on this server")
@@ -549,13 +567,18 @@ def make(src, t_in, t_out, hook, out, key="clip", fix=None, work=None):
     allw = heard(src, t_in, t_out + 5, key, fix)
     import kt_render as R
     said = R.drop_stutters([w for w in allw if w[0] < T - .02]); after = [w for w in allw if w[0] >= T - .02]
+    n = lambda w: re.sub(r"[^a-z0-9]", "", w.lower()); last = n(((end_words or "").split() or [""])[-1])
+    if last and last in [n(w[2]) for w in said[-4:]]:              # a word of the next sentence, caught at the cut, goes back
+        k = max(i for i, w in enumerate(said) if n(w[2]) == last); after = said[k + 1:] + after; said = said[:k + 1]
     if len(said) < 15:
         raise Keep("too few words heard")
     CLOCK[0] = time.time(); spec, ps = plan(cut, said, said[-1][1], hook, B); print(f"    words and footage in {time.time() - CLOCK[0]:.0f}s", flush=True)
     wp = os.path.join(work, "words.json"); json.dump({"words": [list(w) for w in said + after]}, open(wp, "w"))
-    spec.update(video=cut, words=wp, t_in=0.0, t_out=round(T - .02, 3))
+    spec.update(video=cut, words=wp, t_in=0.0, t_out=round(said[-1][0] + .01, 3))
     json.dump(spec, open(os.path.join(work, "spec.json"), "w"), indent=1)
-    render(spec, out); json.dump(caps(ps, said), open(os.path.splitext(out)[0] + "__caps.json", "w"))
+    render(spec, out)
+    # EVERY WORD IS ITS OWN CAPTION HERE, so the timing gate grades every word; phrases are written once it has passed
+    json.dump([[max(0, w[0] - .05), x[0] - .05 if x else w[1] + .3, w[2]] for w, x in zip(said, said[1:] + [None])], open(os.path.splitext(out)[0] + "__caps.json", "w"))
     bad = black_or_stuck(out, said[-1][1] - .1)
     if bad:
         raise Keep("picture fault: " + ", ".join(bad[:3]))
@@ -592,11 +615,12 @@ def upgrade(mp4, src, c, key):
         import kt_batch_build as BB
         a, b = float(c["in"]), float(c["out"]); hook = [h.upper() for h in c["hook"] if h.strip()][:3]
         new = f"/tmp/sync/{os.path.basename(mp4)}"; os.makedirs("/tmp/sync", exist_ok=True)
-        spec, ps, said = make(src, a, b, hook, new, key, c.get("fix"))
+        spec, ps, said = make(src, a, b, hook, new, key, c.get("fix"), end_words=c.get("end_words"))
         # THE SAME GATES AS EVERY CLIP, on the new file
         s = subprocess.run([sys.executable, os.path.join(K, "kt_sync_check.py"), new], capture_output=True, text=True, cwd=K)
         if s.returncode:
             raise Keep("caption timing: " + s.stdout.strip()[-160:])
+        print("    timing " + s.stdout.strip()[-110:], flush=True); json.dump(caps(ps, said), open(os.path.splitext(new)[0] + "__caps.json", "w"))
         ok, why = kt_kevin.check(new)
         if not ok:
             raise Keep(why)
