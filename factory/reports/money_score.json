@@ -1,7 +1,7 @@
 {
- "made_at": "2026-12-31T00:38Z",
+ "made_at": "2026-12-31T03:44Z",
  "days": 30,
- "clips": 105,
+ "clips": 106,
  "dms": 0,
  "dms_per_clip": 0.0,
  "clips_with_dms": 0,
@@ -80,7 +80,7 @@
    },
    {
     "group": "words and thoughts",
-    "clips": 14,
+    "clips": 15,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -136,7 +136,7 @@
    },
    {
     "group": "other",
-    "clips": 68,
+    "clips": 69,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -219,12 +219,12 @@
    },
    {
     "group": "90 s and up",
-    "clips": 27,
+    "clips": 28,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 72
+    "median_ig_views": 64
    }
   ],
   "skip_b": [
@@ -257,7 +257,7 @@
    },
    {
     "group": "unknown",
-    "clips": 2,
+    "clips": 3,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -273,7 +273,7 @@
   "tiktok": 0
  },
  "last_7_days": {
-  "clips": 34,
+  "clips": 35,
   "dms": 0
  },
  "winners": [],
