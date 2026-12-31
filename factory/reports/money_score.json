@@ -1,7 +1,7 @@
 {
- "made_at": "2026-12-30T21:31Z",
+ "made_at": "2026-12-31T00:38Z",
  "days": 30,
- "clips": 104,
+ "clips": 105,
  "dms": 0,
  "dms_per_clip": 0.0,
  "clips_with_dms": 0,
@@ -35,12 +35,12 @@
    },
    {
     "group": "rich people habits",
-    "clips": 5,
+    "clips": 6,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 139
+    "median_ig_views": 138
    },
    {
     "group": "money system (banks, credit, taxes)",
@@ -136,7 +136,7 @@
    },
    {
     "group": "other",
-    "clips": 67,
+    "clips": 68,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -159,7 +159,7 @@
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 34
+    "median_ig_views": 35
    },
    {
     "group": "stop",
@@ -197,11 +197,11 @@
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 148
+    "median_ig_views": 151
    },
    {
     "group": "60-89 s",
-    "clips": 39,
+    "clips": 40,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -230,7 +230,7 @@
   "skip_b": [
    {
     "group": "skip under 40%",
-    "clips": 4,
+    "clips": 5,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -239,7 +239,7 @@
    },
    {
     "group": "skip 40-60%",
-    "clips": 65,
+    "clips": 66,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -257,7 +257,7 @@
    },
    {
     "group": "unknown",
-    "clips": 3,
+    "clips": 2,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -267,31 +267,31 @@
   ]
  },
  "platform_views": {
-  "instagram": 13863,
-  "youtube": 78,
-  "facebook": 98589,
+  "instagram": 13932,
+  "youtube": 77,
+  "facebook": 99573,
   "tiktok": 0
  },
  "last_7_days": {
-  "clips": 33,
+  "clips": 34,
   "dms": 0
  },
  "winners": [],
  "losers": [
+  {
+   "file": "KT_I/02_ONE-IS-AN-INVESTOR_100s.mp4",
+   "hook": "One is an investor",
+   "ig_views": 7,
+   "skip": 50,
+   "len": 100,
+   "topic": "other"
+  },
   {
    "file": "KT_MEMORY/01_WALL-STREET-GUY-REMEMBERED-1500-STOCKS_65s.mp4",
    "hook": "This is why you should remember all 1500 stocks",
    "ig_views": 8,
    "skip": 62.5,
    "len": 65,
-   "topic": "other"
-  },
-  {
-   "file": "KT_WHY2/01_THE-FIRST-GROUP-ARE-THE-PEOPLE_88s.mp4",
-   "hook": "The first group are the people",
-   "ig_views": 9,
-   "skip": 50,
-   "len": 88,
    "topic": "other"
   },
   {
