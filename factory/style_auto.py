@@ -13,7 +13,7 @@ On/off: my_brand/sync_look.json {"live": true}. A plan with "test": true always 
 
     python factory/style_auto.py <episode.mp4> <in> <out> <out.mp4> "HOOK LINE 1|LINE 2"      # by hand
 """
-import base64, glob, json, os, re, shutil, subprocess, sys, time, urllib.parse, urllib.request
+import base64, glob, json, os, re, shutil, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__)); K = os.path.expanduser("~/Kamay")
 sys.path = [x for x in sys.path if os.path.abspath(x or ".") != HERE]      # factory/queue.py hides Python's own queue
 _q = sys.modules.get("queue")
@@ -38,27 +38,57 @@ def live():
         return False
 
 
-# ---- the AI: the planner's own caller, so its free-model order and limits are the same ----
-_GP = []
+# ---- the AI: the picker's free key. A busy model is left at once for the next one; nobody waits minutes for it ----
+_AI = {"models": None, "out": set(), "calls": 0}
+CLOCK = [time.time()]; LIMIT = 15 * 60                     # seconds one clip may spend on words and footage
+
+
+def models():
+    """Full flash models, newest first, then the light ones."""
+    if _AI["models"] is None:
+        try:
+            q = urllib.request.Request(os.environ["GHP_URL"].rsplit("/chat/", 1)[0] + "/models", headers={"Authorization": "Bearer " + os.environ["GHP_KEY"], "User-Agent": UA})
+            ids = [m["id"].split("/")[-1] for m in json.load(urllib.request.urlopen(q, timeout=60)).get("data", [])]
+        except Exception as e:
+            print(f"    AI model list failed ({type(e).__name__})"); ids = []
+        ids = [i for i in ids if "flash" in i and not re.search(r"image|tts|audio|live|native|exp|thinking|latest", i)]
+        ver = lambda i: float((re.findall(r"\d+(?:\.\d+)?", i) or ["0"])[0])
+        _AI["models"] = sorted(ids, key=lambda i: ("lite" not in i, ver(i)), reverse=True)[:8] or ["gemini-flash-latest"]
+        print("    AI models:", ", ".join(_AI["models"]), flush=True)
+    return _AI["models"]
 
 
 def ask(text, images=()):
-    if not _GP:
-        os.environ.setdefault("GHP_MINUTES", "100"); os.environ.setdefault("GHP_MAX_CALLS", "40")
-        sys.path.append(HERE)
-        try:
-            import gh_planner
-        finally:
-            sys.path[:] = [x for x in sys.path if os.path.abspath(x or ".") != HERE]
-        gh_planner.PROVIDERS[:] = [p for p in gh_planner.PROVIDERS if p["name"] == "gemini"]
-        _GP.append(gh_planner)
-    if not _GP[0].PROVIDERS:
+    if not (os.environ.get("GHP_URL") and os.environ.get("GHP_KEY")):
         raise Keep("no AI key on this server")
     body = [{"type": "text", "text": text}] + [{"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + base64.b64encode(b).decode()}} for b in images]
-    r = _GP[0].ask([{"role": "user", "content": body if images else text}])
-    if not r:
-        raise Keep("the AI gave no usable answer (busy or out for today)")
-    return r
+    for turn in range(5):
+        for m in models():
+            if m in _AI["out"]:
+                continue
+            if time.time() - CLOCK[0] > LIMIT + 240:
+                raise Keep("the AI took too long")
+            pay = {"model": m, "messages": [{"role": "user", "content": body if images else text}], "temperature": 0.4, "max_tokens": 16384,
+                   "response_format": {"type": "json_object"}, "reasoning_effort": "low"}
+            _AI["calls"] += 1; t0 = time.time()
+            try:
+                q = urllib.request.Request(os.environ["GHP_URL"], json.dumps(pay).encode(), {"Authorization": "Bearer " + os.environ["GHP_KEY"], "Content-Type": "application/json", "User-Agent": UA})
+                x = json.load(urllib.request.urlopen(q, timeout=150))["choices"][0]["message"].get("content") or ""
+                j = json.loads(re.sub(r"^```(?:json)?|```$", "", x.strip()).strip())
+                if isinstance(j, dict) and j:
+                    print(f"    AI {m} answered in {time.time() - t0:.0f}s", flush=True); return j
+                why = "empty answer"
+            except urllib.error.HTTPError as e:
+                msg = e.read().decode(errors="replace")[:3000]; why = f"HTTP {e.code}"
+                if e.code in (400, 401, 403, 404) or (e.code == 429 and re.search(r"PerDay|per day|limit: 0", msg)):
+                    _AI["out"].add(m); why += " - not used again today"
+            except (OSError, ValueError, KeyError, IndexError) as e:
+                why = type(e).__name__
+            print(f"    AI {m}: {why} after {time.time() - t0:.0f}s", flush=True)
+        if all(m in _AI["out"] for m in models()):
+            break
+        time.sleep(20)
+    raise Keep("the AI gave no usable answer (busy or out for today)")
 
 
 # ---- his words and his face ----
@@ -142,7 +172,9 @@ The headline above the picture is already: %s
 
 Return JSON: {"phrases":[{"a":first word number,"b":last word number,"big":[word numbers],"style":"script|serif|heavy",
 "color":"none|gold|red","strike":false,"shot":"kevin" or a shot name}],
-"shots":{"s1":{"show":"the thing or action alone, 2 to 6 plain words","q":["search words","other search words"]}}}
+"shots":{"s1":{"show":"the thing or action alone, 2 to 6 plain words","q":["search words","other search words"]}},
+"misheard":[{"i":word number,"word":"what he must have said"}]}
+"misheard": his words come from speech to text. List a word only when it makes no sense there and one that sounds nearly the same does.
 
 PHRASES cover every word once, in order. 2 to 7 words each, one breath, never across the end of a sentence.
 "big": 1 or 2 neighbouring words that carry the phrase (a noun, a verb, a number), never "the", "and", "of", "is". Some
@@ -151,8 +183,9 @@ gold = money, wealth, winning. red = loss, fear, a mistake. Most are "none". str
 SHOTS: LITERAL. If he says he was playing golf, a man hits a golf ball. If he says a restaurant, a restaurant. Show the
 thing, person, place or action he is naming in those very words, something a camera can film. Never a symbol, a mood or a
 guess: when he explains an idea nobody could film, use "kevin". A shot starts exactly at the phrase that names the thing
-and may stay for the next phrase if it still fits. The first phrase and the last phrase are "kevin". Aim for 40 to 55 percent of the
-phrases on shots, spread evenly, a new shot for each new thing. "show" names only what he names ("a man hits a golf ball", "a television in a living
+and may stay for the next phrase if it still fits. The first phrase and the last phrase are "kevin". EVERY thing, place or action he
+names that can be filmed gets its own shot, also in a quick list ("a car", "a boat", "a piece of art"): miss none. At most 14 shots,
+spread over the clip; usually 40 to 55 percent of the phrases. The same thing named twice uses the same "show" and "q". "show" names only what he names ("a man hits a golf ball", "a television in a living
 room"), with no extra colours, materials, light or mood: every extra detail makes it impossible to find. "q": three different
 searches of 1 to 3 plain words for a stock video site ("golf swing", "golfer", "golf course"). No brand names, no famous people, no writing on screen, nothing medical or violent.%s"""
 
@@ -255,17 +288,17 @@ def get(url, dst=None):
     return b
 
 
-def sheet(ims, labels):
+def sheet(ims, labels, w=400):
     from io import BytesIO
     from PIL import Image, ImageDraw, ImageFont
-    f = ImageFont.truetype(os.path.join(HERE, "assets", "sync_heavy.ttf"), 26); w, h = 400, 226
+    f = ImageFont.truetype(os.path.join(HERE, "assets", "sync_heavy.ttf"), 26); h = w * 9 // 16
     S = Image.new("RGB", (w * len(ims), h + 34), "white"); d = ImageDraw.Draw(S)
     for i, (im, l) in enumerate(zip(ims, labels)):
         S.paste(im.convert("RGB").resize((w, h)), (i * w, 34)); d.text((i * w + 8, 2), l, font=f, fill="black")
     b = BytesIO(); S.save(b, "JPEG", quality=84); return b.getvalue()
 
 
-STRICT = ("Refuse: readable brand names, logos, watermarks or writing; a famous person; cartoons, 3D or computer-made pictures; "
+STRICT = ("Refuse: any readable brand name, logo, watermark or writing, also small on a watch, car, shirt, screen or sign; a famous person; cartoons, 3D or computer-made pictures; "
           "nudity, violence, needles, pills; a child as the main subject; anything that shows something else, or only hints at it.")
 
 
@@ -275,11 +308,14 @@ def footage(shots, B):
     from PIL import Image
     ok, seen, taken, qs = {}, {s: set() for s in shots}, set(), {s: d["q"] for s, d in shots.items()}
 
+    found = {}
+
     def options(s):
         pool = []
         for q in qs.get(s) or []:
-            pool += [h for h in pixabay(q, shots[s]["need"]) if h["id"] not in seen[s] | taken | {x["id"] for x in pool}][:5]
-            time.sleep(.7)
+            if q not in found:
+                found[q] = pixabay(q, 0); time.sleep(.7)
+            pool += [h for h in found[q] if h["secs"] >= shots[s]["need"] + .8 and h["id"] not in seen[s] | taken | {x["id"] for x in pool}][:5]
         out = []
         for h in pool[:10]:
             seen[s].add(h["id"])
@@ -327,7 +363,7 @@ def footage(shots, B):
                         + "\n".join(f"{i}: must show: {shots[x[0]]['show']}" for i, x in enumerate(look, 1)) + "\nThe pictures come in that order. " + STRICT
                         + ' Return JSON {"check":{"1":{"ok":true,"why":"few words","words":"middle|left|right|top|low"}}}. "ok" when the thing itself is clearly '
                         'seen in all three moments (small details may differ) and nothing refused is in them. "words" = where large words would cover no face and not the main thing.',
-                        [sheet(ims, [str(i), "", ""]) for i, (_s, _h, _a, ims) in enumerate(look, 1)])
+                        [sheet(ims, [str(i), "", ""], 720) for i, (_s, _h, _a, ims) in enumerate(look, 1)])
                 ch = r.get("check") or {}
                 for i, (s, h, at, _) in enumerate(look, 1):
                     v = ch.get(str(i)); v = v if isinstance(v, dict) else {}
@@ -336,7 +372,7 @@ def footage(shots, B):
                         ok[s] = {"id": f"P{h['id']}", "at": at, "page": h["page"], "secs": h["secs"],
                                  "side": {"left": "<left> ", "right": "<right> ", "top": "<top> ", "low": "<low> "}.get(v.get("words"), "")}
         left = [s for s in shots if s not in ok]
-        if not left or turn == 2 or len(ok) >= .8 * len(shots):
+        if not left or turn == 2 or (turn and len(ok) >= .75 * len(shots)) or time.time() - CLOCK[0] > LIMIT * (.55 if turn else .7):
             break
         r = ask("A stock video site had nothing good for these shots. Give three NEW searches of 1 to 3 plain words for each: the same thing under other names, "
                 "simpler, or the most common way it is filmed. Never a different thing or a symbol.\n"
@@ -348,6 +384,23 @@ def footage(shots, B):
 
 
 # ---- one clip ----
+def hear_again(cut, words, said):
+    """A word the AI finds impossible is changed only when a second, short listen hears the better one itself."""
+    import kt_payoff
+    n = lambda w: re.sub(r"[^a-z0-9']", "", w.lower())
+    for m in (said if isinstance(said, list) else [])[:4]:
+        try:
+            i, w = int(m["i"]), str(m["word"]).strip(); a, b, old = words[i]
+        except (KeyError, TypeError, ValueError, IndexError):
+            continue
+        if " " in w or not n(w) or n(w) == n(old):
+            continue
+        hit = any(n(h[2]) == n(w) and abs(h[0] - a) < .7 for h in kt_payoff.heard_words(cut, max(0, a - 5), b + 4))
+        print(f"    misheard? '{old}' -> '{w}': {'yes, heard again' if hit else 'not confirmed, left'}", flush=True)
+        if hit:
+            words[i] = (a, b, (w[0].upper() if old[0].isupper() else w[0]) + w[1:] + re.search(r"[^A-Za-z0-9']*$", old).group(0))
+
+
 def plan(cut, words, end, hook, B):
     """style_sync's spec for this clip."""
     t = [w[2] for w in words]; r = None; seen = faces(cut, end + 1.5); gone = []
@@ -366,6 +419,7 @@ def plan(cut, words, end, hook, B):
     for go in range(2):
         r = ask(RULES % (" ".join(f"{i}:{w}" for i, w in enumerate(t)), " / ".join(hook), note))
         try:
+            hear_again(cut, words, r.get("misheard")); t[:] = [w[2] for w in words]
             ps = tidy(r, words); break
         except Keep:
             if go:
@@ -476,8 +530,8 @@ def make(src, t_in, t_out, hook, out, key="clip", fix=None, work=None):
     said = R.drop_stutters([w for w in allw if w[0] < T - .02]); after = [w for w in allw if w[0] >= T - .02]
     if len(said) < 15:
         raise Keep("too few words heard")
+    CLOCK[0] = time.time(); spec, ps = plan(cut, said, said[-1][1], hook, B); print(f"    words and footage in {time.time() - CLOCK[0]:.0f}s", flush=True)
     wp = os.path.join(work, "words.json"); json.dump({"words": [list(w) for w in said + after]}, open(wp, "w"))
-    spec, ps = plan(cut, said, said[-1][1], hook, B)
     spec.update(video=cut, words=wp, t_in=0.0, t_out=round(T - .02, 3))
     json.dump(spec, open(os.path.join(work, "spec.json"), "w"), indent=1)
     render(spec, out); json.dump(caps(ps, said), open(os.path.splitext(out)[0] + "__caps.json", "w"))
@@ -558,5 +612,6 @@ def upgrade(mp4, src, c, key):
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(line_buffering=True)
     s_, a_, b_, o_, h_ = sys.argv[1:6]
     make(s_, float(a_), float(b_), h_.split("|"), o_, os.path.basename(o_)[:-4])
