@@ -39,6 +39,7 @@ def live():
 
 
 # ---- the AI: the picker's free key. A busy model is left at once for the next one; nobody waits minutes for it ----
+LIGHT = re.compile(r"lite|gemma")                          # small models with a daily allowance of their own
 _AI = {"models": None, "out": set(), "calls": 0}
 CLOCK = [time.time()]; LIMIT = 15 * 60                     # seconds one clip may spend on words and footage
 
@@ -51,19 +52,20 @@ def models():
             ids = [m["id"].split("/")[-1] for m in json.load(urllib.request.urlopen(q, timeout=60)).get("data", [])]
         except Exception as e:
             print(f"    AI model list failed ({type(e).__name__})"); ids = []
-        ids = [i for i in ids if "flash" in i and not re.search(r"image|tts|audio|live|native|exp|thinking|latest", i)]
+        ids = [i for i in ids if re.search(r"flash|gemma-[4-9]", i) and not re.search(r"image|tts|audio|live|native|exp|thinking|latest|omni|robot|gemini-[12]\.", i)]
         ver = lambda i: float((re.findall(r"\d+(?:\.\d+)?", i) or ["0"])[0])
-        _AI["models"] = sorted(ids, key=lambda i: ("lite" not in i, ver(i)), reverse=True)[:8] or ["gemini-flash-latest"]
+        _AI["models"] = sorted(ids, key=lambda i: (not LIGHT.search(i), "lite" in i, ver(i), "31b" in i), reverse=True) or ["gemini-flash-latest"]
         print("    AI models:", ", ".join(_AI["models"]), flush=True)
     return _AI["models"]
 
 
-def ask(text, images=()):
+def ask(text, images=(), light=False):
+    """light = work a small model does well: the few daily calls of the big ones stay for the words and the last check."""
     if not (os.environ.get("GHP_URL") and os.environ.get("GHP_KEY")):
         raise Keep("no AI key on this server")
     body = [{"type": "text", "text": text}] + [{"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + base64.b64encode(b).decode()}} for b in images]
     for turn in range(5):
-        for m in models():
+        for m in sorted(models(), key=lambda m: bool(LIGHT.search(m)) != light):
             if m in _AI["out"]:
                 continue
             if time.time() - CLOCK[0] > LIMIT + 240:
@@ -74,12 +76,14 @@ def ask(text, images=()):
             try:
                 q = urllib.request.Request(os.environ["GHP_URL"], json.dumps(pay).encode(), {"Authorization": "Bearer " + os.environ["GHP_KEY"], "Content-Type": "application/json", "User-Agent": UA})
                 x = json.load(urllib.request.urlopen(q, timeout=150))["choices"][0]["message"].get("content") or ""
-                j = json.loads(re.sub(r"^```(?:json)?|```$", "", x.strip()).strip())
+                x = re.sub(r"(?s)<thought>.*?</thought>", "", x); j = json.loads(x[x.index("{"):x.rindex("}") + 1])
                 if isinstance(j, dict) and j:
                     print(f"    AI {m} answered in {time.time() - t0:.0f}s", flush=True); return j
                 why = "empty answer"
             except urllib.error.HTTPError as e:
                 msg = e.read().decode(errors="replace")[:3000]; why = f"HTTP {e.code}"
+                if e.code == 400:
+                    print("    " + re.sub(r"\s+", " ", msg)[:200])
                 if e.code in (400, 401, 403, 404) or (e.code == 429 and re.search(r"PerDay|per day|limit: 0", msg)):
                     _AI["out"].add(m); why += " - not used again today"
             except (OSError, ValueError, KeyError, IndexError) as e:
@@ -108,7 +112,7 @@ def faces(cut, secs):
     rec = cv2.FaceRecognizerSF_create(os.path.join(K, "bin", "sface.onnx"), "")
     r = np.load(os.path.join(K, "bin", "kevin_face_refs.npy")); r = r / np.linalg.norm(r, axis=1, keepdims=True); c = r.mean(0); c /= np.linalg.norm(c)
     p = subprocess.run([FF, "-nostdin", "-loglevel", "error", "-t", f"{secs:.2f}", "-i", cut, "-an", "-vf", "fps=2,scale=960:540", "-f", "rawvideo", "-pix_fmt", "bgr24", "-"], capture_output=True).stdout
-    out, n = [], 960 * 540 * 3
+    out, n, small = [], 960 * 540 * 3, []
     for i in range(len(p) // n):
         im = np.frombuffer(p[i * n:(i + 1) * n], np.uint8).reshape(540, 960, 3)
         _, found = det.detect(im); fs = []
@@ -117,7 +121,15 @@ def faces(cut, secs):
                 continue
             e = rec.feature(rec.alignCrop(im, f)).flatten(); e = e / (np.linalg.norm(e) + 1e-9)
             fs.append(((f[0] + f[2] / 2) / 960, (f[1] + f[3] / 2) / 540, f[2] / 960, float(e @ c)))
-        out.append((i / 2 + .25, fs))
+        out.append((i / 2 + .25, fs)); small.append(cv2.resize(cv2.cvtColor(im, cv2.COLOR_BGR2GRAY), (64, 36), interpolation=cv2.INTER_AREA).astype("f4"))
+    # HE TURNED HIS HEAD, HE IS NOT GONE (31 Dec 2026): no face found, but it is the same camera picture as a moment ago
+    his = [i for i, (_t, fs) in enumerate(out) if any(f[3] >= .3 for f in fs)]
+    for i, (t, fs) in enumerate(out):
+        if any(f[3] >= .22 for f in fs):
+            continue
+        near = [(float(np.abs(small[i] - small[j]).mean()), j) for j in his if abs(i - j) <= 10]
+        if near and min(near)[0] < 10:
+            out[i] = (t, [max(out[min(near)[1]][1], key=lambda f: f[3])])
     return out
 
 
@@ -340,7 +352,8 @@ def footage(shots, B):
                 ims.append(Image.open(BytesIO(b)))
         return (at, ims) if len(ims) == 3 else None
 
-    for turn in range(3):
+    def round_(turn):
+        nonlocal qs
         left = [s for s in shots if s not in ok and qs.get(s)]
         cand = {s: options(s) for s in left}; names = [s for s in left if cand[s]]
         if names:
@@ -348,7 +361,7 @@ def footage(shots, B):
                     + "\n".join(f"{s}: {shots[s]['show']} (he says: \"{shots[s]['says']}\")" for s in names)
                     + "\nThe pictures come in that order. " + STRICT + ' Return JSON {"picks":{"s1":[best number, second best], "s2":[]}}: at most 3 numbers for each shot, '
                     "best first. A viewer hearing his words must see that thing; it need not match every detail. An empty list when none shows it.",
-                    [sheet([h["im"] for h in cand[s]], [f"{s}   {i + 1}" for i in range(len(cand[s]))]) for s in names])
+                    [sheet([h["im"] for h in cand[s]], [f"{s}   {i + 1}" for i in range(len(cand[s]))]) for s in names], light=True)
             picks = r.get("picks") or {}; look = []
             for s in names:
                 p = picks.get(s); n = 0
@@ -373,13 +386,21 @@ def footage(shots, B):
                                  "side": {"left": "<left> ", "right": "<right> ", "top": "<top> ", "low": "<low> "}.get(v.get("words"), "")}
         left = [s for s in shots if s not in ok]
         if not left or turn == 2 or (turn and len(ok) >= .75 * len(shots)) or time.time() - CLOCK[0] > LIMIT * (.55 if turn else .7):
-            break
+            return False
         r = ask("A stock video site had nothing good for these shots. Give three NEW searches of 1 to 3 plain words for each: the same thing under other names, "
                 "simpler, or the most common way it is filmed. Never a different thing or a symbol.\n"
                 + "\n".join(f"{s}: {shots[s]['show']} (he says: \"{shots[s]['says']}\"; already tried: {', '.join(qs.get(s) or [])})" for s in left)
-                + '\nReturn JSON {"q":{"s1":["...","...","..."]}}.')
+                + '\nReturn JSON {"q":{"s1":["...","...","..."]}}.', light=True)
         new = r.get("q") or {}
         qs = {s: [str(x) for x in new.get(s) or []][:3] if isinstance(new.get(s), list) else [] for s in left}
+        return True
+
+    for turn in range(3):
+        try:
+            if not round_(turn):
+                break
+        except Keep as e:                                            # the AI is out: what is already approved still counts
+            print(f"    footage stops here: {e}", flush=True); break
     return ok
 
 

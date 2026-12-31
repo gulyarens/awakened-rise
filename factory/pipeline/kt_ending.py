@@ -20,6 +20,7 @@ CARRIES_ON = re.compile(r"^\W*(whatever|whoever|wherever|whichever|because|cause
                         r"instead of|except|than)\b", re.I)
 STOP = re.compile(r"[.!?][\"'\u201d\u2019)]*$")
 PAUSE = 0.25            # the breath after a finished sentence; between two words of one sentence it is 0.00-0.20 s
+ROOM = 0.70             # quiet the fade-out needs so it never covers his last word
 LONG = 0.80             # after this much silence the thought is over even if the next one opens on a word above
 
 
@@ -102,8 +103,11 @@ def settle(src, t_out, end_words, reach=20.0):
             i -= 1
         line = " ".join(w[2] for w in ws[i:j + 1])
         return not kt_payoff.depends(line if STOP.search(line) else line + ".", " ".join(w[2] for w in ws[j + 1:j + 12]))
-    for j in [j for j in range(k + 1, len(ws) - 1) if ws[j][1] <= t_out + reach] + list(range(k - 1, 8, -1)):
-        if stands(j):
-            named = " ".join(w[2] for w in ws[max(0, j - 3):j + 1])
-            return kt_payoff._clear_fade(round(ws[j][1] + .15, 2), ws[j][1], ws[j + 1][0]), named, f"{why} - {'runs on' if j > k else 'ends earlier, on'} '{named}'"
+    # ROOM FOR THE FADE FIRST (31 Dec 2026): "in the Amway business." stood, but the next word came so soon that the fade-out
+    # swallowed "business" and the finished clip was refused. An ending with quiet after it is taken before one without.
+    order = [j for j in range(k + 1, len(ws) - 1) if ws[j][1] <= t_out + reach] + list(range(k - 1, 8, -1))
+    good = [j for j in order if stands(j)]
+    for j in [j for j in good if ws[j + 1][0] - ws[j][1] >= ROOM] + good:
+        named = " ".join(w[2] for w in ws[max(0, j - 3):j + 1])
+        return kt_payoff._clear_fade(round(ws[j][1] + .15, 2), ws[j][1], ws[j + 1][0]), named, f"{why} - {'runs on' if j > k else 'ends earlier, on'} '{named}'"
     return None, None, why
