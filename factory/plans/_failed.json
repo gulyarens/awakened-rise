@@ -4591,7 +4591,7 @@
    "plan": "ep_v79sijs_p5",
    "source": "v79sijs.mp4",
    "brand": "KT_CREDIT2",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "FAIL 02_IF-YOU-HAVE-A-5000-CREDIT-LIMIT_93s.mp4: [FAIL] 02_IF-YOU-HAVE-A-5000-CREDIT-LIMIT_93s.mp4             36 captions vs the sound  median +0.01s  worst-10% 0.57s  | words captioned 100%"
    ],
@@ -4609,7 +4609,7 @@
    "plan": "ep_v79sijs_p5",
    "source": "v79sijs.mp4",
    "brand": "KT_CREDIT2",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "NOT QUEUED** `01_THE-BANKS-DONT-WANT_59s.mp4` - opens mid-sentence on \"want you to\""
    ],
@@ -4626,7 +4626,7 @@
    "plan": "ep_v79sijs_p5",
    "source": "v79sijs.mp4",
    "brand": "KT_CREDIT2",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "NOT QUEUED** `01_YOU-ACTUALLY-HAD-TO-PROVE-TO-THE_98s.mp4` - stray full stop: \"it. a\"; stray full stop: \"it. on\""
    ],
@@ -4638,6 +4638,92 @@
    "hook": [
     "You actually had",
     "to prove to the charge"
+   ]
+  },
+  "ep_v6q8y3o_p2/THE-NUMBER-ONE-MINDSET": {
+   "plan": "ep_v6q8y3o_p2",
+   "source": "v6q8y3o.mp4",
+   "brand": "KT_THE30",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-NUMBER-ONE-MINDSET_60s.mp4: [FAIL] 01_THE-NUMBER-ONE-MINDSET_60s.mp4                      20 captions vs the sound  median +0.00s  worst-10% 0.52s  | words captioned 100%"
+   ],
+   "slug": "THE-NUMBER-ONE-MINDSET",
+   "in": 22.68,
+   "out": 90.88,
+   "start_words": "here's the number one mindset.",
+   "end_words": "Do you understand this?",
+   "hook": [
+    "the number one mindset"
+   ]
+  },
+  "ep_v759ffq_p2/IF-YOU-GO-THROUGH-ALL-THE-ELEMENTS": {
+   "plan": "ep_v759ffq_p2",
+   "source": "v759ffq.mp4",
+   "brand": "KT_WHY11",
+   "tries": 1,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "IF-YOU-GO-THROUGH-ALL-THE-ELEMENTS",
+   "in": 176.16,
+   "out": 219.28,
+   "start_words": "if you go through all",
+   "end_words": "you are broadcasting lack.",
+   "hook": [
+    "if you go through",
+    "all the elements"
+   ]
+  },
+  "ep_v759ffq_p2/THE-UNIVERSE-IS-SAYING": {
+   "plan": "ep_v759ffq_p2",
+   "source": "v759ffq.mp4",
+   "brand": "KT_WHY11",
+   "tries": 1,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "THE-UNIVERSE-IS-SAYING",
+   "in": 226.8,
+   "out": 327.12,
+   "start_words": "The universe is saying, good",
+   "end_words": "with your own very eyes.",
+   "hook": [
+    "The universe is saying"
+   ]
+  },
+  "ep_v7bf6rm_p3/YOU-WANT-TO-SELL": {
+   "plan": "ep_v7bf6rm_p3",
+   "source": "v7bf6rm.mp4",
+   "brand": "KT_THE29",
+   "tries": 1,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "YOU-WANT-TO-SELL",
+   "in": 991.2,
+   "out": 1089.2,
+   "start_words": "You want to sell.",
+   "end_words": "It was like magic.",
+   "hook": [
+    "You want to sell"
+   ]
+  },
+  "ep_v7fvnxm_p3/THE-WAY-YOU-SPEAK": {
+   "plan": "ep_v7fvnxm_p3",
+   "source": "v7fvnxm.mp4",
+   "brand": "KT_YOU3",
+   "tries": 1,
+   "why": [
+    "drop KT_YOU3/THE-WAY-YOU-SPEAK: he has not finished - he does not stop there (0.12 s before the next word)"
+   ],
+   "slug": "THE-WAY-YOU-SPEAK",
+   "in": 73.0,
+   "out": 124.0,
+   "start_words": "The way you speak and",
+   "end_words": "to get a different result.",
+   "hook": [
+    "The way you speak"
    ]
   }
  },
@@ -4694,9 +4780,9 @@
   "ep_v75wjxi_p3": 2,
   "ep_v7ens12_p19": 2,
   "ep_v7gisy0_p3": 2,
-  "ep_v6q8y3o_p2": 1,
-  "ep_v759ffq_p2": 1,
-  "ep_v7bf6rm_p3": 1,
-  "ep_v7fvnxm_p3": 1
+  "ep_v6q8y3o_p2": 2,
+  "ep_v759ffq_p2": 2,
+  "ep_v7bf6rm_p3": 2,
+  "ep_v7fvnxm_p3": 2
  }
 }
