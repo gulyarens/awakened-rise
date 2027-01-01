@@ -17,7 +17,7 @@ import re
 # starts new sentences with them, and 20 of the 29 endings a wider list flagged were good ones.
 CARRIES_ON = re.compile(r"^\W*(whatever|whoever|wherever|whichever|because|cause|which|unless|until|whether|meaning|no matter|"
                         r"even (if|though)|so that|as long as|as if|as though|especially|including|such as|or else|rather than|"
-                        r"instead of|except|than)\b", re.I)
+                        r"instead of|except|than|that (you|he|she|they|we|i))\b", re.I)      # "plug into a system" + "that you could never..." (31 Dec 2026)
 STOP = re.compile(r"[.!?][\"'\u201d\u2019)]*$")
 PAUSE = 0.25            # the breath after a finished sentence; between two words of one sentence it is 0.00-0.20 s
 FILLER = re.compile(r"m+h+m+|m+|u+h+|u+m+|uhhuh|h+m+|yeah|yep|okay|ok|right|sure|wow")

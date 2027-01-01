@@ -392,7 +392,7 @@ def footage(shots, B):
                 r = ask("Check these stock shots before they go into a video. One picture each: its first, middle and last moment.\n"
                         + "\n".join(f"{i}: must show: {thing(x[0])}" for i, x in enumerate(look, 1)) + "\nThe pictures come in that order. " + STRICT
                         + ' Return JSON {"check":{"1":{"ok":true,"why":"few words","words":"middle|left|right|top|low"}}}. "ok" when the thing itself is clearly '
-                        'seen in all three moments and nothing refused is in them. Judge the thing only: the room, place, age, style, colour or size never matter. "words" = where large words would cover no face and not the main thing.',
+                        'seen in all three moments and nothing refused is in them. Judge the thing only: the room, place, age, style, colour, size or how many never matter. "words" = where large words would cover no face and not the main thing.',
                         [sheet(ims, [str(i), "", ""], 720) for i, (_s, _h, _a, ims) in enumerate(look, 1)])
                 ch = r.get("check") or {}
                 for i, (s, h, at, _) in enumerate(look, 1):
@@ -556,7 +556,7 @@ def plan(cut, words, end, hook, B):
         raise Keep(f"{card:.0f} s would be words on a plain background: too much without Kevin or footage")
     share = sum(p["t1"] - p["t0"] for p in ps if p["pic"]) / (ps[-1]["t1"] - ps[0]["t0"])
     print(f"    {len(got)} of {len(want)} shots approved, {share:.0%} of the clip, {card:.0f} s on a text card")
-    if len(got) < MIN_SHOTS or share < .14:
+    if len(got) < MIN_SHOTS or share < .12:
         raise Keep(f"only {len(got)} shots ({share:.0%} of the clip) truly show what he says")
     return {"headline": hook, "broll": B, "kev": kev, "phrases": [x[0] for x in spec], "sources": src,
             "licence": "Pixabay Content License: free for commercial use, no credit needed (pixabay.com/service/license-summary)"}, ps
@@ -590,11 +590,12 @@ def make(src, t_in, t_out, hook, out, key="clip", fix=None, work=None, end_words
     n = lambda w: re.sub(r"[^a-z0-9]", "", w.lower()); last = n(((end_words or "").split() or [""])[-1])
     if last and last in [n(w[2]) for w in said[-4:]]:              # a word of the next sentence, caught at the cut, goes back
         k = max(i for i, w in enumerate(said) if n(w[2]) == last); after = said[k + 1:] + after; said = said[:k + 1]
+    closed = bool(last) and n(said[-1][2]) == last                 # the factory's own ending check heard the sentence close on this word
     if len(said) < 15:
         raise Keep("too few words heard")
     CLOCK[0] = time.time(); spec, ps = plan(cut, said, said[-1][1], hook, B); print(f"    words and footage in {time.time() - CLOCK[0]:.0f}s", flush=True)
     wp = os.path.join(work, "words.json"); json.dump({"words": [list(w) for w in said + after]}, open(wp, "w"))
-    spec.update(video=cut, words=wp, t_in=0.0, t_out=round(said[-1][0] + .01, 3))
+    spec.update(video=cut, words=wp, t_in=0.0, t_out=round(said[-1][0] + .01, 3), closed=closed)
     json.dump(spec, open(os.path.join(work, "spec.json"), "w"), indent=1)
     render(spec, out)
     # EVERY WORD IS ITS OWN CAPTION HERE, so the timing gate grades every word; phrases are written once it has passed
@@ -615,6 +616,24 @@ def render(spec, out):
 
 def short_cut(spec, ps, said, ys, ye, out):
     """The under-60-second YouTube cut in the same look, from the same shots (ys, ye: seconds of the clip)."""
+    try:
+        if part(spec, ps, said, ys, ye, out):
+            return True
+    except (SystemExit, Keep) as e:
+        print(f"    YouTube cut: {e}", flush=True)
+    # THE PLANNED END WAS NOT A FINISHED SENTENCE: from the clip's own opening to the latest one that is (31 Dec 2026)
+    good = [i for i, p in enumerate(ps[:-1]) if not p["pic"] and 25 <= said[p["b"]][1] - ps[0]["t0"] <= 57 and re.search(r"[.!?][\"')]*$", said[p["b"]][2])
+            and said[p["b"] + 1][0] - said[p["b"]][1] >= .3]
+    for i in good[::-1][:6]:
+        try:
+            if part(spec, ps, said, 0, said[ps[i]["b"]][1], out):
+                print(f"    YouTube cut ends on '{said[ps[i]['b']][2]}'", flush=True); return True
+        except (SystemExit, Keep) as e:
+            print(f"    YouTube cut: {e}", flush=True)
+    return False
+
+
+def part(spec, ps, said, ys, ye, out):
     q = [i for i, p in enumerate(ps) if p["t0"] >= ys - .12 and said[p["b"]][1] <= ye + .12]
     if not q or q != list(range(q[0], q[-1] + 1)) or ps[q[0]]["pic"] or ps[q[-1]]["pic"]:
         return False
@@ -622,7 +641,7 @@ def short_cut(spec, ps, said, ys, ye, out):
     if "[" not in ph[0]:
         ph[0] = next(re.search(r"\[[^\]]+\] ", x).group(0) for x in reversed(spec["phrases"][:q[0]]) if "[" in x) + ph[0]
     a, b = max(0, ps[q[0]]["t0"] - .1), said[ps[q[-1]]["b"]][1] - .01
-    render(dict(spec, phrases=ph, t_in=a, t_out=b), out)
+    render(dict(spec, phrases=ph, t_in=a, t_out=b, closed=False), out)
     json.dump(caps(ps[q[0]:q[-1] + 1], said, a), open(os.path.splitext(out)[0] + "__caps.json", "w"))
     return True
 

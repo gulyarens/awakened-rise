@@ -176,7 +176,7 @@ def ending(spec):
     listed end comes early: cutting there chopped the word itself."""
     import sys as _s; _s.path.append(os.path.join(HERE, "pipeline")); import kt_ending
     ws = json.load(open(spec["words"]))["words"]; k = max(i for i, w in enumerate(ws) if w[0] < spec["t_out"]); w = ws[k]
-    t0 = max(0, w[0] - 12); why = kt_ending.judge(ws, k, kt_ending.levels(sound(spec["video"], t0, 20).mean(1), 48000), off=t0)
+    t0 = max(0, w[0] - 12); why = kt_ending.judge(ws, k, kt_ending.levels(sound(spec["video"], t0, 20).mean(1), 48000), off=t0, closed=bool(spec.get("closed")))
     if why:
         raise SystemExit(f"NOT FINISHED at '{w[2]}': {why}")
     x = sound(spec["video"], w[1], 2.5).mean(1); s = 960                      # 20 ms steps
