@@ -4779,6 +4779,42 @@
     "if you were in possession",
     "of what you want"
    ]
+  },
+  "ep_v6sr8uf_p3/IF-YOURE-NOT-GOING-TO-CARRY-IT": {
+   "plan": "ep_v6sr8uf_p3",
+   "source": "v6sr8uf.mp4",
+   "brand": "KT_HOW20",
+   "tries": 1,
+   "why": [
+    "FAIL 01_IF-YOURE-NOT-GOING-TO-CARRY-IT_61s.mp4: [FAIL] 01_IF-YOURE-NOT-GOING-TO-CARRY-IT_61s.mp4              19 captions vs the sound  median +0.00s  worst-10% 0.53s  | words captioned 99%"
+   ],
+   "slug": "IF-YOURE-NOT-GOING-TO-CARRY-IT",
+   "in": 712.08,
+   "out": 772.8,
+   "start_words": "if you're not going to",
+   "end_words": "a phone or a computer.",
+   "hook": [
+    "if you're not going",
+    "to carry it around"
+   ]
+  },
+  "ep_v6sr8uf_p3/YOU-ARE-GOING-TO-FEEL-LIKE-YOU": {
+   "plan": "ep_v6sr8uf_p3",
+   "source": "v6sr8uf.mp4",
+   "brand": "KT_HOW20",
+   "tries": 1,
+   "why": [
+    "FAIL 02_YOU-ARE-GOING-TO-FEEL-LIKE-YOU_91s.mp4: [FAIL] 02_YOU-ARE-GOING-TO-FEEL-LIKE-YOU_91s.mp4              21 captions vs the sound  median +0.00s  worst-10% 0.62s  | words captioned 100%"
+   ],
+   "slug": "YOU-ARE-GOING-TO-FEEL-LIKE-YOU",
+   "in": 1946.8,
+   "out": 2039.52,
+   "start_words": "you are going to feel",
+   "end_words": "for you while you're sleeping.",
+   "hook": [
+    "you are going",
+    "to feel like you won"
+   ]
   }
  },
  "attempts": {
@@ -4838,6 +4874,6 @@
   "ep_v759ffq_p2": 2,
   "ep_v7bf6rm_p3": 2,
   "ep_v7fvnxm_p3": 2,
-  "ep_v6sr8uf_p3": 1
+  "ep_v6sr8uf_p3": 2
  }
 }
