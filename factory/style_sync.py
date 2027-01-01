@@ -80,12 +80,19 @@ def layout(p):
     k = 1.0; line = 0 < room < 150; size = lambda o: FONT[o["k"]][1 if kev else 2]
     if line:                                                # a close-up: one line across his chest, big enough to read on a phone
         size = lambda o: {"b": 48, "s": 74}.get(o["k"], 60); room = 110
+    span = lambda ln, z: sum(font(o["k"], int(size(o) * z)).getlength(show(o) + " ") for o in ln)
+    lines = [[o for ln in p["lines"] for o in ln]] if line else []
+    for ln in ([] if line else p["lines"]):                 # a row of small words too long for its place becomes two, never tiny
+        two = len(ln) > 1 and all(o["k"] in "bq" for o in ln) and span(ln, 1) > maxw * 1.12
+        c = min(range(1, len(ln)), key=lambda c: max(span(ln[:c], 1), span(ln[c:], 1))) if two else len(ln)
+        lines += [x for x in (ln[:c], ln[c:]) if x]
     while True:
         rows, y = [], 0
-        for ln in ([[o for ln in p["lines"] for o in ln]] if line else p["lines"]):
+        for ln in lines:
             items, x, asc, desc = [], 0, 0, 0
+            z = k if line else k * min(1, maxw / span(ln, k))    # each row fits by itself: one long word never shrinks the words around it
             for o in ln:
-                f = font(o["k"], max(16, int(size(o) * k)))
+                f = font(o["k"], max(16, int(size(o) * z)))
                 t = show(o); l, tp, r, bt = f.getbbox(t, anchor="ls")
                 gap = f.getlength(" ") * (0.85 if o["k"] != "s" else 0.6)
                 items.append((o, f, t, x)); x += f.getlength(t) + gap
@@ -99,6 +106,7 @@ def layout(p):
             break
         k *= 0.95
     y = {"KC": PH - (26 if room else 60) - tall}.get(p["shot"][:2], PH * {"<top>": 0.25, "<low>": 0.74}.get(p["side"], 0.56 if kev else 0.5) - tall / 2)
+    y = max(30, min(y, PH - 30 - tall)) if not line else y     # never over the edge of the picture (1 Jan 2027: the top of "knowing that" was cut off)
     out = []
     for (items, w, asc, desc, _s), g in zip(rows, gapy):
         y += g + asc

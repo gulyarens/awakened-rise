@@ -194,7 +194,7 @@ Return JSON: {"phrases":[{"a":first word number,"b":last word number,"big":[word
 "misheard": his words come from speech to text. List a word only when it makes no sense there and one that sounds nearly the same does.
 
 PHRASES cover every word once, in order. 2 to 7 words each, one breath, never across the end of a sentence.
-"big": 1 or 2 neighbouring words that carry the phrase (a noun, a verb, a number), never "the", "and", "of", "is". Some
+"big": 1 or 2 neighbouring words that carry the phrase (a noun, a strong verb, a number), never "the", "and", "of", "is", "go", "goes", "will", "get", "buy": in "goes down in value" it is "down", in "will buy a sofa" it is "sofa". Some
 phrases may have none. script = feeling or a person, serif = things and places, heavy = numbers, brands, hard facts. Mix them.
 gold = money, wealth, winning. red = loss, fear, a mistake. Most are "none". strike = only for something he rejects.
 SHOTS: LITERAL. If he says he was playing golf, a man hits a golf ball. If he says a restaurant, a restaurant. Show the
@@ -326,7 +326,8 @@ def sheet(ims, labels, w=400):
 
 STRICT = ("Refuse: any readable brand name, logo, watermark or writing, also small on a watch, car, shirt, screen or sign; a famous person; cartoons, 3D or computer-made pictures; "
           "nudity, violence, needles, pills; a child as the main subject; a green or blue screen; anything that shows something else, or only hints at it; "
-          "the thing too small, half hidden or hard to make out in one glance at a phone; a scene that clashes with his story (a boat on a river while he talks of someone at his door).")
+          "the thing too small, half hidden or hard to make out in one glance at a phone; a scene that clashes with his story (a boat on a river while he talks of someone at his door, "
+          "farm or factory machines while he talks of a man holding a bag).")
 
 
 def footage(shots, B):
