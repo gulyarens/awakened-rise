@@ -13919,7 +13919,11 @@
    "hook": "you don't pay taxes",
    "bytes": 16791476,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-10T07:49",
+   "cta_keyword": "TRAINING",
+   "cta_variant": 4,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_INSIDE4/01_YOU-DONT-HAVE-TO-BE-RICH_94s.mp4",
@@ -13927,7 +13931,11 @@
    "hook": "you don't have to be rich",
    "bytes": 29689938,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-09T13:54",
+   "cta_keyword": "COURSE",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_MILLIONAIRE2/01_THE-POWER-OF-YOUR-WORDS_77s.mp4",
@@ -13935,7 +13943,11 @@
    "hook": "The number one thing that is keeping you poor",
    "bytes": 24406280,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-10T14:14",
+   "cta_keyword": "TRAINING",
+   "cta_variant": 6,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_MILLIONAIRE2/02_MAKING-MONEY-IS-EASIER-TODAY_41s.mp4",
@@ -13943,7 +13955,11 @@
    "hook": "Making money is easier today than ever",
    "bytes": 12832934,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-09T11:14",
+   "cta_keyword": "TRAINING",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_NEURO2/02_IF-YOU-JUST-DO_52s.mp4",
@@ -13951,7 +13967,11 @@
    "hook": "If you just do",
    "bytes": 7223352,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-09T17:25",
+   "cta_keyword": "TRAINING",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_THE31/01_YOU-CAN-CREATE-AS-MUCH-MONEY-AS_112s.mp4",
@@ -13959,7 +13979,11 @@
    "hook": "you can create as much money as you want",
    "bytes": 37206547,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-10T17:50",
+   "cta_keyword": "COURSE",
+   "cta_variant": 7,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_THIS2/01_IF-YOU-COME-FROM-A-WEALTHY-FAMILY_95s.mp4",
@@ -13967,7 +13991,11 @@
    "hook": "If you come from a wealthy family",
    "bytes": 23512983,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-09T20:13",
+   "cta_keyword": "COURSE",
+   "cta_variant": 3,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_YOUR22/02_IF-YOU-LOOK-AT-GUYS-TODAY-LIKE_98s.mp4",
@@ -13975,7 +14003,11 @@
    "hook": "if you look at guys today like Elon Musk",
    "bytes": 25486476,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-10T12:05",
+   "cta_keyword": "COURSE",
+   "cta_variant": 5,
+   "cta_kind": "question"
   }
  ]
 }
