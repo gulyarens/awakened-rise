@@ -1,5 +1,5 @@
 {
- "made_at": "2027-01-01T06:56Z",
+ "made_at": "2027-01-01T09:43Z",
  "days": 30,
  "clips": 111,
  "dms": 0,
@@ -141,7 +141,7 @@
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 129
+    "median_ig_views": 130
    },
    {
     "group": "do you know",
@@ -229,22 +229,22 @@
   ],
   "skip_b": [
    {
-    "group": "skip 40-60%",
-    "clips": 67,
+    "group": "skip under 40%",
+    "clips": 5,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 139
+    "median_ig_views": 148
    },
    {
-    "group": "skip under 40%",
-    "clips": 6,
+    "group": "skip 40-60%",
+    "clips": 68,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 94
+    "median_ig_views": 137
    },
    {
     "group": "skip over 60%",
@@ -267,25 +267,17 @@
   ]
  },
  "platform_views": {
-  "instagram": 14243,
-  "youtube": 81,
-  "facebook": 102117,
+  "instagram": 14259,
+  "youtube": 82,
+  "facebook": 102757,
   "tiktok": 0
  },
  "last_7_days": {
-  "clips": 35,
+  "clips": 34,
   "dms": 0
  },
  "winners": [],
  "losers": [
-  {
-   "file": "KT_YOUR16/02_YOUR-ABILITY-TO-CONTROL_85s.mp4",
-   "hook": "Your ability to control",
-   "ig_views": 1,
-   "skip": 0,
-   "len": 85,
-   "topic": "goals, asking, wishes"
-  },
   {
    "file": "KT_I2/01_YOU-WANT-TO-HAVE_63s.mp4",
    "hook": "You want to have",
@@ -301,6 +293,14 @@
    "skip": 62.5,
    "len": 65,
    "topic": "other"
+  },
+  {
+   "file": "KT_YOUR16/02_YOUR-ABILITY-TO-CONTROL_85s.mp4",
+   "hook": "Your ability to control",
+   "ig_views": 8,
+   "skip": 40,
+   "len": 85,
+   "topic": "goals, asking, wishes"
   },
   {
    "file": "KT_I/02_ONE-IS-AN-INVESTOR_100s.mp4",

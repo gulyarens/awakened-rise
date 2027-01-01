@@ -1,14 +1,14 @@
-# Money score (awakened-rise) - 2027-01-01T06:56Z
+# Money score (awakened-rise) - 2027-01-01T09:43Z
 
-Last 30 days: 111 clips, 0 link DMs (0.0 a clip), 0 clips brought any DM. Views by platform: instagram 14,243, youtube 81, facebook 102,117, tiktok 0. Keywords: 
+Last 30 days: 111 clips, 0 link DMs (0.0 a clip), 0 clips brought any DM. Views by platform: instagram 14,259, youtube 82, facebook 102,757, tiktok 0. Keywords: 
 
 ## Winners (link DMs first)
 - none yet
 
 ## Losers (0 DMs, fewest views)
-- 1 IG views, skip 0%, 85 s, goals, asking, wishes: "Your ability to control"
 - 2 IG views, skip 0%, 63 s, other: "You want to have"
 - 8 IG views, skip 62.5%, 65 s, other: "This is why you should remember all 1500 stocks"
+- 8 IG views, skip 40%, 85 s, goals, asking, wishes: "Your ability to control"
 - 10 IG views, skip 42.9%, 100 s, other: "One is an investor"
 - 12 IG views, skip 75%, 57 s, words and thoughts: "The success system that never fails"
 - 12 IG views, skip 40%, 66 s, goals, asking, wishes: "The rich never work two hours a week"
@@ -32,7 +32,7 @@ Last 30 days: 111 clips, 0 link DMs (0.0 a clip), 0 clips brought any DM. Views 
 | the only | 3 | 0 | 0.0 | 0.0 | 141 |
 | the rich | 12 | 0 | 0.0 | 0.0 | 138 |
 | your | 3 | 0 | 0.0 | 0.0 | 136 |
-| other | 73 | 0 | 0.0 | 0.0 | 129 |
+| other | 73 | 0 | 0.0 | 0.0 | 130 |
 | do you know | 6 | 0 | 0.0 | 0.0 | 91 |
 | never | 5 | 0 | 0.0 | 0.0 | 35 |
 | stop | 2 | 0 | 0.0 | 0.0 | 22 |
@@ -50,8 +50,8 @@ Last 30 days: 111 clips, 0 link DMs (0.0 a clip), 0 clips brought any DM. Views 
 ## Skip at start
 | group | clips | DMs | DMs a clip | DMs per 1,000 IG views | median IG views |
 |---|---|---|---|---|---|
-| skip 40-60% | 67 | 0 | 0.0 | 0.0 | 139 |
-| skip under 40% | 6 | 0 | 0.0 | 0.0 | 94 |
+| skip under 40% | 5 | 0 | 0.0 | 0.0 | 148 |
+| skip 40-60% | 68 | 0 | 0.0 | 0.0 | 137 |
 | skip over 60% | 36 | 0 | 0.0 | 0.0 | 32 |
 | unknown | 2 | 0 | 0.0 | 0.0 | 0 |
 
