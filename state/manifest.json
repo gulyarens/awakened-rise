@@ -13419,7 +13419,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "scheduled_at": "2027-01-01T08:23",
    "cta_keyword": "SUCCESS",
@@ -13433,8 +13433,8 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"You have a wealth of experience and knowledge and business manifesting huge amounts of money. You know, the secrets of dynamic health. And you've studied with some of the most famous spiritual enlightened masters of all time. Swami Muktananda, Gurumai, Krishnamurti, Sai Baba, and some people even don't know who these names are.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
    "posted_at": "2027-01-01T08:37",
-   "tiktok_retry": true,
-   "tiktok_held": true
+   "tiktok_buffer_at": "2027-01-01T16:19",
+   "tiktok_done": true
   },
   {
    "file": "KT_HOW10/01_YOUR-COMPANY-GENERATED-A-MILLION-DOLLARS-IN_94s.mp4",
