@@ -77,13 +77,15 @@ def layout(p):
     kev = p["shot"][0] == "K" and p["shot"][:2] != "KB"; room = p.get("room") or 0
     cx, maxw = {"K1": (322, 415), "K2": (762, 415), "KC": (540, 960 if room else 800)}.get(p["shot"][:2], (540, 860))
     cx, maxw = {"<left>": (300, 400), "<right>": (780, 400)}.get(p["side"], (cx, maxw))
-    k = 1.0
+    k = 1.0; line = 0 < room < 150; size = lambda o: FONT[o["k"]][1 if kev else 2]
+    if line:                                                # a close-up: one line across his chest, big enough to read on a phone
+        size = lambda o: {"b": 48, "s": 74}.get(o["k"], 60); room = 110
     while True:
         rows, y = [], 0
-        for ln in p["lines"]:
+        for ln in ([[o for ln in p["lines"] for o in ln]] if line else p["lines"]):
             items, x, asc, desc = [], 0, 0, 0
             for o in ln:
-                f = font(o["k"], max(16, int(FONT[o["k"]][1 if kev else 2] * k)))
+                f = font(o["k"], max(16, int(size(o) * k)))
                 t = show(o); l, tp, r, bt = f.getbbox(t, anchor="ls")
                 gap = f.getlength(" ") * (0.85 if o["k"] != "s" else 0.6)
                 items.append((o, f, t, x)); x += f.getlength(t) + gap
@@ -241,7 +243,8 @@ def part(job):
             if name not in cards:
                 g = frames(spec["video"], spec["t_in"] + spec["kev"][name][0], "null", 1920, 1080); c = next(g); g.close()
                 c = c.resize((320, 180)).filter(ImageFilter.GaussianBlur(16)).resize((1620, 912), Image.BICUBIC).filter(ImageFilter.GaussianBlur(12))
-                cards[name] = Image.eval(c, lambda v: int(v * .5))
+                g = np.random.default_rng(7).normal(0, 2.2, (912, 1620, 1))       # fine grain: a smooth dark blur breaks into blocks
+                cards[name] = Image.fromarray(np.uint8(np.clip(np.asarray(c, "f4") * .5 + g, 0, 255)))
             z = 1 - .16 * q; w, h = 1620 * z, 912 * z; dx = (1620 - w) * q
             im = cards[name].resize((PW, PH), Image.LANCZOS, box=(dx, (912 - h) / 2, dx + w, (912 + h) / 2))
         elif name[0] == "K":
