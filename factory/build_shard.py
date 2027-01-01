@@ -14,6 +14,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.expanduser("~/Kamay"))
 import run_plans as R  # noqa: E402
 from shard import SIZE  # noqa: E402
+import two_pages  # noqa: E402  (here, not later: style_auto takes this folder off the path)
 
 plan, shard = sys.argv[1], sys.argv[2]
 p = json.load(open(os.path.join(R.PLANS, f"{plan}.json")))
@@ -64,7 +65,7 @@ else:
             continue                                # failed a gate (moved to _failed) or dropped
         # THE SYNC LOOK (30 Dec 2026, Yaren): the checked clip made again in the new style, checked again; any doubt keeps it as it is
         import style_auto
-        import two_pages                            # 1 Jan 2027: a new-style clip goes to the second page only
+        # 1 Jan 2027: a new-style clip goes to the second page only
         if p.get("test") or (style_auto.live() and two_pages.wants(c["slug"])):
             if style_auto.upgrade(hits[0], mp4, c, f"{key}_{c['slug']}") and not p.get("test"):
                 result["second"].append(c["slug"])
