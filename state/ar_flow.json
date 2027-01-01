@@ -54,7 +54,8 @@
    "style": "b",
    "got": [
     "b_gifts"
-   ]
+   ],
+   "fu": 1
   }
  },
  "answered": {
@@ -78,7 +79,8 @@
   },
   "2026-12-31": {
    "dm 1": 1,
-   "tap b_gifts": 1
+   "tap b_gifts": 1,
+   "follow-up 1": 1
   }
  },
  "errors": [
