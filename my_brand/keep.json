@@ -43,7 +43,8 @@
   "factory/build_shard.py",
   "my_brand/sync_look.json",
   "factory/recut_shorts.py",
-  ".github/workflows/recut_shorts.yml"
+  ".github/workflows/recut_shorts.yml",
+  "meta_key.py"
  ],
  "auto_update": true
 }
