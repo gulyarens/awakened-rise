@@ -4815,6 +4815,94 @@
     "you are going",
     "to feel like you won"
    ]
+  },
+  "ep_v5hg63e/STEVE-JOBS-10-MINUTE-WALK-RULE": {
+   "plan": "ep_v5hg63e",
+   "source": "v5hg63e.mp4",
+   "brand": "KT_INVESTING",
+   "tries": 1,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "STEVE-JOBS-10-MINUTE-WALK-RULE",
+   "in": 652.0,
+   "out": 717.0,
+   "start_words": "Steven Jobs swore the 10 minute rule",
+   "end_words": "helps you sleep at night.",
+   "hook": [
+    "The secret to the 10",
+    "minute rule"
+   ]
+  },
+  "ep_v6t23wt_p9/THE-RICHEST-MAN-IN-BABYLON-HABIT": {
+   "plan": "ep_v6t23wt_p9",
+   "source": "v6t23wt.mp4",
+   "brand": "KT_THE32",
+   "tries": 1,
+   "why": [
+    "render refused:   FIX  KT_THE32/THE-RICHEST-MAN-IN-BABYLON-HABIT   out   1833.6  advert   1730.6  +103.0s into it"
+   ],
+   "slug": "THE-RICHEST-MAN-IN-BABYLON-HABIT",
+   "in": 1798.24,
+   "out": 1845.8,
+   "start_words": "It's called The Richest Man",
+   "end_words": "you can do it.",
+   "hook": [
+    "The Richest Man in Babylon"
+   ]
+  },
+  "ep_v6t23wt_p9/THE-HOME-IS-NOT-AN-ASSET": {
+   "plan": "ep_v6t23wt_p9",
+   "source": "v6t23wt.mp4",
+   "brand": "KT_THE32",
+   "tries": 1,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "THE-HOME-IS-NOT-AN-ASSET",
+   "in": 879.24,
+   "out": 937.92,
+   "start_words": "He says, \"A home really",
+   "end_words": "that a depreciating asset.",
+   "hook": [
+    "A home really",
+    "isn't an asset"
+   ]
+  },
+  "ep_v718fju_p2/THE-POWER-OF-AN-ADVOCATE": {
+   "plan": "ep_v718fju_p2",
+   "source": "v718fju.mp4",
+   "brand": "KT_HOW21",
+   "tries": 1,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "THE-POWER-OF-AN-ADVOCATE",
+   "in": 3975.38,
+   "out": 4021.5,
+   "start_words": "One mind, which is yours",
+   "end_words": "at the right time.",
+   "hook": [
+    "One mind plus another mind"
+   ]
+  },
+  "ep_v7fa774_p3/HOW-TO-CHANGE-YOUR-INCOME-AVERAGE": {
+   "plan": "ep_v7fa774_p3",
+   "source": "v7fa774.mp4",
+   "brand": "KT_FREQUENCY",
+   "tries": 1,
+   "why": [
+    "FAIL 01_HOW-TO-CHANGE-YOUR-INCOME-AVERAGE_77s.mp4: ends off the planned words: plan ends 'than them. [00:00:29.140 --> 00:00:29.380]   They watched.', clip ends 'was way more successful than them'"
+   ],
+   "slug": "HOW-TO-CHANGE-YOUR-INCOME-AVERAGE",
+   "in": 418.8,
+   "out": 477.2,
+   "start_words": "Your income is going to",
+   "end_words": "more money than them.",
+   "hook": [
+    "Your income is going",
+    "to be the average"
+   ]
   }
  },
  "attempts": {
@@ -4875,9 +4963,9 @@
   "ep_v7bf6rm_p3": 2,
   "ep_v7fvnxm_p3": 2,
   "ep_v6sr8uf_p3": 2,
-  "ep_v5hg63e": 1,
-  "ep_v6t23wt_p9": 1,
-  "ep_v718fju_p2": 1,
-  "ep_v7fa774_p3": 1
+  "ep_v5hg63e": 2,
+  "ep_v6t23wt_p9": 2,
+  "ep_v718fju_p2": 2,
+  "ep_v7fa774_p3": 2
  }
 }
