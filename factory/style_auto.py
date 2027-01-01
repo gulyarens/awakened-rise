@@ -198,7 +198,7 @@ PHRASES cover every word once, in order. 2 to 7 words each, one breath, never ac
 phrases may have none. script = feeling or a person, serif = things and places, heavy = numbers, brands, hard facts. Mix them.
 gold = money, wealth, winning. red = loss, fear, a mistake. Most are "none". strike = only for something he rejects.
 SHOTS: LITERAL. If he says he was playing golf, a man hits a golf ball. If he says a restaurant, a restaurant. Show the
-thing, person, place or action he is naming in those very words, something a camera can film. Never a symbol, a mood or a
+thing, person, place or action he is naming in those very words, something a camera can film. Never a symbol (no escalator, stairs or arrow for "goes up"; a price that rises or falls is a price chart or "kevin"), a mood or a
 guess, never just "a person" or "a man": when he explains an idea nobody could film, use "kevin". A shot starts exactly at the phrase that names the thing
 and may stay for the next phrase if it still fits. The first phrase and the last phrase are "kevin". EVERY thing, place or action he
 names that can be filmed gets its own shot, also in a quick list ("a car", "a boat", "a piece of art"): miss none. At most 14 shots,
@@ -314,6 +314,15 @@ def get(url, dst=None):
     return b
 
 
+def close_look(ims, label):
+    """Three moments small, and the middle one large below them: a maker's name on a watch is unreadable in a small picture."""
+    from io import BytesIO
+    from PIL import Image
+    top = Image.open(BytesIO(sheet(ims, [label, "", ""], 512))); S = Image.new("RGB", (1536, top.height + 864), "white")
+    S.paste(top, (0, 0)); S.paste(ims[1].convert("RGB").resize((1536, 864), Image.LANCZOS), (0, top.height))
+    b = BytesIO(); S.save(b, "JPEG", quality=82); return b.getvalue()
+
+
 def sheet(ims, labels, w=400):
     from io import BytesIO
     from PIL import Image, ImageDraw, ImageFont
@@ -325,7 +334,7 @@ def sheet(ims, labels, w=400):
 
 
 STRICT = ("Refuse: any readable brand name, logo, watermark or writing, also small on a watch, car, shirt, screen or sign; a famous person; cartoons, 3D or computer-made pictures; "
-          "nudity, violence, needles, pills; a child as the main subject; a green or blue screen; anything that shows something else, or only hints at it; "
+          "nudity (also a statue or painting), violence, needles, pills; a child as the main subject; a green or blue screen; anything that shows something else, or only hints at it; "
           "the thing too small, half hidden or hard to make out in one glance at a phone; a scene that clashes with his story (a boat on a river while he talks of someone at his door, "
           "farm or factory machines while he talks of a man holding a bag).")
 
@@ -366,7 +375,7 @@ def footage(shots, B):
             print(f"    {s}: download failed ({type(e).__name__})"); return None
         at = round(max(.2, min(1.5, (h["secs"] - need) / 2)), 1); ims = []
         for k in (.08, .5, .92):
-            b = subprocess.run([FF, "-nostdin", "-loglevel", "error", "-ss", f"{at + need * k:.2f}", "-i", f, "-frames:v", "1", "-vf", "scale=640:360:force_original_aspect_ratio=increase,crop=640:360", "-f", "image2", "-c:v", "mjpeg", "-"], capture_output=True).stdout
+            b = subprocess.run([FF, "-nostdin", "-loglevel", "error", "-ss", f"{at + need * k:.2f}", "-i", f, "-frames:v", "1", "-vf", "scale=1600:900:force_original_aspect_ratio=increase,crop=1600:900", "-q:v", "3", "-f", "image2", "-c:v", "mjpeg", "-"], capture_output=True).stdout
             if b:
                 ims.append(Image.open(BytesIO(b)))
         return (at, ims) if len(ims) == 3 else None
@@ -391,16 +400,19 @@ def footage(shots, B):
                         n += 1; taken.add(h["id"]); look.append((s, h) + m)
             print(f"    picks {picks}", flush=True)
             if look:
-                r = ask("Check these stock shots before they go into a video. One picture each: its first, middle and last moment.\n"
+                r = ask("Check these stock shots before they go into a video. One picture each: its first, middle and last moment, and the middle one again, large.\n"
                         + "\n".join(f"{i}: must show: {thing(x[0])} (he says: \"{shots[x[0]]['says']}\")" for i, x in enumerate(look, 1)) + "\nThe pictures come in that order. " + STRICT
-                        + ' Return JSON {"check":{"1":{"sees":"first, what is really in the picture, 4 to 10 words, without guessing","ok":true,"why":"few words","words":"middle|left|right|top|low"}}}. "ok" when the thing itself is clearly '
-                        'seen in all three moments and nothing refused is in them. Judge the thing only: the room, place, age, style, colour, size or how many never matter. "words" = where large words would cover no face and not the main thing.',
-                        [sheet(ims, [str(i), "", ""], 720) for i, (_s, _h, _a, ims) in enumerate(look, 1)])
+                        + ' Return JSON {"check":{"1":{"sees":"first, what is really in the picture, 4 to 10 words, without guessing","brand":"the maker, logo or name you can read anywhere on a watch, car, phone, laptop, bag, shirt, screen or sign, else empty","bare":false,"symbol":false,"ok":true,"why":"few words","words":"middle|left|right|top|low"}}}. "ok" when the thing itself is clearly '
+                        'seen in all three moments and nothing refused is in them. Judge the thing only: the room, place, age, style, colour, size or how many never matter. "bare" = true for a naked or half naked body, also a statue or a painting. "symbol" = true when it only stands for his words (an escalator for a rising price) and is not the thing itself. "words" = where large words would cover no face and not the main thing.',
+                        [close_look(ims, str(i)) for i, (_s, _h, _a, ims) in enumerate(look, 1)])
                 ch = r.get("check") or {}
                 for i, (s, h, at, _) in enumerate(look, 1):
                     v = ch.get(str(i)); v = v if isinstance(v, dict) else {}
                     print(f"    {s}: {'yes' if v.get('ok') is True else 'no'} P{h['id']} [{str(v.get('sees'))[:60]}] {str(v.get('why'))[:70]}", flush=True)
-                    if v.get("ok") is True and s not in ok:
+                    bad = [k for k in ("brand", "bare", "symbol") if v.get(k) and str(v[k]).strip().lower() not in ("", "none", "no", "false", "empty", "n/a", "null")]
+                    if bad:                                          # the AI named a fault itself, whatever its "ok" says
+                        print(f"      refused: {', '.join(f'{k} {str(v[k])[:30]}' for k in bad)}", flush=True)
+                    if v.get("ok") is True and not bad and s not in ok:
                         ok[s] = {"id": f"P{h['id']}", "at": at, "page": h["page"], "secs": h["secs"],
                                  "side": {"left": "<left> ", "right": "<right> ", "top": "<top> ", "low": "<low> "}.get(v.get("words"), "")}
         left = [s for s in shots if s not in ok]
