@@ -13441,12 +13441,27 @@
    "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"Your company generated a million dollars in sales, but you had two million dollars in expenses, so you actually lost a million. Making a million, that's not what you're looking for. Looking for is net net profit of one million dollars. One million dollars cash in the bank, but that's not even good because you still owe money on your house, you still owe money on your car, you still owe money on your credit cards, so everything's paid off.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
    "hook": "Your company generated a million dollars in sales",
    "bytes": 29536527,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+   },
    "scheduled_at": "2027-01-01T11:47",
    "cta_keyword": "MONEY",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1730694721890772/",
+    "instagram": "https://www.instagram.com/reel/DhqSHjyhUWQ/",
+    "youtube": "https://youtube.com/shorts/BB3UAIddr-c"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"Your company generated a million dollars in sales, but you had two million dollars in expenses, so you actually lost a million. Making a million, that's not what you're looking for. Looking for is net net profit of one million dollars. One million dollars cash in the bank, but that's not even good because you still owe money on your house, you still owe money on your car, you still owe money on your credit cards, so everything's paid off.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
+   "posted_at": "2027-01-01T11:58",
+   "tiktok_retry": true,
+   "tiktok_held": true
   },
   {
    "file": "KT_HOW10/02_A-BROKE-PERSON-THINKS_101s.mp4",
