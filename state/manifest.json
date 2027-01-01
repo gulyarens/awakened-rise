@@ -13414,12 +13414,27 @@
    "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"You have a wealth of experience and knowledge and business manifesting huge amounts of money. You know, the secrets of dynamic health. And you've studied with some of the most famous spiritual enlightened masters of all time. Swami Muktananda, Gurumai, Krishnamurti, Sai Baba, and some people even don't know who these names are.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
    "hook": "You have a wealth",
    "bytes": 25002534,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+   },
    "scheduled_at": "2027-01-01T08:23",
    "cta_keyword": "SUCCESS",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1520284480027261/",
+    "instagram": "https://www.instagram.com/reel/Dhp7M61heI8/",
+    "youtube": "https://youtube.com/shorts/Sr9pAQ3qiek"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"You have a wealth of experience and knowledge and business manifesting huge amounts of money. You know, the secrets of dynamic health. And you've studied with some of the most famous spiritual enlightened masters of all time. Swami Muktananda, Gurumai, Krishnamurti, Sai Baba, and some people even don't know who these names are.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
+   "posted_at": "2027-01-01T08:37",
+   "tiktok_retry": true,
+   "tiktok_held": true
   },
   {
    "file": "KT_HOW10/01_YOUR-COMPANY-GENERATED-A-MILLION-DOLLARS-IN_94s.mp4",
