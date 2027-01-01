@@ -1,7 +1,7 @@
 {
- "made_at": "2027-01-01T15:40Z",
+ "made_at": "2027-01-01T18:34Z",
  "days": 30,
- "clips": 112,
+ "clips": 113,
  "dms": 0,
  "dms_per_clip": 0.0,
  "clips_with_dms": 0,
@@ -9,8 +9,8 @@
  "winning_topics": [],
  "losing_topics": [
   "rich people habits",
-  "money system (banks, credit, taxes)",
   "secrets",
+  "money system (banks, credit, taxes)",
   "goals, asking, wishes",
   "famous person story",
   "words and thoughts"
@@ -19,6 +19,7 @@
  "losing_openers": [
   "the rich",
   "do you know",
+  "your",
   "never"
  ],
  "best_length": null,
@@ -34,15 +35,6 @@
     "median_ig_views": 138
    },
    {
-    "group": "money system (banks, credit, taxes)",
-    "clips": 7,
-    "dms": 0,
-    "dms_per_clip": 0.0,
-    "clips_with_dms": 0,
-    "dms_per_1k_views": 0.0,
-    "median_ig_views": 135
-   },
-   {
     "group": "secrets",
     "clips": 7,
     "dms": 0,
@@ -50,6 +42,15 @@
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
     "median_ig_views": 130
+   },
+   {
+    "group": "money system (banks, credit, taxes)",
+    "clips": 8,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 129
    },
    {
     "group": "goals, asking, wishes",
@@ -126,15 +127,6 @@
     "median_ig_views": 138
    },
    {
-    "group": "your",
-    "clips": 3,
-    "dms": 0,
-    "dms_per_clip": 0.0,
-    "clips_with_dms": 0,
-    "dms_per_1k_views": 0.0,
-    "median_ig_views": 136
-   },
-   {
     "group": "other",
     "clips": 74,
     "dms": 0,
@@ -151,6 +143,15 @@
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
     "median_ig_views": 91
+   },
+   {
+    "group": "your",
+    "clips": 4,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 74
    },
    {
     "group": "never",
@@ -219,12 +220,12 @@
    },
    {
     "group": "90 s and up",
-    "clips": 29,
+    "clips": 30,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 72
+    "median_ig_views": 64
    }
   ],
   "skip_b": [
@@ -257,7 +258,7 @@
    },
    {
     "group": "unknown",
-    "clips": 2,
+    "clips": 3,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
