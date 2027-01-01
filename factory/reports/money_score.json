@@ -1,7 +1,7 @@
 {
- "made_at": "2026-12-31T21:28Z",
+ "made_at": "2027-01-01T00:42Z",
  "days": 30,
- "clips": 109,
+ "clips": 110,
  "dms": 0,
  "dms_per_clip": 0.0,
  "clips_with_dms": 0,
@@ -62,12 +62,12 @@
    },
    {
     "group": "other",
-    "clips": 35,
+    "clips": 36,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 108
+    "median_ig_views": 103
    },
    {
     "group": "famous person story",
@@ -136,12 +136,12 @@
    },
    {
     "group": "other",
-    "clips": 72,
+    "clips": 73,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 129
+    "median_ig_views": 128
    },
    {
     "group": "do you know",
@@ -200,15 +200,6 @@
     "median_ig_views": 152
    },
    {
-    "group": "60-89 s",
-    "clips": 43,
-    "dms": 0,
-    "dms_per_clip": 0.0,
-    "clips_with_dms": 0,
-    "dms_per_1k_views": 0.0,
-    "median_ig_views": 135
-   },
-   {
     "group": "45-59 s",
     "clips": 31,
     "dms": 0,
@@ -216,6 +207,15 @@
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
     "median_ig_views": 128
+   },
+   {
+    "group": "60-89 s",
+    "clips": 44,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 123
    },
    {
     "group": "90 s and up",
@@ -257,7 +257,7 @@
    },
    {
     "group": "unknown",
-    "clips": 3,
+    "clips": 4,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -273,7 +273,7 @@
   "tiktok": 0
  },
  "last_7_days": {
-  "clips": 33,
+  "clips": 34,
   "dms": 0
  },
  "winners": [],
