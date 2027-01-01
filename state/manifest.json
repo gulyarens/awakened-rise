@@ -14060,7 +14060,11 @@
    "hook": "The people I hang around with talk jets",
    "bytes": 24162892,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-10T20:17",
+   "cta_keyword": "TRAINING",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   }
  ]
 }
