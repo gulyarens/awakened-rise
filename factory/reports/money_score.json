@@ -1,15 +1,15 @@
 {
- "made_at": "2027-01-01T00:42Z",
+ "made_at": "2027-01-01T03:48Z",
  "days": 30,
- "clips": 110,
+ "clips": 111,
  "dms": 0,
  "dms_per_clip": 0.0,
  "clips_with_dms": 0,
  "keywords": {},
  "winning_topics": [],
  "losing_topics": [
-  "goals, asking, wishes",
   "rich people habits",
+  "goals, asking, wishes",
   "money system (banks, credit, taxes)",
   "secrets",
   "famous person story",
@@ -25,15 +25,6 @@
  "by": {
   "topic": [
    {
-    "group": "goals, asking, wishes",
-    "clips": 32,
-    "dms": 0,
-    "dms_per_clip": 0.0,
-    "clips_with_dms": 0,
-    "dms_per_1k_views": 0.0,
-    "median_ig_views": 138
-   },
-   {
     "group": "rich people habits",
     "clips": 7,
     "dms": 0,
@@ -41,6 +32,15 @@
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
     "median_ig_views": 138
+   },
+   {
+    "group": "goals, asking, wishes",
+    "clips": 33,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 136
    },
    {
     "group": "money system (banks, credit, taxes)",
@@ -76,7 +76,7 @@
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 88
+    "median_ig_views": 89
    },
    {
     "group": "words and thoughts",
@@ -97,15 +97,6 @@
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
     "median_ig_views": 158
-   },
-   {
-    "group": "your",
-    "clips": 2,
-    "dms": 0,
-    "dms_per_clip": 0.0,
-    "clips_with_dms": 0,
-    "dms_per_1k_views": 0.0,
-    "median_ig_views": 150
    },
    {
     "group": "rich people",
@@ -135,13 +126,22 @@
     "median_ig_views": 138
    },
    {
+    "group": "your",
+    "clips": 3,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 136
+   },
+   {
     "group": "other",
     "clips": 73,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 128
+    "median_ig_views": 129
    },
    {
     "group": "do you know",
@@ -210,12 +210,12 @@
    },
    {
     "group": "60-89 s",
-    "clips": 44,
+    "clips": 45,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 123
+    "median_ig_views": 113
    },
    {
     "group": "90 s and up",
@@ -229,22 +229,22 @@
   ],
   "skip_b": [
    {
-    "group": "skip under 40%",
-    "clips": 4,
-    "dms": 0,
-    "dms_per_clip": 0.0,
-    "clips_with_dms": 0,
-    "dms_per_1k_views": 0.0,
-    "median_ig_views": 150
-   },
-   {
     "group": "skip 40-60%",
-    "clips": 66,
+    "clips": 67,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
     "median_ig_views": 139
+   },
+   {
+    "group": "skip under 40%",
+    "clips": 6,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 94
    },
    {
     "group": "skip over 60%",
@@ -257,7 +257,7 @@
    },
    {
     "group": "unknown",
-    "clips": 4,
+    "clips": 2,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -267,17 +267,33 @@
   ]
  },
  "platform_views": {
-  "instagram": 14211,
-  "youtube": 80,
-  "facebook": 101361,
+  "instagram": 14243,
+  "youtube": 81,
+  "facebook": 102117,
   "tiktok": 0
  },
  "last_7_days": {
-  "clips": 34,
+  "clips": 35,
   "dms": 0
  },
  "winners": [],
  "losers": [
+  {
+   "file": "KT_YOUR16/02_YOUR-ABILITY-TO-CONTROL_85s.mp4",
+   "hook": "Your ability to control",
+   "ig_views": 1,
+   "skip": 0,
+   "len": 85,
+   "topic": "goals, asking, wishes"
+  },
+  {
+   "file": "KT_I2/01_YOU-WANT-TO-HAVE_63s.mp4",
+   "hook": "You want to have",
+   "ig_views": 2,
+   "skip": 0,
+   "len": 63,
+   "topic": "other"
+  },
   {
    "file": "KT_MEMORY/01_WALL-STREET-GUY-REMEMBERED-1500-STOCKS_65s.mp4",
    "hook": "This is why you should remember all 1500 stocks",
@@ -303,28 +319,12 @@
    "topic": "words and thoughts"
   },
   {
-   "file": "KT_INSIDE/02_YOU-GET-ACCESS-TO-THE-SUCCESS-MASTERY_73s.mp4",
-   "hook": "you get access to the success mastery",
-   "ig_views": 12,
-   "skip": 58.3,
-   "len": 73,
-   "topic": "goals, asking, wishes"
-  },
-  {
    "file": "KT_MINDSET8/02_WORKING-18-HOURS-A-DAY-FOR-SUCCESS_66s.mp4",
    "hook": "The rich never work two hours a week",
    "ig_views": 12,
    "skip": 40,
    "len": 66,
    "topic": "goals, asking, wishes"
-  },
-  {
-   "file": "KT_DRIVEN/01_MY-DAD-THE-WELDER_138s.mp4",
-   "hook": "COMPARING YOUR LIFE? COMPARE TO YOUR BEST.",
-   "ig_views": 13,
-   "skip": 66.7,
-   "len": 138,
-   "topic": "famous person story"
   }
  ]
 }
