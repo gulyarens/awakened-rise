@@ -622,8 +622,9 @@ def short_cut(spec, ps, said, ys, ye, out, ends=()):
     n = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())
     shut = lambda i: bool(re.search(r"[.!?][\"')]*$", said[i][2])) or any(abs(e - said[i][1]) < .8 and n(w) == n(said[i][2]) for e, w in ends)
     spec = dict(spec, shut=[i for i in range(len(said)) if shut(i)])
-    try:
-        if part(spec, ps, said, ys, ye, out):
+    first = next((i for i, p in enumerate(ps) if p["t0"] >= ys - .12), 0)
+    try:                                                    # never from the middle of a sentence
+        if (first == 0 or shut(ps[first - 1]["b"])) and part(spec, ps, said, ys, ye, out):
             return True
     except (SystemExit, Keep) as e:
         print(f"    YouTube cut: {e}", flush=True)

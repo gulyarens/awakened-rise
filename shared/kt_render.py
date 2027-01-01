@@ -1302,13 +1302,16 @@ def yt_window(sil, t_in, t_out):
     for end, _ in lands:
         if end - t_in < 25:                              # too short to teach
             continue
-        starts = [a for a, _ in breaks if end - a <= YT_MAX - 2]
+        # THE CLIP'S OWN OPENING FIRST (1 Jan 2027, AR): it was never a candidate, so a cut that could start on the
+        # hook started at the first pause instead, in the middle of his sentence ("that rich people do and...").
+        starts = [a for a in [t_in] + [a for a, _ in breaks] if end - a <= YT_MAX - 2]
         start = min(starts) if starts else None
         if start is None or end - start < 25:
             continue
-        if best is None or (end - start) > (best[1] - best[0]):
-            best = (start, end + 0.18)
-    return best
+        rank = (start == t_in and end - start >= 38, end - start)      # from the hook when that gives a real cut, then the longest
+        if best is None or rank > best[0]:
+            best = (rank, (start, end + 0.18))
+    return best and best[1]
 
 
 def main_person(shots):
