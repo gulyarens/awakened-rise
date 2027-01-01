@@ -4725,6 +4725,60 @@
    "hook": [
     "The way you speak"
    ]
+  },
+  "ep_v6rjcpv_p3/RICH-PEOPLE-PEOPLE-THAT-ARE-SUCCESSFUL": {
+   "plan": "ep_v6rjcpv_p3",
+   "source": "v6rjcpv.mp4",
+   "brand": "KT_NEURO2",
+   "tries": 1,
+   "why": [
+    "FAIL 01_RICH-PEOPLE-PEOPLE-THAT-ARE-SUCCESSFUL_54s.mp4: not Kevin - his voice in only 83% of the clip"
+   ],
+   "slug": "RICH-PEOPLE-PEOPLE-THAT-ARE-SUCCESSFUL",
+   "in": 0.0,
+   "out": 40.8,
+   "start_words": "Rich people, people that are",
+   "end_words": "of your goals and dreams.",
+   "hook": [
+    "Rich people people",
+    "that are successful"
+   ]
+  },
+  "ep_v6vm6pp_p4/THE-LIST-IF-YOU-JUST-GO-ASK": {
+   "plan": "ep_v6vm6pp_p4",
+   "source": "v6vm6pp.mp4",
+   "brand": "KT_HOW19",
+   "tries": 1,
+   "why": [
+    "drop KT_HOW19/THE-LIST-IF-YOU-JUST-GO-ASK: he has not finished - no sentence end there"
+   ],
+   "slug": "THE-LIST-IF-YOU-JUST-GO-ASK",
+   "in": 1711.68,
+   "out": 1772.64,
+   "start_words": "The list, if you just",
+   "end_words": "so service-based businesses are great.",
+   "hook": [
+    "The list if you just",
+    "go ask grok"
+   ]
+  },
+  "ep_v6z25lm_p3/IF-YOU-WERE-IN-POSSESSION-OF-WHAT": {
+   "plan": "ep_v6z25lm_p3",
+   "source": "v6z25lm.mp4",
+   "brand": "KT_YOUR22",
+   "tries": 1,
+   "why": [
+    "FAIL 01_IF-YOU-WERE-IN-POSSESSION-OF-WHAT_102s.mp4: ends off the planned words: plan ends 'It's not gonna create,', clip ends 'you going to manifest it it'"
+   ],
+   "slug": "IF-YOU-WERE-IN-POSSESSION-OF-WHAT",
+   "in": 258.0,
+   "out": 365.04,
+   "start_words": "See yourself and feel now",
+   "end_words": "you're broadcasting that on beta.",
+   "hook": [
+    "if you were in possession",
+    "of what you want"
+   ]
   }
  },
  "attempts": {
@@ -4783,6 +4837,7 @@
   "ep_v6q8y3o_p2": 2,
   "ep_v759ffq_p2": 2,
   "ep_v7bf6rm_p3": 2,
-  "ep_v7fvnxm_p3": 2
+  "ep_v7fvnxm_p3": 2,
+  "ep_v6sr8uf_p3": 1
  }
 }
