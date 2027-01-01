@@ -1582,6 +1582,13 @@ def make_story(dest):
             end = max(pauses) + 0.25
     except Exception:
         pass
+    try:                                     # the story too ends on a finished sentence (1 Jan 2027, Yaren)
+        import kt_ending
+        _sw = kt_ending.short_window(dest, 0.0, dur, hi=min(57.0, STORY_MAX))
+        if _sw:
+            end = _sw[1]
+    except Exception as _e:
+        print(f"      story ending not checked: {type(_e).__name__}: {_e}")
     if end is None:
         end = STORY_MAX                      # a pause is nicer, never required
     f = font_arg(FONT)
@@ -1589,10 +1596,11 @@ def make_story(dest):
     size = fit_size([STORY_TAIL], 58)
     draw = (f"drawtext=fontfile={f}:text='{esc(STORY_TAIL)}':fontsize={size}"
             f":fontcolor=white{SHADOW}:box=1:boxcolor=black@0.55:boxborderw=26"
-            f":x=(w-tw)/2:y={'1440' if ARCHIVE else 'h*0.72'}:enable='between(t,{card_from:.2f},{end:.2f})'")
+            f":x=(w-tw)/2:y={'1440' if ARCHIVE else 'h*0.72'}:enable='between(t,{card_from:.2f},{end:.2f})'"
+            f",fade=t=out:st={end - FADE_OUT:.2f}:d={FADE_OUT}")     # a soft ending, like every other cut
     out = story_path(dest)
     r = subprocess.run([FFMPEG, "-y", "-loglevel", "error", "-t", f"{end:.2f}",
-                        "-i", dest, "-vf", draw,
+                        "-i", dest, "-vf", draw, "-af", f"afade=t=out:st={end - FADE_OUT:.2f}:d={FADE_OUT}",
                         "-c:v", "libx264", "-preset", "medium", "-crf", "18",
                         "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
                         "-movflags", "+faststart", out], capture_output=True, text=True)
@@ -2407,6 +2415,14 @@ def render(src, dest, t_in, t_out, hook, cues, cx, apply, zoom=1.0,
         # So there is now a manual escape hatch for the cases a human has read
         # and disagrees with, rather than retuning detection for one clip.
         win = None if os.environ.get("NO_SIDE_CUTS") else (yt_win or yt_window(kt_snap.silences(src), t_in, t_out))
+        if win and not yt_win:      # HE FINISHES HIS SENTENCE HERE TOO (1 Jan 2027, Yaren): the longest pause sat after "So I would encourage"
+            try:
+                import kt_ending
+                _sw = kt_ending.short_window(src, t_in, t_out, win)
+                win = _sw and _sw[:2]
+                print(f"      YouTube cut: {'ends on ' + repr(_sw[2]) + f' at {_sw[1] - _sw[0]:.1f}s' if _sw else 'none ends on a finished sentence'}")
+            except Exception as _e:
+                print(f"      YouTube cut not checked: {type(_e).__name__}: {_e}")
         if win:
             ys, ye = win
             # RE-TIME, do not just re-seek. drawtext timings are relative to the

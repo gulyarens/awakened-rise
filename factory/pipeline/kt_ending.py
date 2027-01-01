@@ -66,12 +66,39 @@ def judge(words, k, level, step=.02, off=0.0, closed=False):
     return unfinished(" ".join(w[2] for w in words[max(0, k - 5):k + 1]) + ("." if closed else ""), " ".join(w[2] for w in words[k + 1:k + 9]), p)
 
 
-def settle(src, t_out, end_words, reach=20.0):
-    """For the live factory. (t_out, end_words, note): the ending as planned if he has finished there, else the first
-    finished one within `reach` seconds, then the nearest one before; (None, None, why) when there is none. Unreadable audio changes nothing."""
+def sound(src, t0, t1):
     import os
     import subprocess
     import numpy as np
+    ff = os.path.expanduser("~/Kamay/bin/ffmpeg")
+    b = subprocess.run([ff if os.path.exists(ff) else "ffmpeg", "-loglevel", "error", "-ss", f"{t0:.2f}", "-t", f"{t1 - t0:.2f}", "-i", src,
+                        "-vn", "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True).stdout
+    return np.frombuffer(b[:len(b) // 4 * 4], "<f4")
+
+
+def shut(ws, i, ends):
+    """The second listener (`ends` = its sentence ends) hears the sentence close on word i too."""
+    import kt_payoff
+    return any(abs(e - ws[i][1]) < .8 and w == kt_payoff.word_key(ws[i][2]) for e, w in ends)
+
+
+def stands(ws, j, lv, t0, ends):
+    """Word j can be the last one: a finished sentence, a real stop, and a line that needs nothing after it."""
+    import kt_payoff
+    if FILLER.fullmatch(re.sub(r"[^a-z]", "", ws[j][2].lower())):     # "Mm-hmm." / "Yeah." is someone nodding along, never an ending
+        return False
+    if not (STOP.search(ws[j][2]) or shut(ws, j, ends)) or judge(ws, j, lv, off=t0, closed=shut(ws, j, ends)):
+        return False
+    i = j
+    while i > 0 and not STOP.search(ws[i - 1][2]) and j - i < 40:
+        i -= 1
+    line = " ".join(w[2] for w in ws[i:j + 1])
+    return not kt_payoff.depends(line if STOP.search(line) else line + ".", " ".join(w[2] for w in ws[j + 1:j + 12]))
+
+
+def settle(src, t_out, end_words, reach=20.0):
+    """For the live factory. (t_out, end_words, note): the ending as planned if he has finished there, else the first
+    finished one within `reach` seconds, then the nearest one before; (None, None, why) when there is none. Unreadable audio changes nothing."""
     import kt_payoff
     t0 = max(0.0, t_out - 12.0)
     ws = [w for w in kt_payoff.heard_words(src, t0, t_out + reach + 6.0) if re.search(r"\w", w[2])]
@@ -83,34 +110,45 @@ def settle(src, t_out, end_words, reach=20.0):
     if not at:
         return t_out, end_words, ""
     k = min(at, key=lambda i: abs(ws[i][1] - t_out))
-    ff = os.path.expanduser("~/Kamay/bin/ffmpeg")
-    b = subprocess.run([ff if os.path.exists(ff) else "ffmpeg", "-loglevel", "error", "-ss", f"{t0:.2f}", "-t", f"{t_out + reach + 6 - t0:.2f}", "-i", src,
-                        "-vn", "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True).stdout
-    x = np.frombuffer(b[:len(b) // 4 * 4], "<f4")
+    x = sound(src, t0, t_out + reach + 6)
     if len(x) < 16000:
         return t_out, end_words, ""
     lv = levels(x, 16000); sents = kt_payoff.sentences(src, max(0.0, t_out - 25), t_out + reach + 6)
     # the two listeners' clocks differ by up to half a second, so the closing WORD must match too
     ends = [(e, kt_payoff.word_key(t.split()[-1])) for _a, e, t in sents if STOP.search(t)]
-    shut = lambda i: any(abs(e - ws[i][1]) < .8 and w == kt_payoff.word_key(ws[i][2]) for e, w in ends)
-    why = judge(ws, k, lv, off=t0, closed=shut(k))
+    why = judge(ws, k, lv, off=t0, closed=shut(ws, k, ends))
     if not why:
         return t_out, end_words, ""
-    def stands(j):
-        if FILLER.fullmatch(re.sub(r"[^a-z]", "", ws[j][2].lower())):     # "Mm-hmm." / "Yeah." is someone nodding along, never an ending
-            return False
-        if not (STOP.search(ws[j][2]) or shut(j)) or judge(ws, j, lv, off=t0, closed=shut(j)):
-            return False
-        i = j
-        while i > 0 and not STOP.search(ws[i - 1][2]) and j - i < 40:
-            i -= 1
-        line = " ".join(w[2] for w in ws[i:j + 1])
-        return not kt_payoff.depends(line if STOP.search(line) else line + ".", " ".join(w[2] for w in ws[j + 1:j + 12]))
     # ROOM FOR THE FADE FIRST (31 Dec 2026): "in the Amway business." stood, but the next word came so soon that the fade-out
     # swallowed "business" and the finished clip was refused. An ending with quiet after it is taken before one without.
     order = [j for j in range(k + 1, len(ws) - 1) if ws[j][1] <= t_out + reach] + list(range(k - 1, 8, -1))
-    good = [j for j in order if stands(j)]
+    good = [j for j in order if stands(ws, j, lv, t0, ends)]
     for j in [j for j in good if ws[j + 1][0] - ws[j][1] >= ROOM] + good:
         named = " ".join(w[2] for w in ws[max(0, j - 3):j + 1])
         return kt_payoff._clear_fade(round(ws[j][1] + .15, 2), ws[j][1], ws[j + 1][0]), named, f"{why} - {'runs on' if j > k else 'ends earlier, on'} '{named}'"
     return None, None, why
+
+
+def short_window(src, t_in, t_out, win=None, lo=25.0, hi=57.5):
+    """(start, end, closing words) of a cut under a minute that ends on a finished sentence, or None (Yaren, 1 Jan 2027).
+
+    The YouTube short and the story ended on the longest PAUSE and nobody asked whether he had finished: "So I would
+    encourage" faded out mid-sentence. From the clip's own opening first, the latest finished sentence that fits; then
+    the same inside the pause-made window `win`."""
+    import kt_payoff
+    for a in [t_in] + ([win[0]] if win and win[0] > t_in + .5 else []):
+        top = min(a + hi, t_out - .3)
+        if top - a < lo:
+            continue
+        t0, t1 = a + lo - 8.0, min(top + 8.0, t_out + 6.0)
+        ws = [w for w in kt_payoff.heard_words(src, t0, t1) if re.search(r"\w", w[2])]
+        x = sound(src, t0, t1)
+        if len(ws) < 12 or len(x) < 16000:
+            continue
+        lv = levels(x, 16000)
+        ends = [(e, kt_payoff.word_key(t.split()[-1])) for _a, e, t in kt_payoff.sentences(src, max(0.0, t0 - 15), t1) if STOP.search(t)]
+        good = [j for j in range(9, len(ws) - 1) if a + lo <= ws[j][1] <= top and stands(ws, j, lv, t0, ends)]
+        for j in [j for j in good[::-1] if ws[j + 1][0] - ws[j][1] >= ROOM] + good[::-1]:
+            end = kt_payoff._clear_fade(round(ws[j][1] + .15, 2), ws[j][1], ws[j + 1][0])
+            return round(a, 2), round(end, 2), " ".join(w[2] for w in ws[max(0, j - 7):j + 1])
+    return None

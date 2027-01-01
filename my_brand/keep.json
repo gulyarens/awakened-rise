@@ -41,7 +41,9 @@
   "factory/run_plans.py",
   "factory/style_auto.py",
   "factory/build_shard.py",
-  "my_brand/sync_look.json"
+  "my_brand/sync_look.json",
+  "factory/recut_shorts.py",
+  ".github/workflows/recut_shorts.yml"
  ],
  "auto_update": true
 }

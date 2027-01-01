@@ -1,0 +1,33 @@
+# YouTube shorts + stories of waiting clips that do not end on a finished sentence are cut again (Yaren, 1 Jan 2027). Manual.
+name: recut shorts
+on:
+  workflow_dispatch:
+    inputs:
+      only: {description: "part of a clip's name, empty = all waiting", required: false}
+      upload: {description: "yes = put the new cuts in the posting queue", required: false, default: "no"}
+permissions:
+  contents: write
+env:
+  GH_TOKEN: ${{ github.token }}
+  FACTORY_KEY: ${{ secrets.FACTORY_KEY }}
+  TRANSCRIPT_KEY: ${{ secrets.TRANSCRIPT_KEY }}
+jobs:
+  cut:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix: { n: [0, 1, 2, 3, 4, 5, 6, 7] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - uses: actions/cache@v4
+        with: { path: ~/wcache, key: whisper-2ca53bb-small-en-v2-portable }
+      - run: bash factory/setup.sh
+      - env: { ONLY: "${{ inputs.only }}" }
+        run: python factory/recut_shorts.py ${{ matrix.n }} 8 "$ONLY"
+      - uses: actions/upload-artifact@v4
+        with: { name: "recut-${{ matrix.n }}", path: /tmp/recut, retention-days: 5, if-no-files-found: ignore }
+      - if: inputs.upload == 'yes'
+        run: for f in /tmp/recut/*.mp4; do [ -f "$f" ] && gh release upload media "$f" --clobber; done; true
