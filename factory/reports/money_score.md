@@ -1,4 +1,4 @@
-# Money score (awakened-rise) - 2027-01-01T20:33Z
+# Money score (awakened-rise) - 2027-01-01T21:27Z
 
 Last 30 days: 114 clips, 0 link DMs (0.0 a clip), 0 clips brought any DM. Views by platform: instagram 14,384, youtube 85, facebook 103,836, tiktok 0. Keywords: 
 
