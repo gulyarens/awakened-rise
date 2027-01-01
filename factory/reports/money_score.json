@@ -1,7 +1,7 @@
 {
- "made_at": "2027-01-01T18:34Z",
+ "made_at": "2027-01-01T20:33Z",
  "days": 30,
- "clips": 113,
+ "clips": 114,
  "dms": 0,
  "dms_per_clip": 0.0,
  "clips_with_dms": 0,
@@ -53,22 +53,22 @@
     "median_ig_views": 129
    },
    {
-    "group": "goals, asking, wishes",
-    "clips": 34,
-    "dms": 0,
-    "dms_per_clip": 0.0,
-    "clips_with_dms": 0,
-    "dms_per_1k_views": 0.0,
-    "median_ig_views": 117
-   },
-   {
     "group": "other",
     "clips": 36,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 103
+    "median_ig_views": 104
+   },
+   {
+    "group": "goals, asking, wishes",
+    "clips": 35,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 99
    },
    {
     "group": "famous person story",
@@ -128,12 +128,12 @@
    },
    {
     "group": "other",
-    "clips": 74,
+    "clips": 75,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 127
+    "median_ig_views": 124
    },
    {
     "group": "do you know",
@@ -211,12 +211,12 @@
    },
    {
     "group": "60-89 s",
-    "clips": 45,
+    "clips": 46,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 117
+    "median_ig_views": 113
    },
    {
     "group": "90 s and up",
@@ -225,31 +225,31 @@
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 64
+    "median_ig_views": 74
    }
   ],
   "skip_b": [
    {
-    "group": "skip 40-60%",
-    "clips": 67,
+    "group": "skip under 40%",
+    "clips": 4,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 139
+    "median_ig_views": 150
    },
    {
-    "group": "skip under 40%",
-    "clips": 6,
+    "group": "skip 40-60%",
+    "clips": 69,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 94
+    "median_ig_views": 136
    },
    {
     "group": "skip over 60%",
-    "clips": 37,
+    "clips": 39,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -258,7 +258,7 @@
    },
    {
     "group": "unknown",
-    "clips": 3,
+    "clips": 2,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -268,32 +268,32 @@
   ]
  },
  "platform_views": {
-  "instagram": 14289,
+  "instagram": 14384,
   "youtube": 85,
-  "facebook": 103177,
+  "facebook": 103836,
   "tiktok": 0
  },
  "last_7_days": {
-  "clips": 33,
+  "clips": 34,
   "dms": 0
  },
  "winners": [],
  "losers": [
   {
-   "file": "KT_INSIDE2/01_YOU-HAVE-A-WEALTH_98s.mp4",
-   "hook": "You have a wealth",
-   "ig_views": 5,
-   "skip": 0,
-   "len": 98,
+   "file": "KT_NEURO/01_THE-LAW-OF-SUCCESS-IN-16-LESSONS_81s.mp4",
+   "hook": "The Law of Success in 16 Lessons",
+   "ig_views": 4,
+   "skip": 100,
+   "len": 81,
    "topic": "goals, asking, wishes"
   },
   {
-   "file": "KT_I2/01_YOU-WANT-TO-HAVE_63s.mp4",
-   "hook": "You want to have",
-   "ig_views": 6,
-   "skip": 33.3,
-   "len": 63,
-   "topic": "other"
+   "file": "KT_HOW10/01_YOUR-COMPANY-GENERATED-A-MILLION-DOLLARS-IN_94s.mp4",
+   "hook": "Your company generated a million dollars in sales",
+   "ig_views": 4,
+   "skip": 75,
+   "len": 94,
+   "topic": "money system (banks, credit, taxes)"
   },
   {
    "file": "KT_MEMORY/01_WALL-STREET-GUY-REMEMBERED-1500-STOCKS_65s.mp4",
@@ -320,12 +320,12 @@
    "topic": "words and thoughts"
   },
   {
-   "file": "KT_YOUR16/02_YOUR-ABILITY-TO-CONTROL_85s.mp4",
-   "hook": "Your ability to control",
+   "file": "KT_I2/01_YOU-WANT-TO-HAVE_63s.mp4",
+   "hook": "You want to have",
    "ig_views": 12,
-   "skip": 50,
-   "len": 85,
-   "topic": "goals, asking, wishes"
+   "skip": 60,
+   "len": 63,
+   "topic": "other"
   }
  ]
 }
