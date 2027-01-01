@@ -13468,12 +13468,27 @@
    "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"A broke person thinks that there's a limit to opportunity and a limit to the amount of money out there. That there's a finite resource of money. They think I just don't have opportunities. I've missed the opportunities. There aren't any more opportunities. I wasn't at the right place at the right time. I missed that chance. I don't have money and it takes money to make money. I can only make so much.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
    "hook": "A broke person thinks",
    "bytes": 31512465,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+   },
    "scheduled_at": "2027-01-01T17:59",
    "cta_keyword": "MONEY",
    "cta_variant": 2,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/2083056899026252/",
+    "instagram": "https://www.instagram.com/reel/Dhq9uE9BFAj/",
+    "youtube": "https://youtube.com/shorts/qRZIcjMgC8E"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"A broke person thinks that there's a limit to opportunity and a limit to the amount of money out there. That there's a finite resource of money. They think I just don't have opportunities. I've missed the opportunities. There aren't any more opportunities. I wasn't at the right place at the right time. I missed that chance. I don't have money and it takes money to make money. I can only make so much.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
+   "posted_at": "2027-01-01T18:19",
+   "tiktok_retry": true,
+   "tiktok_held": true
   },
   {
    "file": "KT_NEURO/01_THE-LAW-OF-SUCCESS-IN-16-LESSONS_81s.mp4",
