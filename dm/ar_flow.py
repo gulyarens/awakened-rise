@@ -5,7 +5,7 @@ my_brand/dm_flow.json. Based on Kamay's button flow (kt-machine dm/flow.py).
 
   comment with the word -> DM 1 with a button (+ a short public reply)
   a tap, or a typed yes  -> the gift cards, then the next offer with its buttons
-  no answer to the cards -> at most 2 gentle follow-ups, inside Instagram's 24 hours; none once a real talk starts
+  no answer to the cards -> at most 1 gentle follow-up, inside Instagram's 24 hours; none once a real talk starts
 
 The repository is public, so state/ar_flow.json holds no names, texts or Instagram ids: only keyed hashes.
     python3 dm/ar_flow.py            one pass
