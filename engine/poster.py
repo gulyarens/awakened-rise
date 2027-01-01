@@ -1738,6 +1738,8 @@ def publish(clip, path, public_url, only=None):
     _acct = "KT" if _acct in FALLBACK_BRANDS else _acct        # MINDSET_* posts as Kamay
     off = {p.strip() for p in os.environ.get(_acct + "_PLATFORMS_OFF", "").split(",") if p.strip()}
     for name in order:
+        if name in off and _acct == "TSS":      # the second page has no such account: no status, so nothing retries it
+            continue
         if name in off:
             out[name] = clip.get("status", {}).get(name) or "off for this account"
             continue

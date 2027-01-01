@@ -121,8 +121,17 @@ jobs:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           BUFFER_TIKTOK_CHANNEL: ${{ vars.BUFFER_TIKTOK_CHANNEL }}
           BUFFER_ORG_ID: ${{ vars.BUFFER_ORG_ID }}
+          TSS_IG_USER_ID: ${{ secrets.TSS_IG_USER_ID }}      # the second page, @thesuccesssignal (my_brand/second_page.json)
+          TSS_IG_ACCESS_TOKEN: ${{ secrets.TSS_IG_ACCESS_TOKEN }}
+          TSS_FB_PAGE_ID: ${{ secrets.TSS_FB_PAGE_ID }}
+          TSS_FB_ACCESS_TOKEN: ${{ secrets.TSS_FB_ACCESS_TOKEN }}
+          TSS_CTA_KEYWORDS: TRAINING,COURSE
+          TSS_PLATFORMS_OFF: youtube,tiktok
           GH_TOKEN: ${{ github.token }}          # to append the posted log in the release
-        run: python run_once.py
+        run: |
+          export TSS_SLOTS="$(python factory/two_pages.py slots)"
+          [ -n "$TSS_SLOTS" ] || export TSS_SLOTS=none
+          python run_once.py
 
       # HOW IT IS DOING. Sampled every six hours from the same cron; the
       # script decides whether it is due. The measurement loop stopped dead in
@@ -141,6 +150,10 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          TSS_IG_USER_ID: ${{ secrets.TSS_IG_USER_ID }}      # the second page, @thesuccesssignal (my_brand/second_page.json)
+          TSS_IG_ACCESS_TOKEN: ${{ secrets.TSS_IG_ACCESS_TOKEN }}
+          TSS_FB_PAGE_ID: ${{ secrets.TSS_FB_PAGE_ID }}
+          TSS_FB_ACCESS_TOKEN: ${{ secrets.TSS_FB_ACCESS_TOKEN }}
         run: python measure.py ${{ inputs.measure_now && '--force' || '' }}
 
       - name: Comment keyword -> DM with the link

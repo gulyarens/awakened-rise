@@ -1,0 +1,39 @@
+# THE SAME DM CARDS for the second page, @thesuccesssignal + its Facebook Page (1 Jan 2027). Words: my_brand/dm_flow.json.
+# Off switch for this page only: Actions -> dm cards second page -> "..." -> Disable workflow.
+name: dm cards second page
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "41 */2 * * *"
+permissions:
+  actions: write
+  contents: write
+concurrency:
+  group: tss-dms
+  cancel-in-progress: false
+jobs:
+  answer:
+    if: github.repository == 'gulyarens/awakened-rise'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    env:
+      FB_PAGE_ID: ${{ secrets.TSS_FB_PAGE_ID }}
+      FB_ACCESS_TOKEN: ${{ secrets.TSS_FB_ACCESS_TOKEN }}
+      IG_USER_ID: ${{ secrets.TSS_IG_USER_ID }}
+      FACTORY_KEY: ${{ secrets.FACTORY_KEY }}
+      DM_STATE: tss_flow.json
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q requests
+      - run: |
+          git config user.name  "awakened-rise"
+          git config user.email "noreply@github.com"
+          python dm/ar_flow.py --loop 20400
+      - name: Hand over to the next run
+        if: ${{ !cancelled() }}
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: sleep 20; gh workflow run tss_dms.yml --repo ${{ github.repository }}

@@ -25,7 +25,7 @@ import requests
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONFIG = os.path.join(ROOT, "my_brand", "dm_flow.json")
-STATE = os.path.join(ROOT, "state", "ar_flow.json")
+STATE = os.path.join(ROOT, "state", os.environ.get("DM_STATE") or "ar_flow.json")      # one record per page
 G = "https://graph.facebook.com/v21.0"
 WEEK, DAY = timedelta(days=7), timedelta(hours=23, minutes=30)
 YES = re.compile(r"^\W*(yes+|yeah|yep|yup|ya|ok(ay)?|sure|ready|send( it)?|please|both|unlock|show me)\b", re.I)
@@ -425,7 +425,7 @@ def inbox_pass(c, d, plat="instagram"):
 def push():
     """Save the record to GitHub: only this file, and only when it changed."""
     g = lambda *a: subprocess.run(["git", "-C", ROOT, *a], capture_output=True, text=True)
-    g("add", "state/ar_flow.json")
+    g("add", os.path.relpath(STATE, ROOT))
     if g("diff", "--staged", "--quiet").returncode:
         g("commit", "-q", "-m", "dm cards: state")
     for i in range(4):

@@ -47,7 +47,7 @@ h = R.height(mp4)
 out = "/tmp/shard_out"
 os.makedirs(out, exist_ok=True)
 result = {"plan": plan, "shard": shard, "brand": p["brand"], "source": p["source"],
-          "test": bool(p.get("test")), "height": h, "clips": [], "files": [], "variant_shard": vshard}
+          "test": bool(p.get("test")), "height": h, "clips": [], "files": [], "second": [], "variant_shard": vshard}
 if p.get("test"):
     os.environ["OPENER_PREVIEW"] = "1"          # a preview build shows the opener before it goes live
 if h < 1080:
@@ -64,8 +64,10 @@ else:
             continue                                # failed a gate (moved to _failed) or dropped
         # THE SYNC LOOK (30 Dec 2026, Yaren): the checked clip made again in the new style, checked again; any doubt keeps it as it is
         import style_auto
-        if style_auto.live() or p.get("test"):
-            style_auto.upgrade(hits[0], mp4, c, f"{key}_{c['slug']}")
+        import two_pages                            # 1 Jan 2027: a new-style clip goes to the second page only
+        if p.get("test") or (style_auto.live() and two_pages.wants(c["slug"])):
+            if style_auto.upgrade(hits[0], mp4, c, f"{key}_{c['slug']}") and not p.get("test"):
+                result["second"].append(c["slug"])
         result["clips"].append(c)
         for f in glob.glob(os.path.join(bdir, os.path.basename(hits[0])[:-4] + "*")):
             shutil.copy(f, out)

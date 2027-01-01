@@ -11,7 +11,7 @@ DAYS = int(os.environ.get("ALARM_DAYS", "3"))
 PREFIX = "Clips run out"
 dry = "--dry" in sys.argv
 m = json.load(open(os.path.join(os.environ.get("KT_DATA", "state"), "manifest.json")))["clips"]
-left = [c for c in m if not c.get("done") and not c.get("posted_at") and not c["file"].startswith("AR_")]
+left = [c for c in m if not c.get("done") and not c.get("posted_at") and not c["file"].startswith(("AR_", "TSS_"))]
 last = max((c["scheduled_at"][:10] for c in left if c.get("scheduled_at")), default=None)
 today = datetime.date.today()
 runs_out = datetime.date.fromisoformat(last) + datetime.timedelta(days=1) if last else today

@@ -1,0 +1,10 @@
+{
+ "_help": "The second page, @thesuccesssignal + its Facebook Page (1 Jan 2027, Yaren): only the new-style clips, nothing on YouTube or TikTok. live false = clips are made and wait, nothing posts there. slots = posting times by start date. stock = new-style clips to keep waiting.",
+ "live": false,
+ "prefix": "TSS",
+ "stock": 14,
+ "slots": [
+  {"from": "2027-01-01", "times": ["18:30"]},
+  {"from": "2027-01-10", "times": ["12:30", "18:30"]}
+ ]
+}

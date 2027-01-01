@@ -13,7 +13,9 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 FULL = int(os.environ.get("QUEUE_FULL", 42))   # 11 Dec: 30 -> 42 = ~7-8 days at 5-6 posts a day, the longest a used-up weekly Claude limit can stop the planner
 AR = lambda f: str(f).startswith(("AR_", "ar_")) or os.path.basename(str(f)).startswith(("AR_", "ar_"))
 man = json.load(open(os.path.join(ROOT, "state", "manifest.json")))["clips"]
-queue = [c for c in man if not c.get("done") and not c.get("posted_at") and not AR(c["file"])]
+import two_pages  # noqa: E402  (1 Jan 2027: the second page has its own stock and never counts as The Awakened Rise's)
+queue = [c for c in man if not c.get("done") and not c.get("posted_at") and not AR(c["file"]) and not two_pages.second(c["file"])]
+second = sum(1 for c in man if not c.get("done") and not c.get("posted_at") and two_pages.second(c["file"]))
 plans = os.path.join(HERE, "plans")
 done = set(json.load(open(os.path.join(plans, "_done.json")))) if os.path.exists(os.path.join(plans, "_done.json")) else set()
 # 23 Dec 2026: a plan whose build already failed once (factory/plans/_failed.json attempts) is no clip on the shelf.
@@ -44,6 +46,9 @@ if have >= FULL and movies_low:
     print(f"MOVIE ONLY - queue full ({len(queue)} waiting + {waiting} in plans not built yet) but under 3 movie "
           "clips in stock. Do ONLY 'THE DAILY MOVIE CLIP' in PLANNING.md (one movie plan, hand it over as it "
           "says), plan no episodes, then stop.")
+elif have >= FULL and two_pages.prefix() and not waiting and second < two_pages.cfg().get("stock", 14) * 0.7 and have < FULL + 18:
+    print(f"PLAN - the second page is short ({second} clips waiting there); {len(queue)} clips waiting here"
+          + ". Continue with PLANNING.md.")
 elif have >= FULL:
     print(f"SKIP - queue full: {len(queue)} clips waiting + {waiting} in plans not built yet (>= {FULL}). "
           "Report this one line and stop. Read nothing else.")

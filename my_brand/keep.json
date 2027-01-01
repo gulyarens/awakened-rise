@@ -44,7 +44,17 @@
   "my_brand/sync_look.json",
   "factory/recut_shorts.py",
   ".github/workflows/recut_shorts.yml",
-  "meta_key.py"
+  "meta_key.py",
+  "my_brand/second_page.json",
+  "factory/two_pages.py",
+  "factory/queue.py",
+  "factory/queue_gate.py",
+  "factory/cadence.py",
+  "queue_alarm.py",
+  ".github/workflows/post.yml",
+  ".github/workflows/tss_dms.yml",
+  ".github/workflows/second_page_check.yml",
+  "engine/main.py"
  ],
  "auto_update": true
 }

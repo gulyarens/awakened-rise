@@ -42,7 +42,7 @@ def now_local():
 
 def mine(c):
     # The fence: AR_ clips are another person's account and never count here.
-    return not str(c.get("file", "")).startswith("AR_")
+    return not str(c.get("file", "")).startswith(("AR_", "TSS_"))      # TSS_ = the second page, own stock
 
 
 def last_plan_fire():

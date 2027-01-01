@@ -278,7 +278,9 @@ def plan(man):
     placed = 0
     last_kw = {}          # brand account -> the keyword asked on its previous post
     for prefix, idxs in sorted(pool.items()):
-        slots = brand_slots(prefix)
+        # THE GRID IS NAMED BY THE FOLDER PREFIX (TSS_SLOTS), and `prefix` here is the account's id (1 Jan 2027): looked up
+        # by id it was never found, so a second page silently posted at the first page's times.
+        slots = brand_slots(poster.cred_prefix(brand_of(man["clips"][idxs[0]])))
         # A SLOT IS ONLY TAKEN BY A CLIP THAT WILL ACTUALLY POST.
         #
         # 5 Sept 2026. Kamay: "the number of posts posting its too low and its

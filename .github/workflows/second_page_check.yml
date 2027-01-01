@@ -1,0 +1,46 @@
+# Checks the second page's key end to end WITHOUT posting: names, messages access, and one video handed to Instagram
+# but never published (Instagram drops it by itself after 24 hours).
+name: second page check
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      P: ${{ secrets.TSS_FB_PAGE_ID }}
+      FT: ${{ secrets.TSS_FB_ACCESS_TOKEN }}
+      I: ${{ secrets.TSS_IG_USER_ID }}
+      IT: ${{ secrets.TSS_IG_ACCESS_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests
+      - shell: python
+        run: |
+          import json, os, re, time, requests
+          G = "https://graph.facebook.com/v21.0/"; P, FT, I, IT = (os.environ[k] for k in ("P", "FT", "I", "IT")); bad = []
+          def go(what, path, tok, show, post=False, **kw):
+              try:
+                  j = (requests.post if post else requests.get)(G + path, params=dict(kw, access_token=tok), timeout=60).json()
+              except Exception as e:
+                  j = {"error": {"message": type(e).__name__}}
+              if "error" in j:
+                  bad.append(what); print("FAIL", what, "-", re.sub(r"\d{9,}", "[id]", str(j["error"].get("message")))[:200]); return {}
+              print("ok  ", what, "-", show(j)); return j
+          go("instagram name", I, IT, lambda j: j.get("username"), fields="username,media_count,followers_count")
+          go("instagram posting room", f"{I}/content_publishing_limit", IT, lambda j: j.get("data"), fields="quota_usage,config")
+          go("facebook page name", P, FT, lambda j: j.get("name"), fields="name")
+          go("facebook reels", f"{P}/video_reels", FT, lambda j: f"{len(j.get('data', []))} there", limit=5)
+          go("instagram messages", f"{P}/conversations", FT, lambda j: f"{len(j.get('data', []))} open", platform="instagram", limit=5)
+          go("facebook messages", f"{P}/conversations", FT, lambda j: f"{len(j.get('data', []))} open", platform="messenger", limit=5)
+          f = next(c["file"] for c in json.load(open("state/manifest.json"))["clips"] if not c.get("posted_at") and not c.get("done"))
+          url = f"https://github.com/{os.environ['GITHUB_REPOSITORY']}/releases/download/media/" + f.replace("/", "--")
+          j = go("instagram takes a video (not published)", f"{I}/media", IT, lambda j: "accepted", post=True, media_type="REELS", video_url=url, caption="check")
+          st = ""
+          for _ in range(20 if j else 0):
+              time.sleep(10)
+              st = requests.get(G + j["id"], params={"fields": "status_code", "access_token": IT}, timeout=60).json().get("status_code", "")
+              if st != "IN_PROGRESS": break
+          print("video ready to publish:", st or "no"); raise SystemExit(bool(bad) or st != "FINISHED")

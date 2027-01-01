@@ -27,6 +27,7 @@ print("locked now published:", kt_lock.sync())
 series = json.load(open(SERIES))
 done = json.load(open(os.path.join(HERE, "plans", "_done.json")))
 brands, kinds, report = set(), {}, []
+import two_pages  # noqa: E402  (1 Jan 2027: new-style clips go to the second page's own folders, TSS_...)
 # SECOND CHANCES. 6 Oct 2026: 205 clips planned, 103 queued - and every clip that
 # failed a gate was simply gone, because a plan that yields one clip is "built".
 # Both accounts ran dry. A failed clip is now written here with why it failed,
@@ -86,6 +87,8 @@ for plan, rs in sorted(by_plan.items()):
     have = {c["slug"] for c in spec["clips"]}
     spec["clips"] += [{k: c[k] for k in ("slug", "in", "out", "hook", "caption", "cta_kind") if k in c}
                       for c in passed if c["slug"] not in have]
+    second = {s for r in rs for s in r.get("second", [])} if two_pages.prefix() else set()
+    brand2 = two_pages.prefix() + p["brand"]
     bdir = os.path.join(K, "POST_TODAY", p["brand"])
     os.makedirs(bdir, exist_ok=True)
     # THE LAST GATE BEFORE A LIVE ACCOUNT. Kamay, 29 Sept: "make sure every single clip
@@ -118,12 +121,19 @@ for plan, rs in sorted(by_plan.items()):
         for f in r["files"]:
             if any(f.startswith(b[:-4]) for b in blocked):
                 continue                       # the clip and its sidecar both stay behind
-            shutil.copy(os.path.join(root, f"shard-{plan}-{r['shard']}", f), bdir)
+            home = brand2 if any(f"_{s}_" in f for s in second) else p["brand"]
+            os.makedirs(os.path.join(K, "POST_TODAY", home), exist_ok=True)
+            shutil.copy(os.path.join(root, f"shard-{plan}-{r['shard']}", f), os.path.join(K, "POST_TODAY", home))
             if f.endswith(".mp4") and "__" not in f and "cta_kind" in str(passed):
                 slug = next((c for c in passed if f"_{c['slug']}_" in f), {})
                 if slug.get("cta_kind"):
-                    kinds[f"{p['brand']}/{f}"] = slug["cta_kind"]
+                    kinds[f"{home}/{f}"] = slug["cta_kind"]
     brands.add(p["brand"])
+    if second & {c["slug"] for c in passed}:       # the same clips, listed under the second page (its captions are read from here)
+        s2 = series.setdefault(plan + "_second", dict(spec, brand=brand2, clips=[]))
+        s2["clips"] += [c for c in spec["clips"] if c["slug"] in second and c["slug"] not in {x["slug"] for x in s2["clips"]}]
+        spec["clips"] = [c for c in spec["clips"] if c["slug"] not in second]
+        brands.add(brand2)
 json.dump(series, open(SERIES, "w"), indent=1, ensure_ascii=False)
 shutil.copy(SERIES, os.path.join(HERE, "kt_series.json"))
 json.dump(sorted(set(done)), open(os.path.join(HERE, "plans", "_done.json"), "w"), indent=1)
