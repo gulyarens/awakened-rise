@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """New YouTube shorts and stories for clips that are WAITING, cut from the finished clip itself (Yaren, 1 Jan 2027: every
 clip finishes his sentence and fades out). Judges what is there; recuts only what does not end on a finished sentence.
-    python factory/recut_shorts.py <shard> <of> [name part]      files land in /tmp/recut; nothing is uploaded here"""
+    python factory/recut_shorts.py <shard> <of> ["NAME PART|NAME PART"]      files land in /tmp/recut; nothing is uploaded here"""
 import json, os, re, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); K = os.path.expanduser("~/Kamay"); sys.path.insert(0, K)
 import kt_ending, kt_payoff, kt_render as R  # noqa: E402
 n, of, part = int(sys.argv[1]), int(sys.argv[2]), (sys.argv[3] if len(sys.argv) > 3 else "")
 man = json.load(open(os.path.join(HERE, "..", "state", "manifest.json")))["clips"]
-wait = [c for c in man if not c.get("done") and part in c["file"]][n::of]
+wait = [c for c in man if not c.get("done") and any(x in c["file"] for x in part.split("|"))][n::of]
 os.makedirs("/tmp/in", exist_ok=True); os.makedirs("/tmp/recut", exist_ok=True)
 get = lambda f: subprocess.run(["gh", "release", "download", "media", "-p", f, "-D", "/tmp/in", "--clobber"], capture_output=True).returncode == 0
 
@@ -44,7 +44,7 @@ for c in wait:
         print(f"SHORT     {name} {dur:.0f}s is its own short"); continue
     there = get(stem + "__yt59.mp4")
     ok, said = finished(f"/tmp/in/{stem}__yt59.mp4", full, dur) if there else (False, "no short at all")
-    if ok:
+    if ok and not part:                        # clips named by hand have been read: they are cut again whatever this says
         print(f"GOOD      {name} | ...{said}", flush=True)
     else:
         w = kt_ending.short_window(full, 0.0, dur)

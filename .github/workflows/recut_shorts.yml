@@ -3,7 +3,7 @@ name: recut shorts
 on:
   workflow_dispatch:
     inputs:
-      only: {description: "part of a clip's name, empty = all waiting", required: false}
+      only: {description: "parts of clip names with | between, empty = all waiting", required: false}
       upload: {description: "yes = put the new cuts in the posting queue", required: false, default: "no"}
 permissions:
   contents: write

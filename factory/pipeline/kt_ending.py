@@ -147,7 +147,9 @@ def short_window(src, t_in, t_out, win=None, lo=25.0, hi=57.5):
             continue
         lv = levels(x, 16000)
         ends = [(e, kt_payoff.word_key(t.split()[-1])) for _a, e, t in kt_payoff.sentences(src, max(0.0, t0 - 15), t1) if STOP.search(t)]
-        good = [j for j in range(9, len(ws) - 1) if a + lo <= ws[j][1] <= top and stands(ws, j, lv, t0, ends)]
+        # a cut never ends on a question ("How can you have both?") or a comma ("prostrate yourself before them,"): 1 Jan 2027
+        good = [j for j in range(9, len(ws) - 1) if a + lo <= ws[j][1] <= top and ws[j][2].rstrip("\"'\u201d\u2019)")[-1:] not in ("?", ",")
+                and stands(ws, j, lv, t0, ends)]
         for j in [j for j in good[::-1] if ws[j + 1][0] - ws[j][1] >= ROOM] + good[::-1]:
             end = kt_payoff._clear_fade(round(ws[j][1] + .15, 2), ws[j][1], ws[j + 1][0])
             return round(a, 2), round(end, 2), " ".join(w[2] for w in ws[max(0, j - 7):j + 1])
