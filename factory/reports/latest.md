@@ -1,12 +1,37 @@
-## ep_v6q4znk_synctest9: 1 of 1 clip(s) passed every gate (TEST - not queued)
+## ep_v5hg63e: 0 of 1 clip(s) passed every gate
 
 
-## 2027-01-01 06:26
-  note KT_SYNCTESTB/SYNC-TEST-RICH: end snapped 2207.23 -> 2208.05s (after 'They blow their money frivolously.')
-ep_v6q4znk_synctest9__s0 (KT_SYNCTESTB): 1 of 1 passed pre-render gates
+## 2027-01-01 21:01
+ep_v5hg63e__s0 (KT_INVESTING): 0 of 0 passed pre-render gates
+nothing to build
 
-RENDER ep_v6q4znk_synctest9__s0
-  PASS 01_SYNC-TEST-RICH_67s.mp4  01_SYNC-TEST-RICH_67s.mp4                              23 captions vs the sound  median +0
-       FIRST 5s : So the one thing that rich people do, and there is a lot more, | LAST  8s : That's going to depreciate. They'll buy a car. They'll buy a boat. They'll buy something. They blow their money frivolously.
-TEST MODE - passing clips NOT uploaded or queued: KT_SYNCTESTB
-  test clip kept in previews: TEST_KT_SYNCTESTB--01_SYNC-TEST-RICH_67s.mp4
+
+## ep_v6t23wt_p9: 0 of 2 clip(s) passed every gate
+
+
+## 2027-01-01 21:01
+  note KT_THE32/THE-RICHEST-MAN-IN-BABYLON-HABIT: end snapped 1834.05 -> 1833.59s (after 'think you will love.')
+  note KT_THE32/THE-HOME-IS-NOT-AN-ASSET: start snapped 880.55 -> 880.51s (before 'He says, "A home really')
+  note KT_THE32/THE-HOME-IS-NOT-AN-ASSET: end snapped 933.29 -> 933.04s (after 'that a depreciating asset.')
+  note KT_THE32/THE-HOME-IS-NOT-AN-ASSET: ending kept on the planner's words 'that a depreciating asset.' (next line completes it)
+ep_v6t23wt_p9__s0 (KT_THE32): 2 of 2 passed pre-render gates
+
+RENDER ep_v6t23wt_p9__s0
+  render refused:   FIX  KT_THE32/THE-RICHEST-MAN-IN-BABYLON-HABIT   out   1833.6  advert   1730.6  +103.0s into it
+
+1 to fix, 0 already published (cannot be changed)
+render refused: a clip runs past the teaching into the advert
+
+
+
+## ep_v718fju_p2: 0 of 1 clip(s) passed every gate
+
+## ep_v7fa774_p3: 0 of 1 clip(s) passed every gate
+
+
+## 2027-01-01 21:16
+  note KT_FREQUENCY/HOW-TO-CHANGE-YOUR-INCOME-AVERAGE: end snapped 495.61 -> 494.79s (after 'than them. [00:00:29.140 --> 00:00:29.380]   They watched.')
+ep_v7fa774_p3__s0 (KT_FREQUENCY): 1 of 1 passed pre-render gates
+
+RENDER ep_v7fa774_p3__s0
+  FAIL 01_HOW-TO-CHANGE-YOUR-INCOME-AVERAGE_77s.mp4: ends off the planned words: plan ends 'than them. [00:00:29.140 --> 00:00:29.380]   They watched.', clip ends 'was way more successful than them'
