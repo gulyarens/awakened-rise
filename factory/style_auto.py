@@ -306,7 +306,7 @@ spread over the clip; usually 40 to 55 percent of the phrases. The same thing na
 easy to find ("knocks on the front door": show "a hand knocks on a door", else "a front door"; "a bag full of rats": else "a rat"). "q": three different
 searches of 1 to 3 plain words for a stock video site ("golf swing", "golfer", "golf course"). When he lists makers (Rolls Royce, Ferrari, Rolex) never show a whole car or watch, it would be the wrong make: show "hands on a leather steering wheel" or the like, once for the whole list. No brand names, no famous people, no writing on screen, nothing medical or violent.
 A god, prophet, saint or person known by name is never shown, nor a statue of one: "kevin". A figure of speech is not a thing ("pour my knowledge into your cup", "it will go on the floor", "went down"): "kevin",
-unless the thing itself is what he talks about. Keep the kind he means: with a hundred million dollars a plane is "a private jet", never a small old one.%s"""
+unless the thing itself is what he talks about. An idea (lifestyle, health, success, peace, compassion, a dream, a tongue as "your words") has no picture: "kevin". A shot ends where he names the next thing. Keep the kind he means: with a hundred million dollars a plane is "a private jet", never a small old one.%s"""
 
 
 def bare(show):
@@ -435,7 +435,7 @@ def sheet(ims, labels, w=400):
 
 
 STRICT = ("Refuse: any readable brand name, logo, watermark or writing, also small on a watch, car, shirt, screen or sign; a famous person; cartoons, 3D or computer-made pictures; "
-          "nudity (also a statue or painting), violence, needles, pills; a child as the main subject; a green or blue screen; anything that shows something else, or only hints at it; "
+          "nudity (also a statue or painting), swimwear, underwear, violence, needles, pills; a child as the main subject; a green or blue screen; anything that shows something else, or only hints at it; "
           "the thing too small, half hidden or hard to make out in one glance at a phone; a scene that clashes with his story (a boat on a river while he talks of someone at his door, "
           "farm or factory machines while he talks of a man holding a bag); another kind than the one named (a propeller plane for a private jet, a statue of someone else); "
           "teeth, skin or an eye so close that it is unpleasant; anything old, dirty or broken that he did not call so.")
@@ -520,7 +520,7 @@ def footage(shots, B):
                         + "\n".join(f"{i}: must show: {thing(x[0])} (he says: \"{shots[x[0]]['says']}\")" for i, x in enumerate(look, 1)) + "\nThe pictures come in that order. " + STRICT
                         + ' Return JSON {"check":{"1":{"sees":"first, what is really in the picture, 4 to 10 words, without guessing","brand":"the maker, logo or name you can read anywhere on a watch, car, phone, laptop, bag, shirt, screen or sign, else empty","bare":false,"symbol":false,"ok":true,"why":"few words","main":"the one thing that draws the eye first, 1 to 4 words","words":"middle|left|right|top|low"}}}. "ok" when the thing itself is clearly '
                         'the main thing in the picture, not what something else stands on, and '
-                        'seen in all three moments and nothing refused is in them. Judge the thing only: the room, place, age, style, colour, size or how many never matter. "bare" = true for a naked or half naked body, also a statue or a painting. "symbol" = true when it only stands for his words (an escalator for a rising price) and is not the thing itself. "words" = where large words would cover no face and not the main thing.',
+                        'seen in all three moments and nothing refused is in them; an action must be seen being done ("speaking" is a mouth that talks, not someone standing there). Judge the thing only: the room, place, age, style, colour, size or how many never matter. "bare" = true for a naked or half naked body, a bikini or other swimwear or underwear, also a statue or a painting. "symbol" = true when it only stands for his words (an escalator for a rising price) and is not the thing itself. "words" = where large words would cover no face and not the main thing.',
                         [close_look(ims, str(i)) for i, (_s, _h, _a, ims) in enumerate(look, 1)])
                 ch = r.get("check") or {}; fit = fits([(i, s, ch.get(str(i))) for i, (s, *_r) in enumerate(look, 1)])
                 for i, (s, h, at, _) in enumerate(look, 1):
@@ -718,6 +718,11 @@ def plan(cut, words, end, hook, B):
                 p["pic"] = None
         else:
             g["side"] = side
+    return arrange(ps, t, hook, B, len(want)), ps
+
+
+def arrange(ps, t, hook, B, wanted):
+    """style_sync's spec from the phrases and the shots they hold."""
     kev, spec, last, flip, src, card = {}, [], None, 0, {}, 0
     for n, p in enumerate(ps):
         if p["pic"]:
@@ -750,11 +755,47 @@ def plan(cut, words, end, hook, B):
     if card > .15 * (ps[-1]["t1"] - ps[0]["t0"]):
         raise Keep(f"{card:.0f} s would be words on a plain background: too much without Kevin or footage")
     share = sum(p["t1"] - p["t0"] for p in ps if p["pic"]) / (ps[-1]["t1"] - ps[0]["t0"])
-    print(f"    {len(got)} of {len(want)} shots approved, {share:.0%} of the clip, {card:.0f} s on a text card")
-    if len(got) < MIN_SHOTS or share < .12:
-        raise Keep(f"only {len(got)} shots ({share:.0%} of the clip) truly show what he says")
+    n = len({id(p["pic"]) for p in ps if p["pic"]}); print(f"    {n} of {wanted} shots approved, {share:.0%} of the clip, {card:.0f} s on a text card")
+    if n < MIN_SHOTS or share < .12:
+        raise Keep(f"only {n} shots ({share:.0%} of the clip) truly show what he says")
     return {"headline": hook, "broll": B, "kev": kev, "phrases": [x[0] for x in spec], "sources": src,
-            "licence": "Pixabay Content License: free for commercial use, no credit needed (pixabay.com/service/license-summary)"}, ps
+            "licence": "Pixabay Content License: free for commercial use, no credit needed (pixabay.com/service/license-summary)"}
+
+
+def last_look(mp4, ps, t):
+    """The finished picture of every shot with our words on it, beside what he says: the shots a viewer would find wrong (2 Jan 2027: a watch stood
+    under "health", a bikini under "the lady's lying on the table", and every check before had passed them). No answer = Keep: nothing goes out unseen."""
+    from io import BytesIO
+    from PIL import Image
+    runs = []
+    for p in ps:
+        if p["pic"] and runs and runs[-1][-1]["pic"] is p["pic"]:
+            runs[-1].append(p)
+        elif p["pic"]:
+            runs.append([p])
+    pics = []
+    for i, run in enumerate(runs, 1):
+        ims = []
+        for p in (run if len(run) <= 3 else [run[0], run[len(run) // 2], run[-1]]):
+            b = subprocess.run([FF, "-nostdin", "-loglevel", "error", "-ss", f"{max(p['t0'], p['t1'] - .2):.2f}", "-i", mp4, "-frames:v", "1", "-vf", "crop=1080:608:0:656", "-q:v", "3", "-f", "image2", "-c:v", "mjpeg", "-"], capture_output=True).stdout
+            if not b:
+                raise Keep("the finished clip could not be looked at")
+            ims.append(Image.open(BytesIO(b)))
+        pics.append(sheet(ims, [str(i)] + [""] * 2, 560))
+    says = [" | ".join(" ".join(t[p["a"]:p["b"] + 1]) for p in run) for run in runs]
+    r = ask("These are shots of a finished video, as a viewer sees them; the white, gold or red words are ours. One picture per shot, one to three moments of it. He says:\n"
+            + "\n".join(f'{i}: "{x}"' for i, x in enumerate(says, 1)) + "\nThe pictures come in that order. First write what is really there, then judge like a strict editor. "
+            "bad = true when: it is not the thing he names, or fits only some of the words on it (a watch under \"health\"); someone only stands there while he talks of speaking or doing; our words lie on a face; "
+            "our words cannot be read; swimwear or a bare body; a god, saint or famous person; a logo; something ugly, unpleasant, blurred or too dark to make out; the thing is too small to notice on a phone. "
+            'Return JSON {"shots":{"1":{"sees":"4 to 10 words","bad":false,"why":"few words"}}} with every number.', pics)
+    v = r.get("shots") or {}; wrong = []
+    for i, (run, x) in enumerate(zip(runs, says), 1):
+        a = v.get(str(i))
+        if not isinstance(a, dict) or not isinstance(a.get("bad"), bool):
+            raise Keep("the last look gave no clear answer")
+        print(f"    last look {i}: {'BAD' if a['bad'] else 'good'} [{str(a.get('sees'))[:60]}] \"{x[:50]}\" {str(a.get('why'))[:70]}", flush=True)
+        wrong += run if a["bad"] else []
+    return wrong
 
 
 def caps(ps, words, off=0.0):
@@ -777,7 +818,7 @@ def make(src, t_in, t_out, hook, out, key="clip", fix=None, work=None, end_words
     work = work or os.path.join("/tmp/sync", re.sub(r"\W", "_", key)); B = os.path.join(work, "px"); os.makedirs(B, exist_ok=True)
     cut, T = os.path.join(work, "cut.mp4"), t_out - t_in
     subprocess.run([FF, "-nostdin", "-y", "-loglevel", "error", "-ss", f"{t_in:.3f}", "-t", f"{T + 5:.3f}", "-i", src, "-vf",
-                    "scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080,fps=30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "14",
+                    "scale=1960:1104:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080,fps=30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "14",
                     "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "256k", cut], check=True)
     SEEN[cut] = faces(cut, T + 1.5); areas = beside_him(SEEN[cut], cut, T + 1.5)
     if areas:
@@ -794,11 +835,20 @@ def make(src, t_in, t_out, hook, out, key="clip", fix=None, work=None, end_words
     closed = bool(last) and n(said[-1][2]) == last                 # the factory's own ending check heard the sentence close on this word
     if len(said) < 15:
         raise Keep("too few words heard")
-    CLOCK[0] = time.time(); spec, ps = plan(cut, said, said[-1][1], hook, B); print(f"    words and footage in {time.time() - CLOCK[0]:.0f}s", flush=True)
     wp = os.path.join(work, "words.json"); json.dump({"words": [list(w) for w in said + after]}, open(wp, "w"))
-    spec.update(video=cut, words=wp, t_in=0.0, t_out=round(said[-1][0] + .01, 3), closed=closed)
+    try:
+        sync().ending({"video": cut, "words": wp, "t_out": round(said[-1][0] + .01, 3), "closed": closed})
+    except SystemExit as e:
+        raise Keep(str(e))
+    CLOCK[0] = time.time(); spec, ps = plan(cut, said, said[-1][1], hook, B); print(f"    words and footage in {time.time() - CLOCK[0]:.0f}s", flush=True)
+    json.dump({"words": [list(w) for w in said + after]}, open(wp, "w"))                # again: a misheard word may be put right by now
+    base = dict(video=cut, words=wp, t_in=0.0, t_out=round(said[-1][0] + .01, 3), closed=closed)
+    spec.update(base); render(spec, out); CLOCK[0] = time.time(); t = [w[2] for w in said]; wrong = last_look(out, ps, t)
+    if wrong:                                                      # Kevin himself in their place, and the clip once more
+        for p in wrong:
+            p["pic"] = None
+        spec = dict(arrange(ps, t, hook, B, 0), **base); render(spec, out)
     json.dump(spec, open(os.path.join(work, "spec.json"), "w"), indent=1)
-    render(spec, out)
     # EVERY WORD IS ITS OWN CAPTION HERE, so the timing gate grades every word; phrases are written once it has passed
     json.dump([[max(0, w[0] - .05), x[0] - .05 if x else w[1] + .3, w[2]] for w, x in zip(said, said[1:] + [None])], open(os.path.splitext(out)[0] + "__caps.json", "w"))
     bad = black_or_stuck(out, said[-1][1] - .1)
