@@ -13602,7 +13602,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "scheduled_at": "2027-01-02T07:29",
    "cta_keyword": "MONEY",
@@ -13616,8 +13616,8 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"The next concept is let's break the money myth. Money is not the root of all evil. Money is actually good. There is a myth and much of this myth comes from religion and much of the myth from religion was designed to suppress people throughout history and to keep power and control in the privileged elite. The money myth is that money is the root of all evil. That's a Christian saying that Timothy said in one of the epistles in the New Testament.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
    "posted_at": "2027-01-02T07:40",
-   "tiktok_retry": true,
-   "tiktok_held": true
+   "tiktok_buffer_at": "2027-01-02T16:41",
+   "tiktok_done": true
   },
   {
    "file": "KT_SPIRITUAL/02_YOU-CAN-BE-RICH_60s.mp4",
@@ -13636,12 +13636,27 @@
    "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"You don't deserve more money. You put in your hours. You don't deserve it. So these are the type of counter intentions that's in the field. We're not good enough to have money and having money is not even safe to have because you're going to be taking advantage of it. You can never trust anybody. Money is bad. The second counter intention comes from your own memories.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
    "hook": "You don't deserve more",
    "bytes": 14186740,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+   },
    "scheduled_at": "2027-01-02T11:30",
    "cta_keyword": "SUCCESS",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1729970175320117/",
+    "instagram": "https://www.instagram.com/reel/Dhs1LN2OKSe/",
+    "youtube": "https://youtube.com/shorts/6PG34b28Yr0"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"You don't deserve more money. You put in your hours. You don't deserve it. So these are the type of counter intentions that's in the field. We're not good enough to have money and having money is not even safe to have because you're going to be taking advantage of it. You can never trust anybody. Money is bad. The second counter intention comes from your own memories.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
+   "posted_at": "2027-01-02T11:42",
+   "tiktok_retry": true,
+   "tiktok_held": true
   },
   {
    "file": "KT_YOU2/02_THE-COUNTERINTENTION-IS_96s.mp4",
