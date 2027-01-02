@@ -4957,6 +4957,78 @@
     "If you want oranges",
     "plant an orange tree"
    ]
+  },
+  "ep_v77l7um_p6/I-BOUGHT-APPLE-AND-AMAZON-EARLY": {
+   "plan": "ep_v77l7um_p6",
+   "source": "v77l7um.mp4",
+   "brand": "KT_I4",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_I-BOUGHT-APPLE-AND-AMAZON-EARLY_75s.mp4` - opens mid-sentence on \"or you can\"; stray full stop: \"browser. remember\"; stray full stop: \"disc. it\""
+   ],
+   "slug": "I-BOUGHT-APPLE-AND-AMAZON-EARLY",
+   "in": 275.2,
+   "out": 335.12,
+   "start_words": "You can listen to the",
+   "end_words": "Kevin, there's a disc.",
+   "hook": [
+    "You can listen",
+    "to the author"
+   ]
+  },
+  "ep_v77l7um_p6/THE-SUCCESS-SYSTEM-THAT-NEVER-FAILS": {
+   "plan": "ep_v77l7um_p6",
+   "source": "v77l7um.mp4",
+   "brand": "KT_I4",
+   "tries": 1,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "THE-SUCCESS-SYSTEM-THAT-NEVER-FAILS",
+   "in": 4713.6,
+   "out": 4793.04,
+   "start_words": "It really is the success",
+   "end_words": "didn't get the results.",
+   "hook": [
+    "The success system",
+    "that never fails"
+   ]
+  },
+  "ep_v77l7um_p6/THE-MONEY-DOES-NOT-GIVE-YOU-ATTITUDE": {
+   "plan": "ep_v77l7um_p6",
+   "source": "v77l7um.mp4",
+   "brand": "KT_I4",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_THE-MONEY-DOES-NOT-GIVE-YOU-ATTITUDE_49s.mp4` - stray full stop: \"funny. it's\"; stray full stop: \"money. he\"; stray full stop: \"week. so\""
+   ],
+   "slug": "THE-MONEY-DOES-NOT-GIVE-YOU-ATTITUDE",
+   "in": 3134.4,
+   "out": 3192.0,
+   "start_words": "The money doesn't give you",
+   "end_words": "all of our members.",
+   "hook": [
+    "The money doesn't",
+    "give you the attitude"
+   ]
+  },
+  "ep_v77l7um_p6/THE-BACCARAT-SYSTEM-STEVE-WYNN-WANTED": {
+   "plan": "ep_v77l7um_p6",
+   "source": "v77l7um.mp4",
+   "brand": "KT_I4",
+   "tries": 1,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "THE-BACCARAT-SYSTEM-STEVE-WYNN-WANTED",
+   "in": 631.76,
+   "out": 708.48,
+   "start_words": "I'm going to make money.",
+   "end_words": "this, just do this",
+   "hook": [
+    "This is why you",
+    "just do this"
+   ]
   }
  },
  "attempts": {
@@ -5020,6 +5092,8 @@
   "ep_v5hg63e": 2,
   "ep_v6t23wt_p9": 2,
   "ep_v718fju_p2": 2,
-  "ep_v7fa774_p3": 2
+  "ep_v7fa774_p3": 2,
+  "ep_v72tj4g_p5": 1,
+  "ep_v73yyiw_p17": 1
  }
 }
