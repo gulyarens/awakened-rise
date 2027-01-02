@@ -1,7 +1,7 @@
 {
- "made_at": "2027-01-02T00:39Z",
+ "made_at": "2027-01-02T03:38Z",
  "days": 30,
- "clips": 115,
+ "clips": 116,
  "dms": 0,
  "dms_per_clip": 0.0,
  "clips_with_dms": 0,
@@ -9,8 +9,8 @@
  "winning_topics": [],
  "losing_topics": [
   "rich people habits",
-  "secrets",
   "money system (banks, credit, taxes)",
+  "secrets",
   "goals, asking, wishes",
   "famous person story",
   "words and thoughts"
@@ -35,6 +35,15 @@
     "median_ig_views": 138
    },
    {
+    "group": "money system (banks, credit, taxes)",
+    "clips": 8,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 130
+   },
+   {
     "group": "secrets",
     "clips": 7,
     "dms": 0,
@@ -44,13 +53,13 @@
     "median_ig_views": 130
    },
    {
-    "group": "money system (banks, credit, taxes)",
-    "clips": 8,
+    "group": "goals, asking, wishes",
+    "clips": 35,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 129
+    "median_ig_views": 125
    },
    {
     "group": "other",
@@ -60,15 +69,6 @@
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
     "median_ig_views": 104
-   },
-   {
-    "group": "goals, asking, wishes",
-    "clips": 35,
-    "dms": 0,
-    "dms_per_clip": 0.0,
-    "clips_with_dms": 0,
-    "dms_per_1k_views": 0.0,
-    "median_ig_views": 99
    },
    {
     "group": "famous person story",
@@ -81,7 +81,7 @@
    },
    {
     "group": "words and thoughts",
-    "clips": 16,
+    "clips": 17,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -128,12 +128,12 @@
    },
    {
     "group": "other",
-    "clips": 76,
+    "clips": 77,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 120
+    "median_ig_views": 125
    },
    {
     "group": "do you know",
@@ -211,12 +211,12 @@
    },
    {
     "group": "60-89 s",
-    "clips": 46,
+    "clips": 47,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 113
+    "median_ig_views": 109
    },
    {
     "group": "90 s and up",
@@ -225,7 +225,7 @@
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 74
+    "median_ig_views": 75
    }
   ],
   "skip_b": [
@@ -240,7 +240,7 @@
    },
    {
     "group": "skip 40-60%",
-    "clips": 69,
+    "clips": 71,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -254,11 +254,11 @@
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 31
+    "median_ig_views": 33
    },
    {
     "group": "unknown",
-    "clips": 3,
+    "clips": 2,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -268,32 +268,24 @@
   ]
  },
  "platform_views": {
-  "instagram": 14384,
-  "youtube": 85,
-  "facebook": 103836,
+  "instagram": 14516,
+  "youtube": 86,
+  "facebook": 104382,
   "tiktok": 0
  },
  "last_7_days": {
-  "clips": 34,
+  "clips": 35,
   "dms": 0
  },
  "winners": [],
  "losers": [
   {
-   "file": "KT_NEURO/01_THE-LAW-OF-SUCCESS-IN-16-LESSONS_81s.mp4",
-   "hook": "The Law of Success in 16 Lessons",
-   "ig_views": 4,
-   "skip": 100,
-   "len": 81,
-   "topic": "goals, asking, wishes"
-  },
-  {
-   "file": "KT_HOW10/01_YOUR-COMPANY-GENERATED-A-MILLION-DOLLARS-IN_94s.mp4",
-   "hook": "Your company generated a million dollars in sales",
-   "ig_views": 4,
-   "skip": 75,
-   "len": 94,
-   "topic": "money system (banks, credit, taxes)"
+   "file": "KT_HOW10/02_A-BROKE-PERSON-THINKS_101s.mp4",
+   "hook": "A broke person thinks",
+   "ig_views": 7,
+   "skip": 71.4,
+   "len": 101,
+   "topic": "words and thoughts"
   },
   {
    "file": "KT_MEMORY/01_WALL-STREET-GUY-REMEMBERED-1500-STOCKS_65s.mp4",
@@ -310,6 +302,14 @@
    "skip": 42.9,
    "len": 100,
    "topic": "other"
+  },
+  {
+   "file": "KT_HOW10/01_YOUR-COMPANY-GENERATED-A-MILLION-DOLLARS-IN_94s.mp4",
+   "hook": "Your company generated a million dollars in sales",
+   "ig_views": 11,
+   "skip": 50,
+   "len": 94,
+   "topic": "money system (banks, credit, taxes)"
   },
   {
    "file": "KT_WEALTH23/02_THE-SUCCESS-SYSTEM-THAT-NEVER-FAILS_57s.mp4",
