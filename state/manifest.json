@@ -14183,7 +14183,11 @@
    "hook": "The bigger picture of the eternal timeline",
    "bytes": 13270516,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-08T20:43",
+   "cta_keyword": "TRAINING",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "TSS_KT_HOW22/02_HOW-TO-CREATE-WITH-YOUR-WORDS_60s.mp4",
@@ -14191,7 +14195,11 @@
    "hook": "I now create with my words",
    "bytes": 22237171,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-04T18:38",
+   "cta_keyword": "COURSE",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   }
  ]
 }
