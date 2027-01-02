@@ -1,7 +1,7 @@
 {
- "made_at": "2027-01-02T12:34Z",
+ "made_at": "2027-01-02T15:25Z",
  "days": 30,
- "clips": 116,
+ "clips": 117,
  "dms": 0,
  "dms_per_clip": 0.0,
  "clips_with_dms": 0,
@@ -59,7 +59,7 @@
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 125
+    "median_ig_views": 126
    },
    {
     "group": "other",
@@ -81,12 +81,12 @@
    },
    {
     "group": "words and thoughts",
-    "clips": 17,
+    "clips": 18,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 42
+    "median_ig_views": 41
    }
   ],
   "opener": [
@@ -128,7 +128,7 @@
    },
    {
     "group": "other",
-    "clips": 77,
+    "clips": 78,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -163,17 +163,17 @@
     "median_ig_views": 35
    },
    {
-    "group": "stop",
-    "clips": 2,
+    "group": "all wealthy",
+    "clips": 1,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 22
+    "median_ig_views": 23
    },
    {
-    "group": "all wealthy",
-    "clips": 1,
+    "group": "stop",
+    "clips": 2,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -193,12 +193,12 @@
   "len_b": [
    {
     "group": "under 45 s",
-    "clips": 7,
+    "clips": 8,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 152
+    "median_ig_views": 145
    },
    {
     "group": "45-59 s",
@@ -249,12 +249,12 @@
    },
    {
     "group": "skip over 60%",
-    "clips": 40,
+    "clips": 41,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 32
+    "median_ig_views": 31
    },
    {
     "group": "unknown",
@@ -268,9 +268,9 @@
   ]
  },
  "platform_views": {
-  "instagram": 14599,
+  "instagram": 14620,
   "youtube": 86,
-  "facebook": 104899,
+  "facebook": 105124,
   "tiktok": 0
  },
  "last_7_days": {
@@ -280,11 +280,11 @@
  "winners": [],
  "losers": [
   {
-   "file": "KT_HOW10/02_A-BROKE-PERSON-THINKS_101s.mp4",
-   "hook": "A broke person thinks",
-   "ig_views": 8,
-   "skip": 75,
-   "len": 101,
+   "file": "KT_SPIRITUAL/01_THE-NEXT-CONCEPT-IS-LETS-BREAK-THE_37s.mp4",
+   "hook": "The next concept is let's break the money myth",
+   "ig_views": 4,
+   "skip": 100,
+   "len": 37,
    "topic": "words and thoughts"
   },
   {
