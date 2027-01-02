@@ -1,1 +1,42 @@
-{}
+{
+ "KT_YOUR23/01_THE-RICH-TALK-ABOUT-ASSETS_83s.mp4": {
+  "tries": 1,
+  "at": "2027-01-02",
+  "ok": true
+ },
+ "KT_MILLIONAIRE2/01_THE-POWER-OF-YOUR-WORDS_77s.mp4": {
+  "tries": 1,
+  "at": "2027-01-02",
+  "ok": true
+ },
+ "KT_YOUR22/02_IF-YOU-LOOK-AT-GUYS-TODAY-LIKE_98s.mp4": {
+  "tries": 1,
+  "at": "2027-01-02",
+  "ok": false
+ },
+ "KT_THIS2/01_IF-YOU-COME-FROM-A-WEALTHY-FAMILY_95s.mp4": {
+  "tries": 1,
+  "at": "2027-01-02",
+  "ok": true
+ },
+ "KT_CREDIT2/02_IF-YOU-HAVE-CREDIT-CARD-DEBT_98s.mp4": {
+  "tries": 1,
+  "at": "2027-01-02",
+  "ok": true
+ },
+ "KT_HOW18/01_IF-YOU-WANT-TO-MAKE-HUGE-AMOUNTS_92s.mp4": {
+  "tries": 1,
+  "at": "2027-01-02",
+  "ok": false
+ },
+ "KT_YOUR21/02_IF-YOU-HANG-AROUND-FIVE-PEOPLE_97s.mp4": {
+  "tries": 1,
+  "at": "2027-01-02",
+  "ok": false
+ },
+ "KT_KEVIN10/02_IF-YOU-HAD-100-MILLION-CASH-IN_53s.mp4": {
+  "tries": 1,
+  "at": "2027-01-02",
+  "ok": true
+ }
+}
