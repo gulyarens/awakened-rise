@@ -62,9 +62,11 @@
   "why": "a guest sits beside Kevin: no clean room for our words"
  },
  "KT_MILLIONAIRE2/02_MAKING-MONEY-IS-EASIER-TODAY_41s.mp4": {
-  "tries": 1,
+  "tries": 0,
   "at": "2027-01-02",
-  "ok": true
+  "ok": false,
+  "ready": true,
+  "why": "words lay on a face, made before the face check"
  },
  "KT_THE27/01_IF-YOU-HAVE-ANY-TYPE-OF-HOME_97s.mp4": {
   "tries": 0,
