@@ -13522,12 +13522,27 @@
    "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"You need to expand your mind. You need to expand the realm of possibilities. You need to expand your imagination. How do you do that? Depth of vision gets expanded by dream building. Go to Walt Disney World. Look at what one person dreamed. Go to the richest neighborhoods you can. Look at the big homes. Go online and look at rich things. Look at outrageous things that people spend money on. Look at potential. See what others have done.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
    "hook": "You need to expand",
    "bytes": 28679761,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+   },
    "scheduled_at": "2027-01-01T20:04",
    "cta_keyword": "SUCCESS",
    "cta_variant": 3,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/2326849977859116/",
+    "instagram": "https://www.instagram.com/reel/DhrK-74hzGi/",
+    "youtube": "https://youtube.com/shorts/P3epP9GnOdE"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"You need to expand your mind. You need to expand the realm of possibilities. You need to expand your imagination. How do you do that? Depth of vision gets expanded by dream building. Go to Walt Disney World. Look at what one person dreamed. Go to the richest neighborhoods you can. Look at the big homes. Go online and look at rich things. Look at outrageous things that people spend money on. Look at potential. See what others have done.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
+   "posted_at": "2027-01-01T20:15",
+   "tiktok_retry": true,
+   "tiktok_held": true
   },
   {
    "file": "KT_GOING2/01_IF-YOURE-IN-BUSINESS-YOUR-PLANT-BURNS_96s.mp4",
