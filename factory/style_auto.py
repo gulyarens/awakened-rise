@@ -31,6 +31,13 @@ class Keep(Exception):
     """The old look stays, and why."""
 
 
+class Ready(Keep):
+    """A free look only (SYNC_SCAN): no guest in the way, he finishes his sentence."""
+
+
+WHY = [None]       # why the last clip kept its old look
+
+
 def live():
     try:
         return bool(json.load(open(os.path.join(HERE, "..", "my_brand", "sync_look.json"))).get("live"))
@@ -59,17 +66,18 @@ def models():
     return _AI["models"]
 
 
-def ask(text, images=(), light=False):
-    """light = work a small model does well: the few daily calls of the big ones stay for the words and the last check."""
+def ask(text, images=(), light=False, big=False):
+    """light = work a small model does well: the few daily calls of the big ones stay for the words and the last check. big = a small one may not do it."""
+    use = [m for m in models() if not (big and LIGHT.search(m))] if os.environ.get("GHP_KEY") and os.environ.get("GHP_URL") else []
     if not (os.environ.get("GHP_URL") and os.environ.get("GHP_KEY")):
         raise Keep("no AI key on this server")
     body = [{"type": "text", "text": text}] + [{"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + base64.b64encode(b).decode()}} for b in images]
     for turn in range(5):
-        for m in sorted(models(), key=lambda m: bool(LIGHT.search(m)) != light):
+        for m in sorted(use, key=lambda m: bool(LIGHT.search(m)) != light):
             if m in _AI["out"]:
                 continue
             if time.time() - CLOCK[0] > LIMIT + 240:
-                raise Keep("the AI took too long")
+                _AI["short"] = True; raise Keep("the AI took too long")
             pay = {"model": m, "messages": [{"role": "user", "content": body if images else text}], "temperature": 0.4, "max_tokens": 16384,
                    "response_format": {"type": "json_object"}, "reasoning_effort": "low"}
             _AI["calls"] += 1; t0 = time.time()
@@ -89,9 +97,10 @@ def ask(text, images=(), light=False):
             except (OSError, ValueError, KeyError, IndexError) as e:
                 why = type(e).__name__
             print(f"    AI {m}: {why} after {time.time() - t0:.0f}s", flush=True)
-        if all(m in _AI["out"] for m in models()):
+        if all(m in _AI["out"] for m in use):
             break
         time.sleep(20)
+    _AI["short"] = True                                             # not the clip's fault: it may be tried again
     raise Keep("the AI gave no usable answer (busy or out for today)")
 
 
@@ -641,7 +650,7 @@ def plan(cut, words, end, hook, B):
     note = ("\nKEVIN IS NOT ON SCREEN during words " + ", ".join(f"{a}-{b}" for a, b in spans) + ": every phrase that touches them MUST have a shot (never \"kevin\"), "
             "of the nearest thing he names there; begin and end phrases at these numbers where you can.") if spans else ""
     for go in range(2):
-        r = ask(RULES % (" ".join(f"{i}:{w}" for i, w in enumerate(t)), " / ".join(hook), note))
+        r = ask(RULES % (" ".join(f"{i}:{w}" for i, w in enumerate(t)), " / ".join(hook), note), big=True)
         try:
             hear_again(cut, words, r.get("misheard")); t[:] = [w[2] for w in words]
             ps = tidy(r, words); break
@@ -787,7 +796,7 @@ def last_look(mp4, ps, t):
             + "\n".join(f'{i}: "{x}"' for i, x in enumerate(says, 1)) + "\nThe pictures come in that order. First write what is really there, then judge like a strict editor. "
             "bad = true when: it is not the thing he names, or fits only some of the words on it (a watch under \"health\"); someone only stands there while he talks of speaking or doing; our words lie on a face; "
             "our words cannot be read; swimwear or a bare body; a god, saint or famous person; a logo; something ugly, unpleasant, blurred or too dark to make out; the thing is too small to notice on a phone. "
-            'Return JSON {"shots":{"1":{"sees":"4 to 10 words","bad":false,"why":"few words"}}} with every number.', pics)
+            'Return JSON {"shots":{"1":{"sees":"4 to 10 words","bad":false,"why":"few words"}}} with every number.', pics, big=True)
     v = r.get("shots") or {}; wrong = []
     for i, (run, x) in enumerate(zip(runs, says), 1):
         a = v.get(str(i))
@@ -836,10 +845,20 @@ def make(src, t_in, t_out, hook, out, key="clip", fix=None, work=None, end_words
     if len(said) < 15:
         raise Keep("too few words heard")
     wp = os.path.join(work, "words.json"); json.dump({"words": [list(w) for w in said + after]}, open(wp, "w"))
-    try:
-        sync().ending({"video": cut, "words": wp, "t_out": round(said[-1][0] + .01, 3), "closed": closed})
-    except SystemExit as e:
-        raise Keep(str(e))
+    def ends(k, shut):
+        try:
+            sync().ending({"video": cut, "words": wp, "t_out": round(said[k][0] + .01, 3), "closed": shut}); return ""
+        except SystemExit as e:
+            return str(e)
+    why = ends(len(said) - 1, closed); back = False
+    if why:                                                          # back to the last sentence he really finished (2 Jan 2027: 4 of 12 clips stopped here)
+        k = next((k for k in range(len(said) - 2, 14, -1) if said[k][1] >= max(25, .6 * T) and re.search(r"[.!?][\"')]*$", said[k][2]) and not ends(k, False)), None)
+        if k is None:
+            raise Keep(why)
+        print(f"    {why}: it ends {said[-1][1] - said[k][1]:.1f} s sooner, on '{' '.join(w[2] for w in said[max(0, k - 5):k + 1])}'", flush=True)
+        after, said, closed, back = said[k + 1:] + after, said[:k + 1], False, True
+    if os.environ.get("SYNC_SCAN"):
+        raise Ready("everything that needs no AI is right")
     CLOCK[0] = time.time(); spec, ps = plan(cut, said, said[-1][1], hook, B); print(f"    words and footage in {time.time() - CLOCK[0]:.0f}s", flush=True)
     json.dump({"words": [list(w) for w in said + after]}, open(wp, "w"))                # again: a misheard word may be put right by now
     base = dict(video=cut, words=wp, t_in=0.0, t_out=round(said[-1][0] + .01, 3), closed=closed)
@@ -848,7 +867,7 @@ def make(src, t_in, t_out, hook, out, key="clip", fix=None, work=None, end_words
         for p in wrong:
             p["pic"] = None
         spec = dict(arrange(ps, t, hook, B, 0), **base); render(spec, out)
-    json.dump(spec, open(os.path.join(work, "spec.json"), "w"), indent=1)
+    json.dump(spec, open(os.path.join(work, "spec.json"), "w"), indent=1); spec["back"] = back
     # EVERY WORD IS ITS OWN CAPTION HERE, so the timing gate grades every word; phrases are written once it has passed
     json.dump([[max(0, w[0] - .05), x[0] - .05 if x else w[1] + .3, w[2]] for w, x in zip(said, said[1:] + [None])], open(os.path.splitext(out)[0] + "__caps.json", "w"))
     bad = black_or_stuck(out, said[-1][1] - .1)
@@ -938,7 +957,7 @@ def upgrade(mp4, src, c, key, youtube=True):
         if not ok:
             raise Keep(why)
         v = subprocess.run([sys.executable, os.path.join(K, "kt_verify_render.py"), new], capture_output=True, text=True, cwd=K).stdout
-        why = BB.opens_wrong(src, a, v, c.get("start_words")) or BB.closes_wrong(v, c.get("end_words"))
+        why = BB.opens_wrong(src, a, v, c.get("start_words")) or BB.closes_wrong(v, " ".join(w[2] for w in said[-5:]) if spec["back"] else c.get("end_words"))
         if why:
             raise Keep(why)
         yt = None
@@ -967,6 +986,7 @@ def upgrade(mp4, src, c, key, youtube=True):
                 os.remove(f)
             for f in os.listdir(keep):
                 shutil.move(os.path.join(keep, f), os.path.dirname(mp4))
+        WHY[0] = e
         print(f"SYNC LOOK KEPT OFF {os.path.basename(mp4)}: {e if isinstance(e, (Keep, SystemExit)) else type(e).__name__ + ': ' + str(e)[:200]}", flush=True)
         return False
 

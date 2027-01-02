@@ -4,9 +4,10 @@ on:
   workflow_dispatch:
     inputs:
       n: {required: false, default: "4", description: "how many clips to try"}
+      scan: {required: false, type: boolean, default: false, description: "free look only, no AI: which clips can be made"}
       only: {required: false, default: "", description: "NAME PART|NAME PART = these clips"}
   schedule:
-    - cron: "40 6 * * *"
+    - cron: "40 8 * * *"            # after the free AI's new day (midnight in California): 06:40 got the leftovers
     - cron: "40 16 * * *"
 permissions:
   contents: write
@@ -57,6 +58,7 @@ jobs:
           GHP_URL: ${{ secrets.GHP_URL }}
           GHP_KEY: ${{ secrets.GHP_KEY }}
           FILE: ${{ matrix.file }}
+          SYNC_SCAN: ${{ inputs.scan && '1' || '' }}
         run: python factory/new_look.py make "$FILE"
       - uses: actions/upload-artifact@v4
         if: always()

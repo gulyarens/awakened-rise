@@ -4,6 +4,7 @@ Waiting for fresh plans gave 1 good new-style clip in 11. The Awakened Rise alwa
 remakes some of them in the new look for the second page. The clip then MOVES there: it never posts on both pages.
 
     python factory/new_look.py pick N ["NAME PART|NAME PART"]     the clips to remake, as the workflow's matrix
+    SYNC_SCAN=1 ... make                                            only what needs no AI: a guest in the way, a finished ending (the workflow's "scan")
     python factory/new_look.py make BRAND/file.mp4                 one clip, every gate again; files and result.json in /tmp/look
     python factory/new_look.py move DIR                            upload what passed and move it in the queue (the workflow: new_look.yml)"""
 import glob, json, os, re, shutil, subprocess, sys, time
@@ -26,7 +27,7 @@ def load(p, empty):
 
 def strong(hook):
     w = re.sub(r"[^a-z0-9'$ ]", "", hook.lower().replace("\u2019", "'")).split()
-    return 5 <= len(w) <= 11 and w[-1] not in OPEN_END and not re.search(r"\b(in order|so that|such as|because of)$", " ".join(w))
+    return 5 <= len(w) <= 11 and (w[-1] not in OPEN_END or w[-1] == "do" and len(w) >= 6) and not re.search(r"\b(in order|so that|such as|because of)$", " ".join(w))
 
 
 def source(file):
@@ -47,7 +48,7 @@ def pick(n, part=""):
     soon = (datetime.now() + timedelta(hours=36)).strftime("%Y-%m-%dT%H:%M"); tried = load(TRIED, {}); out, seen = [], set()
     clips = [c for c in json.load(open(MAN))["clips"] if not c.get("done") and not c.get("posted_at") and not c.get("posting")
              and not two_pages.second(c["file"]) and not c["file"].startswith("AR_") and (c.get("scheduled_at") or "9") > soon]
-    for c in sorted(clips, key=lambda c: c.get("scheduled_at") or "9", reverse=True):
+    for c in sorted(sorted(clips, key=lambda c: c.get("scheduled_at") or "9", reverse=True), key=lambda c: not tried.get(c["file"], {}).get("ready")):
         s = source(c["file"])
         if len(out) >= n or not s:
             continue
@@ -94,14 +95,16 @@ def make(file):
     res["ok"] = bool(said) and style_auto.upgrade(mp4, src, dict(c, end_words=end), "look_" + re.sub(r"\W", "_", name[:-4]), youtube=False)
     for f in glob.glob(glob.escape(mp4[:-4]) + "*") if res["ok"] else []:
         shutil.copy(f, "/tmp/look"); res["files"].append(os.path.basename(f))
+    why = style_auto.WHY[0]; res["ready"] = isinstance(why, style_auto.Ready); res["why"] = "" if res["ok"] else str(why or "opens in the middle of a sentence")[:160]
+    res["again"] = not res["ok"] and not res["ready"] and bool(style_auto._AI.get("short"))        # the AI was out for today: the clip keeps its chance
     save(); print("MADE" if res["ok"] else "KEPT AS IT WAS", file)
 
 
 def move(root):
     import two_pages
-    good, tries = [], []
+    good, tries, looks = [], [], {}
     for p in sorted(glob.glob(os.path.join(root, "*", "result.json"))):
-        r = json.load(open(p)); tries.append(r["file"]); brand, name = r["file"].split("/"); new = f"{two_pages.prefix()}{brand}/{name}"
+        r = json.load(open(p)); tries.append(r["file"]); looks[r["file"]] = r; brand, name = r["file"].split("/"); new = f"{two_pages.prefix()}{brand}/{name}"
         ok = r["ok"]
         for f in r["files"] if ok else []:
             if f.endswith(".mp4"):
@@ -116,7 +119,9 @@ def move(root):
         sh("git", "fetch", "-q", "origin", "main", cwd=ROOT); sh("git", "reset", "-q", "--hard", "origin/main", cwd=ROOT)
         man, tried, n = json.load(open(MAN)), load(TRIED, {}), 0
         for f in tries:
-            tried[f] = {"tries": tried.get(f, {}).get("tries", 0) + 1, "at": time.strftime("%Y-%m-%d"), "ok": f in [g[0] for g in good]}
+            r = looks[f]; free = r.get("ready") or r.get("again")
+            tried[f] = {"tries": 0 if r.get("ready") else tried.get(f, {}).get("tries", 0) + (0 if free else 1), "at": time.strftime("%Y-%m-%d"), "ok": f in [g[0] for g in good],
+                        "ready": bool(r.get("ready") or r.get("again") and tried.get(f, {}).get("ready")), "why": r.get("why", "")}
         have = {c["file"] for c in man["clips"]}
         for old, new, size in good:
             c = next((x for x in man["clips"] if x["file"] == old), None)
