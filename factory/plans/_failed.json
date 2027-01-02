@@ -5115,6 +5115,96 @@
    "hook": [
     "If you associate with winners"
    ]
+  },
+  "ep_v6q4znk_p7/THE-SECRET-TO-YOUR-CREATIVE-FORCE": {
+   "plan": "ep_v6q4znk_p7",
+   "source": "v6q4znk.mp4",
+   "brand": "KT_HOW22",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-SECRET-TO-YOUR-CREATIVE-FORCE_53s.mp4: ends off the planned words: plan ends 'What do you think?', clip ends 'that keeping you poor any i'"
+   ],
+   "slug": "THE-SECRET-TO-YOUR-CREATIVE-FORCE",
+   "in": 1484.16,
+   "out": 1535.68,
+   "start_words": "If I could create the",
+   "end_words": "that's keeping you poor?",
+   "hook": [
+    "The millionaire mindset",
+    "is a creative force"
+   ]
+  },
+  "ep_v6w8h8e_p4/STOP-BEATING-YOURSELF-UP-AND-GO": {
+   "plan": "ep_v6w8h8e_p4",
+   "source": "v6w8h8e.mp4",
+   "brand": "KT_DESTINY",
+   "tries": 1,
+   "why": [
+    "FAIL 01_STOP-BEATING-YOURSELF-UP-AND-GO_139s.mp4: [FAIL] 01_STOP-BEATING-YOURSELF-UP-AND-GO_139s.mp4            40 captions vs the sound  median -0.00s  worst-10% 0.49s  | words captioned 99%  UNCAPTIONED SPEECH [(98.1, 99.5)]"
+   ],
+   "slug": "STOP-BEATING-YOURSELF-UP-AND-GO",
+   "in": 3658.88,
+   "out": 3806.4,
+   "start_words": "stop beating yourself up remember",
+   "end_words": "resources there as well.",
+   "hook": [
+    "Stop beating yourself",
+    "up and love yourself"
+   ]
+  },
+  "ep_v72iprm_p2/YOU-CREATE-YOUR-OWN-REALITY": {
+   "plan": "ep_v72iprm_p2",
+   "source": "v72iprm.mp4",
+   "brand": "KT_THEYRE",
+   "tries": 1,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "YOU-CREATE-YOUR-OWN-REALITY",
+   "in": 1406.0,
+   "out": 1451.0,
+   "start_words": "Ah, I'll talk to that",
+   "end_words": "when your body dies, you don't.",
+   "hook": [
+    "You create your own reality"
+   ]
+  },
+  "ep_v73yyiw_p18/THE-MILLIONAIRE-MAKER-FORMULA": {
+   "plan": "ep_v73yyiw_p18",
+   "source": "v73yyiw.mp4",
+   "brand": "KT_THE33",
+   "tries": 1,
+   "why": [
+    "drop KT_THE33/THE-MILLIONAIRE-MAKER-FORMULA: hook - 932px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "THE-MILLIONAIRE-MAKER-FORMULA",
+   "in": 277.44,
+   "out": 330.8,
+   "start_words": "I was known as the",
+   "end_words": "how to become successful.",
+   "hook": [
+    "The secret to making millionaires"
+   ]
+  },
+  "ep_v73yyiw_p18/THE-SUCCESS-SYSTEM-THAT-NEVER-FAILS": {
+   "plan": "ep_v73yyiw_p18",
+   "source": "v73yyiw.mp4",
+   "brand": "KT_THE33",
+   "tries": 1,
+   "why": [
+    "note KT_THE33/THE-SUCCESS-SYSTEM-THAT-NEVER-FAILS: end snapped 3658.31 -> 3657.74s (after 'your hand is critical')",
+    "PASS 01_THE-SUCCESS-SYSTEM-THAT-NEVER-FAILS_55s.mp4  01_THE-SUCCESS-SYSTEM-THAT-NEVER-FAILS_55s.mp4         18 captions vs the sound  median +0",
+    "test clip kept in previews: TEST_KT_THE33--01_THE-SUCCESS-SYSTEM-THAT-NEVER-FAILS_55s.mp4"
+   ],
+   "slug": "THE-SUCCESS-SYSTEM-THAT-NEVER-FAILS",
+   "in": 3599.92,
+   "out": 3665.92,
+   "start_words": "It is the success system",
+   "end_words": "here forced me to.",
+   "hook": [
+    "This is the success",
+    "system that never fails"
+   ]
   }
  },
  "attempts": {
@@ -5185,6 +5275,6 @@
   "ep_v6q4znk_p6": 2,
   "ep_v6sg6dz_p3": 2,
   "ep_v6w8h8e_p3": 2,
-  "ep_v6w8h8e_p4": 1
+  "ep_v6w8h8e_p4": 2
  }
 }
