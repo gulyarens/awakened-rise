@@ -67,7 +67,7 @@ else:
         import style_auto
         # 1 Jan 2027: a new-style clip goes to the second page only
         if p.get("test") or (style_auto.live() and two_pages.wants(c["slug"])):
-            if style_auto.upgrade(hits[0], mp4, c, f"{key}_{c['slug']}") and not p.get("test"):
+            if style_auto.upgrade(hits[0], mp4, c, f"{key}_{c['slug']}", youtube=bool(p.get("test"))) and not p.get("test"):      # the second page has no YouTube
                 result["second"].append(c["slug"])
         result["clips"].append(c)
         for f in glob.glob(os.path.join(bdir, os.path.basename(hits[0])[:-4] + "*")):

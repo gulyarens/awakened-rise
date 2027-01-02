@@ -1,0 +1,75 @@
+# NEW-STYLE CLIPS EVERY DAY for the second page, remade from finished clips that wait on the first (factory/new_look.py, 1 Jan 2027).
+name: new look
+on:
+  workflow_dispatch:
+    inputs:
+      n: {required: false, default: "4", description: "how many clips to try"}
+      only: {required: false, default: "", description: "NAME PART|NAME PART = these clips"}
+  schedule:
+    - cron: "40 6 * * *"
+    - cron: "40 16 * * *"
+permissions:
+  contents: write
+concurrency:
+  group: new-look
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ github.token }}
+  KT_LOCK_REPO: ${{ github.repository }}
+  PYTHONUNBUFFERED: "1"
+jobs:
+  pick:
+    runs-on: ubuntu-24.04
+    outputs: { clips: "${{ steps.p.outputs.clips }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        env: { N: "${{ inputs.n || '4' }}", ONLY: "${{ inputs.only }}" }
+        run: |
+          c=$(python factory/new_look.py pick "$N" "$ONLY"); echo "$c"; echo "clips=$c" >> "$GITHUB_OUTPUT"
+  make:
+    needs: pick
+    if: needs.pick.outputs.clips != '[]'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 75
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix: { include: "${{ fromJSON(needs.pick.outputs.clips) }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - uses: actions/cache@v4
+        with: { path: ~/wcache, key: whisper-2ca53bb-small-en-v2-portable }
+      - run: bash factory/setup.sh
+      - uses: actions/cache@v4
+        with: { path: "~/.cache/torch\n~/.cache/pip", key: align-torch-2.8.0-w2v2-base-960h }
+      - name: Caption aligner
+        run: |
+          timeout 600 pip install -q torch==2.8.0 torchaudio==2.8.0 soundfile --index-url https://download.pytorch.org/whl/cpu --extra-index-url https://pypi.org/simple \
+            && python -c "import torchaudio; torchaudio.pipelines.WAV2VEC2_ASR_BASE_960H.get_model()" && echo "aligner ready"
+      - name: Remake it in the new style, every check again
+        env:
+          FACTORY_KEY: ${{ secrets.FACTORY_KEY }}
+          TRANSCRIPT_KEY: ${{ secrets.TRANSCRIPT_KEY }}
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+          GHP_URL: ${{ secrets.GHP_URL }}
+          GHP_KEY: ${{ secrets.GHP_KEY }}
+          FILE: ${{ matrix.file }}
+        run: python factory/new_look.py make "$FILE"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "look-${{ matrix.n }}", path: /tmp/look, retention-days: 7 }
+  move:
+    needs: make
+    if: ${{ !cancelled() && needs.make.result != 'skipped' }}
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "look-*", path: /tmp/looks }
+      - run: |
+          git config user.name "kt-factory"; git config user.email "kt-factory@users.noreply.github.com"
+          python factory/new_look.py move /tmp/looks

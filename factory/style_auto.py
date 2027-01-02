@@ -710,7 +710,7 @@ def on_the_sound(mp4, said):
     return len(e) >= 12 and good >= .7 and mid <= .08
 
 
-def upgrade(mp4, src, c, key):
+def upgrade(mp4, src, c, key, youtube=True):
     """Called by build_shard.py for a clip that passed every gate. True = `mp4` is now the sync look."""
     stem = os.path.splitext(mp4)[0]; t0 = time.time(); keep = f"/tmp/sync/old_{os.path.basename(stem)}"
     try:
@@ -736,7 +736,7 @@ def upgrade(mp4, src, c, key):
         if why:
             raise Keep(why)
         yt = None
-        if R.duration_of(new) > R.YT_MAX:
+        if youtube and R.duration_of(new) > R.YT_MAX:
             import kt_payoff
             ends = [(e - a, x.split()[-1]) for _s, e, x in kt_payoff.sentences(src, max(0, a - 5), b + 5) if re.search(r"[.!?][\"')]*$", x.strip())]
             win = R.yt_window(kt_snap.silences(src), a, b); yt = os.path.splitext(new)[0] + "__yt59.mp4"
