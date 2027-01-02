@@ -25,7 +25,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - id: p
-        env: { N: "${{ inputs.n || '4' }}", ONLY: "${{ inputs.only }}" }
+        env: { N: "${{ inputs.n || '6' }}", ONLY: "${{ inputs.only }}" }
         run: |
           c=$(python factory/new_look.py pick "$N" "$ONLY"); echo "$c"; echo "clips=$c" >> "$GITHUB_OUTPUT"
   make:
