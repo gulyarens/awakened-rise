@@ -5,9 +5,11 @@
   "ok": false
  },
  "KT_MILLIONAIRE2/01_THE-POWER-OF-YOUR-WORDS_77s.mp4": {
-  "tries": 4,
+  "tries": 0,
   "at": "2027-01-02",
-  "ok": false
+  "ok": false,
+  "ready": true,
+  "why": "everything that needs no AI is right"
  },
  "KT_YOUR22/02_IF-YOU-LOOK-AT-GUYS-TODAY-LIKE_98s.mp4": {
   "tries": 2,
@@ -25,29 +27,39 @@
   "ok": true
  },
  "KT_HOW18/01_IF-YOU-WANT-TO-MAKE-HUGE-AMOUNTS_92s.mp4": {
-  "tries": 1,
+  "tries": 0,
   "at": "2027-01-02",
-  "ok": false
+  "ok": false,
+  "ready": true,
+  "why": "everything that needs no AI is right"
  },
  "KT_YOUR21/02_IF-YOU-HANG-AROUND-FIVE-PEOPLE_97s.mp4": {
-  "tries": 2,
+  "tries": 0,
   "at": "2027-01-02",
-  "ok": true
+  "ok": false,
+  "ready": true,
+  "why": "everything that needs no AI is right"
  },
  "KT_KEVIN10/02_IF-YOU-HAD-100-MILLION-CASH-IN_53s.mp4": {
-  "tries": 3,
+  "tries": 0,
   "at": "2027-01-02",
-  "ok": true
+  "ok": false,
+  "ready": true,
+  "why": "everything that needs no AI is right"
  },
  "KT_WEALTH26/01_THE-GREATEST-SECRET-OF-MAKING-MONEY_73s.mp4": {
-  "tries": 1,
+  "tries": 2,
   "at": "2027-01-02",
-  "ok": false
+  "ok": false,
+  "ready": false,
+  "why": "a guest sits beside Kevin: no clean room for our words"
  },
  "KT_INSIDE4/01_YOU-DONT-HAVE-TO-BE-RICH_94s.mp4": {
-  "tries": 1,
+  "tries": 2,
   "at": "2027-01-02",
-  "ok": false
+  "ok": false,
+  "ready": false,
+  "why": "a guest sits beside Kevin: no clean room for our words"
  },
  "KT_MILLIONAIRE2/02_MAKING-MONEY-IS-EASIER-TODAY_41s.mp4": {
   "tries": 1,
@@ -55,9 +67,11 @@
   "ok": true
  },
  "KT_THE27/01_IF-YOU-HAVE-ANY-TYPE-OF-HOME_97s.mp4": {
-  "tries": 1,
+  "tries": 0,
   "at": "2027-01-02",
-  "ok": false
+  "ok": false,
+  "ready": true,
+  "why": "everything that needs no AI is right"
  },
  "KT_WHY10/01_YOUR-LIFE-ON-YOUR-ROAD-TO-SUCCESS_96s.mp4": {
   "tries": 1,
@@ -70,19 +84,25 @@
   "ok": true
  },
  "KT_THE23/01_THE-MOST-COMMON-ONE-THAT-HENRY-FORD_95s.mp4": {
-  "tries": 1,
+  "tries": 0,
   "at": "2027-01-02",
-  "ok": false
+  "ok": false,
+  "ready": true,
+  "why": "everything that needs no AI is right"
  },
  "KT_WHY9/01_IF-YOU-WANT-TO-GET-RICH_85s.mp4": {
-  "tries": 1,
+  "tries": 0,
   "at": "2027-01-02",
-  "ok": false
+  "ok": false,
+  "ready": true,
+  "why": "everything that needs no AI is right"
  },
  "KT_KEVIN6/01_IF-YOU-READ-ANY-BOOK-ON-SUCCESS_97s.mp4": {
-  "tries": 1,
+  "tries": 0,
   "at": "2027-01-02",
-  "ok": false
+  "ok": false,
+  "ready": true,
+  "why": "everything that needs no AI is right"
  },
  "KT_MANIFEST/01_YOU-CANT-FIND-THAT-IN-ANY-BOOK_85s.mp4": {
   "tries": 1,
@@ -90,9 +110,11 @@
   "ok": false
  },
  "KT_THEYRE/01_THE-BIGGER-PICTURE-OF-LIFE_44s.mp4": {
-  "tries": 1,
+  "tries": 0,
   "at": "2027-01-02",
-  "ok": false
+  "ok": false,
+  "ready": true,
+  "why": "everything that needs no AI is right"
  },
  "KT_MINDSET10/01_YOU-HAVE-TO-FEED-YOUR-MIND-WITH_79s.mp4": {
   "tries": 1,
@@ -110,8 +132,45 @@
   "ok": false
  },
  "KT_POSITIVE/01_IF-YOU-READ-POSITIVE-THINKING-BOOKS_87s.mp4": {
+  "tries": 0,
+  "at": "2027-01-02",
+  "ok": false,
+  "ready": true,
+  "why": "everything that needs no AI is right"
+ },
+ "KT_THE31/01_YOU-CAN-CREATE-AS-MUCH-MONEY-AS_112s.mp4": {
+  "tries": 0,
+  "at": "2027-01-02",
+  "ok": false,
+  "ready": true,
+  "why": "everything that needs no AI is right"
+ },
+ "KT_HOW15/01_THE-ONE-THING-THAT-RICH-PEOPLE-DO_67s.mp4": {
   "tries": 1,
   "at": "2027-01-02",
-  "ok": false
+  "ok": false,
+  "ready": false,
+  "why": "NOT FINISHED at 'car.': he does not stop there (0.02 s before the next word)"
+ },
+ "KT_THE11/01_THE-BEST-VALUE-AND-BECOME-A-MAGNIFICENT_86s.mp4": {
+  "tries": 1,
+  "at": "2027-01-02",
+  "ok": false,
+  "ready": false,
+  "why": "a guest sits beside Kevin: no clean room for our words"
+ },
+ "KT_HOW13/01_TWO-DAYS-LATER-IM-STAYING-AT-THE_61s.mp4": {
+  "tries": 0,
+  "at": "2027-01-02",
+  "ok": false,
+  "ready": true,
+  "why": "everything that needs no AI is right"
+ },
+ "KT_YOUR21/01_YOU-WANT-TO-BE-IN-THE-SAME_107s.mp4": {
+  "tries": 0,
+  "at": "2027-01-02",
+  "ok": false,
+  "ready": true,
+  "why": "everything that needs no AI is right"
  }
 }
