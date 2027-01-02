@@ -1,7 +1,7 @@
 {
- "made_at": "2027-01-01T21:27Z",
+ "made_at": "2027-01-02T00:39Z",
  "days": 30,
- "clips": 114,
+ "clips": 115,
  "dms": 0,
  "dms_per_clip": 0.0,
  "clips_with_dms": 0,
@@ -81,12 +81,12 @@
    },
    {
     "group": "words and thoughts",
-    "clips": 15,
+    "clips": 16,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 42
+    "median_ig_views": 41
    }
   ],
   "opener": [
@@ -128,12 +128,12 @@
    },
    {
     "group": "other",
-    "clips": 75,
+    "clips": 76,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 124
+    "median_ig_views": 120
    },
    {
     "group": "do you know",
@@ -220,7 +220,7 @@
    },
    {
     "group": "90 s and up",
-    "clips": 30,
+    "clips": 31,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -258,7 +258,7 @@
    },
    {
     "group": "unknown",
-    "clips": 2,
+    "clips": 3,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -274,7 +274,7 @@
   "tiktok": 0
  },
  "last_7_days": {
-  "clips": 33,
+  "clips": 34,
   "dms": 0
  },
  "winners": [],
