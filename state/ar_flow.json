@@ -187,6 +187,11 @@
    "at": "2027-01-01T14:36:06",
    "what": "instagram",
    "error": "HTTPSConnectionPool(host='graph.facebook.com', port=443): Read timed out. (read timeout=25)"
+  },
+  {
+   "at": "2027-01-02T08:43:12",
+   "what": "instagram",
+   "error": "HTTPSConnectionPool(host='graph.facebook.com', port=443): Read timed out. (read timeout=25)"
   }
  ],
  "tries": {}
