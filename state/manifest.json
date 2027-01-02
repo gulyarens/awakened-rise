@@ -14102,7 +14102,11 @@
    "hook": "this is why people out there know about success",
    "bytes": 19095392,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-11T08:04",
+   "cta_keyword": "TRAINING",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   }
  ]
 }
