@@ -14114,7 +14114,11 @@
    "hook": "If you want oranges plant an orange tree",
    "bytes": 41633844,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-02T18:04",
+   "cta_keyword": "TRAINING",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   }
  ]
 }
