@@ -1,43 +1,36 @@
-## ep_v72tj4g_p5: 0 of 1 clip(s) passed every gate
+## ep_v6mpcxl_p3: 0 of 1 clip(s) passed every gate
 
 
-## 2027-01-02 03:39
-ep_v72tj4g_p5__s0 (KT_WEALTH25): 0 of 0 passed pre-render gates
+## 2027-01-02 06:57
+  drop KT_LUCK/THE-VEGAS-HIGH-LIMIT-SLOT-WIN: hook - 845px wide at 44px - over the 780px safe zone, will be cut off on a phone
+ep_v6mpcxl_p3__s0 (KT_LUCK): 0 of 1 passed pre-render gates
 nothing to build
 
 
-- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
-
-## ep_v73yyiw_p17: 0 of 1 clip(s) passed every gate
+## ep_v6q4znk_p6: 0 of 1 clip(s) passed every gate
 
 
-## 2027-01-02 03:40
-ep_v73yyiw_p17__s0 (KT_MANIFESTING2): 0 of 0 passed pre-render gates
+## 2027-01-02 06:57
+  drop KT_MILLION/THE-SECRET-TO-BECOMING-MENTALLY-BROKE: hook - 870px wide at 44px - over the 780px safe zone, will be cut off on a phone
+ep_v6q4znk_p6__s0 (KT_MILLION): 0 of 1 passed pre-render gates
 nothing to build
 
 
-- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
-
-## ep_v77l7um_p5: 1 of 1 clip(s) passed every gate
+## ep_v6sg6dz_p3: 0 of 1 clip(s) passed every gate
 
 
-## 2027-01-02 03:50
-  note KT_MINDSET11/IF-YOU-WANT-ORANGES-PLANT-SEEDS: end snapped 4697.04 -> 4698.83s (after 'and liberation in life')
-ep_v77l7um_p5__s0 (KT_MINDSET11): 1 of 1 passed pre-render gates
+## 2027-01-02 07:17
+  note KT_PURPOSE/THE-DIFFERENCE-BETWEEN-A-WARRIOR-AND-BARBARIAN: end snapped 1592.14 -> 1590.89s (after 'will, in most people?')
+ep_v6sg6dz_p3__s0 (KT_PURPOSE): 1 of 1 passed pre-render gates
 
-RENDER ep_v77l7um_p5__s0
-  PASS 01_IF-YOU-WANT-ORANGES-PLANT-SEEDS_79s.mp4  01_IF-YOU-WANT-ORANGES-PLANT-SEEDS_79s.mp4             17 captions vs the sound  median +0
-       FIRST 5s : If you want oranges, number one, you have to plant an orange tree seed. | LAST  8s : Your attention. And that gives you complete freedom and liberation in life.
-TEST MODE - passing clips NOT uploaded or queued: KT_MINDSET11
-  test clip kept in previews: TEST_KT_MINDSET11--01_IF-YOU-WANT-ORANGES-PLANT-SEEDS_79s.mp4
+RENDER ep_v6sg6dz_p3__s0
+  FAIL 01_THE-DIFFERENCE-BETWEEN-A-WARRIOR-AND-BARBARIAN_87s.mp4: not Kevin - somebody else opens the clip
 
 
-## UPLOAD
-1 clip(s) to add:
-   TSS_KT_MINDSET11/01_IF-YOU-WANT-ORANGES-PLANT-SEEDS_79s.mp4  (42 MB)
-      + 01_IF-YOU-WANT-ORANGES-PLANT-SEEDS_79s__story.mp4
-      + 01_IF-YOU-WANT-ORANGES-PLANT-SEEDS_79s__yt59.mp4
-   added TSS_KT_MINDSET11/01_IF-YOU-WANT-ORANGES-PLANT-SEEDS_79s.mp4
+## ep_v6w8h8e_p3: 0 of 1 clip(s) passed every gate
 
-manifest now holds 531 clips
-commit and push state/manifest.json to let the machine see them
+
+## 2027-01-02 06:58
+  drop KT_ASSOCIATIONS/THE-RICHEST-MAN-ASSOCIATION-RULE: hook - 831px wide at 44px - over the 780px safe zone, will be cut off on a phone
+ep_v6w8h8e_p3__s0 (KT_ASSOCIATIONS): 0 of 1 passed pre-render gates
+nothing to build
