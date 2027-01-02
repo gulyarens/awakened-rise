@@ -79,6 +79,8 @@ def make(file):
     import kt_payoff, kt_render as R
     dur = R.duration_of(mp4); said = [w[2].strip() for w in kt_payoff.heard_words(mp4, max(0, dur - 9), dur) if re.search(r"\w", w[2])]
     end = " ".join(said[-5:]); print(f"the finished clip ends on: {end}", flush=True)
+    if abs(dur - (b - a)) > .7:                                       # the renderer let him finish later than the plan said
+        print(f"the finished clip runs {dur:.1f} s, the plan {b - a:.1f} s: its own length counts", flush=True); c = dict(c, out=round(a + dur, 2))
     res["ok"] = bool(said) and style_auto.upgrade(mp4, src, dict(c, end_words=end), "look_" + re.sub(r"\W", "_", name[:-4]), youtube=False)
     for f in glob.glob(glob.escape(mp4[:-4]) + "*") if res["ok"] else []:
         shutil.copy(f, "/tmp/look"); res["files"].append(os.path.basename(f))

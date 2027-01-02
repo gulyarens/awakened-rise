@@ -105,16 +105,22 @@ def heard(src, a, b, key, fix):
     return [w for w in ws if re.search(r"[A-Za-z0-9]", w[2])]
 
 
-def page_text(mp4, secs):
-    """Lines of text that stay at one spot behind him: a web page or an advert on the screen share (1 Jan 2027, "stop accepting": our words lay on a
-    book advert and could not be read). Measured on 4 clips: 4 lines there, 0 on the others."""
+def samples(mp4, secs, n=24):
+    import cv2
+    v = cv2.VideoCapture(mp4); out = []
+    for k in range(n):
+        v.set(cv2.CAP_PROP_POS_MSEC, secs * 1000 * (k + .5) / n); ok, im = v.read()
+        if ok:
+            out.append(cv2.cvtColor(cv2.resize(im, (960, 540), interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2GRAY))
+    return out
+
+
+def page_text(gs):
+    """Lines of text that stay at one spot behind him, as (x0, x1) in 0..1: a web page or an advert on the screen share (1 Jan 2027, "stop
+    accepting": our words lay on a book advert and could not be read). Measured on 4 clips: 4 lines there, 0 on the others."""
     import cv2, numpy as np
-    v = cv2.VideoCapture(mp4); seen = []
-    for k in range(24):
-        v.set(cv2.CAP_PROP_POS_MSEC, secs * 1000 * (k + .5) / 24); ok, im = v.read()
-        if not ok:
-            continue
-        g = cv2.cvtColor(cv2.resize(im, (960, 540), interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2GRAY)
+    seen = []
+    for g in gs:
         b = (cv2.morphologyEx(g, cv2.MORPH_TOPHAT, np.ones((9, 9), np.uint8)) > 60).astype("uint8")          # thin bright strokes
         st = cv2.connectedComponentsWithStats(cv2.morphologyEx(b, cv2.MORPH_CLOSE, np.ones((3, 15), np.uint8)))[2]; m = np.zeros_like(b)
         for x, y, w, h, a in st[1:]:
@@ -122,9 +128,55 @@ def page_text(mp4, secs):
                 m[y:y + h, x:x + w] = 1
         seen.append(m)
     if not seen:
-        return 0
+        return []
     st = cv2.connectedComponentsWithStats((np.mean(seen, 0) > .35).astype("uint8"))[2]
-    return sum(1 for x in st[1:] if x[2] >= 50)
+    return [(x[0] / 960, (x[0] + x[2]) / 960) for x in st[1:] if x[2] >= 50]
+
+
+def panel_edge(gs, lo, hi, last):
+    """Where his own picture begins: an upright line that stands between lo and hi in every frame (0..1), the one nearest to him. None = no such line."""
+    import numpy as np
+    m = np.median([np.abs(g[:, 2:].astype("f4") - g[:, :-2]) for g in gs], 0) > 9; col = m.mean(0)
+    col = np.maximum(col, np.maximum(np.roll(col, 1), np.roll(col, -1)))
+    xs = [x for x in range(max(int(lo * 960), 2), min(int(hi * 960), 955)) if col[x] >= .55]
+    return ((xs[-1] if last else xs[0]) + 1) / 960 if xs else None
+
+
+def beside_him(seen, gs):
+    """[(x0, x1)] of the picture to put out of focus: a guest or a web page that shares the screen with him, so our words never lie on a face or on
+    other text (1 Jan 2027, "$100 million": the words stood on the host's face)."""
+    his = [max(fs, key=lambda f: f[3] + f[2]) for _t, fs in seen if fs and max(f[3] for f in fs) >= .22]
+    if len(his) < 4:
+        return []
+    med = lambda v: sorted(v)[len(v) // 2]
+    xs = sorted(f[0] for f in his); cx, fw = med(xs), med([f[2] for f in his]); L, R = cx - fw * .62, cx + fw * .62
+    other = [f for _t, fs in seen for f in fs if f[3] < .15 and f[2] >= .06 and not L - .02 < f[0] < R + .02]
+    text, out = page_text(gs), []
+    for left in (True, False):
+        fs = [f for f in other if (f[0] < cx) == left]; guest = len(fs) >= .4 * len(his); page = sum(1 for a, b in text if (b < L + .03 if left else a > R - .03)) >= 2
+        if not guest and not page:
+            continue
+        steady = xs[int(len(xs) * .9)] - xs[int(len(xs) * .1)] < .13
+        g = med([f[0] + f[2] / 2 if left else f[0] - f[2] / 2 for f in fs]) if guest else (.02 if left else .98)
+        e = panel_edge(gs, g if left else R, L if left else g, left) if steady else None
+        if e is None:
+            if guest:
+                raise Keep("a guest sits beside Kevin: no clean room for our words")
+            continue
+        out.append((0.0, e + .004) if left else (e - .004, 1.0))
+    return out
+
+
+def quiet(cut, areas):
+    """Those parts of the picture far out of focus and dark."""
+    new, chain, last = cut[:-4] + "_q.mp4", "", "0:v"
+    for k, (a, b) in enumerate(areas):
+        x = int(a * 1920) // 2 * 2; w = min(1920, int(b * 1920) // 2 * 2) - x
+        chain += f"[{last}]split[a{k}][b{k}];[b{k}]crop={w}:1080:{x}:0,gblur=sigma=70:steps=3,lutyuv=y=16+(val-16)*0.36:u=128+(val-128)*0.6:v=128+(val-128)*0.6[c{k}];[a{k}][c{k}]overlay={x}:0[o{k}];"
+        last = f"o{k}"
+    subprocess.run([FF, "-nostdin", "-y", "-loglevel", "error", "-i", cut, "-filter_complex", chain.rstrip(";"), "-map", f"[{last}]", "-map", "0:a", "-c:v", "libx264",
+                    "-preset", "veryfast", "-crf", "14", "-pix_fmt", "yuv420p", "-c:a", "copy", new], check=True)
+    os.replace(new, cut)
 
 
 def sentence_case(ws):
@@ -484,9 +536,12 @@ def hear_again(cut, words, said):
             words[i] = (a, b, (w[0].upper() if old[0].isupper() else w[0]) + w[1:] + re.search(r"[^A-Za-z0-9']*$", old).group(0))
 
 
+SEEN = {}          # his face in this clip, looked at once
+
+
 def plan(cut, words, end, hook, B):
     """style_sync's spec for this clip."""
-    t = [w[2] for w in words]; r = None; seen = faces(cut, end + 1.5); gone = []
+    t = [w[2] for w in words]; r = None; seen = SEEN.pop(cut, None) or faces(cut, end + 1.5); gone = []
     for i, w in enumerate(words):
         if not him(seen, w[0], w[1]) and not wide(seen, w[0], w[1]):
             gone += [i]
@@ -626,7 +681,10 @@ def make(src, t_in, t_out, hook, out, key="clip", fix=None, work=None, end_words
     subprocess.run([FF, "-nostdin", "-y", "-loglevel", "error", "-ss", f"{t_in:.3f}", "-t", f"{T + 5:.3f}", "-i", src, "-vf",
                     "scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080,fps=30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "14",
                     "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "256k", cut], check=True)
-    if page_text(cut, T) >= 2:
+    SEEN[cut] = faces(cut, T + 1.5); areas = beside_him(SEEN[cut], samples(cut, T))
+    if areas:
+        quiet(cut, areas); print("    out of focus beside him: " + ", ".join(f"{a:.2f}-{b:.2f}" for a, b in areas), flush=True)
+    if len(page_text(samples(cut, T))) >= 2:
         raise Keep("a page of text stands behind Kevin: our words could not be read on it")
     allw = heard(src, t_in, t_out + 5, key, fix)
     import kt_render as R
