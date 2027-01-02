@@ -1,5 +1,5 @@
 {
- "made_at": "2027-01-02T06:39Z",
+ "made_at": "2027-01-02T09:29Z",
  "days": 30,
  "clips": 116,
  "dms": 0,
@@ -86,7 +86,7 @@
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 41
+    "median_ig_views": 42
    }
   ],
   "opener": [
@@ -216,7 +216,7 @@
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 109
+    "median_ig_views": 117
    },
    {
     "group": "90 s and up",
@@ -240,21 +240,21 @@
    },
    {
     "group": "skip 40-60%",
-    "clips": 71,
+    "clips": 70,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 136
+    "median_ig_views": 137
    },
    {
     "group": "skip over 60%",
-    "clips": 39,
+    "clips": 40,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 33
+    "median_ig_views": 32
    },
    {
     "group": "unknown",
@@ -268,13 +268,13 @@
   ]
  },
  "platform_views": {
-  "instagram": 14516,
+  "instagram": 14599,
   "youtube": 86,
-  "facebook": 104382,
+  "facebook": 104899,
   "tiktok": 0
  },
  "last_7_days": {
-  "clips": 35,
+  "clips": 34,
   "dms": 0
  },
  "winners": [],
@@ -282,8 +282,8 @@
   {
    "file": "KT_HOW10/02_A-BROKE-PERSON-THINKS_101s.mp4",
    "hook": "A broke person thinks",
-   "ig_views": 7,
-   "skip": 71.4,
+   "ig_views": 8,
+   "skip": 75,
    "len": 101,
    "topic": "words and thoughts"
   },
@@ -320,12 +320,12 @@
    "topic": "words and thoughts"
   },
   {
-   "file": "KT_I2/01_YOU-WANT-TO-HAVE_63s.mp4",
-   "hook": "You want to have",
+   "file": "KT_MINDSET8/02_WORKING-18-HOURS-A-DAY-FOR-SUCCESS_66s.mp4",
+   "hook": "The rich never work two hours a week",
    "ig_views": 12,
-   "skip": 60,
-   "len": 63,
-   "topic": "other"
+   "skip": 40,
+   "len": 66,
+   "topic": "goals, asking, wishes"
   }
  ]
 }
