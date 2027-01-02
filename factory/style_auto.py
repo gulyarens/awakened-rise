@@ -259,17 +259,18 @@ def wide(seen, t0, t1):
 
 
 def crop(face, side):
-    """The window on the 1920x1080 picture with room for words on that side of his face, or None."""
+    """The window on the 1920x1080 picture with room for words on that side of his face, or None. Never its outer 10 pixels: some episodes have a
+    coloured line there (2 Jan 2027, "$100 million")."""
     cx, cy, fw = face[0] * 1920, face[1] * 1080, face[2] * 1920
     if side == "KU":                                            # a close-up: the whole picture, the words in the band under his chin
         room = round((1 - (cy + fw * .70) / 1080) * 608) - 28
         return [10, 0, 1900, room] if room >= 48 else None
     if side == "KC":
         w = 1500 if fw < 330 else 1900; h = w * 608 / 1080
-        x = min(max(0, cx - w / 2), 1920 - w); y = min(max(0, cy - h * .32), 1080 - h)
+        x = min(max(10, cx - w / 2), 1910 - w); y = min(max(0, cy - h * .32), 1080 - h)
         return [round(x), round(y), w] if (cy + fw * .75 - y) / h < .70 else None
     for w in (1600, 1450, 1300, 1160, 1080):
-        x = min(max(0, cx - w * (.72 if side == "K1" else .28)), 1920 - w); f, r = (cx - x) / w, .62 * fw / w
+        x = min(max(10, cx - w * (.72 if side == "K1" else .28)), 1910 - w); f, r = (cx - x) / w, .62 * fw / w
         if (f - r > .50) if side == "K1" else (f + r < .50):
             h = w * 608 / 1080
             return [round(x), round(min(max(0, cy - h * .42), 1080 - h)), w]
@@ -303,7 +304,9 @@ names that can be filmed gets its own shot, also in a quick list ("a car", "a bo
 spread over the clip; usually 40 to 55 percent of the phrases. The same thing named twice uses the same "show" and "q". "show" names only what he names ("a man hits a golf ball", "a television", "a sofa",
 "a watch"), with no place, colour, material, light or mood: every extra detail makes it impossible to find. "else": the simpler thing in the same words,
 easy to find ("knocks on the front door": show "a hand knocks on a door", else "a front door"; "a bag full of rats": else "a rat"). "q": three different
-searches of 1 to 3 plain words for a stock video site ("golf swing", "golfer", "golf course"). When he lists makers (Rolls Royce, Ferrari, Rolex) never show a whole car or watch, it would be the wrong make: show "hands on a leather steering wheel" or the like, once for the whole list. No brand names, no famous people, no writing on screen, nothing medical or violent.%s"""
+searches of 1 to 3 plain words for a stock video site ("golf swing", "golfer", "golf course"). When he lists makers (Rolls Royce, Ferrari, Rolex) never show a whole car or watch, it would be the wrong make: show "hands on a leather steering wheel" or the like, once for the whole list. No brand names, no famous people, no writing on screen, nothing medical or violent.
+A god, prophet, saint or person known by name is never shown, nor a statue of one: "kevin". A figure of speech is not a thing ("pour my knowledge into your cup", "it will go on the floor", "went down"): "kevin",
+unless the thing itself is what he talks about. Keep the kind he means: with a hundred million dollars a plane is "a private jet", never a small old one.%s"""
 
 
 def bare(show):
@@ -434,7 +437,8 @@ def sheet(ims, labels, w=400):
 STRICT = ("Refuse: any readable brand name, logo, watermark or writing, also small on a watch, car, shirt, screen or sign; a famous person; cartoons, 3D or computer-made pictures; "
           "nudity (also a statue or painting), violence, needles, pills; a child as the main subject; a green or blue screen; anything that shows something else, or only hints at it; "
           "the thing too small, half hidden or hard to make out in one glance at a phone; a scene that clashes with his story (a boat on a river while he talks of someone at his door, "
-          "farm or factory machines while he talks of a man holding a bag).")
+          "farm or factory machines while he talks of a man holding a bag); another kind than the one named (a propeller plane for a private jet, a statue of someone else); "
+          "teeth, skin or an eye so close that it is unpleasant; anything old, dirty or broken that he did not call so.")
 
 
 def footage(shots, B):
@@ -478,6 +482,20 @@ def footage(shots, B):
                 ims.append(Image.open(BytesIO(b)))
         return (at, ims) if len(ims) == 3 else None
 
+    def fits(rows):
+        """{number: True} where what was SEEN is what he MEANS (2 Jan 2027: the look said "an alarm clock on a wooden floor" and still passed it for
+        "the floor", and a Buddha for Krishna). Judged on the words alone, without the picture's charm."""
+        rows = [(i, s, v) for i, s, v in rows if isinstance(v, dict) and v.get("ok") is True]
+        if not rows:
+            return {}
+        r = ask("Someone speaks and the picture cuts to a stock shot. Would a viewer see at once why this shot is there?\n"
+                + "\n".join(f"{i}: he says \"{shots[s]['says']}\"; wanted: {thing(s)}; the shot shows: {str(v.get('sees'))[:120]}; the eye goes to: {str(v.get('main'))[:40]}" for i, s, v in rows)
+                + "\nno = the main thing is something else (an alarm clock for a floor), another person or god, a clearly different kind (a propeller plane for a private jet), or odd beside his words. "
+                "yes = it is the thing, whatever its colour, place, age or number."
+                + ' Return JSON {"fits":{"1":"yes|no"}} with every number.', light=True)
+        f = r.get("fits"); f = f if isinstance(f, dict) else {}
+        return {i: str(f.get(str(i))).strip().lower() in ("yes", "true") for i, _s, _v in rows}
+
     def round_(turn):
         nonlocal qs
         left = [s for s in shots if s not in ok and qs.get(s)]
@@ -500,16 +518,19 @@ def footage(shots, B):
             if look:
                 r = ask("Check these stock shots before they go into a video. One picture each: its first, middle and last moment, and the middle one again, large.\n"
                         + "\n".join(f"{i}: must show: {thing(x[0])} (he says: \"{shots[x[0]]['says']}\")" for i, x in enumerate(look, 1)) + "\nThe pictures come in that order. " + STRICT
-                        + ' Return JSON {"check":{"1":{"sees":"first, what is really in the picture, 4 to 10 words, without guessing","brand":"the maker, logo or name you can read anywhere on a watch, car, phone, laptop, bag, shirt, screen or sign, else empty","bare":false,"symbol":false,"ok":true,"why":"few words","words":"middle|left|right|top|low"}}}. "ok" when the thing itself is clearly '
+                        + ' Return JSON {"check":{"1":{"sees":"first, what is really in the picture, 4 to 10 words, without guessing","brand":"the maker, logo or name you can read anywhere on a watch, car, phone, laptop, bag, shirt, screen or sign, else empty","bare":false,"symbol":false,"ok":true,"why":"few words","main":"the one thing that draws the eye first, 1 to 4 words","words":"middle|left|right|top|low"}}}. "ok" when the thing itself is clearly '
+                        'the main thing in the picture, not what something else stands on, and '
                         'seen in all three moments and nothing refused is in them. Judge the thing only: the room, place, age, style, colour, size or how many never matter. "bare" = true for a naked or half naked body, also a statue or a painting. "symbol" = true when it only stands for his words (an escalator for a rising price) and is not the thing itself. "words" = where large words would cover no face and not the main thing.',
                         [close_look(ims, str(i)) for i, (_s, _h, _a, ims) in enumerate(look, 1)])
-                ch = r.get("check") or {}
+                ch = r.get("check") or {}; fit = fits([(i, s, ch.get(str(i))) for i, (s, *_r) in enumerate(look, 1)])
                 for i, (s, h, at, _) in enumerate(look, 1):
                     v = ch.get(str(i)); v = v if isinstance(v, dict) else {}
                     print(f"    {s}: {'yes' if v.get('ok') is True else 'no'} P{h['id']} [{str(v.get('sees'))[:60]}] {str(v.get('why'))[:70]}", flush=True)
                     bad = [k for k in ("brand", "bare", "symbol") if v.get(k) and str(v[k]).strip().lower() not in ("", "none", "no", "false", "empty", "n/a", "null")]
                     if bad:                                          # the AI named a fault itself, whatever its "ok" says
                         print(f"      refused: {', '.join(f'{k} {str(v[k])[:30]}' for k in bad)}", flush=True)
+                    if v.get("ok") is True and not fit.get(i):
+                        print(f"      refused: not what he means ({str(v.get('main'))[:30]})", flush=True); bad = ["other"]
                     if v.get("ok") is True and not bad and s not in ok:
                         ok[s] = {"id": f"P{h['id']}", "at": at, "page": h["page"], "secs": h["secs"],
                                  "side": {"left": "<left> ", "right": "<right> ", "top": "<top> ", "low": "<low> "}.get(v.get("words"), "")}
@@ -531,6 +552,53 @@ def footage(shots, B):
         except Keep as e:                                            # the AI is out: what is already approved still counts
             print(f"    footage stops here: {e}", flush=True); break
     return ok
+
+
+# ---- our words never lie on a face in the footage (2 Jan 2027: "thinking" stood across a man's face; the AI had said the middle was free) ----
+def stock_faces(f, at, secs):
+    """Every face in those seconds of a shot, as (x0, y0, x1, y1) of the picture, four times a second."""
+    import cv2, numpy as np
+    det = cv2.FaceDetectorYN_create(os.path.join(HERE, "assets", "yunet.onnx"), "", (960, 540), 0.55, 0.3, 5000)
+    p = subprocess.run([FF, "-nostdin", "-loglevel", "error", "-ss", f"{at:.2f}", "-t", f"{secs:.2f}", "-i", f, "-an", "-vf",
+                        "fps=4,scale=960:540:force_original_aspect_ratio=increase,crop=960:540", "-f", "rawvideo", "-pix_fmt", "bgr24", "-"], capture_output=True).stdout
+    n, out = 960 * 540 * 3, []
+    for i in range(len(p) // n):
+        found = det.detect(np.frombuffer(p[i * n:(i + 1) * n], np.uint8).reshape(540, 960, 3))[1]
+        out += [(q[0] / 960, q[1] / 540, (q[0] + q[2]) / 960, (q[1] + q[3]) / 540) for q in (found if found is not None else []) if q[2] / 960 >= .03]
+    if not p:
+        raise Keep("a shot could not be read for faces")
+    return out
+
+
+def sync():
+    """style_sync itself, for its layout: the words are measured where they will really stand."""
+    if "style_sync" not in sys.modules:
+        import importlib.util as U
+        m = U.module_from_spec(U.spec_from_file_location("style_sync", os.path.join(HERE, "style_sync.py"))); sys.modules["style_sync"] = m; m.__spec__.loader.exec_module(m)
+    return sys.modules["style_sync"]
+
+
+def word_boxes(toks, side):
+    """Where the words of one phrase stand on a shot, as (x0, y0, x1, y1) of the window."""
+    S = sync(); lines = []
+    for ln in toks.split(" / "):
+        lines.append([])
+        for x in ln.split():
+            st, w = x.split(":", 1); lines[-1].append({"k": st[0], "c": st[1:].strip("-"), "x": "-" in st, "w": w, "t": 0})
+    its = S.layout({"lines": lines, "shot": "P0@0", "side": side.strip(), "room": 0})
+    return [((o["xy"][0] + o["m"]) / S.PW, (o["xy"][1] + o["m"]) / S.PH, (o["xy"][0] + o["mask"].size[0] - o["m"]) / S.PW, (o["xy"][1] + o["mask"].size[1] - o["m"]) / S.PH) for o in its]
+
+
+def free_side(phrases, fs, first=""):
+    """The place where no word of these phrases touches a face, or None. The shot is slowly enlarged, up to 12%: faces are measured at both ends."""
+    grown = [tuple((v - .5) / z + .5 for v in f) for f in fs for z in (1, .88)]
+    def hit(w, f):
+        x, y = min(w[2], f[2]) - max(w[0], f[0]), min(w[3], f[3]) - max(w[1], f[1])
+        return x > 0 and y > 0 and x * y > .02 * (f[2] - f[0]) * (f[3] - f[1])
+    for side in dict.fromkeys([first, "", "<left> ", "<right> ", "<low> ", "<top> "]):
+        if not any(hit(w, f) for p in phrases for w in word_boxes(p, side) for f in grown):
+            return side
+    return None
 
 
 ANYONE = re.compile(r"(?i)^\W*(an? |the |some |two |three |several )?(other |random |single )?(person|man|woman|people|men|women|adult|human|figure|someone)( (standing|talking|speaking|walking|sitting|alone))?\W*$|assets?$|\bconcept")
@@ -638,6 +706,18 @@ def plan(cut, words, end, hook, B):
             run = [q for q in ps if q["pic"] is o["pic"]] + [p]; long = max(q["t1"] for q in run) - min(q["t0"] for q in run)
             if long <= 9 and o["pic"]["at"] + long + .8 <= o["pic"]["secs"]:
                 p["pic"] = o["pic"]
+    for s, g in list(got.items()):
+        on = [p for p in ps if p["pic"] is g]
+        fs = stock_faces(os.path.join(B, f"{g['id']}.mp4"), g["at"], on[-1]["t1"] - on[0]["t0"]) if on else []
+        side = free_side([tokens(p, t) for p in on], fs, g["side"]) if fs else g["side"]
+        if side != g["side"]:
+            print(f"    {s} {g['id']}: {'a face everywhere the words could go: shot left out' if side is None else 'words moved off a face to ' + (side.strip() or 'the middle')}", flush=True)
+        if side is None:
+            del got[s]
+            for p in on:
+                p["pic"] = None
+        else:
+            g["side"] = side
     kev, spec, last, flip, src, card = {}, [], None, 0, {}, 0
     for n, p in enumerate(ps):
         if p["pic"]:
