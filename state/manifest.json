@@ -14035,8 +14035,10 @@
    "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says making money today is easier than ever before in history. With the internet, with AI, with Amazon, and all the different ways you can market and sell products and services online, it is easier to make money than ever before. You can make more money faster today than ever before in history and you don't need a lot of money to get started.\n\nWhat would change in your life if you started using these tools today?\n\n#kevintrudeau #mindset #manifestation #wealthmindset #successhabits #wish",
    "hook": "Making money is easier today than ever",
    "bytes": 12832934,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "moved": "remade in the new style for the second page"
+   },
    "scheduled_at": "2027-01-09T11:14",
    "cta_keyword": "TRAINING",
    "cta_variant": 0,
@@ -14189,6 +14191,14 @@
    "cta_keyword": "TRAINING",
    "cta_variant": 4,
    "cta_kind": "offer"
+  },
+  {
+   "file": "TSS_KT_MILLIONAIRE2/02_MAKING-MONEY-IS-EASIER-TODAY_41s.mp4",
+   "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says making money today is easier than ever before in history. With the internet, with AI, with Amazon, and all the different ways you can market and sell products and services online, it is easier to make money than ever before. You can make more money faster today than ever before in history and you don't need a lot of money to get started.\n\nWhat would change in your life if you started using these tools today?\n\n#kevintrudeau #mindset #manifestation #wealthmindset #successhabits #wish",
+   "hook": "Making money is easier today than ever",
+   "bytes": 17135766,
+   "done": false,
+   "status": {}
   }
  ]
 }
