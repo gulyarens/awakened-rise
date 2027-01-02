@@ -14136,7 +14136,11 @@
    "hook": "The people I hang around with talk jets",
    "bytes": 33731725,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-05T18:11",
+   "cta_keyword": "TRAINING",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "TSS_KT_MILLIONAIRE2/01_THE-POWER-OF-YOUR-WORDS_77s.mp4",
@@ -14144,7 +14148,11 @@
    "hook": "The number one thing that is keeping you poor",
    "bytes": 26988698,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-04T18:38",
+   "cta_keyword": "COURSE",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   },
   {
    "file": "TSS_KT_THIS2/01_IF-YOU-COME-FROM-A-WEALTHY-FAMILY_95s.mp4",
@@ -14152,7 +14160,11 @@
    "hook": "If you come from a wealthy family",
    "bytes": 33923408,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-06T18:59",
+   "cta_keyword": "COURSE",
+   "cta_variant": 3,
+   "cta_kind": "offer"
   },
   {
    "file": "TSS_KT_CREDIT2/02_IF-YOU-HAVE-CREDIT-CARD-DEBT_98s.mp4",
@@ -14160,7 +14172,11 @@
    "hook": "If you have credit card debt",
    "bytes": 38263547,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-03T18:38",
+   "cta_keyword": "TRAINING",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "TSS_KT_KEVIN10/02_IF-YOU-HAD-100-MILLION-CASH-IN_53s.mp4",
@@ -14168,7 +14184,11 @@
    "hook": "If you had $100 million cash in the bank",
    "bytes": 23579089,
    "done": false,
-   "status": {}
+   "status": {},
+   "scheduled_at": "2027-01-07T18:22",
+   "cta_keyword": "TRAINING",
+   "cta_variant": 4,
+   "cta_kind": "offer"
   }
  ]
 }
