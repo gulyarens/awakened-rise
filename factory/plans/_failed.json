@@ -5046,6 +5046,75 @@
     "The secret to how",
     "the world works"
    ]
+  },
+  "ep_v6mpcxl_p3/THE-VEGAS-HIGH-LIMIT-SLOT-WIN": {
+   "plan": "ep_v6mpcxl_p3",
+   "source": "v6mpcxl.mp4",
+   "brand": "KT_LUCK",
+   "tries": 1,
+   "why": [
+    "drop KT_LUCK/THE-VEGAS-HIGH-LIMIT-SLOT-WIN: hook - 845px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "THE-VEGAS-HIGH-LIMIT-SLOT-WIN",
+   "in": 911.2,
+   "out": 980.4,
+   "start_words": "Here's another lucky scenario and",
+   "end_words": "I said I'm lucky.",
+   "hook": [
+    "Here's another lucky scenario"
+   ]
+  },
+  "ep_v6q4znk_p6/THE-SECRET-TO-BECOMING-MENTALLY-BROKE": {
+   "plan": "ep_v6q4znk_p6",
+   "source": "v6q4znk.mp4",
+   "brand": "KT_MILLION",
+   "tries": 1,
+   "why": [
+    "drop KT_MILLION/THE-SECRET-TO-BECOMING-MENTALLY-BROKE: hook - 870px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "THE-SECRET-TO-BECOMING-MENTALLY-BROKE",
+   "in": 572.48,
+   "out": 634.4,
+   "start_words": "I got to become mentally broke.",
+   "end_words": "key for one year.",
+   "hook": [
+    "I got to become mentally broke"
+   ]
+  },
+  "ep_v6sg6dz_p3/THE-DIFFERENCE-BETWEEN-A-WARRIOR-AND-BARBARIAN": {
+   "plan": "ep_v6sg6dz_p3",
+   "source": "v6sg6dz.mp4",
+   "brand": "KT_PURPOSE",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-DIFFERENCE-BETWEEN-A-WARRIOR-AND-BARBARIAN_87s.mp4: not Kevin - somebody else opens the clip"
+   ],
+   "slug": "THE-DIFFERENCE-BETWEEN-A-WARRIOR-AND-BARBARIAN",
+   "in": 1503.12,
+   "out": 1561.84,
+   "start_words": "Here's the difference between",
+   "end_words": "of duty and culture.",
+   "hook": [
+    "The difference between",
+    "a warrior and barbarian"
+   ]
+  },
+  "ep_v6w8h8e_p3/THE-RICHEST-MAN-ASSOCIATION-RULE": {
+   "plan": "ep_v6w8h8e_p3",
+   "source": "v6w8h8e.mp4",
+   "brand": "KT_ASSOCIATIONS",
+   "tries": 1,
+   "why": [
+    "drop KT_ASSOCIATIONS/THE-RICHEST-MAN-ASSOCIATION-RULE: hook - 831px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "THE-RICHEST-MAN-ASSOCIATION-RULE",
+   "in": 395.28,
+   "out": 441.2,
+   "start_words": "He says if you associate",
+   "end_words": "out just like them.",
+   "hook": [
+    "If you associate with winners"
+   ]
   }
  },
  "attempts": {
@@ -5112,9 +5181,9 @@
   "ep_v7fa774_p3": 2,
   "ep_v72tj4g_p5": 2,
   "ep_v73yyiw_p17": 2,
-  "ep_v6mpcxl_p3": 1,
-  "ep_v6q4znk_p6": 1,
-  "ep_v6sg6dz_p3": 1,
-  "ep_v6w8h8e_p3": 1
+  "ep_v6mpcxl_p3": 2,
+  "ep_v6q4znk_p6": 2,
+  "ep_v6sg6dz_p3": 2,
+  "ep_v6w8h8e_p3": 2
  }
 }
