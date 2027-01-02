@@ -13473,7 +13473,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "scheduled_at": "2027-01-01T17:59",
    "cta_keyword": "MONEY",
@@ -13487,8 +13487,8 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"A broke person thinks that there's a limit to opportunity and a limit to the amount of money out there. That there's a finite resource of money. They think I just don't have opportunities. I've missed the opportunities. There aren't any more opportunities. I wasn't at the right place at the right time. I missed that chance. I don't have money and it takes money to make money. I can only make so much.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
    "posted_at": "2027-01-01T18:19",
-   "tiktok_retry": true,
-   "tiktok_held": true
+   "tiktok_buffer_at": "2027-01-02T00:00",
+   "tiktok_done": true
   },
   {
    "file": "KT_NEURO/01_THE-LAW-OF-SUCCESS-IN-16-LESSONS_81s.mp4",
