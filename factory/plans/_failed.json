@@ -4940,24 +4940,6 @@
     "some pain in order"
    ]
   },
-  "ep_v77l7um_p5/IF-YOU-WANT-ORANGES-PLANT-SEEDS": {
-   "plan": "ep_v77l7um_p5",
-   "source": "v77l7um.mp4",
-   "brand": "KT_MINDSET11",
-   "tries": 1,
-   "why": [
-    "NOT QUEUED** `01_IF-YOU-WANT-ORANGES-PLANT-SEEDS_79s.mp4` - stray full stop: \"it. and\"; stray full stop: \"planting. and\"; stray full stop: \"teaches. not\""
-   ],
-   "slug": "IF-YOU-WANT-ORANGES-PLANT-SEEDS",
-   "in": 4617.28,
-   "out": 4706.0,
-   "start_words": "If you want oranges, number",
-   "end_words": "So that's number one.",
-   "hook": [
-    "If you want oranges",
-    "plant an orange tree"
-   ]
-  },
   "ep_v77l7um_p6/I-BOUGHT-APPLE-AND-AMAZON-EARLY": {
    "plan": "ep_v77l7um_p6",
    "source": "v77l7um.mp4",

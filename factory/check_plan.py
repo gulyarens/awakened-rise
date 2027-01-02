@@ -357,6 +357,9 @@ for path in sys.argv[1:]:
         _h0 = str((c.get("hook") or [""])[0]).split()
         if _h0 and not _h0[-1].endswith((".", "!", "?", ":", ",")) and re.sub(r"[^a-z']", "", _h0[-1].lower()) in WEAK_END:
             errs.append(f"{s}: hook line 1 ends on '{_h0[-1]}' - break where a phrase ends")
+        # CUT OFF BEFORE THE POINT (1 Jan 2027: "You need to get some pain / in order" - he says "in order to get you to move")
+        if re.search(r"\b(in order|so that|such as|as well as|in front of|because of)\W*$", " ".join(map(str, c.get("hook") or [])), re.I):
+            errs.append(f"{s}: the hook stops before its point - end it on a finished thought")
         th = c.get("trial_hooks")
         if th is not None:
             if not isinstance(th, list) or not 3 <= len(th) <= 7:

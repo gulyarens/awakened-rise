@@ -54,7 +54,8 @@
   ".github/workflows/post.yml",
   ".github/workflows/tss_dms.yml",
   ".github/workflows/second_page_check.yml",
-  "engine/main.py"
+  "engine/main.py",
+  "factory/check_plan.py"
  ],
  "auto_update": true
 }

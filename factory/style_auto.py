@@ -105,6 +105,34 @@ def heard(src, a, b, key, fix):
     return [w for w in ws if re.search(r"[A-Za-z0-9]", w[2])]
 
 
+def page_text(mp4, secs):
+    """Lines of text that stay at one spot behind him: a web page or an advert on the screen share (1 Jan 2027, "stop accepting": our words lay on a
+    book advert and could not be read). Measured on 4 clips: 4 lines there, 0 on the others."""
+    import cv2, numpy as np
+    v = cv2.VideoCapture(mp4); seen = []
+    for k in range(24):
+        v.set(cv2.CAP_PROP_POS_MSEC, secs * 1000 * (k + .5) / 24); ok, im = v.read()
+        if not ok:
+            continue
+        g = cv2.cvtColor(cv2.resize(im, (960, 540), interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2GRAY)
+        b = (cv2.morphologyEx(g, cv2.MORPH_TOPHAT, np.ones((9, 9), np.uint8)) > 60).astype("uint8")          # thin bright strokes
+        st = cv2.connectedComponentsWithStats(cv2.morphologyEx(b, cv2.MORPH_CLOSE, np.ones((3, 15), np.uint8)))[2]; m = np.zeros_like(b)
+        for x, y, w, h, a in st[1:]:
+            if w >= 60 and 5 <= h <= 34 and w / h > 4 and a / (w * h) > .45:
+                m[y:y + h, x:x + w] = 1
+        seen.append(m)
+    if not seen:
+        return 0
+    st = cv2.connectedComponentsWithStats((np.mean(seen, 0) > .35).astype("uint8"))[2]
+    return sum(1 for x in st[1:] if x[2] >= 50)
+
+
+def sentence_case(ws):
+    """A full stop starts a sentence, as in kt_render: "fertilize it. and as" held back every new-look clip (kt_qc "stray full stop", 1 Jan 2027)."""
+    return [(x, y, w[:1].upper() + w[1:]) if k and w[:1].islower() and ws[k - 1][2].rstrip("\"'\u2019\u201d)").endswith((".", "!", "?"))
+            and not ws[k - 1][2].endswith("...") else (x, y, w) for k, (x, y, w) in enumerate(ws)]
+
+
 def faces(cut, secs):
     """[(t, [(cx, cy, width, is Kevin)])] twice a second; all as fractions of the picture."""
     import cv2, numpy as np
@@ -598,12 +626,15 @@ def make(src, t_in, t_out, hook, out, key="clip", fix=None, work=None, end_words
     subprocess.run([FF, "-nostdin", "-y", "-loglevel", "error", "-ss", f"{t_in:.3f}", "-t", f"{T + 5:.3f}", "-i", src, "-vf",
                     "scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080,fps=30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "14",
                     "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "256k", cut], check=True)
+    if page_text(cut, T) >= 2:
+        raise Keep("a page of text stands behind Kevin: our words could not be read on it")
     allw = heard(src, t_in, t_out + 5, key, fix)
     import kt_render as R
     said = R.drop_stutters([w for w in allw if w[0] < T - .02]); after = [w for w in allw if w[0] >= T - .02]
     n = lambda w: re.sub(r"[^a-z0-9]", "", w.lower()); last = n(((end_words or "").split() or [""])[-1])
     if last and last in [n(w[2]) for w in said[-4:]]:              # a word of the next sentence, caught at the cut, goes back
         k = max(i for i, w in enumerate(said) if n(w[2]) == last); after = said[k + 1:] + after; said = said[:k + 1]
+    said = sentence_case(said)
     closed = bool(last) and n(said[-1][2]) == last                 # the factory's own ending check heard the sentence close on this word
     if len(said) < 15:
         raise Keep("too few words heard")
@@ -693,6 +724,10 @@ def upgrade(mp4, src, c, key):
         if s.returncode and not ("words captioned 100%" in s.stdout and on_the_sound(new, said)):
             raise Keep("caption timing: " + s.stdout.strip()[-160:])
         print("    timing " + s.stdout.strip()[-110:], flush=True); json.dump(caps(ps, said), open(os.path.splitext(new)[0] + "__caps.json", "w"))
+        import kt_qc                                                  # the last gate before the queue, asked here while the old look is still there to keep
+        v, why = kt_qc.check(new)
+        if v == "fail":
+            raise Keep("; ".join(why[:3]))
         ok, why = kt_kevin.check(new)
         if not ok:
             raise Keep(why)
