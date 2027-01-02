@@ -13527,7 +13527,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "scheduled_at": "2027-01-01T20:04",
    "cta_keyword": "SUCCESS",
@@ -13541,8 +13541,8 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"You need to expand your mind. You need to expand the realm of possibilities. You need to expand your imagination. How do you do that? Depth of vision gets expanded by dream building. Go to Walt Disney World. Look at what one person dreamed. Go to the richest neighborhoods you can. Look at the big homes. Go online and look at rich things. Look at outrageous things that people spend money on. Look at potential. See what others have done.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
    "posted_at": "2027-01-01T20:15",
-   "tiktok_retry": true,
-   "tiktok_held": true
+   "tiktok_buffer_at": "2027-01-02T02:59",
+   "tiktok_done": true
   },
   {
    "file": "KT_GOING2/01_IF-YOURE-IN-BUSINESS-YOUR-PLANT-BURNS_96s.mp4",
