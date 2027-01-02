@@ -5011,6 +5011,41 @@
     "This is why you",
     "just do this"
    ]
+  },
+  "ep_v72tj4g_p5/CHOOSE-NOT-TO-PARTICIPATE-IN-RECESSING": {
+   "plan": "ep_v72tj4g_p5",
+   "source": "v72tj4g.mp4",
+   "brand": "KT_WEALTH25",
+   "tries": 1,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "CHOOSE-NOT-TO-PARTICIPATE-IN-RECESSING",
+   "in": 2572.32,
+   "out": 2637.92,
+   "start_words": "You can go above it.",
+   "end_words": "be what we want.",
+   "hook": [
+    "You can go above"
+   ]
+  },
+  "ep_v73yyiw_p17/THE-SECRET-SOCIETIES-CONTROL-THE-MONEY": {
+   "plan": "ep_v73yyiw_p17",
+   "source": "v73yyiw.mp4",
+   "brand": "KT_MANIFESTING2",
+   "tries": 1,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "THE-SECRET-SOCIETIES-CONTROL-THE-MONEY",
+   "in": 497.12,
+   "out": 600.4,
+   "start_words": "Or I did anything as",
+   "end_words": "how it works.",
+   "hook": [
+    "The secret to how",
+    "the world works"
+   ]
   }
  },
  "attempts": {
@@ -5075,7 +5110,7 @@
   "ep_v6t23wt_p9": 2,
   "ep_v718fju_p2": 2,
   "ep_v7fa774_p3": 2,
-  "ep_v72tj4g_p5": 1,
-  "ep_v73yyiw_p17": 1
+  "ep_v72tj4g_p5": 2,
+  "ep_v73yyiw_p17": 2
  }
 }
