@@ -105,11 +105,11 @@ def heard(src, a, b, key, fix):
     return [w for w in ws if re.search(r"[A-Za-z0-9]", w[2])]
 
 
-def samples(mp4, secs, n=24):
+def samples(mp4, secs, n=24, at=0.0):
     import cv2
     v = cv2.VideoCapture(mp4); out = []
     for k in range(n):
-        v.set(cv2.CAP_PROP_POS_MSEC, secs * 1000 * (k + .5) / n); ok, im = v.read()
+        v.set(cv2.CAP_PROP_POS_MSEC, (at + secs * (k + .5) / n) * 1000); ok, im = v.read()
         if ok:
             out.append(cv2.cvtColor(cv2.resize(im, (960, 540), interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2GRAY))
     return out
@@ -142,39 +142,57 @@ def panel_edge(gs, lo, hi, last):
     return ((xs[-1] if last else xs[0]) + 1) / 960 if xs else None
 
 
-def beside_him(seen, gs):
-    """[(x0, x1)] of the picture to put out of focus: a guest or a web page that shares the screen with him, so our words never lie on a face or on
-    other text (1 Jan 2027, "$100 million": the words stood on the host's face)."""
-    his = [max(fs, key=lambda f: f[3] + f[2]) for _t, fs in seen if fs and max(f[3] for f in fs) >= .22]
-    if len(his) < 4:
-        return []
-    med = lambda v: sorted(v)[len(v) // 2]
-    xs = sorted(f[0] for f in his); cx, fw = med(xs), med([f[2] for f in his]); L, R = cx - fw * .62, cx + fw * .62
-    other = [f for _t, fs in seen for f in fs if f[3] < .15 and f[2] >= .06 and not L - .02 < f[0] < R + .02]
-    text, out = page_text(gs), []
-    for left in (True, False):
-        fs = [f for f in other if (f[0] < cx) == left]; guest = len(fs) >= .4 * len(his); page = sum(1 for a, b in text if (b < L + .03 if left else a > R - .03)) >= 2
-        if not guest and not page:
+def shots_of(cut, secs):
+    """[(t0, t1)] the camera shots of the clip, to the frame."""
+    import numpy as np
+    r = subprocess.run([FF, "-nostdin", "-loglevel", "error", "-t", f"{secs:.2f}", "-i", cut, "-an", "-vf", "fps=30,scale=96:54,format=gray", "-f", "rawvideo", "-"], capture_output=True).stdout
+    g = np.frombuffer(r[:len(r) // 5184 * 5184], np.uint8).reshape(-1, 54, 96).astype("f4"); d = np.abs(g[1:] - g[:-1]).mean((1, 2)); at = [0]
+    for k in range(len(d)):                                          # a jump much bigger than the movement around it
+        near = np.r_[d[max(0, k - 6):k], d[k + 1:k + 7]]
+        if d[k] > 6 and d[k] > 3.5 * (np.median(near) + .3) and k + 1 - at[-1] >= 6:
+            at.append(k + 1)
+    return [(a / 30, b / 30) for a, b in zip(at, at[1:] + [len(g)])]
+
+
+def beside_him(seen, cut, secs):
+    """[(x0, x1, t0, t1)] of the picture to put out of focus: a guest or a web page that shares the screen with him, so our words never lie on a face or
+    on other text (1 Jan 2027, "$100 million": the words stood on the host's face). Shot by shot, as the guest may come and go (2 Jan, "wealthy family")."""
+    med = lambda v: sorted(v)[len(v) // 2]; out = []; rows = []
+    for t, fs in seen:
+        k = max(fs, key=lambda f: f[3]) if fs else None
+        rows.append((t, k if k and k[3] >= .22 else None, [f for f in fs if f is not k and f[3] < .35 and f[2] >= .05]))
+    for a, b in shots_of(cut, secs):
+        rs = [r for r in rows if a + .03 <= r[0] - .25 <= b - .03 and r[1]]                # a face is looked at 0.25 s before the time it is filed under
+        guests = [f for r in rs for f in r[2]]
+        if not rs or len(guests) < .3 * len(rs):
             continue
-        steady = xs[int(len(xs) * .9)] - xs[int(len(xs) * .1)] < .13
-        g = med([f[0] + f[2] / 2 if left else f[0] - f[2] / 2 for f in fs]) if guest else (.02 if left else .98)
-        e = panel_edge(gs, g if left else R, L if left else g, left) if steady else None
+        cx, fw = med([r[1][0] for r in rs]), med([r[1][2] for r in rs]); left = med([f[0] for f in guests]) < cx
+        fs = [f for f in guests if (f[0] < cx) == left]; g = med([f[0] + f[2] / 2 if left else f[0] - f[2] / 2 for f in fs]); L, R = cx - fw * .55, cx + fw * .55
+        gs = samples(cut, b - a, max(4, min(16, int((b - a) * 3))), a); e = panel_edge(gs, g if left else R, L if left else g, left)
         if e is None:
-            if guest:
-                raise Keep("a guest sits beside Kevin: no clean room for our words")
-            continue
-        out.append((0.0, e + .004) if left else (e - .004, 1.0))
+            raise Keep("a guest sits beside Kevin: no clean room for our words")
+        out.append(((0.0, e + .004) if left else (e - .004, 1.0)) + (a, b))
+    his = [r[1] for r in rows if r[1]]
+    if len(his) >= 4 and not out:                                    # a web page behind him, all through the clip
+        cx, fw = med([f[0] for f in his]), med([f[2] for f in his]); L, R = cx - fw * .62, cx + fw * .62; gs = samples(cut, secs); text = page_text(gs)
+        for left in (True, False):
+            if sum(1 for x, y in text if (y < L + .03 if left else x > R - .03)) >= 2:
+                e = panel_edge(gs, .02 if left else R, L if left else .98, left)
+                if e is not None:
+                    out.append(((0.0, e + .004) if left else (e - .004, 1.0)) + (0.0, secs + 9))
     return out
 
 
 def quiet(cut, areas):
-    """Those parts of the picture far out of focus and dark."""
-    new, chain, last = cut[:-4] + "_q.mp4", "", "0:v"
-    for k, (a, b) in enumerate(areas):
-        x = int(a * 1920) // 2 * 2; w = min(1920, int(b * 1920) // 2 * 2) - x
-        chain += f"[{last}]split[a{k}][b{k}];[b{k}]crop={w}:1080:{x}:0,gblur=sigma=70:steps=3,lutyuv=y=16+(val-16)*0.36:u=128+(val-128)*0.6:v=128+(val-128)*0.6[c{k}];[a{k}][c{k}]overlay={x}:0[o{k}];"
+    """Those parts of the picture far out of focus and dark, in those seconds."""
+    new, chain, last = cut[:-4] + "_q.mp4", "", "0:v"; places = {}
+    for a, b, t0, t1 in areas:
+        places.setdefault((round(a * 1920 / 8) * 8, round(b * 1920 / 8) * 8), []).append((t0, t1))
+    for k, ((x, y), ts) in enumerate(places.items()):
+        w = min(1920, y) - x; on = "+".join(f"between(t\\,{a - .016:.3f}\\,{b - .018:.3f})" for a, b in ts)
+        chain += f"[{last}]split[a{k}][b{k}];[b{k}]crop={w}:1080:{x}:0,gblur=sigma=70:steps=3,lutyuv=y=16+(val-16)*0.36:u=128+(val-128)*0.6:v=128+(val-128)*0.6[c{k}];[a{k}][c{k}]overlay={x}:0:enable={on}[o{k}];"
         last = f"o{k}"
-    subprocess.run([FF, "-nostdin", "-y", "-loglevel", "error", "-i", cut, "-filter_complex", chain.rstrip(";"), "-map", f"[{last}]", "-map", "0:a", "-c:v", "libx264",
+    subprocess.run([FF, "-nostdin", "-y", "-loglevel", "error", "-i", cut, "-filter_complex", chain.rstrip(";"), "-map", f"[{last}]", "-map", "0:a?", "-c:v", "libx264",
                     "-preset", "veryfast", "-crf", "14", "-pix_fmt", "yuv420p", "-c:a", "copy", new], check=True)
     os.replace(new, cut)
 
@@ -285,7 +303,7 @@ names that can be filmed gets its own shot, also in a quick list ("a car", "a bo
 spread over the clip; usually 40 to 55 percent of the phrases. The same thing named twice uses the same "show" and "q". "show" names only what he names ("a man hits a golf ball", "a television", "a sofa",
 "a watch"), with no place, colour, material, light or mood: every extra detail makes it impossible to find. "else": the simpler thing in the same words,
 easy to find ("knocks on the front door": show "a hand knocks on a door", else "a front door"; "a bag full of rats": else "a rat"). "q": three different
-searches of 1 to 3 plain words for a stock video site ("golf swing", "golfer", "golf course"). No brand names, no famous people, no writing on screen, nothing medical or violent.%s"""
+searches of 1 to 3 plain words for a stock video site ("golf swing", "golfer", "golf course"). When he lists makers (Rolls Royce, Ferrari, Rolex) never show a whole car or watch, it would be the wrong make: show "hands on a leather steering wheel" or the like, once for the whole list. No brand names, no famous people, no writing on screen, nothing medical or violent.%s"""
 
 
 def bare(show):
@@ -681,9 +699,9 @@ def make(src, t_in, t_out, hook, out, key="clip", fix=None, work=None, end_words
     subprocess.run([FF, "-nostdin", "-y", "-loglevel", "error", "-ss", f"{t_in:.3f}", "-t", f"{T + 5:.3f}", "-i", src, "-vf",
                     "scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080,fps=30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "14",
                     "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "256k", cut], check=True)
-    SEEN[cut] = faces(cut, T + 1.5); areas = beside_him(SEEN[cut], samples(cut, T))
+    SEEN[cut] = faces(cut, T + 1.5); areas = beside_him(SEEN[cut], cut, T + 1.5)
     if areas:
-        quiet(cut, areas); print("    out of focus beside him: " + ", ".join(f"{a:.2f}-{b:.2f}" for a, b in areas), flush=True)
+        quiet(cut, areas); print("    out of focus beside him: " + ", ".join(f"{a:.2f}-{b:.2f} at {t0:.1f}-{t1:.1f}s" for a, b, t0, t1 in areas), flush=True)
     if len(page_text(samples(cut, T))) >= 2:
         raise Keep("a page of text stands behind Kevin: our words could not be read on it")
     allw = heard(src, t_in, t_out + 5, key, fix)

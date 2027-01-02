@@ -81,6 +81,16 @@ def make(file):
     end = " ".join(said[-5:]); print(f"the finished clip ends on: {end}", flush=True)
     if abs(dur - (b - a)) > .7:                                       # the renderer let him finish later than the plan said
         print(f"the finished clip runs {dur:.1f} s, the plan {b - a:.1f} s: its own length counts", flush=True); c = dict(c, out=round(a + dur, 2))
+    # THE CLIP OPENS ON ITS HEADLINE (2 Jan 2027, "number one thing": it opened on "and everyone thing is, John", 6 s before the line on the picture)
+    n = lambda w: re.sub(r"[^a-z0-9$]", "", w.lower()); first = [w for w in kt_payoff.heard_words(mp4, 0, 16) if re.search(r"\w", w[2])]
+    hook = [n(w) for w in " ".join(c["hook"]).split()][:4]; at = None
+    for i in range(1, len(first) - 3):
+        if [n(w[2]) for w in first[i:i + 4]] == hook and first[i][0] <= 12 and re.search(r"[.!?][\"']*$", first[i - 1][2].strip()) and dur - first[i][0] >= 25:
+            at = first[i][0]; break
+    if at and [n(w[2]) for w in first[:4]] != hook:
+        c = dict(c, **{"in": round(a + max(first[i - 1][1], at - .12), 2)}); print(f"opens on its headline, {at:.1f} s later", flush=True)
+    elif first and n(first[0][2]) in ("and", "but", "or", "because", "which", "that", "than"):
+        print("opens in the middle of a sentence:", " ".join(w[2].strip() for w in first[:7]), flush=True); said = []
     res["ok"] = bool(said) and style_auto.upgrade(mp4, src, dict(c, end_words=end), "look_" + re.sub(r"\W", "_", name[:-4]), youtube=False)
     for f in glob.glob(glob.escape(mp4[:-4]) + "*") if res["ok"] else []:
         shutil.copy(f, "/tmp/look"); res["files"].append(os.path.basename(f))

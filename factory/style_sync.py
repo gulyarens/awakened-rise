@@ -246,7 +246,7 @@ def part(job):
                 rest = [kf] + [next(kev) for _ in range(max(0, int(spec["quiet"] * FPS) - 1))]
             G = (len(rest) - 1) / FPS; u = G * (1 - np.exp(-(t - said) / G)) * FPS if G else 0; j = int(u)
             kf = Image.blend(rest[j], rest[min(j + 1, len(rest) - 1)], u - j)
-        q = (t - shots[i][0]) / max(.1, end - shots[i][0])
+        q = min(1.0, max(0.0, (t - shots[i][0]) / max(.1, end - shots[i][0])))      # never before the shot begins: the crop ran off the picture (2 Jan 2027)
         if name[:2] == "KB":                                    # a text card: the room behind him, far out of focus, drifting
             if name not in cards:
                 g = frames(spec["video"], spec["t_in"] + spec["kev"][name][0], "null", 1920, 1080); c = next(g); g.close()
