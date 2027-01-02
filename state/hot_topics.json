@@ -1,5 +1,5 @@
 {
- "median_views": 135.5,
+ "median_views": 135,
  "hot_x": 5.0,
  "topics": [
   {
@@ -22,7 +22,7 @@
    "file": "KT_DETACHMENTR2/01_SPIRITUAL-BUT-ALWAYS-BROKE_109s.mp4",
    "views": 1414,
    "dms": 0,
-   "x_median": 10.4,
+   "x_median": 10.5,
    "terms": [
     "spiritual",
     "detachment",
@@ -30,6 +30,21 @@
     "drives",
     "flies",
     "separates"
+   ]
+  },
+  {
+   "hook": "WROTE IT DOWN ONCE? KEVIN SAYS 70 TIMES.",
+   "file": "KT_SEVENTY/02_SEVENTY-TIMES-SEVEN_46s.mp4",
+   "views": 676,
+   "dms": 0,
+   "x_median": 5.0,
+   "terms": [
+    "burst",
+    "faster",
+    "paper",
+    "fifteen",
+    "seven",
+    "twenty"
    ]
   }
  ],
