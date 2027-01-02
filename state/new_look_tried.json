@@ -5,9 +5,9 @@
   "ok": false
  },
  "KT_MILLIONAIRE2/01_THE-POWER-OF-YOUR-WORDS_77s.mp4": {
-  "tries": 3,
+  "tries": 4,
   "at": "2027-01-02",
-  "ok": true
+  "ok": false
  },
  "KT_YOUR22/02_IF-YOU-LOOK-AT-GUYS-TODAY-LIKE_98s.mp4": {
   "tries": 2,
@@ -85,6 +85,31 @@
   "ok": false
  },
  "KT_MANIFEST/01_YOU-CANT-FIND-THAT-IN-ANY-BOOK_85s.mp4": {
+  "tries": 1,
+  "at": "2027-01-02",
+  "ok": false
+ },
+ "KT_THEYRE/01_THE-BIGGER-PICTURE-OF-LIFE_44s.mp4": {
+  "tries": 1,
+  "at": "2027-01-02",
+  "ok": false
+ },
+ "KT_MINDSET10/01_YOU-HAVE-TO-FEED-YOUR-MIND-WITH_79s.mp4": {
+  "tries": 1,
+  "at": "2027-01-02",
+  "ok": false
+ },
+ "KT_FROM2/01_IF-YOU-ARE-IN-CONTROL-OF-YOUR_99s.mp4": {
+  "tries": 1,
+  "at": "2027-01-02",
+  "ok": false
+ },
+ "KT_THE13/01_YOUR-INCOME-IS-PROBABLY-THE-SAME-TODAY_95s.mp4": {
+  "tries": 1,
+  "at": "2027-01-02",
+  "ok": false
+ },
+ "KT_POSITIVE/01_IF-YOU-READ-POSITIVE-THINKING-BOOKS_87s.mp4": {
   "tries": 1,
   "at": "2027-01-02",
   "ok": false
